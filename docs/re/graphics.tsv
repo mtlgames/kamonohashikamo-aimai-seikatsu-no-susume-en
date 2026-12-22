@@ -1,0 +1,358 @@
+id	group	jp
+menu/idi000__idi000	logo	かものはしかも。 あいまい生活のすすめ
+menu/syi003__syi003	logo	かものはしかも。 あいまい生活のすすめ
+menu/tyi004__titlelg	logo	かものはしかも。 あいまい生活のすすめ
+menu/tyi005__tyi005	logo	かものはしかも。 あいまい生活のすすめ
+mini/mgi024__mgi024	logo	かものはしかも。 あいまい生活のすすめ
+deco/dmi000__dmi000	logo	かものはしかも。 あいまい生活のすすめ
+event/evu000__evu000	logo	かものはしかも。 あいまい生活のすすめ
+menu/tyi000__tyi000	logo	サンエックス株式会社
+menu/tyi003__tyi003	placeholder	タイトル画面上画面用モーション
+menu/tyi006__tyi006	title	タッチでスタート
+menu/tyi008__tyi008	title	あそぶデータをえらんでね
+menu/tyi010__tyi010	title	どのばしょにコピーする？
+menu/tyi012__tyi012	title	はい
+menu/tyi013__tyi013	title	いいえ
+menu/tyi014__tyi014	title	あそぶ
+menu/tyi015__tyi015	title	コピーする
+menu/tyi016__tyi016	title	けす
+menu/tyi017__tyi017	title	もどる
+menu/tyi018__tyi018	title	タイトルメニュー
+menu/tyi019__tyi019	title	あいまいせいかつ
+menu/tyi020__tyi020	title	ゲーム
+menu/tyi021__tyi021	title	ひみつのパスワード
+menu/tyi023__tyi023	title	デコメモ
+menu/syi000__syi000	system	システム
+menu/syi001__syi001	system	セーブをする
+menu/syi002__syi002	system	タイトルにもどる
+menu/syi005__syi005	system	はい
+menu/syi006__syi006	system	いいえ
+menu/pai000__pai000	password	パスワードをいれてね / パスワード
+menu/pai003__pai003	password	パスワードOK!! アイテムがてにはいったよ
+menu/pai004__pai004	password	このパスワードはまちがっているよ
+menu/pai005__pai005	password	このパスワードはつかいおわっているよ
+menu/pai006__pai006	password	パスワードOK!! でも、このアイテムはこれいじょうもてないよ
+menu/idi001__idi001	move	いどう
+menu/idi002__idi002	move	はたけ
+menu/idi003__idi003	move	コンビニ
+menu/idi004__idi004	move	かぐやさん
+menu/idi006__idi006	move	リサイクルショップ
+menu/idi007__idi007	move	おしゃれショップ
+menu/idi008__idi008	move	デコショップ
+menu/idi011__idi011	move	はたけ
+menu/idi009__idi009	shop-notice	このおみせのアイテムはにゅうかまちです
+menu/idi010__idi010	shop-notice	このおみせのアイテムはぜんぶかいました
+menu/idi131__idi131	shop-notice	ポイントがたりません
+menu/idi132__idi132	shop-notice	これいじょうかえません
+menu/idi142__idi142	shop-notice	うるものがありません
+menu/idi143__idi143	shop-notice	アイテムをかいました
+menu/idi144__idi144	shop-notice	アイテムをうりました
+menu/idi145__idi145	shop-notice	そのアイテムはにゅうかまちです
+menu/idi146__idi146	shop-notice	ここのアイテムはぜんぶかいました
+menu/idi100__idi100	shop	かぐやさん
+menu/idi102__idi102	shop	おしゃれショップ
+menu/idi104__idi104	shop	デコショップ
+menu/idi106__idi106	shop	コンビニ
+menu/idi108__idi108	shop	リサイクルショップ
+menu/idi110__idi110	shop	かいたいものをえらんでね
+menu/idi111__idi111	shop	うりたいものをえらんでね
+menu/idi113__idi113	shop	かうかず
+menu/idi119__idi119	shop	もっているかず / もっているポイント / こ
+menu/idi120__idi120	shop	ひつようポイント
+menu/idi121__idi121	shop	うるかず / もらえるポイント
+menu/idi128__idi128	shop	かう
+menu/idi129__idi129	shop	うる
+menu/idi130__idi130	shop	やめる
+menu/idi135__idi135	shop	かう
+menu/idi136__idi136	shop	これよりおおくはもてません
+menu/idi137__idi137	shop	さらにかうポイントはありません
+menu/idi160__idi160	shop	ポイント
+menu/idi162__idi162	shop	へやにおいたかぐはうれません
+menu/idi138__idi138	shop-category	かぐ
+menu/idi139__idi139	shop-category	かざり
+menu/idi140__idi140	shop-category	しょくざい
+menu/idi141__idi141	shop-category	そのた
+menu/idi147__idi147	shop-category	かべ
+menu/idi148__idi148	shop-category	ゆか
+menu/idi149__idi149	shop-category	カーテン
+menu/idi150__idi150	shop-category	ドア
+menu/idi151__idi151	shop-category	ポスター
+menu/idi152__idi152	shop-category	かざり
+menu/idi153__idi153	shop-category	かぐ
+menu/idi154__idi154	shop-category	かものシール
+menu/idi155__idi155	shop-category	ダスのシール
+menu/idi156__idi156	shop-category	かなのシール
+menu/idi157__idi157	shop-category	な～のシール
+menu/idi158__idi158	shop-category	の～のシール
+menu/idi159__idi159	shop-category	めも・そのた
+kbd/moi009__moi009_000	keyboard	やめる
+kbd/moi010__moi010	keyboard	けってい
+kbd/moi018__moi018	keyboard	かな
+kbd/moi019__moi019	keyboard	かな
+kbd/moi020__moi020	keyboard	カナ
+kbd/moi021__moi021	keyboard	カナ
+kbd/moi024__moi024	keyboard	1/きごう
+kbd/moi025__moi025	keyboard	1/きごう
+kbd/moi030__moi030	keyboard	おしえない
+kbd/moi031__moi031	keyboard	たてがき
+kbd/moi032__dmi032	keyboard	もじはうえにでるよ
+kbd/moi034__moi034	keyboard	けす / スペース / ゛ ゜
+kbd/moi036__moi036	keyboard	タイトル
+event/evm004__evm004_004	event	『でんせつのメロンパン』 きしゃかいけん
+mini/mhi005__mhi005	mini-common	ゲームにもどる
+mini/mhi006__mhi006	mini-common	やりなおし
+mini/mhi007__mhi007	mini-common	ゲームをやめる
+mini/mhi001__mhi001	mini-common	はじめる
+mini/mhi002__mhi002	mini-common	やめる
+mini/mhi011__mhi011	mini-common	おわり
+mini/mhi013__mhi013_00	mini-common	よく
+mini/mhi013__mhi013_01	mini-common	できました
+mini/mhi014__mhi014_00	mini-common	よく
+mini/mhi014__mhi013_01	mini-common	できました
+mini/mhi014__mhi014_02	mini-common	たいへん
+mini/mhi015__mhi015_01	mini-common	ざんねんでした
+mini/mhi016__mhi016	mini-common	よくできました
+mini/mhi017__mhi017	mini-common	たいへんよくできました
+mini/mhi018__mhi018	mini-common	もくひょうポイント / かこさいこうポイント / かくとくポイント
+mini/mhi019__mhi019	mini-common	もういちど
+mini/mhi020__mhi020	mini-common	おわる
+mini/mhi021__mhi021	mini-common	しんきろく
+mini/mhi027__mhi027	mini-common	はじめ
+mini/mhi029__mhi029	mini-common	－ びょう
+mini/mhi031__mhi031	mini-common	ポイント
+mini/mhi035__mhi035	mini-common	ポイント
+mini/mgi001__mgi001	mini-menu	ゲーム
+mini/mgi003__mgi003	mini-menu	おやつさがし
+mini/mgi004__mgi004	mini-menu	ホットケーキづくり
+mini/mgi005__mgi005	mini-menu	ピザ★ダーツ
+mini/mgi006__mgi006	mini-menu	アップルパイパズル
+mini/mgi007__mgi007	mini-menu	おだんごゲーム
+mini/mgi008__mgi008	mini-menu	おむすびそろえ
+mini/mgi009__mgi009	mini-menu	トーストゲーム
+mini/mgi010__mgi010	mini-menu	メロンパンステージ
+mini/mgi011__mgi011	mini-menu	おやつさがし
+mini/mgi012__mgi012	mini-menu	ホットケーキづくり
+mini/mgi013__mgi013	mini-menu	ピザ★ダーツ
+mini/mgi014__mgi014	mini-menu	アップルパイパズル
+mini/mgi015__mgi015	mini-menu	おだんごゲーム
+mini/mgi016__mgi016	mini-menu	おむすびそろえ
+mini/mgi017__mgi017	mini-menu	トーストゲーム
+mini/mgi018__mgi018	mini-menu	メロンパンステージ
+mini/mgi019__mgi019	mini-menu	かんたん
+mini/mgi020__mgi020	mini-menu	ふつう
+mini/mgi021__mgi021	mini-menu	むずかしい
+mini/mgi022__mgi022	mini-menu	ふつう
+mini/mgi023__mgi023	mini-menu	むずかしい
+mini/api001__api001_00	mini-api	アップルパイパズル
+mini/api001__api001_01	mini-api	りんごをきまったばしょにならべて、アップルパイをかんせいさせよう！はやくならべおわると、ボーナスポイントがもらえるよ。
+mini/api002__api002	mini-api	りんごをタッチし、スライドしてからはなそう。
+mini/api003__api003	placeholder	りんごをいどうする 下
+mini/api005__api005	mini-api	のこりじかん / びょう
+mini/api006__api006	mini-api	もくひょう
+mini/api007__api007	mini-api	ポイント
+mini/hoi001__hoi001_00	mini-hoi	ホットケーキづくり
+mini/hoi001__hoi001_01	mini-hoi	ホットケーキをフライパンでうけてもくひょうよりおおくうらがえそう。ゲームがおわったとき、「ためせるかず」がのこっていると、ボーナスポイントがもらえるよ。
+mini/hoi002__hoi002	mini-hoi	「かものはしダス。」をタッチして、みぎやひだりにスライドすると、いどうするよ。
+mini/hoi005__hoi005	mini-hoi	ためせるかず / かい
+mini/hoi006__hoi006	mini-hoi	もくひょう / かい
+mini/hoi007__hoi007	mini-hoi	ポイント
+mini/hoi008__hoi008	mini-hoi	はじめるダス
+mini/hoi013__hoi013	mini-hoi	かい
+mini/hoi015__hoi015	mini-hoi	せいこうすう / もくひょう / けっか / かこさいこうポイント / かくとくポイント
+mini/hoi016__hoi016	mini-hoi	ボーナスポイント
+mini/mei001__mei001_00	mini-mei	メロンパンステージ
+mini/mei001__mei001_01	mini-mei	メロンパンを「かものはしかも。」にあげよう。でんせつのメロンパンをあげるとフィーバーになるよ。あかいげきからメロンパンをあげるとポイントがへるのでちゅうい！
+mini/mei002__mei002	mini-mei	タッチペンをスライドしてはなすとメロンパンがとんでいくよ。
+mini/mei003__mei003	mini-mei	のこりじかん / びょう
+mini/mei004__mei004	mini-mei	もくひょう
+mini/mei005__mei005	mini-mei	ポイント
+mini/mei011__mei011	mini-mei	フィーバータイム
+mini/odi001__odi001_00	mini-odi	おだんごゲーム
+mini/odi001__odi001_01	mini-odi	「かものはしダス。」のことばどおりのいろのおだんごをつくってもくひょうポイントをめざそう。ひだりのいろからじゅんばんにおだんごをタッチしてね。
+mini/odi002__odi002	mini-odi	タッチでおだんごをえらんでね。
+mini/odi005__odi005	mini-odi	のこりじかん / びょう
+mini/odi006__odi006	mini-odi	もくひょう
+mini/odi007__odi007	mini-odi	ポイント
+mini/odi008__oda_sina	scenery	(brush-written dango menu on the shop wall, not legible)
+mini/omi001__omi001_00	mini-omi	おむすびそろえ
+mini/omi001__omi001_01	mini-omi	ふたつのおむすびをタッチして、おなじ「おかず」がはいっていたら、「かものはしかも。」がたべるよ。もくひょうポイントをこえるまで、おむすびをたべさせてあげよう！
+mini/omi002__omi002	mini-omi	タッチでおむすびをえらんでね。
+mini/omi003__omi003	placeholder	おむすびゲームをえらぶ 下
+mini/omi004__omi004	mini-omi	ためせるかず / かい
+mini/omi005__omi005	mini-omi	もくひょう
+mini/omi006__omi006	mini-omi	ポイント
+mini/osi001__osi001_00	mini-osi	おやつさがし
+mini/osi001__osi001_01	mini-osi	おやつがはいっているいれものをあてるゲームだよ。「あひるなの。」がいれものをうごかすから、よくみてあててね。
+mini/osi002__osi002	mini-osi	タッチでいれものをえらんでね。
+mini/osi003__osi003	mini-osi	けっか
+mini/osi004__osi004	mini-osi	もくひょう / 1かいあてる
+mini/osi005__osi005	mini-osi	ポイント
+mini/osi011__osi011	mini-osi	いれものにタッチしてね
+mini/pzi001__pzi001_00	mini-pzi	ピザ★ダーツ
+mini/pzi001__pzi001_01	mini-pzi	「かものはしかも。」をタッチしてピザのほうにスライドしてはなすととんでいくよ。もくひょうポイントをこえるまで、ピザをたべさせてあげよう！
+mini/pzi002__pzi002	mini-pzi	タッチペンをスライドしてはなすと「かものはしかも。」がとんでいくよ
+mini/pzi015__pzi015	mini-pzi	ためせるかず / かい
+mini/pzi016__pzi016	mini-pzi	もくひょう
+mini/pzi017__pzi017	mini-pzi	ポイント
+mini/toi001__toi001_00	mini-toi	トーストゲーム
+mini/toi001__toi001_01	mini-toi	トースターからでてくるうまくやけたパンをタッチして、もくひょうポイントをめざそう。こげたパンをタッチすると、じかんがへるからちゅういしてね！
+mini/toi002__toi002	mini-toi	うまくやけたパンをタッチしてね。
+mini/toi003__toi003	mini-toi	のこりじかん / びょう
+mini/toi004__toi004	mini-toi	もくひょう
+mini/toi005__toi005	mini-toi	ポイント
+saien/ami018__ami018	field	いどう
+saien/sai004__sai004	field	メロン
+saien/sai005__sai005	field	でんせつのメロン
+saien/sai006__sai006	field	とうがらし
+saien/sai007__sai007	field	いちご
+saien/sai008__sai008	field	あずき
+saien/sai009__sai009	field	りんご
+saien/sai010__sai010	field	カカオ
+saien/sai011__sai011	field	レモン
+saien/sai012__sai012	field	スプリンクラー
+saien/sai013__sai013	field	じどうスプリンクラー
+saien/sai015__sai015	field	はい
+saien/sai016__sai016	field	いいえ
+saien/sai017__sai017	field	メロン
+saien/sai018__sai018	field	でんせつのメロン
+saien/sai019__sai019	field	とうがらし
+saien/sai020__sai020	field	いちご
+saien/sai021__sai021	field	あずき
+saien/sai022__sai022	field	りんご
+saien/sai023__sai023	field	カカオ
+saien/sai024__sai024	field	レモン
+saien/sai026__sai026	field	とじる
+saien/sai027__sai027	field	くさのたね
+saien/sai028__sai028	field	くさのたね
+saien/sai029__sai029	field	きのたね
+saien/sai030__sai030	field	きのたね
+saien/sai031__sai031	field	そのた
+saien/sai032__sai032	field	そのた
+saien/sai033__sai033	field	もどる
+saien/sai034__sai034	field	かる
+saien/sai035__sai035	field	どうぐ
+saien/sai036__sai036	field	とじる
+saien/sai037__sai037	field	うえる
+cook/coi000__coi000	cook	りょうり
+cook/coi001__coi001	cook	りょうりをする
+cook/coi002__coi002	cook	レシピをつかう
+cook/coi003__coi003_02	cook	ざいりょう1
+cook/coi003__coi003_04	cook	ざいりょう2
+cook/coi006__coi006	cook	やめる
+cook/coi007__coi007	cook	けってい
+cook/coi008__coi008	cook	けってい
+cook/coi010__coi010	cook	つくりたいものをえらんでね
+cook/coi010b__coi011	cook	レシピはまだないよ
+cook/coi011__coi011	cook	もっているかず / つくるかず / こ
+cook/coi018__coi018	cook	つくる
+cook/coi019__coi019	cook	つくる
+cook/coi020__coi020	cook	やめる
+cook/coi021__coi021	cook	ざいりょうがたりません
+cook/coi022__coi022	cook	このおやつはもうもてません
+icon/aci000__aci000	icon	なし
+icon/oti000__oti000	icon	はたけ
+icon/kip008__kip008	scenery	賀正
+chara/ami000__ami000_02	room	がつ / にち
+chara/ami012_000__ami012_000	room	ズーム
+chara/ami012_001__ami012_001	room	ズーム
+chara/ami012_002__ami012_002	room	ズーム
+chara/ami013__ami013	room	メニュー
+chara/ami014__ami014	room	システム
+chara/ami015__ami015	room	デコメモ
+chara/ami016__ami016	room	りょうり
+chara/ami017__ami017	room	ゲーム
+chara/ami018__ami018	room	いどう
+chara/ami019__ami019	room	アイテム
+chara/ami024__ami024	room	とじる
+chara/ami025__ami025_01	room	がつ / にち
+chara/aml908__aml908	scenery	賀正かも。
+chara/aml909__aml909	scenery	キャラぱふぇ
+chara/otm000__hatake	scenery	はたけ
+chara/iti001__iti001_00	item	アイテム
+chara/iti002__iti002	item	おやつ
+chara/iti003__iti003	item	かぐ
+chara/iti004__iti004	item	おしゃれ
+chara/iti008__iti008	item	あたま
+chara/iti009__iti009	item	あたま
+chara/iti010__iti010	item	かお
+chara/iti011__iti011	item	かお
+chara/iti012__iti012	item	からだ
+chara/iti013__iti013	item	からだ
+chara/iti014__iti014	item	あし
+chara/iti015__iti015	item	あし
+chara/iti020__iti020_00	item	ぜんぶはずす
+chara/iti021__iti021_00	item	けってい
+chara/iti100__iti100	item	おやつをえらんでね
+chara/iti200__iti200	item	とじる
+chara/iti201__iti201	item	かべ
+chara/iti202__iti202	item	かべ
+chara/iti203__iti203	item	ゆか
+chara/iti204__iti204	item	ゆか
+chara/iti205__iti205	item	カーテン ドア
+chara/iti206__iti206	item	カーテン ドア
+chara/iti207__iti207	item	ドア
+chara/iti208__iti208	item	ドア
+chara/iti209__iti209	item	ポスター かざり
+chara/iti210__iti210	item	ポスター かざり
+chara/iti211__iti211	item	かざり かぐ
+chara/iti212__iti212	item	かざり かぐ
+chara/iti213__iti213	item	かぐ
+chara/iti214__iti214	item	かぐ
+chara/iti219__iti219	item	けってい
+chara/iti220__iti220	item	やめる
+chara/iti221__iti221	item	かいてん
+chara/iti222__iti222	item	しまう
+chara/iti223__iti223	item	かぐをだす
+chara/iti224__iti224	item	かぐのいちをもとにもどしておわる？
+chara/iti225__iti225	item	はい
+chara/iti226__iti226	item	いいえ
+deco/dmi001b__dmi001b	deco	デコメモ
+deco/dmi002__dmi002_00	deco	メモをかく
+deco/dmi002__dmi002_01	deco	メモをかく
+deco/dmi003__dmi003_01	deco	つうしん
+deco/dmi004__dmi004	deco	つくったメモ
+deco/dmi005__dmi005	deco	もらったメモ
+deco/dmi007__dmi007	deco	はいけいをえらんでね
+deco/dmi012__dmi012	deco	やめる
+deco/dmi013__dmi013	deco	けってい
+deco/dmi014__dmi014	deco	メモをほぞん
+deco/dmi015__dmi015_00	deco	タイトル
+deco/dmi015__dmi015_01	deco	つくったメモはうえにでるよ
+deco/dmi016__dmi016	deco	はいけいをえらぶ
+deco/dmi017__dmi017_00	deco	シールをはる
+deco/dmi017__dmi017_01	deco	シールをはる
+deco/dmi018__dmi018	deco	もじをかく
+deco/dmi019__dmi019	deco	ダスへ / タイトルをつける
+deco/dmi020__dmi020	deco	つくったメモをえらんでね
+deco/dmi021__dmi021	deco	もらったメモをえらんでね
+deco/dmi022__dmi022	deco	おくるメモをえらんでね
+deco/dmi023__dmi023	deco	メモをおくる
+deco/dmi024__dmi024	deco	メモをもらう
+deco/dmi025__dmi025	deco	メモをだれにおくる？
+deco/dmi026__dmi026	deco	つうしん
+deco/dmi027__dmi027	deco	メモをおくる
+deco/dmi028__dmi028	deco	メモをもらう
+deco/dmi030__dmi030	deco	はい
+deco/dmi031__dmi031	deco	はい
+deco/dmi032__dmi032	deco	いいえ
+deco/dmi033__dmi033	deco	メモをみる
+deco/dmi034__dmi034	deco	もどる
+deco/dmi036__dmi036	deco	もどる
+deco/dmi037__dmi037	deco	メモをなおす
+deco/dmi038__dmi038	deco	メモをけす
+deco/dmi044__dmi044	deco	つうしんをやめる
+deco/dmi047__dmi047	deco	あいてをさがしているよ
+deco/dsi000__dsi000_02	deco	とじる
+deco/dsi001__dsi001	deco	かも
+deco/dsi002__dsi002	deco	かも
+deco/dsi003__dsi003	deco	ダス
+deco/dsi004__dsi004	deco	ダス
+deco/dsi005__dsi005	deco	かな
+deco/dsi006__dsi006	deco	かな
+deco/dsi007__dsi007	deco	な～
+deco/dsi008__dsi008	deco	な～
+deco/dsi009__dsi009	deco	の～
+deco/dsi010__dsi010	deco	の～
+deco/dsi011__dsi011	deco	そのた
+deco/dsi012__dsi012	deco	そのた
+deco/dsi013__dsi013	deco	シールをだす

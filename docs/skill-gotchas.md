@@ -4,3 +4,8 @@ One line each: the reference file it belongs in, then the fact.
 
 - setup.md: checking GUI keyboard input with injected keys (`keybd_event`) can be inconclusive: on this desktop `GetAsyncKeyState` never saw an injected key, F15 included. Test injection on its own before blaming the emulator.
 - setup.md: `setup_repo.py` on Windows stages `tools/hooks/pre-commit` as mode 100644; `git update-index --chmod=+x` it so Linux clones run the hook.
+- platform-nds.md: a game whose 2D is all textures (BMD0/BTX0 in archives) can be surveyed statically: decode every TEX0, dedupe, read contact sheets. 2,253 textures fitted on 24 sheets and found 357 with text, before any tour.
+- platform-nds.md: script VMs may keep the instruction length in the opcode word (high byte = words): check that before working out argument counts from the interpreter.
+- platform-nds.md: before planning a VWF hook, edit the CWDH advances in the NFTR and look: some games already honour them and only ship every advance at the cell width.
+- platform-nds.md: numpy decoding of A3I5/A5I3 alpha (`index * 255 // 7`) overflows uint8 silently and gives washed-out textures; widen first.
+- graphics.md: `ocr_jp.py` flagged about 60 text-free pictures as 1-2 hanzi among 2,250 textures and showed no missed text: use it as a cross-check on a hand-read list.

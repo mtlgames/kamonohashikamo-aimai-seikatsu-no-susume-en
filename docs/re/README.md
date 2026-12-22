@@ -12,6 +12,15 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
+| `script.md` | GAVA script files: layout, opcodes, control codes, `$NNN` words, event variable | verified; opcode meanings partly guesses |
+| `text-engine.md` | fonts, text windows, draw routines, buffer limits, keyboard | verified in code; VWF and space glyph on screen |
+| `strings.md` | ARM9 and overlay strings, pointers, memory map, free space, overlay roles | verified; free RAM is a guess |
+| `graphics.md`, `graphics.tsv` | archive and texture formats, the graphics-text survey | verified |
+
+Tools: `unpack.py` (run first), `gava.py`, `codestr.py`, `nftr.py`, `tex.py`, `texsheet.py`, `gfx_survey.py`, `disall.py`.
+`phase1_check.py` reruns the findings above.
+
+No earlier patch, translation or format notes for this game turned up (web search, 2026-12-23).
 
 ## Header and boot (verified: read from the dump; boot from `work/qa/boot1`)
 
