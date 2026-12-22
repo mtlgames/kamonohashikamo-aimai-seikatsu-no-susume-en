@@ -16,6 +16,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `text-engine.md` | fonts, text windows, draw routines, buffer limits, keyboard | verified in code; VWF and space glyph on screen |
 | `strings.md` | ARM9 and overlay strings, pointers, memory map, free space, overlay roles | verified; free RAM is a guess |
 | `graphics.md`, `graphics.tsv` | archive and texture formats, the graphics-text survey | verified |
+| `debug.md` | what the debug tool uses: RAM addresses, flags, scene ids, how the warp works, save layout | verified |
 
 Tools: `unpack.py` (run first), `gava.py`, `codestr.py`, `nftr.py`, `tex.py`, `texsheet.py`, `gfx_survey.py`, `disall.py`.
 `phase1_check.py` reruns the findings above.

@@ -17,8 +17,8 @@
     {
       "phase": 2,
       "name": "Debug tool",
-      "check": "python -X utf8 \"$SKILL/scripts/scene_states.py\" regen tools/debug/scenes.tsv <args>",
-      "passes": false
+      "check": "python -X utf8 \"$(python tools/skill.py)/scripts/scene_states.py\" regen tools/debug/scenes.tsv --rom build/kamonohashikamo_en.nds --warp tools/debug/warp.lua --out work/states --jobs 6 --resume --sav-cases \"work/saves/edit_*.dsv\" --sav-route \"600 -;6 t128,60;120 -;6 t128,60;120 -;6 t128,60;120 -;6 t56,140;200 -;6 t32,130;500 -\" --sav-flag 0x02093944=0x02",
+      "passes": true
     },
     {
       "phase": 3,

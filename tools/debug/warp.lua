@@ -1,0 +1,317 @@
+-- Debug warp: from a cold boot, start a new game and land on one scene by name. Addresses: docs/re/debug.md.
+--   emu.py ROM --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='shop_sell_item'" --frames 1800 --sheet
+--   all scenes, each from its own cold boot, proven by its flag: scene_states.py regen (command in AGENTS.md)
+--   quick look at many in one run: --var "TOUR={'cook','cook_item'}" (or "TOUR='all'") --frames 100000
+-- SCENE_FLAG/SCENE_VAL (from scenes.tsv, via scene_states.py): the byte proving the scene; its row in OK is
+-- checked as well. Logs "SCENE_OK <scene>" / "SCENE_FAIL <scene>" each time the result flips; the run ends at SCENE_OK,
+-- so the frame budget in scenes.tsv only limits a warp that fails.
+local r8, r16, r32 = memory.readbyte, memory.readword, memory.readdword
+local w8, w16, w32 = memory.writebyte, memory.writeword, memory.writedword
+
+local MGR = 0x02093920        -- scene manager: +0x24 current scene, +0x20 previous one
+local VARS = 0x0209077C       -- script variables, u16 each; ids from 0x1000 are bits, 16 per word, from word 0x170
+local ITEMS = 0x02148164      -- owned count, one byte per item id (1..510)
+local POINTS = 0x02141670
+local TITLE, EVENT = 0x18, 0x11
+-- Title overlay, new game: `mov r1, #0` (event number) and `mov r3, #2` (scene the event returns to).
+local EV_AT, BACK_AT = 0x0214C3F8, 0x0214C410
+local NO_EVENT = 0x20         -- past the end of GAVA_Boot's event table: the event scene ends at once
+
+local function in_ram(a) return a >= 0x02000000 and a < 0x02400000 end
+local function flag(id, on)
+  local b = id - 0x1000
+  local a, m = VARS + 2 * (0x170 + math.floor(b / 16)), 2 ^ (b % 16)
+  local v = r16(a)
+  local set = math.floor(v / m) % 2 == 1
+  if set ~= on then w16(a, on and v + m or v - m) end
+end
+local function rich() w32(POINTS, 9999999) end
+local function all_items() for i = 1, 510 do w8(ITEMS + i, 1) end; rich() end
+local function games()  -- unlocked, new, cleared: three flags for each of the eight games
+  for id = 0x1245, 0x125C do flag(id, true) end
+end
+local function shops()  -- a shop opens only while it has unlocked stock: every flag its lists in overlay 7 name
+  rich(); games()
+  for _, id in ipairs({ 0x100E, 0x1021, 0x1023, 0x104B }) do flag(id, true) end  -- 100E: the field
+  for id = 0x102F, 0x1035 do flag(id, true) end
+  w16(VARS + 2 * 0x29, 1); w16(VARS + 2 * 0x2C, 1)
+end
+local function recipes() all_items(); for id = 0x125D, 0x1290 do flag(id, true) end end
+
+-- id = scene the warp lands on; ev = event number (id = EVENT); setup = RAM writes before the scene loads;
+-- route = presses after it ("frames buttons;.."); to = scene id at the end when the route leaves id;
+-- goal = address of a mini-game's goal, set to 0 so that it is won.
+-- OK below = {{address, byte}, ..}, checked at the end besides the scene id: tells screens of one overlay apart;
+-- an address below 0x02000000 is an offset into the scene's object
+SCENES = {
+  title = { id = TITLE },
+  title_files = { id = TITLE, route = "6 t128,96;150 -;6 t128,96;150 -" },
+
+  -- events: GAVA_Boot's table (script variable 5)
+  ev_opening = { id = EVENT, ev = 0 },
+  ev_mg_pizza = { id = EVENT, ev = 1 },
+  ev_mg_omusubi = { id = EVENT, ev = 2 },
+  ev_mg_hotcake = { id = EVENT, ev = 3 },
+  ev_mg_melonpan = { id = EVENT, ev = 4 },
+  ev_mg_toast = { id = EVENT, ev = 5 },
+  ev_mg_dango = { id = EVENT, ev = 6 },
+  ev_mg_applepie = { id = EVENT, ev = 7 },
+  ev_mg_oyatsu = { id = EVENT, ev = 8 },
+  ev_ending = { id = EVENT, ev = 9 },
+  ev_staff = { id = EVENT, ev = 10 },
+  ev_after_ending = { id = EVENT, ev = 11 },
+  ev_tokutest = { id = EVENT, ev = 12 },
+  ev_testevent = { id = EVENT, ev = 13 },
+
+  room = { id = 2 },
+  room_menu = { id = 2, setup = all_items, route = "60 -;6 t236,16;200 -" },
+  room_zoom = { id = 2, route = "60 -;6 t200,16;200 -" },
+  dressup = { id = 3, setup = all_items },
+  dressup_list = { id = 3, setup = all_items, route = "60 -;6 t30,130;200 -" },
+  dressup_item = { id = 3, setup = all_items, route = "60 -;6 t30,130;200 -;6 t100,80;100 -" },
+
+  game_menu = { id = 12, setup = games },
+  game_menu_pick = { id = 12, setup = games, route = "6 t30,110;200 -" },
+
+  field = { id = 13, setup = all_items },
+  field_menu = { id = 13, setup = all_items, route = "60 -;6 t236,16;200 -" },
+  plant = { id = 14, setup = all_items },
+  plant_list = { id = 14, setup = all_items, route = "60 -;6 t236,20;200 -" },
+  memo = { id = 15, setup = all_items },
+  memo_draw = { id = 15, setup = all_items, route = "6 t30,110;250 -" },
+  memo_draw_paper = { id = 15, setup = all_items, route = "6 t30,110;250 -;6 t40,112;200 -" },
+  memo_draw_sticker = { id = 15, setup = all_items, route = "6 t30,110;250 -;6 t96,112;200 -" },
+  memo_draw_pen = { id = 15, setup = all_items, route = "6 t30,110;250 -;6 t160,112;200 -" },
+  memo_draw_title = { id = 15, setup = all_items, route = "6 t30,110;250 -;6 t220,112;200 -" },
+  memo_draw_keep = { id = 15, setup = all_items, route = "6 t30,110;250 -;6 t156,176;200 -" },
+  memo_wireless = { id = 15, setup = all_items, route = "6 t90,110;250 -" },
+  memo_wireless_send = { id = 15, setup = all_items, route = "6 t90,110;250 -;6 t60,110;250 -" },
+  memo_wireless_get = { id = 15, setup = all_items, route = "6 t90,110;250 -;6 t190,110;250 -" },
+  memo_mine = { id = 15, setup = all_items, route = "6 t160,110;250 -" },
+  memo_mine_list = { id = 15, setup = all_items, route = "6 t30,110;250 -;6 t156,176;500 -;6 t160,110;250 -" },
+  memo_mine_open = { id = 15, setup = all_items, route = "6 t30,110;250 -;6 t156,176;500 -;6 t160,110;250 -;6 t100,60;250 -" },
+  memo_received = { id = 15, setup = all_items, route = "6 t226,110;250 -" },
+  furniture = { id = 16, setup = all_items },
+  furniture_list = { id = 16, setup = all_items, route = "60 -;6 t236,20;200 -" },
+
+  move_menu = { id = 18, setup = shops },
+  shop_store = { id = 18, to = 19, setup = shops, route = "60 -;6 t124,78;300 -" },
+  shop_furniture = { id = 18, to = 19, setup = shops, route = "60 -;6 t200,78;300 -" },
+  shop_clothes = { id = 18, to = 19, setup = shops, route = "60 -;6 t124,138;300 -" },
+  shop_deco = { id = 18, to = 19, setup = shops, route = "60 -;6 t200,138;300 -" },
+  shop_store_item = { id = 18, to = 19, setup = shops, route = "60 -;6 t124,78;300 -;6 t50,60;200 -" },
+  shop_furniture_list = { id = 18, to = 19, setup = shops, route = "60 -;6 t200,78;300 -;6 t50,60;200 -" },
+  shop_furniture_item = { id = 18, to = 19, setup = shops, route = "60 -;6 t200,78;300 -;6 t50,60;200 -;6 t100,60;200 -" },
+  shop_clothes_item = { id = 18, to = 19, setup = shops, route = "60 -;6 t124,138;300 -;6 t50,60;200 -" },
+  shop_deco_list = { id = 18, to = 19, setup = shops, route = "60 -;6 t200,138;300 -;6 t50,60;200 -" },
+  shop_deco_item = { id = 18, to = 19, setup = shops, route = "60 -;6 t200,138;300 -;6 t50,60;200 -;6 t100,60;200 -" },
+  shop_soldout = { id = 18, setup = all_items, route = "6 t200,138;40 -" },
+  shop_nothing_new = { id = 18, setup = rich, route = "6 t200,138;40 -" },
+  shop_sell = { id = 18, to = 20, setup = all_items, route = "6 t64,134;300 -" },
+  shop_sell_list = { id = 18, to = 20, setup = all_items, route = "6 t64,134;300 -;6 t90,50;150 -" },
+  shop_sell_item = { id = 18, to = 20, setup = all_items, route = "6 t64,134;300 -;6 t90,50;150 -;6 t60,60;100 -" },
+
+  cook = { id = 21, setup = all_items },
+  cook_pick = { id = 21, setup = all_items, route = "100 -;6 t60,120;200 -" },
+  cook_item = { id = 21, setup = all_items, route = "100 -;6 t60,120;200 -;6 t30,40;100 -" },
+  cook_result = { id = 21, setup = all_items, route = "100 -;6 t60,120;200 -;6 t30,40;60 -;6 t70,40;60 -;6 t70,40;60 -;"
+    .. "6 t225,165;100 -" },  -- the result message, gone 40 frames later
+  cook_no_recipes = { id = 21, setup = all_items, route = "100 -;6 t190,110;200 -" },
+  cook_recipes = { id = 21, setup = recipes, route = "100 -;6 t190,110;200 -" },
+  cook_recipe_item = { id = 21, setup = recipes, route = "100 -;6 t190,110;200 -;6 t100,60;200 -" },
+  password = { id = 22 },
+  password_wrong = { id = 22, route = "6 t16,58;40 -;6 t180,172;200 -" },
+  system = { id = 23 },
+  system_save = { id = 23, route = "6 t64,90;150 -" },
+  system_saved = { id = 23, route = "6 t64,90;150 -;6 t90,146;400 -" },
+  system_title = { id = 23, route = "6 t190,90;150 -" },
+}
+for name, g in pairs({ omusubi = 4, pizza = 5, hotcake = 6, applepie = 7, dango = 8, toast = 9, oyatsu = 10, melonpan = 11 }) do
+  SCENES["game_" .. name] = { id = g, setup = games }
+  SCENES["game_" .. name .. "_play"] = { id = g, setup = games, route = "100 -;6 t64,180;300 -" }
+  -- the result screen: five games run out of time, the others need their turns used up
+  SCENES["game_" .. name .. "_end"] = { id = g, setup = games, route = "100 -;6 t64,180;" .. (({
+    omusubi = "200 -" .. (";6 t24,60;24 -;6 t88,60;24 -;6 t152,60;24 -;6 t216,60;24 -"
+      .. ";6 t24,140;24 -;6 t88,140;24 -;6 t152,140;24 -;6 t216,140;24 -"):rep(16) .. ";600 -",
+    pizza = "200 -" .. (";3 t128,70;1 t128,55;1 t128,40;1 t128,25;1 t128,10;300 -"):rep(14) .. ";400 -",
+    oyatsu = "200 -" .. (";6 t33,90;114 -"):rep(30) .. ";600 -",  -- no A or B: they leave the result screen
+  })[name] or "4500 -") }
+end
+for name, goal in pairs({ omusubi = 0x0214B42A, melonpan = 0x0214C854 }) do  -- the easy level's goal, 200 points
+  SCENES["game_" .. name .. "_win"] = { id = SCENES["game_" .. name].id, setup = games, goal = goal,
+    route = SCENES["game_" .. name .. "_end"].route }
+end
+-- okfields.py's output, events left out (their number is checked). Alike but for their text, so only the tap tells them
+-- apart: memo_draw_pen/_title, memo_mine/_received, memo_wireless_send/_get, system_save/_title.
+local OK = {
+  room = { { 0x208CAC0, 16 } }, room_menu = { { 0x208CBCC, 26 } }, room_zoom = { { 0x208CBCC, 29 } },
+  dressup = { { 0x208CAC4, 31 } }, dressup_list = { { 0x208CAC4, 32 } }, dressup_item = { { 0x208CAC4, 33 } },
+  game_omusubi = { { 0x208CAC4, 31 } }, game_omusubi_play = { { 0x208CAC4, 34 } },
+  game_omusubi_end = { { 0x208CC14, 37 } }, game_omusubi_win = { { 0x208CC14, 127 } },
+  game_pizza = { { 0x208CAC4, 30 } }, game_pizza_play = { { 0x208CAC4, 33 } }, game_pizza_end = { { 0x208CA41, 3 } },
+  game_hotcake = { { 0x208CAC4, 30 } }, game_hotcake_play = { { 0x208E5A8, 8 } },
+  game_hotcake_end = { { 0x208CA41, 2 } },
+  game_applepie = { { 0x208CAC4, 30 } }, game_applepie_play = { { 0x208CAC4, 39 } },
+  game_applepie_end = { { 0x208C821, 0 } },
+  game_dango = { { 0x208CAC4, 30 } }, game_dango_play = { { 0x208CAC4, 39 } }, game_dango_end = { { 0x208CA41, 2 } },
+  game_toast = { { 0x208CAC4, 30 } }, game_toast_play = { { 0x208CB04, 48 } }, game_toast_end = { { 0x208CA41, 2 } },
+  game_oyatsu = { { 0x208CAC4, 30 } }, game_oyatsu_play = { { 0x208CAC4, 55 } },
+  game_oyatsu_end = { { 0x208CA41, 2 } },
+  game_melonpan = { { 0x208CAE4, 56 } }, game_melonpan_play = { { 0x208C82F, 0 } },
+  game_melonpan_end = { { 0x208CAD4, 0 } }, game_melonpan_win = { { 0x208CAD4, 1 } },
+  game_menu = { { 0x208CAC0, 16 } }, game_menu_pick = { { 0x208CAC0, 112 } },
+  field = { { 0x208CBCC, 0 } }, field_menu = { { 0x208CBCC, 26 } },  -- 208CAC4 counts sprites: a cloud adds one here
+  plant = { { 0x208CAC4, 31 } }, plant_list = { { 0x208CAC4, 33 } },
+  memo = { { 0x208CAC4, 30 } }, memo_draw = { { 0x208CAC4, 31 }, { 0x2091D7A, 1 }, { 0x213D3AA, 27 } },
+  memo_draw_paper = { { 0x213D3AA, 30 } }, memo_draw_sticker = { { 0x213D39E, 26 }, { 0x208C700, 9 } },
+  memo_draw_pen = { { 0x20919E9, 95 } }, memo_draw_title = { { 0x2091EA4, 1 }, { 0x213D3AA, 27 } },
+  memo_draw_keep = { { 0x2090B35, 13 }, { 0x208CC80, 0 } },
+  memo_wireless = { { 0x208CAC4, 31 }, { 0x213D3AA, 28 } },
+  memo_wireless_send = { { 0x208CAC4, 33 } }, memo_wireless_get = { { 0x208CAC4, 33 } },
+  memo_mine = { { 0x208CBF0, 17 } }, memo_received = { { 0x208CBF0, 17 } },
+  memo_mine_list = { { 0x208CAC4, 57 } }, memo_mine_open = { { 0x208CAC4, 59 } },
+  furniture = { { 0x208CAC4, 31 } }, furniture_list = { { 0x208CAC4, 33 } },
+  move_menu = { { 0x208CAC4, 31 } }, shop_nothing_new = { { 0x208CAC4, 33 }, { 0x2148165, 0 } },
+  shop_soldout = { { 0x2148165, 1 } },
+  shop_store = { { 0x214803D, 8 }, { 0x208CAC4, 35 } }, shop_store_item = { { 0x214F84D, 96 } },
+  shop_furniture = { { 0x208EE54, 0 } }, shop_furniture_list = { { 0x214803D, 16 }, { 0x208CAC4, 36 } },
+  shop_furniture_item = { { 0x208CAC4, 37 }, { 0x214803D, 16 } },
+  shop_clothes = { { 0x214803D, 64 }, { 0x208CAC4, 35 } },
+  shop_clothes_item = { { 0x214803D, 64 }, { 0x208CAC4, 36 } },
+  shop_deco = { { 0x213D3AA, 29 }, { 0x208EE54, 64 } }, shop_deco_list = { { 0x214803D, 128 }, { 0x208CAC4, 36 } },
+  shop_deco_item = { { 0x208CAC4, 37 }, { 0x214803D, 128 } },
+  shop_sell = { { 0x208CAC4, 35 } }, shop_sell_list = { { 0x208CAC4, 36 } }, shop_sell_item = { { 0x208CAC4, 37 } },
+  cook = { { 0x208CDA4, 29 } }, cook_pick = { { 0x208CAC4, 92 } }, cook_item = { { 0x208CAC4, 94 } },
+  cook_result = { { 0x208D824, 2 } }, cook_no_recipes = { { 0x208CAD4, 8 } },
+  cook_recipes = { { 0x208CAC4, 87 } }, cook_recipe_item = { { 0x208CAC4, 88 } },
+  password = { { 0x208CAC0, 16 } }, password_wrong = { { 0x208CAC0, 48 } },
+  system = { { 0x208CAC4, 31 } }, system_save = { { 0x208CAC4, 33 } }, system_saved = { { 0x208C700, 10 } },
+  system_title = { { 0x208CAC4, 33 } },
+  title = { { 0x208CAC4, 4 } }, title_files = { { 0x208CAC4, 11 } },
+}
+if EXTRA then EXTRA(SCENES) end  -- experiments: a second --script, loaded first, that adds scenes
+
+local sc, phase, since, last, patched
+
+local function current() return r32(MGR + 0x24) end
+local function object() return r32(0x02148044) end  -- the running scene's own state (the manager's +0x10 is a stub)
+local function clear_text_layer()  -- the title's text stays in the text tiles until something draws over it
+  for a = 0x06001760, 0x0600775C, 4 do w32(a, 0) end
+end
+local function go(p) phase, since = p, 0; L.log("WARP " .. p .. " frame " .. L.frame) end
+local function begin(name)
+  sc = SCENES[name] or error("warp.lua: no scene " .. tostring(name))
+  SCENE, phase, since, last, patched = name, "title", 0, nil, false
+end
+local function title_ready()  -- the title overlay is loaded and not patched yet
+  return current() == TITLE and r32(BACK_AT) == 0xE3A03002 and r32(EV_AT) == 0xE3A01000
+end
+
+local step = {}
+function step.title()
+  if since > 3000 then error("warp.lua: no new game after 3000 frames (title overlay changed? see EV_AT, BACK_AT)") end
+  if not patched then
+    if not title_ready() then return end
+    patched, since = true, 0
+    w32(BACK_AT, 0xE3A03000 + (sc.id == EVENT and 2 or sc.id))
+    w32(EV_AT, 0xE3A01000 + (sc.ev or NO_EVENT))
+  elseif sc.id == TITLE then
+    if since > 60 then go("arrived") end
+  elseif current() ~= TITLE then
+    if sc.setup then sc.setup() end  -- now: scenes read flags and items once, while loading
+    go("event")
+  elseif since % 60 == 59 then
+    L.press("t128,60", 6)  -- title, "touch to start", first save slot
+  end
+end
+function step.event()
+  if current() == sc.id and in_ram(object()) then go("arrived") end
+end
+function step.arrived()
+  if since == 1 and sc.id ~= TITLE then clear_text_layer() end
+  if since == 90 then
+    for n, spec in (sc.route or ""):gmatch("(%d+) ([^;]+)") do L.press(spec, tonumber(n)) end
+    go("done")
+  end
+end
+function step.done() end
+function WARP_DONE() return phase == "done" and L.route_done() end  -- for strview.lua
+
+local function reached(id)
+  local o = object()
+  if not WARP_DONE() or current() ~= id or not in_ram(o) then return false end
+  for _, c in ipairs(OK[SCENE] or {}) do
+    if r8(c[1] < 0x02000000 and o + c[1] or c[1]) ~= c[2] then return false end
+  end
+  return sc.id ~= EVENT or r16(VARS + 10) == sc.ev
+end
+
+-- TOUR: every scene in one run from a state taken at the title. Writes <scene>.png and, for okfields.py, two dumps
+-- (<scene>.a.ram, .b.ram: OBJ_DUMP bytes of the scene object, then static RAM). The proof stays scene_states.py's cold boots.
+local OBJ_DUMP = 0x800
+local tour, at, ready
+if TOUR then
+  if TOUR == "all" then
+    tour = {}
+    for k in pairs(SCENES) do tour[#tour + 1] = k end
+    table.sort(tour)
+  else
+    tour = TOUR
+  end
+  local first  -- frame of the scene's first dump; the second, 97 frames on, weeds out timers and animation
+  local function dump(ext)
+    local b = {}
+    local function add(from, to)
+      for a = from, to - 4, 4 do
+        local v = in_ram(a) and r32(a) or 0
+        b[#b + 1] = string.char(v % 256, math.floor(v / 256) % 256, math.floor(v / 65536) % 256, math.floor(v / 16777216))
+      end
+    end
+    add(object(), object() + OBJ_DUMP)
+    add(0x0208C620, 0x0215FE60)
+    L.write_file(SCENE .. ext, table.concat(b))
+  end
+  L.on_frame(function()
+    if not ready then
+      if title_ready() then ready, at = true, 1; L.save_state("title.dst"); begin(tour[1]) end
+      return
+    end
+    if first and since == first + 97 then
+      dump(".b.ram")
+      first, at = nil, at + 1
+      if not tour[at] then L.stop(); return end
+      L.load_state("title.dst")
+      begin(tour[at])
+    elseif not first and WARP_DONE() then
+      first = since
+      L.shot(SCENE .. ".png")
+      L.log((reached(sc.to or sc.id) and "TOUR_OK " or "TOUR_MISS ") .. SCENE .. string.format(" scene %x", current()))
+      dump(".a.ram")
+    end
+  end)
+elseif SCENE and SCENE ~= "" then
+  begin(SCENE)
+end
+
+L.on_frame(function(n)
+  if not sc then  -- no scene: only the flag check (scene_states.py --sav-cases)
+    if not SCENE_FLAG then return end
+    local ok = r8(SCENE_FLAG) == SCENE_VAL
+    if ok ~= last then L.log((ok and "SCENE_OK - frame " or "SCENE_FAIL - frame ") .. n); last = ok end
+    return
+  end
+  since = since + 1
+  if sc.goal and current() == sc.id and r16(sc.goal) == 200 then w16(sc.goal, 0) end  -- any score wins
+  step[phase]()
+  if SCENE_FLAG then
+    if SCENE_FLAG ~= MGR + 0x24 or SCENE_VAL ~= (sc.to or sc.id) then
+      error("scenes.tsv and warp.lua disagree about " .. SCENE)
+    end
+    local ok = reached(SCENE_VAL)
+    if ok ~= last then
+      L.log((ok and "SCENE_OK " or "SCENE_FAIL ") .. SCENE .. " frame " .. n)
+      last = ok
+    end
+    if ok then L.stop() end  -- final shot and state here: some notices are gone a second later
+  end
+end)

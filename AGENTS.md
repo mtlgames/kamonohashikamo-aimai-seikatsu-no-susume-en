@@ -7,7 +7,10 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Build:    `python -X utf8 build.py`        -> build/kamonohashikamo_en.nds (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kamonohashikamo_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Warp:     not built yet (phase 2: `tools/debug/warp.lua` + `tools/debug/scenes.tsv`); never ask the user to play to a scene
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kamonohashikamo_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='shop_deco_item'" --frames 2000 --sheet` (scene names: `tools/debug/scenes.tsv`; many in one run: header of `warp.lua`); never ask the user to play to a scene
+- States:   `python -X utf8 "$(python tools/skill.py)/scripts/scene_states.py" regen tools/debug/scenes.tsv --rom build/kamonohashikamo_en.nds --warp tools/debug/warp.lua --out work/states --jobs 6` (every scene from a cold boot, with state and shot)
+- Strings:  `python -X utf8 tools/debug/strview.py build/kamonohashikamo_en.nds --out work/qa/strview [--ids REGEX]` (any string id in the game's own box, one shot each)
+- Saves:    `python -X utf8 tools/debug/save.py IN.dsv [OUT.dsv --name .. --points .. --items ..]`; start from a save the game wrote
 - Release:  `python -X utf8 tools/release.py --version X.Y` (added in phase 9; patch + verify; never publish without the user)
 
 ## Paths

@@ -9,3 +9,7 @@ One line each: the reference file it belongs in, then the fact.
 - platform-nds.md: before planning a VWF hook, edit the CWDH advances in the NFTR and look: some games already honour them and only ship every advance at the cell width.
 - platform-nds.md: numpy decoding of A3I5/A5I3 alpha (`index * 255 // 7`) overflows uint8 silently and gives washed-out textures; widen first.
 - graphics.md: `ocr_jp.py` flagged about 60 text-free pictures as 1-2 hanzi among 2,250 textures and showed no missed text: use it as a cross-check on a hand-read list.
+- emulator-qa.md: a string viewer must compare the text in RAM with the ROM's text for that id before counting it as shown. Ours skipped a file load, read one file's offsets out of another, and logged about 25 strings as shown with the wrong text; one empty box gave it away.
+- emulator-qa.md: a failure that repeats at the same string is state, not a race: rerun the same batch with a per-frame log of the text window before adding a retry.
+- emulator-qa.md: let the warp call `L.stop()` at SCENE_OK: short-lived notices are still on the final shot, and the frame budget only matters for a warp that fails.
+- emulator-qa.md: a menu that ignores taps can be an empty shop. Look for the game's own "nothing in stock" check and set the unlock flags it names, not only money and items.
