@@ -1,0 +1,4 @@
+# Cold boot to the title screen (up by frame 400), then tap the touch screen.
+500 -
+6 t128,150
+300 -
