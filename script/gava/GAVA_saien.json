@@ -4,35 +4,35 @@
   "label": "LB_SAIEN_00",
   "box": "message",
   "jp": "かれてしまったよ。[n]スプリンクラーにタッチして[n]おみずをあげよう。",
-  "en": ""
+  "en": "It has withered. Touch[n]the sprinkler to water it."
  },
  {
   "id": "GAVA_saien:0043",
   "label": "LB_SAIEN_01",
   "box": "message",
   "jp": "スペシャルひりょうをあげると[n]はたけのすべてのしょくぶつに[n]みがなるよ。",
-  "en": ""
+  "en": "If you use Special[n]Fertilizer, every plant in[n]the field will bear fruit."
  },
  {
   "id": "GAVA_saien:0068",
   "label": "LB_SAIEN_01",
   "box": "message",
   "jp": "ふつうのひりょうなら、[n]このしょくぶつだけに[n]みがなるよ。",
-  "en": ""
+  "en": "If you use regular[n]fertilizer, only this[n]plant will bear fruit."
  },
  {
   "id": "GAVA_saien:0086",
   "label": "LB_SAIEN_01",
   "box": "message",
   "jp": "ひりょうをあげるばあいは[n]「スペシャル」か「ふつう」を[n]えらんでね。",
-  "en": ""
+  "en": "To use fertilizer, choose[n]\"Special\" or \"Regular\"."
  },
  {
   "id": "GAVA_saien:00B8",
   "label": "LB_SAIEN_01_01",
   "box": "message",
   "jp": "「スペシャル」か「ふつう」の[n]ひりょうをあげる？",
-  "en": ""
+  "en": "Which fertilizer will you[n]use, \"Special\" or \"Regular\"?"
  },
  {
   "id": "GAVA_saien:00E0",
@@ -40,7 +40,7 @@
   "label": "LB_SAIEN_01_02",
   "box": "choice",
   "jp": "スペシャル",
-  "en": ""
+  "en": "Special"
  },
  {
   "id": "GAVA_saien:00E6",
@@ -48,7 +48,7 @@
   "label": "LB_SAIEN_01_02",
   "box": "choice",
   "jp": "ふつう",
-  "en": ""
+  "en": "Regular"
  },
  {
   "id": "GAVA_saien:00EA",
@@ -56,14 +56,14 @@
   "label": "LB_SAIEN_01_02",
   "box": "choice",
   "jp": "あげない",
-  "en": ""
+  "en": "Don't use any"
  },
  {
   "id": "GAVA_saien:00FB",
   "label": "LB_SAIEN_02",
   "box": "message",
   "jp": "はたけのすべての[n]しょくぶつにみがなる[n]スペシャルひりょうをあげる？",
-  "en": ""
+  "en": "Use Special Fertilizer[n]to make every plant in[n]the field bear fruit?"
  },
  {
   "id": "GAVA_saien:011E",
@@ -71,181 +71,181 @@
   "label": "LB_SAIEN_02",
   "box": "choice",
   "jp": "あげる",
-  "en": ""
+  "en": "Use it"
  },
  {
   "id": "GAVA_saien:012E",
   "label": "LB_SAIEN_03",
   "box": "message",
   "jp": "このしょくぶつだけにみがなる[n]ふつうのひりょうをあげる？",
-  "en": ""
+  "en": "Use regular fertilizer[n]to make only this[n]plant bear fruit?"
  },
  {
   "id": "GAVA_saien:0157",
   "label": "LB_SAIEN_13",
   "box": "message",
   "jp": "メロンのふたばがでているよ。[n]はやくしゅうかく[n]できるといいね。",
-  "en": ""
+  "en": "The melon has[n]sprouted. Hopefully you[n]can harvest it soon!"
  },
  {
   "id": "GAVA_saien:0184",
   "label": "LB_SAIEN_14",
   "box": "message",
   "jp": "メロンのなえが[n]すこしおおきくなったよ。[n]まいにちおみずをあげようね。",
-  "en": ""
+  "en": "The melon seedling has[n]grown a little. Remember[n]to water it every day!"
  },
  {
   "id": "GAVA_saien:01B4",
   "label": "LB_SAIEN_15",
   "box": "message",
   "jp": "メロンのなえが[n]ずいぶんおおきくなったよ。[n]もうすぐ、みがなりそう。",
-  "en": ""
+  "en": "The melon seedling has[n]grown a lot. It looks[n]ready to bear fruit soon."
  },
  {
   "id": "GAVA_saien:01E3",
   "label": "LB_SAIEN_16",
   "box": "message",
   "jp": "でんせつのメロンは[n]ふたばにもどこか[n]こうきゅうかんがあるね。",
-  "en": ""
+  "en": "Even as a sprout, the[n]Legendary Melon has a[n]touch of luxury about it."
  },
  {
   "id": "GAVA_saien:020F",
   "label": "LB_SAIEN_17",
   "box": "message",
   "jp": "でんせつのメロンのなえは[n]はっぱがふっくらして[n]とてもげんきにみえるよ。",
-  "en": ""
+  "en": "The Legendary Melon[n]seedling has plump leaves[n]and looks very healthy."
  },
  {
   "id": "GAVA_saien:0240",
   "label": "LB_SAIEN_18",
   "box": "message",
   "jp": "なえは、おおきくなったよ。[n]でんせつのメロンが[n]みのるひはちかい？",
-  "en": ""
+  "en": "The seedling has grown[n]big. Will the Legendary[n]Melon ripen soon?"
  },
  {
   "id": "GAVA_saien:026E",
   "label": "LB_SAIEN_04",
   "box": "message",
   "jp": "ぴりりとからい[n]とうがらしのふたばだよ。",
-  "en": ""
+  "en": "It's the sprout of a hot[n]and spicy chili pepper."
  },
  {
   "id": "GAVA_saien:028F",
   "label": "LB_SAIEN_05",
   "box": "message",
   "jp": "とうがらしのなえが[n]すこしおおきくなったよ。[n]はっぱをたべたらからいかも？",
-  "en": ""
+  "en": "The chili pepper seedling[n]has grown a little. Maybe[n]its leaves taste hot, too?"
  },
  {
   "id": "GAVA_saien:02C1",
   "label": "LB_SAIEN_06",
   "box": "message",
   "jp": "とうがらしのなえが[n]ずいぶんおおきくなったよ。[n]もうすぐ、みがなりそう。",
-  "en": ""
+  "en": "The chili pepper seedling[n]has grown a lot. It looks[n]ready to bear fruit soon."
  },
  {
   "id": "GAVA_saien:02F2",
   "label": "LB_SAIEN_10",
   "box": "message",
   "jp": "いちごのかわいいふたばが[n]でているよ。",
-  "en": ""
+  "en": "A cute little strawberry[n]sprout has come up."
  },
  {
   "id": "GAVA_saien:0312",
   "label": "LB_SAIEN_11",
   "box": "message",
   "jp": "いちごのなえは[n]すこしおおきくなったよ。[n]せいちょうがたのしみだね。",
-  "en": ""
+  "en": "The strawberry seedling[n]has grown a little. It's[n]fun to watch it grow!"
  },
  {
   "id": "GAVA_saien:0341",
   "label": "LB_SAIEN_12",
   "box": "message",
   "jp": "いちごのなえは[n]ずいぶんおおきくなったよ。[n]もうすぐみがなりそう。",
-  "en": ""
+  "en": "The strawberry seedling[n]has grown a lot. It looks[n]ready to bear fruit soon."
  },
  {
   "id": "GAVA_saien:036F",
   "label": "LB_SAIEN_07",
   "box": "message",
   "jp": "あずきのふたばがでているよ。[n]はやくおおきくなるといいね。",
-  "en": ""
+  "en": "The azuki bean has[n]sprouted. Hopefully[n]it grows big soon!"
  },
  {
   "id": "GAVA_saien:0399",
   "label": "LB_SAIEN_08",
   "box": "message",
   "jp": "あずきのなえが[n]すこしおおきくなったよ。[n]みどりのはが、つやつやだね。",
-  "en": ""
+  "en": "The azuki bean seedling[n]has grown a little. Its[n]green leaves are so shiny!"
  },
  {
   "id": "GAVA_saien:03C9",
   "label": "LB_SAIEN_09",
   "box": "message",
   "jp": "あずきのなえが[n]ずいぶんおおきくなったよ。[n]きっと、もうすぐみがなるよ。",
-  "en": ""
+  "en": "The azuki bean seedling[n]has grown a lot. It's[n]sure to bear fruit soon."
  },
  {
   "id": "GAVA_saien:03FA",
   "label": "LB_SAIEN_22",
   "box": "message",
   "jp": "りんごのふたばが[n]ちょこんとかおを[n]だしているよ。",
-  "en": ""
+  "en": "A tiny apple sprout is just[n]peeking out of the ground."
  },
  {
   "id": "GAVA_saien:0420",
   "label": "LB_SAIEN_23",
   "box": "message",
   "jp": "りんごのきが、[n]すこしおおきくなったみたい。[n]もっとおおきくなるのかな？",
-  "en": ""
+  "en": "The apple tree seems[n]to have grown a little.[n]Will it get even bigger?"
  },
  {
   "id": "GAVA_saien:0451",
   "label": "LB_SAIEN_24",
   "box": "message",
   "jp": "りんごのきが[n]おおきくなったよ。[n]いまにも、みがなりそう。",
-  "en": ""
+  "en": "The apple tree has grown[n]big. It looks ready to bear[n]fruit any moment now."
  },
  {
   "id": "GAVA_saien:047B",
   "label": "LB_SAIEN_25",
   "box": "message",
   "jp": "カカオのふたばが[n]でているよ。[n]たいせつにそだてよう。",
-  "en": ""
+  "en": "The cacao has sprouted.[n]Let's take good care of it."
  },
  {
   "id": "GAVA_saien:04A3",
   "label": "LB_SAIEN_26",
   "box": "message",
   "jp": "カカオのきが[n]すこしおおきくなったよ。[n]ごつごつしてたくましそう…",
-  "en": ""
+  "en": "The cacao tree has[n]grown a little. It looks[n]rugged and strong..."
  },
  {
   "id": "GAVA_saien:04D1",
   "label": "LB_SAIEN_27",
   "box": "message",
   "jp": "カカオのきが[n]とてもおおきくなったよ。[n]もうすぐ、みがなりそうだね。",
-  "en": ""
+  "en": "The cacao tree has[n]grown very big. It looks[n]ready to bear fruit soon."
  },
  {
   "id": "GAVA_saien:0500",
   "label": "LB_SAIEN_19",
   "box": "message",
   "jp": "レモンのふたばがでているよ。[n]ちいさいはっぱが[n]しっかりうえをむいているね。",
-  "en": ""
+  "en": "The lemon has sprouted.[n]Its small leaves are[n]pointing straight up."
  },
  {
   "id": "GAVA_saien:0533",
   "label": "LB_SAIEN_20",
   "box": "message",
   "jp": "レモンのきが[n]すこしおおきくなったよ。[n]すくすくそだっているみたい。",
-  "en": ""
+  "en": "The lemon tree has[n]grown a little. It seems[n]to be growing up quickly."
  },
  {
   "id": "GAVA_saien:0562",
   "label": "LB_SAIEN_21",
   "box": "message",
   "jp": "レモンのきが[n]とてもおおきくなったよ。[n]きっともうすぐ、みがなるよ。",
-  "en": ""
+  "en": "The lemon tree has[n]grown very big. It's sure[n]to bear fruit soon."
  }
 ]

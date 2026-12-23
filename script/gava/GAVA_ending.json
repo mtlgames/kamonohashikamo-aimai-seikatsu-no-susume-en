@@ -5,7 +5,7 @@
   "label": "ending",
   "box": "message",
   "jp": "メロンパンステージは[n]だいせいこうをおさめた！",
-  "en": ""
+  "en": "The Melon Bread Stage[n]was a huge success!"
  },
  {
   "id": "GAVA_ending:001F",
@@ -13,7 +13,7 @@
   "label": "ending",
   "box": "message",
   "jp": "そしてかものはしかも。たちは[n]ふたたびしゅざいじんに[n]かこまれたのである。",
-  "en": ""
+  "en": "And so,[n]Kamonohashikamo and[n]friends were once again[n]surrounded by reporters."
  },
  {
   "id": "GAVA_ending:0045",
@@ -21,7 +21,7 @@
   "label": "ending",
   "box": "message",
   "jp": "このまえのステージは[n]さいこうでしたね！",
-  "en": ""
+  "en": "The other day's stage[n]show was simply the best!"
  },
  {
   "id": "GAVA_ending:005A",
@@ -29,7 +29,7 @@
   "label": "ending",
   "box": "message",
   "jp": "めせん、こちらにください！！",
-  "en": ""
+  "en": "Look this way, please!!"
  },
  {
   "id": "GAVA_ending:0069",
@@ -37,7 +37,7 @@
   "label": "ending",
   "box": "message",
   "jp": "てれるかも。",
-  "en": ""
+  "en": "You're making[n]me blush, maybe."
  },
  {
   "id": "GAVA_ending:0070",
@@ -45,7 +45,7 @@
   "label": "ending",
   "box": "message",
   "jp": "でんせつのメロンパンに[n]ついてですが、[n]これからどうしますか？",
-  "en": ""
+  "en": "About the Legendary[n]Melon Bread... What will[n]you do from now on?"
  },
  {
   "id": "GAVA_ending:0090",
@@ -53,7 +53,7 @@
   "label": "ending",
   "box": "message",
   "jp": "とっきょをとって[n]しょうひんかする[n]よていは？",
-  "en": ""
+  "en": "Do you plan to patent it[n]and turn it into a product?"
  },
  {
   "id": "GAVA_ending:00A8",
@@ -61,7 +61,7 @@
   "label": "ending",
   "box": "message",
   "jp": "それはしないダス。",
-  "en": ""
+  "en": "We won't do that, dasu."
  },
  {
   "id": "GAVA_ending:00B2",
@@ -69,7 +69,7 @@
   "label": "ending",
   "box": "message",
   "jp": "おいしいものは[n]みんながすきなようにつくって[n]たべるのがいいとおもうダス。",
-  "en": ""
+  "en": "I think it's best for[n]everyone to make and[n]eat good food the[n]way they like, dasu."
  },
  {
   "id": "GAVA_ending:00D8",
@@ -77,7 +77,7 @@
   "label": "ending",
   "box": "message",
   "jp": "そして、２～３にちがすぎ…。",
-  "en": ""
+  "en": "And 2 or 3 days later..."
  },
  {
   "id": "GAVA_ending:00E7",
@@ -85,7 +85,7 @@
   "label": "ending",
   "box": "message",
   "jp": "ももっ？",
-  "en": ""
+  "en": "Momo?"
  },
  {
   "id": "GAVA_ending:00EC",
@@ -93,7 +93,7 @@
   "label": "ending",
   "box": "message",
   "jp": "[n]あそびにきてくれたかも？",
-  "en": ""
+  "en": "[n]Did you come to[n]visit us, maybe?"
  },
  {
   "id": "GAVA_ending:00FA",
@@ -101,7 +101,7 @@
   "label": "ending",
   "box": "message",
   "jp": "ちらかっていて[n]もうしわけないダス。",
-  "en": ""
+  "en": "I'm sorry the place[n]is such a mess, dasu."
  },
  {
   "id": "GAVA_ending:010D",
@@ -109,7 +109,7 @@
   "label": "ending",
   "box": "message",
   "jp": "いま、ひっこしのじゅんびを[n]していたダス。",
-  "en": ""
+  "en": "We were just getting[n]ready to move, dasu."
  },
  {
   "id": "GAVA_ending:0123",
@@ -117,7 +117,7 @@
   "label": "ending",
   "box": "message",
   "jp": "でんせつのメロンパンを[n]たべることができたから、[n]つぎのたびにでるかも。",
-  "en": ""
+  "en": "We got to eat[n]Legendary Melon Bread,[n]so we're off on our[n]next journey, maybe."
  },
  {
   "id": "GAVA_ending:0148",
@@ -125,7 +125,7 @@
   "label": "ending",
   "box": "message",
   "jp": "とっても[n]たのしかったの～。",
-  "en": ""
+  "en": "It was so much fun, nano~!"
  },
  {
   "id": "GAVA_ending:0157",
@@ -133,7 +133,7 @@
   "label": "ending",
   "box": "message",
   "jp": "はたけで[n]くだものをつくったり…",
-  "en": ""
+  "en": "We grew fruit in the field..."
  },
  {
   "id": "GAVA_ending:0168",
@@ -141,7 +141,7 @@
   "label": "ending",
   "box": "message",
   "jp": "おはなしとかをして、[n]いっぱいあそんだの～。",
-  "en": ""
+  "en": "And we talked, and we[n]played a whole lot, nano~!"
  },
  {
   "id": "GAVA_ending:017F",
@@ -149,7 +149,7 @@
   "label": "ending",
   "box": "message",
   "jp": "いろいろおせわに[n]なったダス。",
-  "en": ""
+  "en": "Thank you for all you've[n]done for us, dasu."
  },
  {
   "id": "GAVA_ending:018F",
@@ -157,7 +157,7 @@
   "label": "ending",
   "box": "message",
   "jp": "ありがとうかな。",
-  "en": ""
+  "en": "Thank you, I wonder."
  },
  {
   "id": "GAVA_ending:0198",
@@ -165,7 +165,7 @@
   "label": "ending",
   "box": "message",
   "jp": "いっしょにおやつを[n]つくったのも[n]たのしかったかな。",
-  "en": ""
+  "en": "Making snacks together[n]was fun, too, I wonder."
  },
  {
   "id": "GAVA_ending:01B3",
@@ -173,7 +173,7 @@
   "label": "ending",
   "box": "message",
   "jp": "つぎは、[n]でんせつのたまごずしを[n]さがそうとおもうダス。",
-  "en": ""
+  "en": "Next, I think we'll look[n]for the Legendary[n]Egg Sushi, dasu."
  },
  {
   "id": "GAVA_ending:01D0",
@@ -181,7 +181,7 @@
   "label": "ending",
   "box": "message",
   "jp": "でんせつのいくらずしも[n]さがしたいかな。",
-  "en": ""
+  "en": "I want to look for the[n]Legendary Salmon Roe[n]Sushi, too, I wonder."
  },
  {
   "id": "GAVA_ending:01E5",
@@ -189,7 +189,7 @@
   "label": "ending",
   "box": "message",
   "jp": "おすしなら[n]うみのちかくがいいかも。",
-  "en": ""
+  "en": "For sushi, somewhere[n]near the sea would[n]be good, maybe."
  },
  {
   "id": "GAVA_ending:01F8",
@@ -197,7 +197,7 @@
   "label": "ending",
   "box": "message",
   "jp": "うみはおさかなが[n]たくさんつれるの～。",
-  "en": ""
+  "en": "You can catch lots of[n]fish in the sea, nano~!"
  },
  {
   "id": "GAVA_ending:020C",
@@ -205,7 +205,7 @@
   "label": "ending",
   "box": "message",
   "jp": "たいやきもつれるの？",
-  "en": ""
+  "en": "Can you catch[n]taiyaki, too, nano?"
  },
  {
   "id": "GAVA_ending:0217",
@@ -213,7 +213,7 @@
   "label": "ending",
   "box": "message",
   "jp": "つれるかも。",
-  "en": ""
+  "en": "You can, maybe."
  },
  {
   "id": "GAVA_ending:021E",
@@ -221,7 +221,7 @@
   "label": "ending",
   "box": "message",
   "jp": "な～！？",
-  "en": ""
+  "en": "Na~!?"
  },
  {
   "id": "GAVA_ending:0223",
@@ -229,7 +229,7 @@
   "label": "ending",
   "box": "message",
   "jp": "…そろそろいこうと[n]おもうかも。",
-  "en": ""
+  "en": "...I think it's about[n]time to go, maybe."
  },
  {
   "id": "GAVA_ending:0234",
@@ -237,7 +237,7 @@
   "label": "ending",
   "box": "message",
   "jp": "ひっこすまえに、[n]あえてよかったかも。",
-  "en": ""
+  "en": "I'm glad I got to see you[n]before we move, maybe."
  },
  {
   "id": "GAVA_ending:0248",
@@ -245,6 +245,6 @@
   "label": "ending",
   "box": "message",
   "jp": "たくさんありがとかも！",
-  "en": ""
+  "en": "Thanks for[n]everything, maybe!"
  }
 ]

@@ -1,0 +1,136 @@
+# Deco Memo: banners stored in pieces (scaled by the model, so pieces are listed by hand)
+deco/dmi001b__dmi001b	strip	160,38	0,0,127,38>0,0 0,39,38,23>127,0,270 38,53,38,10>150,0,270
+deco/dmi001b__dmi001b	clear	66,8,78,23	#ffff18
+deco/dmi001b__dmi001b	text	60,4,90,30	title line=#6b2921	Deco Memo
+deco/dmi001b__dmi001b	end
+deco/dmi026__dmi026	strip	156,38	0,0,127,38>0,0 0,44,38,19>127,0,270 38,53,38,10>146,0,270
+deco/dmi026__dmi026	clear	66,8,78,23	#ffff18
+deco/dmi026__dmi026	text	60,4,88,30	title line=#6b2921	Wireless
+deco/dmi026__dmi026	end
+
+# Icon labels. dmi002 and dmi017: the label runs over two textures, B(x,y) = A(x+dx, y+61); same rect in both
+deco/dmi002__dmi002_00	clear	0,58,64,6	none
+deco/dmi002__dmi002_00	strip	64,63	0,0,64,63>0,0
+deco/dmi002__dmi002_00	text	5,54,58,18	label line=#7b4a18	Write a Memo
+deco/dmi002__dmi002_00	end
+deco/dmi002__dmi002_01	clear	0,0,64,16	none
+deco/dmi002__dmi002_01	strip	58,14	0,2,58,14>0,0
+deco/dmi002__dmi002_01	text	0,-9,58,18	label line=#7b4a18	Write a Memo
+deco/dmi002__dmi002_01	end
+deco/dmi003__dmi003_01	clear	0,4,64,12	none
+deco/dmi003__dmi003_01	text	8,1,45,15	label line=#7b4a18 size=12	Wireless
+deco/dmi004__dmi004	clear	0,50,64,14	none
+deco/dmi004__dmi004	text	0,48,59,16	label line=#7b4a18	My Memos
+deco/dmi005__dmi005	clear	0,50,64,14	none
+deco/dmi005__dmi005	text	0,48,59,16	label line=#7b4a18 size=12 min=8	Received Memos
+deco/dmi016__dmi016	clear	0,36,56,28	none
+deco/dmi016__dmi016	text	0,35,56,28	label line=#7b4a18 size=12 gap=11	Choose|Paper
+deco/dmi017__dmi017_00	clear	0,54,64,10	none
+deco/dmi017__dmi017_00	clear	12,53,6,1	none
+deco/dmi017__dmi017_00	text	13,51,44,25	label line=#7b4a18 size=12 gap=10.5	Add a|Sticker
+deco/dmi017__dmi017_01	clear	0,0,64,16	none
+deco/dmi017__dmi017_01	text	3,-10,44,25	label line=#7b4a18 size=12 gap=10.5	Add a|Sticker
+deco/dmi018__dmi018	clear	0,42,44,22	none
+deco/dmi018__dmi018	text	0,38,44,26	label line=#7b4a18 gap=11	Write|Text
+deco/dmi019__dmi019	clear	19,4,1,1	#ffffff
+deco/dmi019__dmi019	clear	18,5,3,1	#ffffff
+deco/dmi019__dmi019	clear	14,6,7,2	#ffffff
+deco/dmi019__dmi019	clear	6,8,12,1	#ffffff
+deco/dmi019__dmi019	clear	5,9,12,1	#ffffff
+deco/dmi019__dmi019	clear	5,10,9,1	#ffffff
+deco/dmi019__dmi019	clear	5,11,22,2	#ffffff
+deco/dmi019__dmi019	clear	4,13,33,1	#ffffff
+deco/dmi019__dmi019	clear	4,14,35,1	#ffffff
+deco/dmi019__dmi019	clear	4,15,36,1	#ffffff
+deco/dmi019__dmi019	clear	9,16,32,1	#ffffff
+deco/dmi019__dmi019	clear	8,17,34,1	#ffffff
+deco/dmi019__dmi019	clear	7,18,36,3	#ffffff
+deco/dmi019__dmi019	text	3,3,41,20	button fill=#423131 size=13	To Dasu
+deco/dmi019__dmi019	clear	0,26,64,30	none
+deco/dmi019__dmi019	text	0,28,52,26	label line=#7b4a18 gap=11	Add a|Title
+deco/dmi027__dmi027	clear	0,47,100,17	none
+deco/dmi027__dmi027	text	0,45,100,19	label line=#7b4a18 size=15	Send Memo
+deco/dmi028__dmi028	clear	0,47,88,17	none
+deco/dmi028__dmi028	clear	8,46,8,1	none
+deco/dmi028__dmi028	text	0,46,86,18	label line=#7b4a18 size=14	Get Memo
+deco/dsi013__dsi013	clear	0,33,56,11	none
+deco/dsi013__dsi013	text	0,29,55,14	label line=#7b5a39 size=12	Take Out
+deco/dsi000__dsi000_02	clear	0,16,32,16	none
+deco/dsi000__dsi000_02	text	0,17,32,14	label line=#945a42 size=11	Close
+
+# Bars on the lower screen (stars stay)
+deco/dmi007__dmi007	clear	54,8,150,19	none
+deco/dmi007__dmi007	text	54,8,150,18	prompt	Choose some paper!
+deco/dmi015__dmi015_01	clear	0,0,256,16	none
+deco/dmi015__dmi015_01	text	44,0,168,16	prompt	Your memos show up above!
+deco/dmi020__dmi020	clear	42,0,176,16	none
+deco/dmi020__dmi020	text	42,0,175,16	prompt	Pick one of your memos!
+deco/dmi021__dmi021	clear	42,0,176,16	none
+deco/dmi021__dmi021	text	42,0,175,16	prompt	Pick a received memo!
+deco/dmi022__dmi022	clear	47,0,164,16	none
+deco/dmi022__dmi022	text	47,0,163,16	prompt	Pick a memo to send!
+deco/dmi023__dmi023	clear	17,0,90,16	none
+deco/dmi023__dmi023	text	17,0,90,16	prompt	Send a Memo
+deco/dmi024__dmi024	clear	17,0,90,16	none
+deco/dmi024__dmi024	text	17,0,90,16	prompt	Get a Memo
+deco/dmi025__dmi025	clear	56,0,147,16	none
+deco/dmi025__dmi025	text	57,0,145,16	prompt	Who gets the memo?
+deco/dmi047__dmi047	clear	69,0,187,32	none
+deco/dmi047__dmi047	text	69,7,150,18	prompt fill=#cef7ff line=#089cef	Looking for a friend!
+
+# Yellow buttons
+deco/dmi012__dmi012	clear	11,4,41,15	#ffde21
+deco/dmi012__dmi012	text	13,3,37,20	label line=#7b4a18 size=15	Quit
+deco/dmi013__dmi013	clear	8,4,45,15	#ffde21
+deco/dmi013__dmi013	clear	6,26,17,6	#ffde21
+deco/dmi013__dmi013	text	11,3,41,20	label line=#7b4a18 size=15	Done
+deco/dmi014__dmi014	clear	7,4,74,15	#ffde21
+deco/dmi014__dmi014	text	6,3,76,20	label line=#7b4a18 size=15	Save Memo
+
+# Title tag and pink buttons
+deco/dmi015__dmi015_00	clear	7,6,46,17	#ffceff
+deco/dmi015__dmi015_00	text	6,4,48,20	button fill=#6b3929 size=15	Title
+deco/dmi030__dmi030	clear	30,4,23,18	#ffb5f7
+deco/dmi030__dmi030	text	30,3,25,20	button fill=#5a5229 line=#ffffff px=1 size=14	Yes
+deco/dmi031__dmi031	clear	38,4,35,18	#ffb5f7
+deco/dmi031__dmi031	text	38,3,32,20	button fill=#5a5229 line=#ffffff px=1 size=14	Yes
+deco/dmi032__dmi032	clear	17,4,38,18	#ffb5f7
+deco/dmi032__dmi032	text	17,3,38,20	button fill=#5a5229 line=#ffffff px=1 size=14	No
+deco/dmi033__dmi033	clear	8,4,70,18	#ffb5f7
+deco/dmi033__dmi033	text	6,3,74,20	button fill=#5a5229 line=#ffffff px=1 size=14	View Memo
+deco/dmi034__dmi034	clear	20,4,45,18	#ffb5f7
+deco/dmi034__dmi034	text	6,3,74,20	button fill=#5a5229 line=#ffffff px=1 size=14	Back
+deco/dmi036__dmi036	clear	44,4,48,18	#ffb5f7
+deco/dmi036__dmi036	text	38,3,62,20	button fill=#5a5229 line=#ffffff px=1 size=14	Back
+deco/dmi037__dmi037	clear	28,3,77,19	#ffb5f7
+deco/dmi037__dmi037	text	28,2,77,20	button fill=#5a5229 line=#ffffff px=1 size=14	Edit Memo
+deco/dmi038__dmi038	clear	32,4,70,18	#ffb5f7
+deco/dmi038__dmi038	text	30,3,76,20	button fill=#5a5229 line=#ffffff px=1 size=14	Delete Memo
+deco/dmi044__dmi044	clear	7,3,98,16	#ffb5f7
+deco/dmi044__dmi044	text	6,1,100,20	button fill=#5a5229 line=#ffffff px=1 size=14	End Wireless
+
+# Sticker tabs: the left cap (x<9) is drawn mirrored on the right, so text stays right of it
+deco/dsi001__dsi001	clear	6,3,26,13	#ffdeff
+deco/dsi001__dsi001	text	9,2,23,14	button fill=#632921 size=11 min=8	Kamo
+deco/dsi002__dsi002	clear	6,3,26,13	#f7ce8c
+deco/dsi002__dsi002	text	9,2,23,14	button fill=#945a42 size=11 min=8	Kamo
+deco/dsi003__dsi003	clear	6,3,26,13	#ffdeff
+deco/dsi003__dsi003	text	9,2,23,14	button fill=#632921 size=11 min=8	Dasu
+deco/dsi004__dsi004	clear	6,3,26,13	#f7ce8c
+deco/dsi004__dsi004	text	9,2,23,14	button fill=#945a42 size=11 min=8	Dasu
+deco/dsi005__dsi005	clear	6,3,26,13	#ffdeff
+deco/dsi005__dsi005	text	9,2,23,14	button fill=#632921 size=11 min=8	Kana
+deco/dsi006__dsi006	clear	6,3,26,13	#f7ce8c
+deco/dsi006__dsi006	text	9,2,23,14	button fill=#945a42 size=11 min=8	Kana
+deco/dsi007__dsi007	clear	6,3,26,13	#ffdeff
+deco/dsi007__dsi007	text	9,2,23,14	button fill=#632921 size=11 min=8	Na~
+deco/dsi008__dsi008	clear	6,3,26,13	#f7ce8c
+deco/dsi008__dsi008	text	9,2,23,14	button fill=#945a42 size=11 min=8	Na~
+deco/dsi009__dsi009	clear	6,3,26,13	#ffdeff
+deco/dsi009__dsi009	text	9,2,23,14	button fill=#632921 size=11 min=8	No~
+deco/dsi010__dsi010	clear	6,3,26,13	#f7ce8c
+deco/dsi010__dsi010	text	9,2,23,14	button fill=#945a42 size=11 min=8	No~
+deco/dsi011__dsi011	clear	4,3,35,13	#ffdeff
+deco/dsi011__dsi011	text	9,2,29,14	button fill=#632921 size=11 min=8	Other
+deco/dsi012__dsi012	clear	4,3,35,13	#f7ce8c
+deco/dsi012__dsi012	text	9,2,29,14	button fill=#945a42 size=11 min=8	Other

@@ -1,0 +1,57 @@
+# Shop notices: cards stored in three texture pieces
+menu/idi009__idi009	strip	-	auto
+menu/idi009__idi009	clear	7,8,78,57	#e7f7ff
+menu/idi009__idi009	clear	85,8,9,4	#e7f7ff
+menu/idi009__idi009	clear	94,8,6,4	#7384bd
+menu/idi009__idi009	clear	85,12,5,4	#e7f7ff
+menu/idi009__idi009	clear	90,12,10,4	#7384bd
+menu/idi009__idi009	clear	85,16,2,8	#e7f7ff
+menu/idi009__idi009	clear	87,16,11,8	#7384bd
+menu/idi009__idi009	clear	85,24,1,16	#e7f7ff
+menu/idi009__idi009	clear	86,24,12,16	#7384bd
+menu/idi009__idi009	clear	85,40,3,4	#e7f7ff
+menu/idi009__idi009	clear	88,40,10,4	#7384bd
+menu/idi009__idi009	clear	85,44,15,21	#e7f7ff
+menu/idi009__idi009	clear	100,43,37,22	#7384bd
+menu/idi009__idi009	text	8,10,124,52	title size=17 line=#6384ce px=2.5	This shop's items|are on the way
+menu/idi009__idi009	end
+menu/idi010__idi010	strip	-	auto
+menu/idi010__idi010	clear	7,8,82,37	#ffefff
+menu/idi010__idi010	clear	7,42,123,23	#ffefff
+menu/idi010__idi010	text	8,10,124,52	title size=17 line=#f773ef px=2.5	You bought all|this shop's items!
+menu/idi010__idi010	end
+menu/idi131__idi131	strip	-	auto
+menu/idi131__idi131	clear	7,23,84,42	#e7f7ff
+menu/idi131__idi131	text	8,26,88,38	title size=17 line=#6384ce px=2.5	Not enough|points
+menu/idi131__idi131	end
+menu/idi132__idi132	strip	-	auto
+menu/idi132__idi132	clear	6,46,144,19	#f7e7c6
+menu/idi132__idi132	text	7,44,142,22	title size=17 line=#94734a px=2.5	You can't buy any more
+menu/idi132__idi132	end
+menu/idi142__idi142	strip	-	auto
+menu/idi142__idi142	clear	10,45,138,20	#e7f7ff
+menu/idi142__idi142	text	8,44,142,22	title size=18 line=#6384ce px=2.5	Nothing to sell
+menu/idi142__idi142	end
+menu/idi143__idi143	strip	-	auto
+menu/idi143__idi143	clear	72,7,78,42	#ffe7ff
+menu/idi143__idi143	text	72,9,79,40	title size=17 line=#ff63f7 px=2.5	You bought|the item
+menu/idi143__idi143	end
+menu/idi144__idi144	strip	-	auto
+menu/idi144__idi144	clear	70,7,82,42	#e7f7ff
+menu/idi144__idi144	text	72,9,79,40	title size=17 line=#6384ce px=2.5	You sold|the item
+menu/idi144__idi144	end
+menu/idi145__idi145	strip	-	auto
+menu/idi145__idi145	clear	7,13,95,42	#e7f7ff
+menu/idi145__idi145	clear	102,24,9,31	#e7f7ff
+menu/idi145__idi145	clear	111,30,3,25	#e7f7ff
+menu/idi145__idi145	clear	111,30,6,8	#7384bd
+menu/idi145__idi145	clear	114,38,14,13	#7384bd
+menu/idi145__idi145	clear	114,51,10,4	#e7f7ff
+menu/idi145__idi145	clear	116,32,10,4	#7384bd
+menu/idi145__idi145	clear	116,36,6,2	#7384bd
+menu/idi145__idi145	text	8,15,120,36	title size=17 line=#6384ce px=2.5	That item is|on the way
+menu/idi145__idi145	end
+menu/idi146__idi146	strip	-	auto
+menu/idi146__idi146	clear	4,17,124,40	#ffefff
+menu/idi146__idi146	text	7,17,122,36	title size=17 line=#f773ef px=2.5	You bought all|the items here!
+menu/idi146__idi146	end

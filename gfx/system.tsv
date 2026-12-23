@@ -1,0 +1,15 @@
+# System screen: plate title, two labels on artwork, Yes/No
+menu/syi000__syi000	clear	111,17,70,21	#ffff18
+menu/syi000__syi000	text	108,14,88,28	title	System
+menu/syi001__syi001	clear	14,79,80,17	none
+menu/syi001__syi001	clear	14,79,80,6	#ffffff
+menu/syi001__syi001	clear	14,82,26,1	#734a31
+menu/syi001__syi001	clear	58,79,36,15	#ffffff
+menu/syi001__syi001	clear	59,89,33,1	#8c7b73
+menu/syi001__syi001	text	8,78,92,18	label size=18	Save
+menu/syi002__syi002	clear	0,78,106,18	none
+menu/syi002__syi002	text	1,78,105,18	label size=14	Back to Title
+menu/syi005__syi005	clear	7,6,49,16	#ffd6ff
+menu/syi005__syi005	text	6,3,52,20	button size=15 fill=#634a00 line=#ffffff px=1.5	Yes
+menu/syi006__syi006	clear	7,6,49,16	#ffd6ff
+menu/syi006__syi006	text	6,3,52,20	button size=15 fill=#634a00 line=#ffffff px=1.5	No

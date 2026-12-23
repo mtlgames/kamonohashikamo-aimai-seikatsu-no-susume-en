@@ -1,0 +1,7 @@
+# Press-conference caption (the melon bread picture stays)
+event/evm004__evm004_004	clear	0,8,208,48	#ffffff
+event/evm004__evm004_004	clear	208,39,48,17	#ffffff
+event/evm004__evm004_004	clear	237,8,19,31	#ffffff
+event/evm004__evm004_004	text	2,9,206,28	title size=19 line=#00315a px=2.5	“Legendary Melon Bread
+event/evm004__evm004_004	text	238,9,16,28	title size=19 line=#00315a px=2.5	”
+event/evm004__evm004_004	text	100,37,153,19	button size=16 fill=#00315a align=right	Press Conference

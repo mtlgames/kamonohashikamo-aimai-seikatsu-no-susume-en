@@ -1,0 +1,63 @@
+# Shop category icons: art with a label
+menu/idi138__idi138	clear	15,41,24,10	col
+menu/idi138__idi138	clear	15,51,21,6	none
+menu/idi138__idi138	text	0,40,58,17	label px=2	Furniture
+menu/idi139__idi139	clear	14,43,34,11	col
+menu/idi139__idi139	clear	14,54,34,4	none
+menu/idi139__idi139	text	6,42,50,16	label px=2	Decor
+menu/idi140__idi140	clear	2,40,54,8	col
+menu/idi140__idi140	clear	2,48,54,7	none
+menu/idi140__idi140	text	0,40,59,15	label px=2	Ingredients
+menu/idi141__idi141	clear	9,43,34,10	col
+menu/idi141__idi141	clear	9,53,34,5	none
+menu/idi141__idi141	text	1,43,50,16	label px=2	Other
+menu/idi147__idi147	clear	12,36,24,10	col
+menu/idi147__idi147	clear	12,46,24,5	none
+menu/idi147__idi147	text	0,35,48,16	label px=2	Wall
+menu/idi148__idi148	clear	16,36,25,10	col
+menu/idi148__idi148	clear	16,46,25,5	none
+menu/idi148__idi148	text	4,35,48,16	label px=2	Floor
+menu/idi149__idi149	clear	7,34,45,13	col
+menu/idi149__idi149	clear	7,47,45,4	none
+menu/idi149__idi149	text	1,35,56,16	label px=2	Curtains
+menu/idi150__idi150	clear	10,34,23,12	col
+menu/idi150__idi150	clear	10,46,23,4	none
+menu/idi150__idi150	text	0,35,44,16	label px=2	Door
+menu/idi151__idi151	clear	8,41,44,8	col
+menu/idi151__idi151	clear	8,49,44,5	none
+menu/idi151__idi151	text	4,40,52,16	label px=2	Posters
+menu/idi152__idi152	clear	10,40,34,11	col
+menu/idi152__idi152	clear	10,51,34,4	none
+menu/idi152__idi152	text	2,39,50,16	label px=2	Decor
+menu/idi153__idi153	clear	20,39,23,11	col
+menu/idi153__idi153	clear	19,50,25,5	none
+menu/idi153__idi153	text	2,39,56,16	label px=2	Furniture
+menu/idi154__idi154	strip	-	auto
+menu/idi154__idi154	clear	0,49,67,14	none
+menu/idi154__idi154	clear	56,46,11,4	none
+menu/idi154__idi154	text	0,48,65,15	label px=2	Kamo Stickers
+menu/idi154__idi154	end
+menu/idi155__idi155	strip	-	auto
+menu/idi155__idi155	clear	0,49,67,14	none
+menu/idi155__idi155	clear	55,46,12,4	none
+menu/idi155__idi155	text	0,48,65,15	label px=2	Dasu Stickers
+menu/idi155__idi155	end
+menu/idi156__idi156	strip	-	auto
+menu/idi156__idi156	clear	0,38,67,14	none
+menu/idi156__idi156	clear	52,35,15,4	none
+menu/idi156__idi156	text	0,37,65,15	label px=2	Kana Stickers
+menu/idi156__idi156	end
+menu/idi157__idi157	strip	-	auto
+menu/idi157__idi157	clear	0,38,67,14	none
+menu/idi157__idi157	clear	55,35,12,4	none
+menu/idi157__idi157	text	0,37,65,15	label px=2	Na~ Stickers
+menu/idi157__idi157	end
+menu/idi158__idi158	strip	-	auto
+menu/idi158__idi158	clear	0,38,67,14	none
+menu/idi158__idi158	clear	55,35,12,4	none
+menu/idi158__idi158	text	0,37,65,15	label px=2	No~ Stickers
+menu/idi158__idi158	end
+menu/idi159__idi159	strip	-	auto
+menu/idi159__idi159	clear	0,34,77,14	none
+menu/idi159__idi159	text	0,33,66,15	label px=2	Memos & More
+menu/idi159__idi159	end

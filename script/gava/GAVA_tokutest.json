@@ -5,7 +5,7 @@
   "label": "LB_TEST_EVENT0",
   "box": "message",
   "jp": "おはよーかも",
-  "en": ""
+  "en": "Morning, maybe"
  },
  {
   "id": "GAVA_tokutest:0016",
@@ -13,7 +13,7 @@
   "label": "LB_TEST_EVENT0",
   "box": "message",
   "jp": "[n]でも、まだねむいかも。",
-  "en": ""
+  "en": "[n]But I'm still sleepy, maybe."
  },
  {
   "id": "GAVA_tokutest:0023",
@@ -21,7 +21,7 @@
   "label": "LB_TEST_EVENT0",
   "box": "message",
   "jp": "だからまたねたいかも。",
-  "en": ""
+  "en": "So I want to go back[n]to sleep, maybe."
  },
  {
   "id": "GAVA_tokutest:002F",
@@ -29,7 +29,7 @@
   "label": "LB_TEST_EVENT0",
   "box": "message",
   "jp": "おなかすいたかも。",
-  "en": ""
+  "en": "I'm hungry, maybe."
  },
  {
   "id": "GAVA_tokutest:0039",
@@ -37,7 +37,7 @@
   "label": "LB_TEST_EVENT0",
   "box": "choice",
   "jp": "メロンパン",
-  "en": ""
+  "en": "Melon Bread"
  },
  {
   "id": "GAVA_tokutest:003F",
@@ -45,7 +45,7 @@
   "label": "LB_TEST_EVENT0",
   "box": "choice",
   "jp": "リンゴ",
-  "en": ""
+  "en": "Apple"
  },
  {
   "id": "GAVA_tokutest:0043",
@@ -53,7 +53,7 @@
   "label": "LB_TEST_EVENT0",
   "box": "choice",
   "jp": "タマゴすし",
-  "en": ""
+  "en": "Egg Sushi"
  },
  {
   "id": "GAVA_tokutest:0049",
@@ -61,7 +61,7 @@
   "label": "LB_TEST_EVENT0",
   "box": "choice",
   "jp": "イチゴケーキ",
-  "en": ""
+  "en": "Berry Cake"
  },
  {
   "id": "GAVA_tokutest:0050",
@@ -69,7 +69,7 @@
   "label": "LB_TEST_EVENT0",
   "box": "choice",
   "jp": "ホットケーキ",
-  "en": ""
+  "en": "Pancakes"
  },
  {
   "id": "GAVA_tokutest:0063",
@@ -77,7 +77,7 @@
   "label": "LB_MERONPAN",
   "box": "message",
   "jp": "メロンパンすきかも",
-  "en": ""
+  "en": "I like melon bread, maybe"
  },
  {
   "id": "GAVA_tokutest:0076",
@@ -85,7 +85,7 @@
   "label": "LB_RINGO",
   "box": "message",
   "jp": "リンゴパイがいいかも",
-  "en": ""
+  "en": "I'd rather have[n]apple pie, maybe"
  },
  {
   "id": "GAVA_tokutest:0090",
@@ -93,7 +93,7 @@
   "label": "LB_TAMAGOSUSHI",
   "box": "message",
   "jp": "タマゴすしはいらないかも",
-  "en": ""
+  "en": "I don't need any[n]egg sushi, maybe"
  },
  {
   "id": "GAVA_tokutest:00A7",
@@ -101,7 +101,7 @@
   "label": "LB_ICHIGO",
   "box": "message",
   "jp": "イチゴケーキほしいかも",
-  "en": ""
+  "en": "I want strawberry[n]cake, maybe"
  },
  {
   "id": "GAVA_tokutest:00BE",
@@ -109,7 +109,7 @@
   "label": "LB_HOTCAKE",
   "box": "message",
   "jp": "ホットケーキはあきたかも",
-  "en": ""
+  "en": "I'm tired of[n]pancakes, maybe"
  },
  {
   "id": "GAVA_tokutest:00DE",
@@ -117,7 +117,7 @@
   "label": "LB_TEST_EVENT0_000",
   "box": "message",
   "jp": "すきなたべものは、なに？",
-  "en": ""
+  "en": "What's your[n]favorite food?"
  },
  {
   "id": "GAVA_tokutest:00EB",
@@ -125,7 +125,7 @@
   "label": "LB_TEST_EVENT0_000",
   "box": "message",
   "jp": "かもも、$100のこと[n]すきかも",
-  "en": ""
+  "en": "I like $100,[n]too, maybe"
  },
  {
   "id": "GAVA_tokutest:010F",
@@ -133,6 +133,6 @@
   "label": "LB_TEST_EVENT0_001",
   "box": "message",
   "jp": "しょぼ～んかも",
-  "en": ""
+  "en": "Siiigh, maybe"
  }
 ]

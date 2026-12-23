@@ -31,7 +31,10 @@ CODE = [  # section, address, word in the dump, new word
     for k, (old, new) in enumerate(((MOV_R3 | 30, MOV_R3 | TEXT_X), (MOV_R2 | 215, MOV_R2 | TEXT_Y),
                                     (MOV_R1 | 196, MOV_R1 | TEXT_W)))
 ] + [  # cmp r0, #3 -> #2: events take the tall choice frame only above three options (room and field: from three)
-    ("ov010", 0x021493E4, 0xE3500003, 0xE3500002)]
+    ("ov010", 0x021493E4, 0xE3500003, 0xE3500002),
+    # selling list: the count is drawn left-aligned (0x20 = right) and its English starts with a new line like the price's
+    # (every part of a row starts at the row's top), so it stands left of the price and the name has the whole first line
+    ("ov009", 0x0214BE78, MOV_R0 | 0x20, MOV_R0)]
 
 
 def code(arm9, overlays):

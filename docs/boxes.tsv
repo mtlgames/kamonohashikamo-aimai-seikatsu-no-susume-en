@@ -5,8 +5,8 @@
 message	px	210	docs/boxes/message.png	4	-	patched window (tools/patches.py)
 credits	px	196	docs/boxes/credits.png	7	-	centred; the header line in @c10..@c1 counts as one
 choice	px	112	docs/boxes/choice.png	1	-	patched frame; three rows, more scroll
-item_name	px	138	docs/boxes/item_name.png	1	-	166 in shop lists less the count on the same line (shot: 166, the count runs into it)
-snack_name	px	138	docs/boxes/snack_name.png	1	-	168 less the count on the same line
+item_name	px	166	docs/boxes/item_name.png	1	-	shop lists; a wider name is drawn in condensed letters (tools/insert.py)
+snack_name	px	138	docs/boxes/snack_name.png	1	-	168 less the count on the same line; a wider name is drawn in condensed letters
 item_desc	px	196	docs/boxes/item_desc.png	2	-	shops, furniture, planting, password, recipe card
 balloon	px	208	docs/boxes/balloon.png	3	126	a longer text is dropped by the game
 crop_name	px	150	docs/boxes/balloon.png	1	-	%s in the planting balloons: 208 less the words around it
@@ -19,7 +19,7 @@ comm_lost	px	208	docs/boxes/comm_lost.png	6	-	window 224x96 from the code; shot 
 password_error	px	150	docs/boxes/password_error.png	5	255	inside the result card (shot: 160 x 6, touches the edges); forced
 cut_question	px	208	docs/boxes/cut_question.png	2	255	the window has 232, the frame ends earlier
 dressup	px	196	docs/boxes/dressup.png	1	-	centred
-count	px	30	docs/boxes/item_name.png	1	-	right-aligned on the name's line; the shot has the marker id in its place
+count	px	36	docs/boxes/item_name.png	2	-	right-aligned on the name's line (selling list: left, on the price's line); the shot has the marker id in its place
 price	px	166	docs/boxes/price.png	2	-	right-aligned; the first line is empty
 banner	px	200	-	3	-	shown by the console's own menu, which the emulator lacks
 unused	px	200	-	1	-	no code reads these

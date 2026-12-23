@@ -5,7 +5,7 @@
   "label": "tut_das1",
   "box": "message",
   "jp": "の～から、セーブについて[n]きくといいダス。",
-  "en": ""
+  "en": "You should ask No~[n]about saving, dasu."
  },
  {
   "id": "GAVA_aitu_das:001F",
@@ -13,7 +13,7 @@
   "label": "tut_das1",
   "box": "message",
   "jp": "ちゃんとせつめいできたら、[n]なでてあげてほしいダス。",
-  "en": ""
+  "en": "If No~ manages to[n]explain it properly,[n]please pet No~, dasu."
  },
  {
   "id": "GAVA_aitu_das:003A",
@@ -21,7 +21,7 @@
   "label": "tut_das1",
   "box": "message",
   "jp": "なでるには…",
-  "en": ""
+  "en": "To pet someone..."
  },
  {
   "id": "GAVA_aitu_das:0041",
@@ -29,7 +29,7 @@
   "label": "tut_das1",
   "box": "message",
   "jp": "の～をタッチして、そのまま[n]タッチペンをしたがめんから[n]はなさずにスライドするダス。",
-  "en": ""
+  "en": "Touch No~, then slide the[n]stylus without lifting it[n]off the lower screen, dasu."
  },
  {
   "id": "GAVA_aitu_das:006C",
@@ -37,7 +37,7 @@
   "label": "tut_das1",
   "box": "message",
   "jp": "タッチがやさしすぎると[n]なでたかんじがしない[n]ことがあるから…",
-  "en": ""
+  "en": "If your touch is too[n]gentle, it may not[n]feel like petting, so..."
  },
  {
   "id": "GAVA_aitu_das:008C",
@@ -45,7 +45,7 @@
   "label": "tut_das1",
   "box": "message",
   "jp": "うまくできなかったら、[n]しっかりタッチすることが[n]コツダス。",
-  "en": ""
+  "en": "If it doesn't go[n]well, the trick is to[n]touch firmly, dasu."
  },
  {
   "id": "GAVA_aitu_das:00AB",
@@ -53,7 +53,7 @@
   "label": "tut_das1",
   "box": "message",
   "jp": "ちなみにだれでも、[n]このほうほうで[n]なでることができるダス。",
-  "en": ""
+  "en": "By the way, you can pet[n]anyone this way, dasu."
  },
  {
   "id": "GAVA_aitu_das:00CA",
@@ -61,7 +61,7 @@
   "label": "tut_das1",
   "box": "message",
   "jp": "あとは…みんなにはなしかけて[n]いろいろきいてみて[n]ほしいダス。",
-  "en": ""
+  "en": "After that... please[n]talk to everyone and[n]ask them about all[n]sorts of things, dasu."
  },
  {
   "id": "GAVA_aitu_das:00EA",
@@ -69,7 +69,7 @@
   "label": "tut_das1",
   "box": "message",
   "jp": "みぎうえの「ズーム」を[n]タッチして、へやぜんたいを[n]みわたすと…",
-  "en": ""
+  "en": "If you touch \"Zoom\" at[n]the top right and look[n]over the whole room..."
  },
  {
   "id": "GAVA_aitu_das:010B",
@@ -77,7 +77,7 @@
   "label": "tut_das1",
   "box": "message",
   "jp": "みんなをさがしやすいダス。",
-  "en": ""
+  "en": "It's easy to find[n]everyone, dasu."
  },
  {
   "id": "GAVA_aitu_das:0122",
@@ -85,7 +85,7 @@
   "label": "tut_das2",
   "box": "message",
   "jp": "なでるほうほうを[n]ききたいダスか？",
-  "en": ""
+  "en": "Do you want to hear how[n]to pet someone, dasu?"
  },
  {
   "id": "GAVA_aitu_das:0134",
@@ -93,7 +93,7 @@
   "label": "tut_das2",
   "box": "choice",
   "jp": "はい",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "GAVA_aitu_das:0137",
@@ -101,7 +101,7 @@
   "label": "tut_das2",
   "box": "choice",
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "GAVA_aitu_das:0146",
@@ -109,7 +109,7 @@
   "label": "tu_da2_yes",
   "box": "message",
   "jp": "あいてにタッチして、そのまま[n]タッチペンをしたがめんから[n]はなさずにスライドするダス。",
-  "en": ""
+  "en": "Touch someone, then slide[n]the stylus without lifting it[n]off the lower screen, dasu."
  },
  {
   "id": "GAVA_aitu_das:0172",
@@ -117,7 +117,7 @@
   "label": "tu_da2_yes",
   "box": "message",
   "jp": "じっけんしたいなら、[n]なでてくれてもいいダスよ。",
-  "en": ""
+  "en": "If you want to try it[n]out, you're welcome[n]to pet me, dasu."
  },
  {
   "id": "GAVA_aitu_das:0195",
@@ -125,7 +125,7 @@
   "label": "tu_da2_no",
   "box": "message",
   "jp": "わかったダス。[n]これからどうぞよろしくダス。",
-  "en": ""
+  "en": "Understood, dasu. I[n]look forward to our[n]time together, dasu."
  },
  {
   "id": "GAVA_aitu_das:01B5",
@@ -133,7 +133,7 @@
   "label": "tut_das3",
   "box": "message",
   "jp": "ここは、なかなか[n]すみごこちがよさそうダス。",
-  "en": ""
+  "en": "This looks like quite[n]a comfortable[n]place to live, dasu."
  },
  {
   "id": "GAVA_aitu_das:01D5",
@@ -141,7 +141,7 @@
   "label": "tut_das4",
   "box": "message",
   "jp": "かいものがしたいダスか？[n]それなら…",
-  "en": ""
+  "en": "Do you want to go shopping,[n]dasu? In that case..."
  },
  {
   "id": "GAVA_aitu_das:01E8",
@@ -149,7 +149,7 @@
   "label": "tut_das4",
   "box": "message",
   "jp": "「メニュー」→「いどう」の[n]じゅんばんにタッチすると[n]おみせにいけるダス。",
-  "en": ""
+  "en": "Touch \"Menu\", then[n]\"Travel\", and you can[n]go to the shops, dasu."
  },
  {
   "id": "GAVA_aitu_das:020E",
@@ -157,7 +157,7 @@
   "label": "tut_das4",
   "box": "message",
   "jp": "…そういえば、[n]さっき、かもがおなかを[n]ならしていたダスね。",
-  "en": ""
+  "en": "...Come to think of it,[n]Kamo's tummy was[n]rumbling a while ago, dasu."
  },
  {
   "id": "GAVA_aitu_das:022D",
@@ -165,7 +165,7 @@
   "label": "tut_das4",
   "box": "message",
   "jp": "おこめとノリが[n]あれば、おむすびを[n]つくれるダスが…。",
-  "en": ""
+  "en": "If we had rice and[n]nori, I could make a[n]rice ball, dasu, but..."
  },
  {
   "id": "GAVA_aitu_das:0249",
@@ -173,7 +173,7 @@
   "label": "tut_das4",
   "box": "message",
   "jp": "メニューで、「いどう」と[n]「りょうり」がえらべる[n]ようになったよ。",
-  "en": ""
+  "en": "You can now choose[n]\"Travel\" and \"Cook\"[n]from the menu."
  },
  {
   "id": "GAVA_aitu_das:026B",
@@ -181,7 +181,7 @@
   "label": "tut_das4",
   "box": "message",
   "jp": "コンビニで[n]おこめとノリをかって[n]「りょうり」をしてみよう。",
-  "en": ""
+  "en": "Buy rice and nori at[n]the convenience store,[n]then try \"Cook\"!"
  },
  {
   "id": "GAVA_aitu_das:0293",
@@ -189,7 +189,7 @@
   "label": "tut_das5",
   "box": "message",
   "jp": "「メニュー」から、[n]「いどう」や「りょうり」が[n]えらべるダス。",
-  "en": ""
+  "en": "You can choose[n]\"Travel\" and \"Cook\"[n]from the \"Menu\", dasu."
  },
  {
   "id": "GAVA_aitu_das:02B3",
@@ -197,7 +197,7 @@
   "label": "tut_das5",
   "box": "message",
   "jp": "「いどう」して、コンビニで[n]おこめとノリをかえば…",
-  "en": ""
+  "en": "If you \"Travel\" to[n]the convenience store[n]and buy rice and nori..."
  },
  {
   "id": "GAVA_aitu_das:02CD",
@@ -205,7 +205,7 @@
   "label": "tut_das5",
   "box": "message",
   "jp": "「りょうり」で[n]おむすびをつくれるダスよ。",
-  "en": ""
+  "en": "You can make a rice[n]ball with \"Cook\", dasu."
  },
  {
   "id": "GAVA_aitu_das:02EC",
@@ -213,7 +213,7 @@
   "label": "tut_das6",
   "box": "message",
   "jp": "かもにおむすびをあげて[n]はなしかけてみると[n]いいダス。",
-  "en": ""
+  "en": "Give Kamo a rice ball, then[n]try talking to Kamo, dasu."
  },
  {
   "id": "GAVA_aitu_das:0308",
@@ -221,7 +221,7 @@
   "label": "tut_das6",
   "box": "message",
   "jp": "おむすびをあげても、[n]そのひのうちに[n]はなしかけないと…",
-  "en": ""
+  "en": "Even if you give Kamo a[n]rice ball, unless you talk[n]to Kamo that same day..."
  },
  {
   "id": "GAVA_aitu_das:0325",
@@ -229,7 +229,7 @@
   "label": "tut_das6",
   "box": "message",
   "jp": "おむすびをもらったことを[n]わすれちゃうとおもうダスが…",
-  "en": ""
+  "en": "I think Kamo will forget[n]about getting the rice[n]ball, dasu, but..."
  },
  {
   "id": "GAVA_aitu_das:0341",
@@ -237,7 +237,7 @@
   "label": "tut_das6",
   "box": "message",
   "jp": "そうしたら、[n]またおむすびをあげて[n]はなしかければいいダス。",
-  "en": ""
+  "en": "Then you can just give[n]Kamo another rice ball[n]and have a talk, dasu."
  },
  {
   "id": "GAVA_aitu_das:0369",
@@ -245,7 +245,7 @@
   "label": "tut_das7",
   "box": "message",
   "jp": "かもは、おむすびの[n]おれいをいいたい[n]みたいダス。",
-  "en": ""
+  "en": "Kamo seems to want[n]to thank you for the[n]rice ball, dasu."
  },
  {
   "id": "GAVA_aitu_das:0398",
@@ -253,7 +253,7 @@
   "label": "hagemasu",
   "box": "message",
   "jp": "かもがおちこんで[n]いるダスか？",
-  "en": ""
+  "en": "Is Kamo feeling[n]down, dasu?"
  },
  {
   "id": "GAVA_aitu_das:03A8",
@@ -261,7 +261,7 @@
   "label": "hagemasu",
   "box": "message",
   "jp": "どうしたらいいダスか…[n]…………。",
-  "en": ""
+  "en": "What should we do, dasu...?[n]............"
  },
  {
   "id": "GAVA_aitu_das:03BA",
@@ -269,7 +269,7 @@
   "label": "hagemasu",
   "box": "message",
   "jp": "そうダス！",
-  "en": ""
+  "en": "That's it, dasu!"
  },
  {
   "id": "GAVA_aitu_das:03C0",
@@ -277,7 +277,7 @@
   "label": "hagemasu",
   "box": "message",
   "jp": "だいすきなメロンパンを[n]たべればげんきになるかも[n]しれないダス。",
-  "en": ""
+  "en": "Kamo might cheer up[n]after eating some[n]beloved melon bread, dasu."
  },
  {
   "id": "GAVA_aitu_das:03E1",
@@ -285,7 +285,7 @@
   "label": "hagemasu",
   "box": "message",
   "jp": "たしかコンビニに、[n]メロンのたねが[n]うっていたダス。",
-  "en": ""
+  "en": "If I remember right, the[n]convenience store had[n]melon seeds for sale, dasu."
  },
  {
   "id": "GAVA_aitu_das:0408",
@@ -293,7 +293,7 @@
   "label": "hagemasu_02",
   "box": "message",
   "jp": "かもは、だいすきな[n]メロンパンをたべればげんきに[n]なるかもしれないダス。",
-  "en": ""
+  "en": "Some beloved melon bread[n]might be just the thing to[n]cheer Kamo up, dasu."
  },
  {
   "id": "GAVA_aitu_das:043A",
@@ -301,7 +301,7 @@
   "label": "hagemasu_end",
   "box": "message",
   "jp": "かもがげんきに[n]なったダスか？",
-  "en": ""
+  "en": "Is Kamo feeling[n]better, dasu?"
  },
  {
   "id": "GAVA_aitu_das:044A",
@@ -309,7 +309,7 @@
   "label": "hagemasu_end",
   "box": "message",
   "jp": "よかったダス。[n]$001のおかげダス、[n]ありがとダス。",
-  "en": ""
+  "en": "That's good, dasu. It's all[n]thanks to $001,[n]dasu. Thank you, dasu."
  },
  {
   "id": "GAVA_aitu_das:0473",
@@ -317,7 +317,7 @@
   "label": "ho_das_hint1",
   "box": "message",
   "jp": "$001はおとりよせを[n]したことがあるダスか？",
-  "en": ""
+  "en": "$001, have[n]you ever ordered[n]food by mail, dasu?"
  },
  {
   "id": "GAVA_aitu_das:048B",
@@ -325,7 +325,7 @@
   "label": "ho_das_hint1",
   "box": "message",
   "jp": "おとりよせは、[n]いろいろなちほうのめいひんを[n]かえてべんりダス。",
-  "en": ""
+  "en": "Mail order is handy,[n]because you can[n]buy specialties[n]from all over, dasu."
  },
  {
   "id": "GAVA_aitu_das:04AC",
@@ -333,7 +333,7 @@
   "label": "ho_das_hint1",
   "box": "message",
   "jp": "…じつは、しんせんなたまごを[n]おとりよせしたダス。",
-  "en": ""
+  "en": "...Actually, I ordered some[n]fresh eggs by mail, dasu."
  },
  {
   "id": "GAVA_aitu_das:04C6",
@@ -341,7 +341,7 @@
   "label": "ho_das_hint1",
   "box": "message",
   "jp": "かものはしダス。から、[n]おとりよせのたまごを[n]もらった！",
-  "en": ""
+  "en": "You got a mail-order egg[n]from Kamonohashidasu!"
  },
  {
   "id": "GAVA_aitu_das:04E3",
@@ -349,7 +349,7 @@
   "label": "ho_das_hint1",
   "box": "message",
   "jp": "あとはこながあれば、[n]ホットケーキをつくれるん[n]ダスが…。",
-  "en": ""
+  "en": "Now if we just had[n]flour, I could make[n]pancakes, dasu, but..."
  },
  {
   "id": "GAVA_aitu_das:050B",
@@ -357,7 +357,7 @@
   "label": "tamago_no",
   "box": "message",
   "jp": "たまごをあげようと[n]おもったダスが、[n]もうもてないみたいダス。",
-  "en": ""
+  "en": "I wanted to give you[n]an egg, dasu, but it[n]looks like you can't[n]carry any more, dasu."
  },
  {
   "id": "GAVA_aitu_das:0538",
@@ -365,7 +365,7 @@
   "label": "ho_das_hint2",
   "box": "message",
   "jp": "たまごとこながあれば[n]ホットケーキをつくれるダス。",
-  "en": ""
+  "en": "With egg and flour, you[n]can make pancakes, dasu."
  },
  {
   "id": "GAVA_aitu_das:055F",
@@ -373,7 +373,7 @@
   "label": "oy_das_hint1",
   "box": "message",
   "jp": "…………。",
-  "en": ""
+  "en": "............"
  },
  {
   "id": "GAVA_aitu_das:0565",
@@ -381,7 +381,7 @@
   "label": "oy_das_hint1",
   "box": "message",
   "jp": "だまっていてすまないダス。[n]いま、ちょっとかんがえごとを[n]していたダス。",
-  "en": ""
+  "en": "Sorry for being so quiet,[n]dasu. I was just thinking[n]something over, dasu."
  },
  {
   "id": "GAVA_aitu_das:058A",
@@ -389,7 +389,7 @@
   "label": "oy_das_hint1",
   "box": "message",
   "jp": "…コンビニにうっている[n]あのたねのくだものと[n]クリームがあれば…。",
-  "en": ""
+  "en": "...If I had cream and[n]the fruit from that[n]seed they sell at the[n]convenience store..."
  },
  {
   "id": "GAVA_aitu_das:05B9",
@@ -397,7 +397,7 @@
   "label": "od_das_hint1",
   "box": "message",
   "jp": "おやつづくりには[n]コツがあるダス。",
-  "en": ""
+  "en": "There's a trick to[n]making snacks, dasu."
  },
  {
   "id": "GAVA_aitu_das:05CB",
@@ -405,7 +405,7 @@
   "label": "od_das_hint1",
   "box": "message",
   "jp": "あじをよくするのは[n]もちろんダスが…",
-  "en": ""
+  "en": "Making them taste[n]good matters, of[n]course, dasu, but..."
  },
  {
   "id": "GAVA_aitu_das:05DE",
@@ -413,7 +413,7 @@
   "label": "od_das_hint1",
   "box": "message",
   "jp": "みためもおいしそうに[n]つくることがポイントダス。",
-  "en": ""
+  "en": "...the key is to make them[n]look tasty, too, dasu."
  },
  {
   "id": "GAVA_aitu_das:05F7",
@@ -421,7 +421,7 @@
   "label": "od_das_hint1",
   "box": "message",
   "jp": "たとえば…[n]おだんごダスね。",
-  "en": ""
+  "en": "For example...[n]Take dango, dasu."
  },
  {
   "id": "GAVA_aitu_das:0606",
@@ -429,7 +429,7 @@
   "label": "od_das_hint1",
   "box": "message",
   "jp": "ピンク・しろ・みどりの[n]かわいさが、[n]しょくよくをそそるダス。",
-  "en": ""
+  "en": "That cute pink, white[n]and green makes you[n]want to eat them, dasu."
  },
  {
   "id": "GAVA_aitu_das:0626",
@@ -437,7 +437,7 @@
   "label": "od_das_hint1",
   "box": "message",
   "jp": "こなと、おだんごいろの[n]なにかをまぜて、[n]つくってみるといいダス。",
-  "en": ""
+  "en": "Try making some by[n]mixing flour with things[n]in dango colors, dasu."
  },
  {
   "id": "GAVA_aitu_das:0655",
@@ -445,7 +445,7 @@
   "label": "od_das_hint2",
   "box": "message",
   "jp": "ピンク・しろ・みどりの[n]おだんごをつくるには…",
-  "en": ""
+  "en": "To make pink, white[n]and green dango..."
  },
  {
   "id": "GAVA_aitu_das:066D",
@@ -453,7 +453,7 @@
   "label": "od_das_hint2",
   "box": "message",
   "jp": "こなと、おだんごいろの[n]なにかをまぜてみると[n]いいダス。",
-  "en": ""
+  "en": "...try mixing flour with[n]things in dango colors, dasu."
  },
  {
   "id": "GAVA_aitu_das:0697",
@@ -461,7 +461,7 @@
   "label": "pz_das_hint1",
   "box": "message",
   "jp": "かものゆめは[n]あるいみすごいダス…。",
-  "en": ""
+  "en": "Kamo's dream is amazing,[n]in a way, dasu..."
  },
  {
   "id": "GAVA_aitu_das:06C3",
@@ -469,7 +469,7 @@
   "label": "word_19",
   "box": "message",
   "jp": "$503って[n]どういういみの[n]ことばダスか？",
-  "en": ""
+  "en": "What does \"$503\"[n]mean, dasu?"
  },
  {
   "id": "GAVA_aitu_das:06E2",
@@ -477,7 +477,7 @@
   "label": "word_20",
   "box": "message",
   "jp": "$103は[n]じんせいのおもみを[n]かんじることばダスね。",
-  "en": ""
+  "en": "\"$103\"... Those[n]words carry the[n]weight of life, dasu."
  },
  {
   "id": "GAVA_aitu_das:0706",
@@ -485,7 +485,7 @@
   "label": "word_18",
   "box": "message",
   "jp": "$103を[n]イメージしたりょうりを[n]つくってみたダス。",
-  "en": ""
+  "en": "I tried making a[n]dish inspired by[n]\"$103\", dasu."
  },
  {
   "id": "GAVA_aitu_das:072C",
@@ -493,7 +493,7 @@
   "label": "word_18_a",
   "box": "message",
   "jp": "ダスは、はなのかたちの[n]やさいがはいったカレーを[n]みせてくれた！",
-  "en": ""
+  "en": "Dasu showed you a curry[n]with flower-shaped[n]vegetables in it!"
  },
  {
   "id": "GAVA_aitu_das:0757",
@@ -501,7 +501,7 @@
   "label": "word_18_b",
   "box": "message",
   "jp": "ダスは、さかなを[n]ミルクとフルーツでにこんだ[n]りょうりをみせてくれた！",
-  "en": ""
+  "en": "Dasu showed you a[n]dish of fish stewed[n]in milk and fruit!"
  },
  {
   "id": "GAVA_aitu_das:0785",
@@ -509,7 +509,7 @@
   "label": "word_18_c",
   "box": "message",
   "jp": "ダスは、まつたけとカニが[n]そえられたステーキを[n]みせてくれた！",
-  "en": ""
+  "en": "Dasu showed you a steak[n]served with matsutake[n]mushrooms and crab!"
  },
  {
   "id": "GAVA_aitu_das:07AD",
@@ -517,7 +517,7 @@
   "label": "word_15",
   "box": "message",
   "jp": "わらうと、よくひとに[n]こわがられてしまうダス。",
-  "en": ""
+  "en": "When I smile, people often[n]get scared of me, dasu."
  },
  {
   "id": "GAVA_aitu_das:07C5",
@@ -525,7 +525,7 @@
   "label": "word_15",
   "box": "message",
   "jp": "$303よりは[n]こわくないと[n]おもうんダスが…。",
-  "en": ""
+  "en": "I don't think I'm as scary[n]as $303, dasu, but..."
  },
  {
   "id": "GAVA_aitu_das:07E6",
@@ -533,7 +533,7 @@
   "label": "word_16",
   "box": "message",
   "jp": "きょうのごはんは[n]なすの$303ふう[n]ダス。",
-  "en": ""
+  "en": "Today's meal is eggplant,[n]$303 style, dasu."
  },
  {
   "id": "GAVA_aitu_das:07FD",
@@ -541,7 +541,7 @@
   "label": "word_16",
   "box": "message",
   "jp": "「こあくまふうケーキ」[n]みたいにかわったなまえの[n]りょうりもあるダスしね。",
-  "en": ""
+  "en": "After all, some dishes[n]do have odd names, like[n]\"little devil cake,\" dasu."
  },
  {
   "id": "GAVA_aitu_das:082B",
@@ -549,7 +549,7 @@
   "label": "word_17",
   "box": "message",
   "jp": "おそくまでおきていると[n]$303がやってくると[n]いううわさがあるダス。",
-  "en": ""
+  "en": "Rumor has it that if you[n]stay up late, $303[n]will come, dasu."
  },
  {
   "id": "GAVA_aitu_das:0858",
@@ -557,7 +557,7 @@
   "label": "word_q02",
   "box": "message",
   "jp": "$001の[n]たからものは[n]なんダスか？",
-  "en": ""
+  "en": "What is your treasure,[n]$001, dasu?"
  },
  {
   "id": "GAVA_aitu_das:086C",
@@ -565,7 +565,7 @@
   "label": "word_q02",
   "box": "message",
   "jp": "たからものは[n]しまっておいても[n]いいダスが…",
-  "en": ""
+  "en": "It's fine to keep[n]a treasure put[n]away, dasu, but..."
  },
  {
   "id": "GAVA_aitu_das:0883",
@@ -573,7 +573,7 @@
   "label": "word_q02",
   "box": "message",
   "jp": "たくさんつかうのも[n]いいダスね。",
-  "en": ""
+  "en": "...it's also nice to[n]use it a lot, dasu."
  },
  {
   "id": "GAVA_aitu_das:089E",
@@ -581,7 +581,7 @@
   "label": "takara_no",
   "box": "message",
   "jp": "ひみつのたからもの…[n]まいぞうきんがあるダスか？",
-  "en": ""
+  "en": "A secret treasure... Do you[n]have buried gold, dasu?"
  },
  {
   "id": "GAVA_aitu_das:08BF",
@@ -589,7 +589,7 @@
   "label": "word_12",
   "box": "message",
   "jp": "じつは…[n]$301にはちょっと[n]うるさいダスよ。",
-  "en": ""
+  "en": "To tell the truth... I know[n]quite a thing or two[n]about $301, dasu."
  },
  {
   "id": "GAVA_aitu_das:08D8",
@@ -597,7 +597,7 @@
   "label": "word_12",
   "box": "message",
   "jp": "こんど、かたりあうダス。",
-  "en": ""
+  "en": "Let's have a good long talk[n]about it sometime, dasu."
  },
  {
   "id": "GAVA_aitu_das:08ED",
@@ -605,7 +605,7 @@
   "label": "word_13",
   "box": "message",
   "jp": "$301のはなしを[n]するダス。",
-  "en": ""
+  "en": "Let's talk about[n]$301, dasu."
  },
  {
   "id": "GAVA_aitu_das:0905",
@@ -613,7 +613,7 @@
   "label": "word_14",
   "box": "message",
   "jp": "えきまえに[n]$301のみせが[n]あったダス。",
-  "en": ""
+  "en": "I saw a shop for[n]$301 in front[n]of the station, dasu."
  },
  {
   "id": "GAVA_aitu_das:0923",
@@ -621,7 +621,7 @@
   "label": "word_11",
   "box": "message",
   "jp": "かもがなやみそうだんに[n]のっているダスか？",
-  "en": ""
+  "en": "Is Kamo giving you advice[n]on your worries, dasu?"
  },
  {
   "id": "GAVA_aitu_das:0939",
@@ -629,7 +629,7 @@
   "label": "word_11",
   "box": "message",
   "jp": "それはミラクルダス。",
-  "en": ""
+  "en": "That's a miracle, dasu."
  },
  {
   "id": "GAVA_aitu_das:094C",
@@ -637,7 +637,7 @@
   "label": "word_08",
   "box": "message",
   "jp": "$105の[n]はなしをきいたダス。",
-  "en": ""
+  "en": "I heard about[n]$105, dasu."
  },
  {
   "id": "GAVA_aitu_das:095D",
@@ -645,7 +645,7 @@
   "label": "word_08",
   "box": "message",
   "jp": "あれはなかなか[n]てにはいらないダスよ。",
-  "en": ""
+  "en": "That's really[n]hard to get, dasu."
  },
  {
   "id": "GAVA_aitu_das:0979",
@@ -653,7 +653,7 @@
   "label": "word_09",
   "box": "message",
   "jp": "$105が[n]ニュースにでてたダス。",
-  "en": ""
+  "en": "$105 was[n]on the news, dasu."
  },
  {
   "id": "GAVA_aitu_das:098B",
@@ -661,7 +661,7 @@
   "label": "word_09",
   "box": "message",
   "jp": "こどもからおとなまで[n]だいにんきのアイテムだって[n]いわれてたダス。",
-  "en": ""
+  "en": "They said it's a huge[n]hit with everyone from[n]children to adults, dasu."
  },
  {
   "id": "GAVA_aitu_das:09B5",
@@ -669,7 +669,7 @@
   "label": "word_10",
   "box": "message",
   "jp": "$105が[n]りょうりだったら、つくって[n]あげられるんダスが…。",
-  "en": ""
+  "en": "If $105 were[n]a dish, I could make it[n]for you, dasu, but..."
  },
  {
   "id": "GAVA_aitu_das:09DE",
@@ -677,7 +677,7 @@
   "label": "word_q01",
   "box": "message",
   "jp": "$001が[n]すきなりょうりは[n]なんダスか？",
-  "en": ""
+  "en": "What is your favorite[n]dish, $001, dasu?"
  },
  {
   "id": "GAVA_aitu_das:09F4",
@@ -685,7 +685,7 @@
   "label": "word_q01",
   "box": "message",
   "jp": "わかったダス。[n]グルメダスね。",
-  "en": ""
+  "en": "Understood, dasu. You[n]have fine taste, dasu."
  },
  {
   "id": "GAVA_aitu_das:0A0E",
@@ -693,7 +693,7 @@
   "label": "ryouri_no",
   "box": "message",
   "jp": "なんでダス…。",
-  "en": ""
+  "en": "But why, dasu..."
  },
  {
   "id": "GAVA_aitu_das:0A1E",
@@ -701,7 +701,7 @@
   "label": "word_07",
   "box": "message",
   "jp": "$104は[n]どこでみにつけたんダス？",
-  "en": ""
+  "en": "Where did you learn[n]$104, dasu?"
  },
  {
   "id": "GAVA_aitu_das:0A39",
@@ -709,7 +709,7 @@
   "label": "word_00",
   "box": "message",
   "jp": "かもは、かみのけを[n]さいしんカラーで[n]そめたいみたいダス。",
-  "en": ""
+  "en": "It seems Kamo wants[n]a new hair color, the[n]very latest one, dasu."
  },
  {
   "id": "GAVA_aitu_das:0A57",
@@ -717,7 +717,7 @@
   "label": "word_00",
   "box": "message",
   "jp": "だから$302を[n]すすめておいたダス。",
-  "en": ""
+  "en": "So I recommended[n]$302, dasu."
  },
  {
   "id": "GAVA_aitu_das:0A73",
@@ -725,7 +725,7 @@
   "label": "word_01",
   "box": "message",
   "jp": "$302の[n]かくざとうをかったダス。",
-  "en": ""
+  "en": "I bought some $302[n]sugar cubes, dasu."
  },
  {
   "id": "GAVA_aitu_das:0A86",
@@ -733,7 +733,7 @@
   "label": "word_01",
   "box": "message",
   "jp": "これをコーヒーに[n]うかべてのんだら、[n]きっとおいしいダスよ。",
-  "en": ""
+  "en": "Float one in your[n]coffee, and I'm sure it[n]will taste good, dasu."
  },
  {
   "id": "GAVA_aitu_das:0AAD",
@@ -741,7 +741,7 @@
   "label": "word_02",
   "box": "message",
   "jp": "の～から$001の[n]すきなひとの[n]ことをきいたダス。",
-  "en": ""
+  "en": "No~ told me about[n]the person you like,[n]$001, dasu."
  },
  {
   "id": "GAVA_aitu_das:0AC8",
@@ -749,7 +749,7 @@
   "label": "word_02",
   "box": "message",
   "jp": "の～は、[n]ひみつのはなしだって[n]いってたダス。",
-  "en": ""
+  "en": "No~ said it was[n]a secret, dasu."
  },
  {
   "id": "GAVA_aitu_das:0AE8",
@@ -757,7 +757,7 @@
   "label": "word_03",
   "box": "message",
   "jp": "$502は[n]げんきダスか？",
-  "en": ""
+  "en": "How is $502[n]doing, dasu?"
  },
  {
   "id": "GAVA_aitu_das:0B25",
@@ -765,7 +765,7 @@
   "label": "sealp_01",
   "box": "message",
   "jp": "このシール、[n]いくつかもっているから[n]あげるダス。",
-  "en": ""
+  "en": "I have a few of[n]these stickers, so I'll[n]give you one, dasu."
  },
  {
   "id": "GAVA_aitu_das:0B3F",
@@ -773,7 +773,7 @@
   "label": "sealp_01",
   "box": "message",
   "jp": "かものはしダス。から[n]くしゃみダスシールを[n]もらったよ。",
-  "en": ""
+  "en": "You got a Sneezing[n]Dasu Sticker from[n]Kamonohashidasu!"
  },
  {
   "id": "GAVA_aitu_das:0B65",
@@ -781,7 +781,7 @@
   "label": "sealp_02",
   "box": "message",
   "jp": "かものはしダス。から[n]つっこむダスシールを[n]もらったよ。",
-  "en": ""
+  "en": "You got a Comeback[n]Dasu Sticker from[n]Kamonohashidasu!"
  },
  {
   "id": "GAVA_aitu_das:0B8B",
@@ -789,7 +789,7 @@
   "label": "sealp_03",
   "box": "message",
   "jp": "$001には[n]いつもおせわに[n]なっているダス。",
-  "en": ""
+  "en": "You always do so much[n]for me, $001, dasu."
  },
  {
   "id": "GAVA_aitu_das:0BA3",
@@ -797,7 +797,7 @@
   "label": "sealp_03",
   "box": "message",
   "jp": "だから[n]いいものをあげるダス。",
-  "en": ""
+  "en": "So I'll give you[n]something nice, dasu."
  },
  {
   "id": "GAVA_aitu_das:0BB3",
@@ -805,7 +805,7 @@
   "label": "sealp_03",
   "box": "message",
   "jp": "かものはしダス。から[n]トナカイダスシールを[n]もらったよ。",
-  "en": ""
+  "en": "You got a Reindeer[n]Dasu Sticker from[n]Kamonohashidasu!"
  },
  {
   "id": "GAVA_aitu_das:0BD9",
@@ -813,7 +813,7 @@
   "label": "sealp_04",
   "box": "message",
   "jp": "きょうは$001に[n]おみやげがあるダス。",
-  "en": ""
+  "en": "Today I have a souvenir[n]for you, $001, dasu."
  },
  {
   "id": "GAVA_aitu_das:0BEE",
@@ -821,7 +821,7 @@
   "label": "sealp_04",
   "box": "message",
   "jp": "すごくいいシールを[n]みつけたから[n]つい、かってしまったダス。",
-  "en": ""
+  "en": "I found a really nice[n]sticker and just couldn't[n]help buying it, dasu."
  },
  {
   "id": "GAVA_aitu_das:0C0D",
@@ -829,7 +829,7 @@
   "label": "sealp_04",
   "box": "message",
   "jp": "かものはしダス。から[n]リーマンダスシールを[n]もらったよ。",
-  "en": ""
+  "en": "You got a Salaryman[n]Dasu Sticker from[n]Kamonohashidasu!"
  },
  {
   "id": "GAVA_aitu_das:0C32",
@@ -837,7 +837,7 @@
   "label": "seal_no",
   "box": "message",
   "jp": "だけどこのシールは[n]もうもっているから[n]うけとれなかったよ。",
-  "en": ""
+  "en": "But you already[n]have this sticker, so[n]you couldn't take it."
  },
  {
   "id": "GAVA_aitu_das:0C59",
@@ -845,7 +845,7 @@
   "label": "word_05",
   "box": "message",
   "jp": "$101っていう[n]たべものをしっているダスか？",
-  "en": ""
+  "en": "Do you know a food called[n]\"$101\", dasu?"
  },
  {
   "id": "GAVA_aitu_das:0C71",
@@ -853,7 +853,7 @@
   "label": "word_05",
   "box": "message",
   "jp": "もしかしたら[n]のみものかもしれないダス。",
-  "en": ""
+  "en": "Or it might be a drink, dasu."
  },
  {
   "id": "GAVA_aitu_das:0C8E",
@@ -861,7 +861,7 @@
   "label": "word_06",
   "box": "message",
   "jp": "かもから、$102を[n]つくらないでほしいと[n]おねがいされたダス。",
-  "en": ""
+  "en": "Kamo asked me not to[n]make $102, dasu."
  },
  {
   "id": "GAVA_aitu_das:0CAF",
@@ -869,7 +869,7 @@
   "label": "word_06",
   "box": "message",
   "jp": "$102って[n]たべものなんダスか？",
-  "en": ""
+  "en": "Is $102[n]something to eat, dasu?"
  },
  {
   "id": "GAVA_aitu_das:0CC1",
@@ -877,7 +877,7 @@
   "label": "word_06",
   "box": "choice",
   "jp": "たべもの",
-  "en": ""
+  "en": "A food"
  },
  {
   "id": "GAVA_aitu_das:0CC6",
@@ -885,7 +885,7 @@
   "label": "word_06",
   "box": "choice",
   "jp": "いきもの",
-  "en": ""
+  "en": "A creature"
  },
  {
   "id": "GAVA_aitu_das:0CCB",
@@ -893,7 +893,7 @@
   "label": "word_06",
   "box": "choice",
   "jp": "どうぐ",
-  "en": ""
+  "en": "A tool"
  },
  {
   "id": "GAVA_aitu_das:0CCF",
@@ -901,7 +901,7 @@
   "label": "word_06",
   "box": "choice",
   "jp": "すること",
-  "en": ""
+  "en": "An activity"
  },
  {
   "id": "GAVA_aitu_das:0CDE",
@@ -909,7 +909,7 @@
   "label": "word_06_a",
   "box": "message",
   "jp": "わかったダス。",
-  "en": ""
+  "en": "Understood, dasu."
  },
  {
   "id": "GAVA_aitu_das:0CE6",
@@ -917,7 +917,7 @@
   "label": "word_06_a",
   "box": "message",
   "jp": "$102はごはんの[n]おかずにしないように[n]するダス。",
-  "en": ""
+  "en": "I'll make sure not to[n]serve $102[n]with your meals, dasu."
  },
  {
   "id": "GAVA_aitu_das:0D01",
@@ -925,7 +925,7 @@
   "label": "word_06_a",
   "box": "message",
   "jp": "てづくりのあおじるにも[n]いれないように[n]するダスよ。",
-  "en": ""
+  "en": "I'll make sure not to put[n]it in my homemade[n]green juice, either, dasu."
  },
  {
   "id": "GAVA_aitu_das:0D26",
@@ -933,7 +933,7 @@
   "label": "word_06_b",
   "box": "message",
   "jp": "テレビに$102が[n]でていたら、チャンネルを[n]かえるダスよ。",
-  "en": ""
+  "en": "If $102 comes[n]on TV, I'll change the[n]channel, dasu."
  },
  {
   "id": "GAVA_aitu_das:0D4F",
@@ -941,7 +941,7 @@
   "label": "word_06_c",
   "box": "message",
   "jp": "どうぐなら[n]つかいなれれば[n]こわくないダスよ。",
-  "en": ""
+  "en": "If it's a tool, it won't[n]be scary once you[n]get used to it, dasu."
  },
  {
   "id": "GAVA_aitu_das:0D67",
@@ -949,7 +949,7 @@
   "label": "word_06_c",
   "box": "message",
   "jp": "いっしょに[n]$102を[n]つかってみるダスか？",
-  "en": ""
+  "en": "Want to try[n]using $102[n]together, dasu?"
  },
  {
   "id": "GAVA_aitu_das:0D88",
@@ -957,7 +957,7 @@
   "label": "word_06_d",
   "box": "message",
   "jp": "$102はきっと[n]すごくむずかしい[n]ことなんダスね。",
-  "en": ""
+  "en": "$102 must[n]be a terribly hard[n]thing to do, dasu."
  },
  {
   "id": "GAVA_aitu_das:0DA3",
@@ -965,7 +965,7 @@
   "label": "word_06_d",
   "box": "message",
   "jp": "まいにちすこしずつ[n]ためしてみたら、とくいに[n]なるかもしれないダスよ。",
-  "en": ""
+  "en": "Try it a little every[n]day, and you might[n]get good at it, dasu."
  },
  {
   "id": "GAVA_aitu_das:0DD3",
@@ -973,7 +973,7 @@
   "label": "day_suzeme2",
   "box": "message",
   "jp": "な～との～はまいにち[n]$403のようすを[n]みにいってるダス。",
-  "en": ""
+  "en": "Na~ and No~ go to[n]check on $403[n]every day, dasu."
  },
  {
   "id": "GAVA_aitu_das:0DFE",
@@ -981,7 +981,7 @@
   "label": "day_suzeme6",
   "box": "message",
   "jp": "$403が[n]とべるようになって[n]よかったダス。",
-  "en": ""
+  "en": "I'm glad $403[n]learned to fly, dasu."
  },
  {
   "id": "GAVA_aitu_das:0E27",
@@ -989,7 +989,7 @@
   "label": "tobenai_dasunano",
   "box": "message",
   "jp": "あしたもヒナを[n]みにいくダスか？",
-  "en": ""
+  "en": "Will you go to see the chick[n]again tomorrow, dasu?"
  },
  {
   "id": "GAVA_aitu_das:0E38",
@@ -997,7 +997,7 @@
   "label": "tobenai_dasunano",
   "box": "message",
   "jp": "じゃあ[n]おべんとうをつくって[n]あげるダス。",
-  "en": ""
+  "en": "Then I'll make you a[n]packed lunch, dasu."
  },
  {
   "id": "GAVA_aitu_das:0E4E",
@@ -1005,7 +1005,7 @@
   "label": "tobenai_dasunano",
   "box": "message",
   "jp": "うるるる…。[n]ありがとなの！",
-  "en": ""
+  "en": "Sniffle... Thank you, nano!"
  },
  {
   "id": "GAVA_aitu_das:0E5D",
@@ -1013,7 +1013,7 @@
   "label": "tobenai_dasunano",
   "box": "message",
   "jp": "なの～！",
-  "en": ""
+  "en": "Nano~!"
  },
  {
   "id": "GAVA_aitu_das:0E88",
@@ -1021,7 +1021,7 @@
   "label": "seal_pre1",
   "box": "message",
   "jp": "あけまして[n]おめでとうダス。",
-  "en": ""
+  "en": "Happy New Year, dasu."
  },
  {
   "id": "GAVA_aitu_das:0E97",
@@ -1029,7 +1029,7 @@
   "label": "seal_pre1",
   "box": "message",
   "jp": "これはおとしだまダス。",
-  "en": ""
+  "en": "Here's some New Year's[n]money for you, dasu."
  },
  {
   "id": "GAVA_aitu_das:0EA3",
@@ -1037,7 +1037,7 @@
   "label": "seal_pre1",
   "box": "message",
   "jp": "かものはしダス。から[n]ダンスダスシールを[n]もらったよ。",
-  "en": ""
+  "en": "You got a Dancing[n]Dasu Sticker from[n]Kamonohashidasu!"
  },
  {
   "id": "GAVA_aitu_das:0ED5",
@@ -1045,7 +1045,7 @@
   "label": "newyear_01",
   "box": "message",
   "jp": "いっしょにのんびり[n]するダス。",
-  "en": ""
+  "en": "Let's take it easy[n]together, dasu."
  },
  {
   "id": "GAVA_aitu_das:0EF0",
@@ -1053,7 +1053,7 @@
   "label": "newyear_02",
   "box": "message",
   "jp": "$203の[n]おせちを[n]つくってみたダス。",
-  "en": ""
+  "en": "I tried making a New[n]Year's feast of[n]$203, dasu."
  },
  {
   "id": "GAVA_aitu_das:0F05",
@@ -1061,7 +1061,7 @@
   "label": "newyear_02",
   "box": "message",
   "jp": "おかわりは[n]いっぱいあるダスよ。",
-  "en": ""
+  "en": "There's plenty more[n]for seconds, dasu."
  },
  {
   "id": "GAVA_aitu_das:0F2D",
@@ -1069,7 +1069,7 @@
   "label": "setubun_00",
   "box": "message",
   "jp": "きょうは[n]「せつぶん」ダス。",
-  "en": ""
+  "en": "Today is \"Setsubun,\" dasu."
  },
  {
   "id": "GAVA_aitu_das:0F47",
@@ -1077,7 +1077,7 @@
   "label": "setubun_01",
   "box": "message",
   "jp": "「せつぶん」はきせつの[n]わかれめといういみダスね。",
-  "en": ""
+  "en": "\"Setsubun\" means[n]\"the parting of the[n]seasons,\" dasu."
  },
  {
   "id": "GAVA_aitu_das:0F6C",
@@ -1085,7 +1085,7 @@
   "label": "setubun_02",
   "box": "message",
   "jp": "まめをまくダス。",
-  "en": ""
+  "en": "Let's throw beans, dasu."
  },
  {
   "id": "GAVA_aitu_das:0F86",
@@ -1093,7 +1093,7 @@
   "label": "setubun_dasukana",
   "box": "message",
   "jp": "せつぶんにまきずしを[n]たべるのは、しあわせを[n]まきこみたいからダス。",
-  "en": ""
+  "en": "We eat sushi rolls on[n]Setsubun because we[n]want to roll up some[n]happiness, dasu."
  },
  {
   "id": "GAVA_aitu_das:0FA9",
@@ -1101,7 +1101,7 @@
   "label": "setubun_dasukana",
   "box": "message",
   "jp": "いくらのまきずしを[n]たべたいかな。",
-  "en": ""
+  "en": "I'd like to eat a salmon[n]roe sushi roll, I wonder."
  },
  {
   "id": "GAVA_aitu_das:0FBB",
@@ -1109,7 +1109,7 @@
   "label": "setubun_dasukana",
   "box": "message",
   "jp": "きっと$001が[n]くれるダス。",
-  "en": ""
+  "en": "I'm sure $001[n]will give you one, dasu."
  },
  {
   "id": "GAVA_aitu_das:0FD8",
@@ -1117,7 +1117,7 @@
   "label": "setubun_susi",
   "box": "message",
   "jp": "いくらのおすしを[n]ありがとうダス。",
-  "en": ""
+  "en": "Thank you for the[n]salmon roe sushi, dasu."
  },
  {
   "id": "GAVA_aitu_das:0FEA",
@@ -1125,7 +1125,7 @@
   "label": "setubun_susi",
   "box": "message",
   "jp": "$001も[n]いくらのおすしをたべて[n]しあわせになるダス。",
-  "en": ""
+  "en": "Eat some salmon roe[n]sushi and be happy,[n]too, $001, dasu."
  },
  {
   "id": "GAVA_aitu_das:1018",
@@ -1133,7 +1133,7 @@
   "label": "setubun_dasukamo",
   "box": "message",
   "jp": "きょうは、じぶんのとしより[n]ひとつおおくまめをたべると…",
-  "en": ""
+  "en": "Today, if you eat one[n]more bean than your age..."
  },
  {
   "id": "GAVA_aitu_das:1035",
@@ -1141,7 +1141,7 @@
   "label": "setubun_dasukamo",
   "box": "message",
   "jp": "からだがじょうぶになると[n]いわれているダス。",
-  "en": ""
+  "en": "...they say your body[n]will grow strong, dasu."
  },
  {
   "id": "GAVA_aitu_das:104C",
@@ -1149,7 +1149,7 @@
   "label": "setubun_dasukamo",
   "box": "message",
   "jp": "それなら[n]１００たべるかも。",
-  "en": ""
+  "en": "Then I'll eat 100, maybe."
  },
  {
   "id": "GAVA_aitu_das:105B",
@@ -1157,7 +1157,7 @@
   "label": "setubun_dasukamo",
   "box": "message",
   "jp": "９９さいダスか！？",
-  "en": ""
+  "en": "You're 99, dasu!?"
  },
  {
   "id": "GAVA_aitu_das:1065",
@@ -1165,7 +1165,7 @@
   "label": "setubun_dasukamo",
   "box": "message",
   "jp": "ちがうかも？[n]あんがい２くらいかも？",
-  "en": ""
+  "en": "That's not it,[n]maybe? I could be[n]just 2 or so, maybe?"
  },
  {
   "id": "GAVA_aitu_das:1078",
@@ -1173,7 +1173,7 @@
   "label": "setubun_dasukamo",
   "box": "message",
   "jp": "それとも[n]いひょうをついて[n]１０くらいかも？",
-  "en": ""
+  "en": "Or, to surprise you,[n]10 or so, maybe?"
  },
  {
   "id": "GAVA_aitu_das:108F",
@@ -1181,7 +1181,7 @@
   "label": "setubun_dasukamo",
   "box": "message",
   "jp": "ももももも？",
-  "en": ""
+  "en": "Momomomomo?"
  },
  {
   "id": "GAVA_aitu_das:1096",
@@ -1189,7 +1189,7 @@
   "label": "setubun_dasukamo",
   "box": "message",
   "jp": "…なぞダス。",
-  "en": ""
+  "en": "...It's a mystery, dasu."
  },
  {
   "id": "GAVA_aitu_das:10C2",
@@ -1197,7 +1197,7 @@
   "label": "setubun_dasunano_00",
   "box": "message",
   "jp": "オニはそとって[n]いうダスよ。",
-  "en": ""
+  "en": "You say \"Demons[n]out,\" dasu."
  },
  {
   "id": "GAVA_aitu_das:10D1",
@@ -1205,7 +1205,7 @@
   "label": "setubun_dasunano_00",
   "box": "message",
   "jp": "オニなの？",
-  "en": ""
+  "en": "A demon, nano?"
  },
  {
   "id": "GAVA_aitu_das:10D7",
@@ -1213,7 +1213,7 @@
   "label": "setubun_dasunano_00",
   "box": "message",
   "jp": "た…たべるの？",
-  "en": ""
+  "en": "W-Will it eat us, nano?"
  },
  {
   "id": "GAVA_aitu_das:10DF",
@@ -1221,7 +1221,7 @@
   "label": "setubun_dasunano_00",
   "box": "message",
   "jp": "びゃ～ん！",
-  "en": ""
+  "en": "Waaah~!"
  },
  {
   "id": "GAVA_aitu_das:10E5",
@@ -1229,7 +1229,7 @@
   "label": "setubun_dasunano_00",
   "box": "message",
   "jp": "びゃびゃ～ん！",
-  "en": ""
+  "en": "Waaah-waaah~!"
  },
  {
   "id": "GAVA_aitu_das:10ED",
@@ -1237,7 +1237,7 @@
   "label": "setubun_dasunano_00",
   "box": "message",
   "jp": "な…ないちゃったダス…。",
-  "en": ""
+  "en": "Th-They started[n]crying, dasu..."
  },
  {
   "id": "GAVA_aitu_das:110E",
@@ -1245,7 +1245,7 @@
   "label": "setubun_dasunano_01",
   "box": "message",
   "jp": "あきたでは、おおみそかに[n]なまはげがでるところが[n]あるダス。",
-  "en": ""
+  "en": "In some parts of Akita,[n]the Namahage come out[n]on New Year's Eve, dasu."
  },
  {
   "id": "GAVA_aitu_das:112D",
@@ -1253,7 +1253,7 @@
   "label": "setubun_dasunano_01",
   "box": "message",
   "jp": "なまはげは、[n]わるいこをこらしめにくる[n]かみさまダスよ。",
-  "en": ""
+  "en": "The Namahage are[n]gods who come to punish[n]bad children, dasu."
  },
  {
   "id": "GAVA_aitu_das:114A",
@@ -1261,7 +1261,7 @@
   "label": "setubun_dasunano_01",
   "box": "message",
   "jp": "なまけものはいねが～。[n]なぐこはいねが～って[n]いってくるダス。",
-  "en": ""
+  "en": "They come in saying,[n]\"Any lazybones 'round[n]here? Any crybabies[n]'round here?\" dasu."
  },
  {
   "id": "GAVA_aitu_das:116A",
@@ -1269,7 +1269,7 @@
   "label": "setubun_dasunano_01",
   "box": "message",
   "jp": "こわいの～っ。",
-  "en": ""
+  "en": "Scary, nano~!"
  },
  {
   "id": "GAVA_aitu_das:1172",
@@ -1277,7 +1277,7 @@
   "label": "setubun_dasunano_01",
   "box": "message",
   "jp": "ご…ごめんダス…。",
-  "en": ""
+  "en": "S-Sorry, dasu..."
  },
  {
   "id": "GAVA_aitu_das:117C",
@@ -1285,7 +1285,7 @@
   "label": "setubun_dasunano_01",
   "box": "message",
   "jp": "なまはげはここには[n]こないから、[n]あんしんするダス…。",
-  "en": ""
+  "en": "The Namahage won't come[n]here, so don't worry, dasu..."
  },
  {
   "id": "GAVA_aitu_das:11BC",
@@ -1293,7 +1293,7 @@
   "label": "bare_boy",
   "box": "message",
   "jp": "バレンタインは[n]すきなひとにチョコをあげたり[n]もらったるするひダス。",
-  "en": ""
+  "en": "Valentine's Day is for giving[n]chocolate to someone you[n]like, or getting some, dasu."
  },
  {
   "id": "GAVA_aitu_das:11DF",
@@ -1301,7 +1301,7 @@
   "label": "bare_boy",
   "box": "message",
   "jp": "だれかにチョコを[n]もらったダスか？",
-  "en": ""
+  "en": "Did someone give you[n]chocolate, dasu?"
  },
  {
   "id": "GAVA_aitu_das:11FB",
@@ -1309,7 +1309,7 @@
   "label": "bare_girl",
   "box": "message",
   "jp": "だれかにチョコを[n]あげたダスか？",
-  "en": ""
+  "en": "Did you give someone[n]chocolate, dasu?"
  },
  {
   "id": "GAVA_aitu_das:1219",
@@ -1317,7 +1317,7 @@
   "label": "barentain_01",
   "box": "message",
   "jp": "みんなチョコをほしがるから[n]あさからチョコばかり[n]つくっているダス。",
-  "en": ""
+  "en": "Everyone asks for[n]chocolate, so I've[n]made nothing else[n]since morning, dasu."
  },
  {
   "id": "GAVA_aitu_das:124A",
@@ -1325,7 +1325,7 @@
   "label": "barentain_asa",
   "box": "message",
   "jp": "みんなチョコが[n]ほしいみたいダス。",
-  "en": ""
+  "en": "It seems everyone[n]wants chocolate, dasu."
  },
  {
   "id": "GAVA_aitu_das:126B",
@@ -1333,7 +1333,7 @@
   "label": "barentain_orei",
   "box": "message",
   "jp": "チョコをありがとうダス。[n]すごくおいしかったダス。",
-  "en": ""
+  "en": "Thank you for the[n]chocolate, dasu. It was[n]really tasty, dasu."
  },
  {
   "id": "GAVA_aitu_das:1296",
@@ -1341,7 +1341,7 @@
   "label": "hina_00",
   "box": "message",
   "jp": "ひなまつりダスね。",
-  "en": ""
+  "en": "It's the Doll Festival, dasu."
  },
  {
   "id": "GAVA_aitu_das:12A8",
@@ -1349,7 +1349,7 @@
   "label": "hina_01",
   "box": "message",
   "jp": "ひなあられをたべて[n]おいわいするダス。",
-  "en": ""
+  "en": "Let's celebrate by[n]eating Doll Festival[n]rice puffs, dasu."
  },
  {
   "id": "GAVA_aitu_das:12CF",
@@ -1357,7 +1357,7 @@
   "label": "white_00",
   "box": "message",
   "jp": "ホワイトデーダスね。",
-  "en": ""
+  "en": "It's White Day, dasu."
  },
  {
   "id": "GAVA_aitu_das:12E3",
@@ -1365,7 +1365,7 @@
   "label": "white_01",
   "box": "message",
   "jp": "ホワイトデーは[n]バレンタインのおかえしに…",
-  "en": ""
+  "en": "On White Day, in return[n]for Valentine's Day..."
  },
  {
   "id": "GAVA_aitu_das:12F9",
@@ -1373,7 +1373,7 @@
   "label": "white_01",
   "box": "message",
   "jp": "すきなひとに[n]おかしをあげるひダス。",
-  "en": ""
+  "en": "...you give sweets to[n]someone you like, dasu."
  },
  {
   "id": "GAVA_aitu_das:1317",
@@ -1381,7 +1381,7 @@
   "label": "white_orei",
   "box": "message",
   "jp": "チョコをありがとうダス。",
-  "en": ""
+  "en": "Thank you for the[n]chocolate, dasu."
  },
  {
   "id": "GAVA_aitu_das:1324",
@@ -1389,7 +1389,7 @@
   "label": "white_orei",
   "box": "message",
   "jp": "これは、[n]えらびぬいたざいりょうで[n]つくったダス。",
-  "en": ""
+  "en": "I made this with[n]hand-picked[n]ingredients, dasu."
  },
  {
   "id": "GAVA_aitu_das:133E",
@@ -1397,7 +1397,7 @@
   "label": "white_orei",
   "box": "message",
   "jp": "かものはしダス。から[n]いちごタルトをもらったよ。",
-  "en": ""
+  "en": "You got a Strawberry[n]Tart from[n]Kamonohashidasu!"
  },
  {
   "id": "GAVA_aitu_das:1365",
@@ -1405,7 +1405,7 @@
   "label": "white_orei_no",
   "box": "message",
   "jp": "かものはしダス。が[n]いちごタルトをくれたけど[n]もうもてなかったよ。",
-  "en": ""
+  "en": "Kamonohashidasu offered[n]you a Strawberry Tart,[n]but you couldn't carry[n]any more."
  },
  {
   "id": "GAVA_aitu_das:1387",
@@ -1413,7 +1413,7 @@
   "label": "white_orei_no",
   "box": "message",
   "jp": "きもちだけを[n]もらっておこう。",
-  "en": ""
+  "en": "Let's just accept[n]the kind thought."
  },
  {
   "id": "GAVA_aitu_das:13AA",
@@ -1421,7 +1421,7 @@
   "label": "april_00",
   "box": "message",
   "jp": "きょうは[n]エイプリルフールダス。",
-  "en": ""
+  "en": "Today is April[n]Fool's Day, dasu."
  },
  {
   "id": "GAVA_aitu_das:13C4",
@@ -1429,7 +1429,7 @@
   "label": "april_01",
   "box": "message",
   "jp": "エイプリルフールは[n]うそをついてもいいひダスね。",
-  "en": ""
+  "en": "April Fool's is a day[n]when it's all right[n]to tell lies, dasu."
  },
  {
   "id": "GAVA_aitu_das:13DD",
@@ -1437,7 +1437,7 @@
   "label": "april_01",
   "box": "message",
   "jp": "みんながへんなウソをついても[n]ゆるしてあげてほしいダス。",
-  "en": ""
+  "en": "Even if everyone tells[n]you silly lies, please[n]forgive them, dasu."
  },
  {
   "id": "GAVA_aitu_das:1409",
@@ -1445,7 +1445,7 @@
   "label": "april_dasunano",
   "box": "message",
   "jp": "エイプリルフールだから[n]みんながうそをついても[n]ゆるしてあげてほしいダス。",
-  "en": ""
+  "en": "It's April Fool's, so please[n]forgive everyone if[n]they tell you lies, dasu."
  },
  {
   "id": "GAVA_aitu_das:142F",
@@ -1453,7 +1453,7 @@
   "label": "april_dasunano",
   "box": "message",
   "jp": "さっきダスが[n]おおきなおならをしたの。",
-  "en": ""
+  "en": "Dasu did a great big[n]fart just now, nano."
  },
  {
   "id": "GAVA_aitu_das:1443",
@@ -1461,7 +1461,7 @@
   "label": "april_dasunano",
   "box": "message",
   "jp": "そうなの～。",
-  "en": ""
+  "en": "That's right, nano~!"
  },
  {
   "id": "GAVA_aitu_das:144A",
@@ -1469,7 +1469,7 @@
   "label": "april_dasunano",
   "box": "message",
   "jp": "へんなウソは[n]やめるダスっ",
-  "en": ""
+  "en": "Stop telling silly lies, dasu!"
  },
  {
   "id": "GAVA_aitu_das:1463",
@@ -1477,7 +1477,7 @@
   "label": "day_kodomo",
   "box": "message",
   "jp": "あちこちでこいのぼりが[n]あがっているダス。",
-  "en": ""
+  "en": "There are carp[n]streamers flying all[n]over the place, dasu."
  },
  {
   "id": "GAVA_aitu_das:148E",
@@ -1485,7 +1485,7 @@
   "label": "mother_00",
   "box": "message",
   "jp": "クリスマスにはケーキ、[n]バレンタインには[n]チョコレート…",
-  "en": ""
+  "en": "Cake for Christmas,[n]chocolate for[n]Valentine's Day..."
  },
  {
   "id": "GAVA_aitu_das:14AB",
@@ -1493,7 +1493,7 @@
   "label": "mother_00",
   "box": "message",
   "jp": "でも、ははのひの[n]せんようりょうりが[n]ないのはナゾダス。",
-  "en": ""
+  "en": "But why is there no special[n]dish for Mother's Day?[n]It's a mystery, dasu."
  },
  {
   "id": "GAVA_aitu_das:14D2",
@@ -1501,7 +1501,7 @@
   "label": "mother_01",
   "box": "message",
   "jp": "ははのひは[n]かんしゃのきもちが[n]だいじダス。",
-  "en": ""
+  "en": "What matters on[n]Mother's Day is a[n]thankful heart, dasu."
  },
  {
   "id": "GAVA_aitu_das:14F4",
@@ -1509,7 +1509,7 @@
   "label": "day_father",
   "box": "message",
   "jp": "ちちのひは、おとうさんに[n]バラをおくるダス。",
-  "en": ""
+  "en": "On Father's Day, you give[n]your father roses, dasu."
  },
  {
   "id": "GAVA_aitu_das:1524",
@@ -1517,7 +1517,7 @@
   "label": "tanabata_00",
   "box": "message",
   "jp": "$001のねがいは[n]なんダスか？",
-  "en": ""
+  "en": "What is your wish,[n]$001, dasu?"
  },
  {
   "id": "GAVA_aitu_das:1541",
@@ -1525,7 +1525,7 @@
   "label": "tanabata_01",
   "box": "message",
   "jp": "たなばたの[n]ねがいごとをかくかみは、[n]たんざくというダス。",
-  "en": ""
+  "en": "The paper strips you write[n]your Tanabata wishes on[n]are called tanzaku, dasu."
  },
  {
   "id": "GAVA_aitu_das:156B",
@@ -1533,7 +1533,7 @@
   "label": "tanabata_02",
   "box": "message",
   "jp": "かふんしょうを[n]なおしたいダス。",
-  "en": ""
+  "en": "I want to cure my[n]hay fever, dasu."
  },
  {
   "id": "GAVA_aitu_das:158B",
@@ -1541,7 +1541,7 @@
   "label": "day_natuyasumi",
   "box": "message",
   "jp": "もうすぐあきダスね。",
-  "en": ""
+  "en": "It will be autumn[n]soon, dasu."
  },
  {
   "id": "GAVA_aitu_das:15AB",
@@ -1549,7 +1549,7 @@
   "label": "keirou_00",
   "box": "message",
   "jp": "きょうは[n]けいろうのひダス。",
-  "en": ""
+  "en": "Today is Respect for[n]the Aged Day, dasu."
  },
  {
   "id": "GAVA_aitu_das:15BA",
@@ -1557,7 +1557,7 @@
   "label": "keirou_00",
   "box": "message",
   "jp": "おじいさん、おばあさんに[n]かんしゃするひダスね。",
-  "en": ""
+  "en": "It's a day to thank[n]our grandfathers and[n]grandmothers, dasu."
  },
  {
   "id": "GAVA_aitu_das:15DD",
@@ -1565,7 +1565,7 @@
   "label": "keirou_01",
   "box": "message",
   "jp": "じぶんなりの[n]かんしゃをことばにすると[n]いいひになるとおもうダス。",
-  "en": ""
+  "en": "Put your thanks into your[n]own words, and I think it[n]will be a good day, dasu."
  },
  {
   "id": "GAVA_aitu_das:1612",
@@ -1573,7 +1573,7 @@
   "label": "taiku_00",
   "box": "message",
   "jp": "にほんには[n]いろんなきねんびが[n]あるダス。",
-  "en": ""
+  "en": "Japan has all sorts[n]of special days, dasu."
  },
  {
   "id": "GAVA_aitu_das:1631",
@@ -1581,7 +1581,7 @@
   "label": "taiku_01",
   "box": "message",
   "jp": "うんどうはけんこうに[n]いいダスね。",
-  "en": ""
+  "en": "Exercise is good for[n]your health, dasu."
  },
  {
   "id": "GAVA_aitu_das:164C",
@@ -1589,7 +1589,7 @@
   "label": "taiku_02",
   "box": "message",
   "jp": "よくたべて[n]よくうんどうするダス。",
-  "en": ""
+  "en": "Eat well and[n]exercise well, dasu."
  },
  {
   "id": "GAVA_aitu_das:166D",
@@ -1597,7 +1597,7 @@
   "label": "umi_00",
   "box": "message",
   "jp": "うみのひは、[n]うみのめぐみに[n]かんしゃするひダス。",
-  "en": ""
+  "en": "Marine Day is a day[n]to give thanks for the[n]gifts of the sea, dasu."
  },
  {
   "id": "GAVA_aitu_das:1687",
@@ -1605,7 +1605,7 @@
   "label": "umi_00",
   "box": "message",
   "jp": "おいしいさかなを[n]ありがとうダス。",
-  "en": ""
+  "en": "Thank you for the[n]tasty fish, dasu."
  },
  {
   "id": "GAVA_aitu_das:16A0",
@@ -1613,7 +1613,7 @@
   "label": "umi_01",
   "box": "message",
   "jp": "うみのひは…",
-  "en": ""
+  "en": "Marine Day is..."
  },
  {
   "id": "GAVA_aitu_das:16A7",
@@ -1621,7 +1621,7 @@
   "label": "umi_01",
   "box": "message",
   "jp": "うみにかこまれた[n]にほんのはんえいを[n]ねがうひでもあるダス。",
-  "en": ""
+  "en": "...also a day to wish for[n]the prosperity of Japan,[n]a land surrounded by[n]the sea, dasu."
  },
  {
   "id": "GAVA_aitu_das:16DB",
@@ -1629,7 +1629,7 @@
   "label": "seijin_00",
   "box": "message",
   "jp": "きょうは[n]せいじんのひダス。",
-  "en": ""
+  "en": "Today is Coming[n]of Age Day, dasu."
  },
  {
   "id": "GAVA_aitu_das:16F4",
@@ -1637,7 +1637,7 @@
   "label": "seijin_01",
   "box": "message",
   "jp": "せいじんのひは[n]おとなになったひとを[n]いわうひダス。",
-  "en": ""
+  "en": "Coming of Age Day is for[n]celebrating people who[n]have become adults, dasu."
  },
  {
   "id": "GAVA_aitu_das:171D",
@@ -1645,7 +1645,7 @@
   "label": "day_sitigosan",
   "box": "message",
   "jp": "ちとせあめが[n]ながいのは…",
-  "en": ""
+  "en": "The reason Chitose[n]candy is so long..."
  },
  {
   "id": "GAVA_aitu_das:172B",
@@ -1653,7 +1653,7 @@
   "label": "day_sitigosan",
   "box": "message",
   "jp": "こどもがながいきをするように[n]というねがいがこめられて[n]いるからダス。",
-  "en": ""
+  "en": "...is that it holds a[n]wish for children to[n]live long lives, dasu."
  },
  {
   "id": "GAVA_aitu_das:176D",
@@ -1661,7 +1661,7 @@
   "label": "xmas_00",
   "box": "message",
   "jp": "メリークリスマス！[n]ダス。",
-  "en": ""
+  "en": "Merry Christmas! Dasu."
  },
  {
   "id": "GAVA_aitu_das:1783",
@@ -1669,7 +1669,7 @@
   "label": "xmas_01",
   "box": "message",
   "jp": "きょうはぱ～っと[n]あそぶダス。",
-  "en": ""
+  "en": "Let's have a blast[n]today, dasu!"
  },
  {
   "id": "GAVA_aitu_das:179B",
@@ -1677,7 +1677,7 @@
   "label": "xmas_02",
   "box": "message",
   "jp": "そとはさむいダスか？",
-  "en": ""
+  "en": "Is it cold outside, dasu?"
  },
  {
   "id": "GAVA_aitu_das:17AE",
@@ -1685,7 +1685,7 @@
   "label": "xmas_03",
   "box": "message",
   "jp": "あとで、しちめんちょうを[n]やくダス。",
-  "en": ""
+  "en": "I'm going to roast a[n]turkey later, dasu."
  },
  {
   "id": "GAVA_aitu_das:17C9",
@@ -1693,7 +1693,7 @@
   "label": "xmas_04",
   "box": "message",
   "jp": "チキンの$203あえを[n]こしらえたダス。",
-  "en": ""
+  "en": "I made chicken tossed[n]with $203, dasu."
  },
  {
   "id": "GAVA_aitu_das:17DE",
@@ -1701,7 +1701,7 @@
   "label": "xmas_04",
   "box": "message",
   "jp": "ひとばんねかせたソースを[n]つかっているダスよ。",
-  "en": ""
+  "en": "I used a sauce that I[n]let sit overnight, dasu."
  },
  {
   "id": "GAVA_aitu_das:180F",
@@ -1709,7 +1709,7 @@
   "label": "oomisoka_00",
   "box": "message",
   "jp": "おおみそかには、[n]ながくけんこうにくらせる[n]ことをねがって…。",
-  "en": ""
+  "en": "On New Year's Eve,[n]to wish for a long[n]and healthy life..."
  },
  {
   "id": "GAVA_aitu_das:182F",
@@ -1717,7 +1717,7 @@
   "label": "oomisoka_00",
   "box": "message",
   "jp": "としこしそばを[n]たべるダス。",
-  "en": ""
+  "en": "...we eat New Year's[n]Eve soba, dasu."
  },
  {
   "id": "GAVA_aitu_das:184A",
@@ -1725,7 +1725,7 @@
   "label": "oomisoka_01",
   "box": "message",
   "jp": "としこしそばを[n]いっぱいゆでて[n]おいたダス。",
-  "en": ""
+  "en": "I boiled plenty of New[n]Year's Eve soba, dasu."
  },
  {
   "id": "GAVA_aitu_das:1880",
@@ -1733,7 +1733,7 @@
   "label": "oomisoka_01_02a",
   "box": "message",
   "jp": "$203いりの[n]としこしそばを[n]つくってみたダス。",
-  "en": ""
+  "en": "I tried making New[n]Year's Eve soba with[n]$203 in it, dasu."
  },
  {
   "id": "GAVA_aitu_das:18AA",
@@ -1741,7 +1741,7 @@
   "label": "oomisoka_01_02b",
   "box": "message",
   "jp": "$203そばは[n]…おいしいダスか？",
-  "en": ""
+  "en": "The $203 soba...[n]Is it tasty, dasu?"
  },
  {
   "id": "GAVA_aitu_das:18C8",
@@ -1749,7 +1749,7 @@
   "label": "oomisoka_02",
   "box": "message",
   "jp": "おおそうじは[n]おわったダスか？",
-  "en": ""
+  "en": "Have you finished your big[n]year-end cleaning, dasu?"
  },
  {
   "id": "GAVA_aitu_das:18E4",
@@ -1757,7 +1757,7 @@
   "label": "oomisoka_03",
   "box": "message",
   "jp": "ことしはおせわに[n]なったダス。",
-  "en": ""
+  "en": "Thank you for everything[n]this year, dasu."
  },
  {
   "id": "GAVA_aitu_das:18F4",
@@ -1765,7 +1765,7 @@
   "label": "oomisoka_03",
   "box": "message",
   "jp": "らいねんもよろしくダス。",
-  "en": ""
+  "en": "I look forward to next[n]year with you, too, dasu."
  },
  {
   "id": "GAVA_aitu_das:192B",
@@ -1773,7 +1773,7 @@
   "label": "not_uru",
   "box": "message",
   "jp": "ことしは[n]いちにちはやく[n]おいわいするダス。",
-  "en": ""
+  "en": "This year we're celebrating[n]one day early, dasu."
  },
  {
   "id": "GAVA_aitu_das:194B",
@@ -1781,7 +1781,7 @@
   "label": "birth_00",
   "box": "message",
   "jp": "たんじょうび[n]おめでとうダス。",
-  "en": ""
+  "en": "Happy birthday, dasu."
  },
  {
   "id": "GAVA_aitu_das:195B",
@@ -1789,7 +1789,7 @@
   "label": "birth_00",
   "box": "message",
   "jp": "みんなで[n]おいわいするダス。",
-  "en": ""
+  "en": "We'll all celebrate[n]together, dasu."
  },
  {
   "id": "GAVA_aitu_das:1973",
@@ -1797,7 +1797,7 @@
   "label": "birth_01",
   "box": "message",
   "jp": "ゆっくりするダス。",
-  "en": ""
+  "en": "Make yourself[n]at home, dasu."
  },
  {
   "id": "GAVA_aitu_das:1986",
@@ -1805,7 +1805,7 @@
   "label": "birth_02",
   "box": "message",
   "jp": "よかったら[n]かたをもむダス。",
-  "en": ""
+  "en": "I'll rub your shoulders[n]if you like, dasu."
  },
  {
   "id": "GAVA_aitu_das:199E",
@@ -1813,7 +1813,7 @@
   "label": "birth_03",
   "box": "message",
   "jp": "$203を[n]つかったケーキを[n]つくったダス。",
-  "en": ""
+  "en": "I made a cake using[n]$203, dasu."
  },
  {
   "id": "GAVA_aitu_das:19B5",
@@ -1821,7 +1821,7 @@
   "label": "birth_03",
   "box": "message",
   "jp": "いっぱいたべて[n]ほしいダス。",
-  "en": ""
+  "en": "Please eat lots of it, dasu."
  },
  {
   "id": "GAVA_aitu_das:19CD",
@@ -1829,7 +1829,7 @@
   "label": "birth_04",
   "box": "message",
   "jp": "そろそろ[n]$301を[n]はじめるダス。",
-  "en": ""
+  "en": "It's about time we started[n]on $301, dasu."
  },
  {
   "id": "GAVA_aitu_das:19E0",
@@ -1837,7 +1837,7 @@
   "label": "birth_04",
   "box": "message",
   "jp": "えんりょしなくて[n]いいダスよ。",
-  "en": ""
+  "en": "No need to hold back, dasu."
  },
  {
   "id": "GAVA_aitu_das:19FC",
@@ -1845,7 +1845,7 @@
   "label": "syumi_sport",
   "box": "message",
   "jp": "さっそく[n]$301をして[n]おいわいするダス。",
-  "en": ""
+  "en": "Let's celebrate right away[n]with $301, dasu."
  },
  {
   "id": "GAVA_aitu_das:1A13",
@@ -1853,7 +1853,7 @@
   "label": "syumi_sport",
   "box": "message",
   "jp": "まけないダスよ。",
-  "en": ""
+  "en": "I won't lose, dasu."
  },
  {
   "id": "GAVA_aitu_das:1A28",
@@ -1861,7 +1861,7 @@
   "label": "syumi_atume",
   "box": "message",
   "jp": "きょうは[n]$301について[n]かたりあうダス。",
-  "en": ""
+  "en": "Today, let's talk all[n]about $301, dasu."
  },
  {
   "id": "GAVA_aitu_das:1A3F",
@@ -1869,7 +1869,7 @@
   "label": "syumi_atume",
   "box": "message",
   "jp": "とことん[n]つきあうダスよ。",
-  "en": ""
+  "en": "I'll stay with you to[n]the very end, dasu."
  },
  {
   "id": "GAVA_aitu_das:1A64",
@@ -1877,7 +1877,7 @@
   "label": "sakura_00",
   "box": "message",
   "jp": "ばっくしょい！[n]ばっくしょい！",
-  "en": ""
+  "en": "Ah-choo! Ah-choo!"
  },
  {
   "id": "GAVA_aitu_das:1A74",
@@ -1885,7 +1885,7 @@
   "label": "sakura_00",
   "box": "message",
   "jp": "…かふんしょうは[n]つらいダス。",
-  "en": ""
+  "en": "...Hay fever is rough, dasu."
  },
  {
   "id": "GAVA_aitu_das:1A8E",
@@ -1893,7 +1893,7 @@
   "label": "sakura_01",
   "box": "message",
   "jp": "かふんしょうのじきは[n]くしゃみがでるダス。",
-  "en": ""
+  "en": "Hay fever season[n]makes me sneeze, dasu."
  },
  {
   "id": "GAVA_aitu_das:1AAE",
@@ -1901,7 +1901,7 @@
   "label": "sakura_02",
   "box": "message",
   "jp": "ヘブシッ！　ヘブシッ！",
-  "en": ""
+  "en": "Hepshoo! Hepshoo!"
  },
  {
   "id": "GAVA_aitu_das:1AC4",
@@ -1909,7 +1909,7 @@
   "label": "sakura_03",
   "box": "message",
   "jp": "ングッグ…。",
-  "en": ""
+  "en": "Nngh-ggh..."
  },
  {
   "id": "GAVA_aitu_das:1ACB",
@@ -1917,7 +1917,7 @@
   "label": "sakura_03",
   "box": "message",
   "jp": "いま、くしゃみを[n]こらえてみたダス。",
-  "en": ""
+  "en": "I tried to hold in a[n]sneeze just now, dasu."
  },
  {
   "id": "GAVA_aitu_das:1AE8",
@@ -1925,7 +1925,7 @@
   "label": "sakura_04",
   "box": "message",
   "jp": "さくらのきせつダス。",
-  "en": ""
+  "en": "It's cherry blossom[n]season, dasu."
  },
  {
   "id": "GAVA_aitu_das:1B03",
@@ -1933,7 +1933,7 @@
   "label": "sakura_dasunano",
   "box": "message",
   "jp": "ぶえっくしょい！[n]びゃっくしょい！",
-  "en": ""
+  "en": "Bwah-sshoi! Byah-sshoi!"
  },
  {
   "id": "GAVA_aitu_das:1B15",
@@ -1941,7 +1941,7 @@
   "label": "sakura_dasunano",
   "box": "message",
   "jp": "おまつりの[n]かけごえみたいなの～。",
-  "en": ""
+  "en": "It sounds like the chant[n]at a festival, nano~!"
  },
  {
   "id": "GAVA_aitu_das:1B27",
@@ -1949,7 +1949,7 @@
   "label": "sakura_dasunano",
   "box": "message",
   "jp": "わっしょい[n]わっしょいなの。",
-  "en": ""
+  "en": "Wasshoi, wasshoi, nano."
  },
  {
   "id": "GAVA_aitu_das:1B36",
@@ -1957,7 +1957,7 @@
   "label": "sakura_dasunano",
   "box": "message",
   "jp": "そんないいもんじゃ[n]ないダス…。",
-  "en": ""
+  "en": "It's nothing as nice[n]as that, dasu..."
  },
  {
   "id": "GAVA_aitu_das:1B57",
@@ -1965,7 +1965,7 @@
   "label": "sakura_dasukamo",
   "box": "message",
   "jp": "ぶわーっくしょい！",
-  "en": ""
+  "en": "Bwaaah-choo!"
  },
  {
   "id": "GAVA_aitu_das:1B61",
@@ -1973,7 +1973,7 @@
   "label": "sakura_dasukamo",
   "box": "message",
   "jp": "ダスのくしゃみは[n]こうはかも…。",
-  "en": ""
+  "en": "Dasu's sneezes are[n]hardcore, maybe..."
  },
  {
   "id": "GAVA_aitu_das:1B72",
@@ -1981,7 +1981,7 @@
   "label": "sakura_dasukamo",
   "box": "message",
   "jp": "くしゃみに[n]こうはってあるダスか？",
-  "en": ""
+  "en": "Can a sneeze be[n]hardcore, dasu?"
  },
  {
   "id": "GAVA_aitu_das:1B84",
@@ -1989,7 +1989,7 @@
   "label": "sakura_dasukamo",
   "box": "message",
   "jp": "なんとなく[n]そうおもったかも。",
-  "en": ""
+  "en": "It just kind of felt[n]that way, maybe."
  },
  {
   "id": "GAVA_aitu_das:1BA4",
@@ -1997,7 +1997,7 @@
   "label": "sakura_dasukana",
   "box": "message",
   "jp": "ぶはーっくしゃい！",
-  "en": ""
+  "en": "Bwhaaah-chaa!"
  },
  {
   "id": "GAVA_aitu_das:1BAE",
@@ -2005,7 +2005,7 @@
   "label": "sakura_dasukana",
   "box": "message",
   "jp": "だいじょうぶかな？[n]すこしやすむといいかな。",
-  "en": ""
+  "en": "Are you all right, I[n]wonder? You should[n]rest a little, I wonder."
  },
  {
   "id": "GAVA_aitu_das:1BC5",
@@ -2013,7 +2013,7 @@
   "label": "sakura_dasukana",
   "box": "message",
   "jp": "ありがとダス…。",
-  "en": ""
+  "en": "Thanks, dasu..."
  },
  {
   "id": "GAVA_aitu_das:1BD3",
@@ -2021,7 +2021,7 @@
   "label": "haru",
   "box": "message",
   "jp": "あたたかく[n]なったダスね。",
-  "en": ""
+  "en": "It's gotten warm, dasu."
  },
  {
   "id": "GAVA_aitu_das:1BEE",
@@ -2029,7 +2029,7 @@
   "label": "natu_00",
   "box": "message",
   "jp": "ぬるめのおふろに[n]ゆっくりはいると[n]なつのつかれがとれるダス。",
-  "en": ""
+  "en": "A nice long soak in a[n]lukewarm bath washes[n]away the summer[n]tiredness, dasu."
  },
  {
   "id": "GAVA_aitu_das:1C16",
@@ -2037,7 +2037,7 @@
   "label": "natu_01",
   "box": "message",
   "jp": "かとりせんこうを[n]よういするダス。",
-  "en": ""
+  "en": "I'll get the mosquito[n]coils ready, dasu."
  },
  {
   "id": "GAVA_aitu_das:1C30",
@@ -2045,7 +2045,7 @@
   "label": "natu_02",
   "box": "message",
   "jp": "なつは、ふとんをよく[n]ほしているダス。",
-  "en": ""
+  "en": "In summer, I often[n]hang the futons[n]out to air, dasu."
  },
  {
   "id": "GAVA_aitu_das:1C4C",
@@ -2053,7 +2053,7 @@
   "label": "natu_03",
   "box": "message",
   "jp": "なつバテにきく[n]しょくじを[n]けんきゅうしているダス。",
-  "en": ""
+  "en": "I'm studying meals that[n]help when the summer[n]heat wears you out, dasu."
  },
  {
   "id": "GAVA_aitu_das:1C6B",
@@ -2061,7 +2061,7 @@
   "label": "aki",
   "box": "message",
   "jp": "あきはみんながいっぱい[n]たべるから、りょうりの[n]つくりがいがあるダス。",
-  "en": ""
+  "en": "Everyone eats a lot in[n]autumn, so it's a joy[n]to cook for them, dasu."
  },
  {
   "id": "GAVA_aitu_das:1C9C",
@@ -2069,7 +2069,7 @@
   "label": "fuyu_00",
   "box": "message",
   "jp": "きょうもさむいダスね。",
-  "en": ""
+  "en": "It's cold again today, dasu."
  },
  {
   "id": "GAVA_aitu_das:1CB0",
@@ -2077,7 +2077,7 @@
   "label": "fuyu_01",
   "box": "message",
   "jp": "かぜをひかないように[n]きをつけるダス。",
-  "en": ""
+  "en": "Be careful not to[n]catch a cold, dasu."
  },
  {
   "id": "GAVA_aitu_das:1D2D",
@@ -2085,7 +2085,7 @@
   "label": "kh0000",
   "box": "message",
   "jp": "おなかがすいたダス。",
-  "en": ""
+  "en": "I'm hungry, dasu."
  },
  {
   "id": "GAVA_aitu_das:1D3F",
@@ -2093,7 +2093,7 @@
   "label": "kh0001",
   "box": "message",
   "jp": "なにか[n]たべたいダス…。",
-  "en": ""
+  "en": "I want something[n]to eat, dasu..."
  },
  {
   "id": "GAVA_aitu_das:1D53",
@@ -2101,7 +2101,7 @@
   "label": "kh0002",
   "box": "message",
   "jp": "ハラどけいが[n]なってるダス。",
-  "en": ""
+  "en": "My tummy clock[n]is ringing, dasu."
  },
  {
   "id": "GAVA_aitu_das:1D69",
@@ -2109,7 +2109,7 @@
   "label": "kh0003",
   "box": "message",
   "jp": "おやつにしたいダス。",
-  "en": ""
+  "en": "I'd like to have[n]a snack, dasu."
  },
  {
   "id": "GAVA_aitu_das:1D7B",
@@ -2117,7 +2117,7 @@
   "label": "kh0004",
   "box": "message",
   "jp": "おなかがすいて[n]ふらふらするダス。",
-  "en": ""
+  "en": "I'm so hungry I[n]feel wobbly, dasu."
  },
  {
   "id": "GAVA_aitu_das:1D94",
@@ -2125,7 +2125,7 @@
   "label": "kh0005",
   "box": "message",
   "jp": "…おなかがなって[n]だいがっそう[n]しているダス。",
-  "en": ""
+  "en": "...My tummy is rumbling like[n]a whole orchestra, dasu."
  },
  {
   "id": "GAVA_aitu_das:1DB3",
@@ -2133,7 +2133,7 @@
   "label": "kh0006",
   "box": "message",
   "jp": "おやつをつくって[n]たべたいダス。",
-  "en": ""
+  "en": "I want to make a[n]snack and eat it, dasu."
  },
  {
   "id": "GAVA_aitu_das:1DCB",
@@ -2141,7 +2141,7 @@
   "label": "kh0007",
   "box": "message",
   "jp": "…$001は[n]おなかがへって[n]いないダスか？",
-  "en": ""
+  "en": "...Aren't you hungry,[n]$001, dasu?"
  },
  {
   "id": "GAVA_aitu_das:1DEF",
@@ -2149,7 +2149,7 @@
   "label": "ks0000",
   "box": "message",
   "jp": "ズズーンダス。",
-  "en": ""
+  "en": "Gloooom, dasu."
  },
  {
   "id": "GAVA_aitu_das:1DFE",
@@ -2157,7 +2157,7 @@
   "label": "ks0001",
   "box": "message",
   "jp": "あわわダス。",
-  "en": ""
+  "en": "Oh no, oh no, dasu."
  },
  {
   "id": "GAVA_aitu_das:1E0C",
@@ -2165,7 +2165,7 @@
   "label": "ks0002",
   "box": "message",
   "jp": "ガーン、ダス。",
-  "en": ""
+  "en": "What a shock, dasu."
  },
  {
   "id": "GAVA_aitu_das:1E1B",
@@ -2173,7 +2173,7 @@
   "label": "ks0003",
   "box": "message",
   "jp": "じんせいのきびしさを[n]かんじるダス。",
-  "en": ""
+  "en": "I feel how harsh[n]life can be, dasu."
  },
  {
   "id": "GAVA_aitu_das:1E35",
@@ -2181,7 +2181,7 @@
   "label": "ks0004",
   "box": "message",
   "jp": "びっくりしたダス。",
-  "en": ""
+  "en": "That surprised me, dasu."
  },
  {
   "id": "GAVA_aitu_das:1E53",
@@ -2189,7 +2189,7 @@
   "label": "kg0000",
   "box": "message",
   "jp": "いいきぶんダス。",
-  "en": ""
+  "en": "That feels nice, dasu."
  },
  {
   "id": "GAVA_aitu_das:1E63",
@@ -2197,7 +2197,7 @@
   "label": "kg0001",
   "box": "message",
   "jp": "うれしいかんじダス。",
-  "en": ""
+  "en": "I feel kind of happy, dasu."
  },
  {
   "id": "GAVA_aitu_das:1E75",
@@ -2205,7 +2205,7 @@
   "label": "kg0002",
   "box": "message",
   "jp": "はなうたを[n]うたっちゃうダス。",
-  "en": ""
+  "en": "It makes me want[n]to hum a tune, dasu."
  },
  {
   "id": "GAVA_aitu_das:1E8C",
@@ -2213,7 +2213,7 @@
   "label": "kg0003",
   "box": "message",
   "jp": "しあわせダス。",
-  "en": ""
+  "en": "This is bliss, dasu."
  },
  {
   "id": "GAVA_aitu_das:1E9B",
@@ -2221,7 +2221,7 @@
   "label": "kg0004",
   "box": "message",
   "jp": "よろこびを[n]かんじるダス。",
-  "en": ""
+  "en": "I feel joy, dasu."
  },
  {
   "id": "GAVA_aitu_das:1EB0",
@@ -2229,7 +2229,7 @@
   "label": "kg0005",
   "box": "message",
   "jp": "$001にはいつも[n]おせわになって[n]いるダス。",
-  "en": ""
+  "en": "You always do so much[n]for me, $001, dasu."
  },
  {
   "id": "GAVA_aitu_das:1EEC",
@@ -2237,7 +2237,7 @@
   "label": "kl0000",
   "box": "message",
   "jp": "ねむいダス。",
-  "en": ""
+  "en": "I'm sleepy, dasu."
  },
  {
   "id": "GAVA_aitu_das:1EFA",
@@ -2245,7 +2245,7 @@
   "label": "kl0001",
   "box": "message",
   "jp": "すいみんのじかんダス。",
-  "en": ""
+  "en": "It's time to sleep, dasu."
  },
  {
   "id": "GAVA_aitu_das:1F0D",
@@ -2253,7 +2253,7 @@
   "label": "kl0002",
   "box": "message",
   "jp": "ねむいきがするダス。",
-  "en": ""
+  "en": "I think I'm sleepy, dasu."
  },
  {
   "id": "GAVA_aitu_das:1F1F",
@@ -2261,7 +2261,7 @@
   "label": "kl0003",
   "box": "message",
   "jp": "ふしぎにねむいダス。",
-  "en": ""
+  "en": "I'm strangely sleepy, dasu."
  },
  {
   "id": "GAVA_aitu_das:1F31",
@@ -2269,7 +2269,7 @@
   "label": "kl0004",
   "box": "message",
   "jp": "ねむくて[n]まぶたがおもいダス。",
-  "en": ""
+  "en": "I'm so sleepy my eyelids[n]are heavy, dasu."
  },
  {
   "id": "GAVA_aitu_das:1F48",
@@ -2277,7 +2277,7 @@
   "label": "kl0005",
   "box": "message",
   "jp": "ねふて…。",
-  "en": ""
+  "en": "Nefute..."
  },
  {
   "id": "GAVA_aitu_das:1F4E",
@@ -2285,7 +2285,7 @@
   "label": "kl0005",
   "box": "message",
   "jp": "あきたべんで[n]ねむいといういみダス。",
-  "en": ""
+  "en": "That means \"I'm sleepy\"[n]in the Akita dialect, dasu."
  },
  {
   "id": "GAVA_aitu_das:1F68",
@@ -2293,7 +2293,7 @@
   "label": "kl0006",
   "box": "message",
   "jp": "きぎょうせんしには[n]きゅうそくが[n]ひつようダス。",
-  "en": ""
+  "en": "A corporate warrior[n]needs rest, dasu."
  },
  {
   "id": "GAVA_aitu_das:1F88",
@@ -2301,7 +2301,7 @@
   "label": "kl0007",
   "box": "message",
   "jp": "からだがねむりを[n]ほしがってるダス。",
-  "en": ""
+  "en": "My body is asking[n]for sleep, dasu."
  },
  {
   "id": "GAVA_aitu_das:1FBB",
@@ -2309,7 +2309,7 @@
   "label": "tma1000",
   "box": "message",
   "jp": "おはようダス。",
-  "en": ""
+  "en": "Good morning, dasu."
  },
  {
   "id": "GAVA_aitu_das:1FCB",
@@ -2317,7 +2317,7 @@
   "label": "tma1001",
   "box": "message",
   "jp": "いいあさダスね。",
-  "en": ""
+  "en": "It's a nice morning, dasu."
  },
  {
   "id": "GAVA_aitu_das:1FDC",
@@ -2325,7 +2325,7 @@
   "label": "tma1002",
   "box": "message",
   "jp": "すがすがしい[n]あさダス。",
-  "en": ""
+  "en": "What a fresh, clear[n]morning, dasu."
  },
  {
   "id": "GAVA_aitu_das:1FF1",
@@ -2333,7 +2333,7 @@
   "label": "tma1003",
   "box": "message",
   "jp": "あさごはんは[n]たべたダスか？",
-  "en": ""
+  "en": "Have you had[n]breakfast, dasu?"
  },
  {
   "id": "GAVA_aitu_das:200B",
@@ -2341,7 +2341,7 @@
   "label": "tma1003_02",
   "box": "message",
   "jp": "きょうはあさから[n]うでをふるったダス。[n]$203ダスよ。",
-  "en": ""
+  "en": "I showed off my[n]cooking skills first thing[n]this morning, dasu. It's[n]$203, dasu."
  },
  {
   "id": "GAVA_aitu_das:2030",
@@ -2349,7 +2349,7 @@
   "label": "tma1004",
   "box": "message",
   "jp": "ゆっくりねむれたダスか？",
-  "en": ""
+  "en": "Did you sleep well, dasu?"
  },
  {
   "id": "GAVA_aitu_das:2047",
@@ -2357,7 +2357,7 @@
   "label": "morning_b",
   "box": "message",
   "jp": "こんにちはダス。",
-  "en": ""
+  "en": "Hello, dasu."
  },
  {
   "id": "GAVA_aitu_das:2075",
@@ -2365,7 +2365,7 @@
   "label": "afternoon_02a",
   "box": "message",
   "jp": "きょうのごはんは[n]$001がすきな[n]$203ダス。",
-  "en": ""
+  "en": "Today's meal is your[n]favorite, $001.[n]It's $203, dasu."
  },
  {
   "id": "GAVA_aitu_das:209D",
@@ -2373,7 +2373,7 @@
   "label": "afternoon_02b",
   "box": "message",
   "jp": "おやつに[n]$203を[n]たべたいダスか？",
-  "en": ""
+  "en": "Would you like $203[n]for a snack, dasu?"
  },
  {
   "id": "GAVA_aitu_das:20B9",
@@ -2381,7 +2381,7 @@
   "label": "night_a",
   "box": "message",
   "jp": "ようこそダス。",
-  "en": ""
+  "en": "Welcome, dasu."
  },
  {
   "id": "GAVA_aitu_das:20C1",
@@ -2389,7 +2389,7 @@
   "label": "night_a",
   "box": "message",
   "jp": "…すこしつかれて[n]いるようにみえるダス。",
-  "en": ""
+  "en": "...You look a little[n]tired, dasu."
  },
  {
   "id": "GAVA_aitu_das:20D6",
@@ -2397,7 +2397,7 @@
   "label": "night_a",
   "box": "choice",
   "jp": "つかれてる",
-  "en": ""
+  "en": "I'm tired"
  },
  {
   "id": "GAVA_aitu_das:20DC",
@@ -2405,7 +2405,7 @@
   "label": "night_a",
   "box": "choice",
   "jp": "だいじょうぶ",
-  "en": ""
+  "en": "I'm fine"
  },
  {
   "id": "GAVA_aitu_das:20EE",
@@ -2413,7 +2413,7 @@
   "label": "night_a_01",
   "box": "message",
   "jp": "$203をたべて[n]げんきになるダス。",
-  "en": ""
+  "en": "Eat $203 and get[n]your energy back, dasu."
  },
  {
   "id": "GAVA_aitu_das:210C",
@@ -2421,7 +2421,7 @@
   "label": "night_a_02",
   "box": "message",
   "jp": "むりはきんもつダスよ。",
-  "en": ""
+  "en": "Don't push yourself[n]too hard, dasu."
  },
  {
   "id": "GAVA_aitu_das:212F",
@@ -2429,7 +2429,7 @@
   "label": "tna_g1000",
   "box": "message",
   "jp": "おかえりダス。",
-  "en": ""
+  "en": "Welcome home, dasu."
  },
  {
   "id": "GAVA_aitu_das:2144",
@@ -2437,7 +2437,7 @@
   "label": "tna_g1000_02",
   "box": "message",
   "jp": "おつかれさまダス。",
-  "en": ""
+  "en": "You must be tired, dasu."
  },
  {
   "id": "GAVA_aitu_das:214E",
@@ -2445,7 +2445,7 @@
   "label": "tna_g1000_02",
   "box": "message",
   "jp": "$203が[n]できてるダスよ。",
-  "en": ""
+  "en": "I have $203[n]ready for you, dasu."
  },
  {
   "id": "GAVA_aitu_das:2167",
@@ -2453,7 +2453,7 @@
   "label": "tna_g1001",
   "box": "message",
   "jp": "おかえりダス。[n]まってたダスよ。",
-  "en": ""
+  "en": "Welcome home, dasu. I was[n]waiting for you, dasu."
  },
  {
   "id": "GAVA_aitu_das:2180",
@@ -2461,7 +2461,7 @@
   "label": "night_b",
   "box": "message",
   "jp": "ねむれないダスか？",
-  "en": ""
+  "en": "Can't you sleep, dasu?"
  },
  {
   "id": "GAVA_aitu_das:21A1",
@@ -2469,7 +2469,7 @@
   "label": "tnb_g1000",
   "box": "message",
   "jp": "おかえりダス。[n]ゆっくりやすむダス。",
-  "en": ""
+  "en": "Welcome home, dasu.[n]Have a good rest, dasu."
  },
  {
   "id": "GAVA_aitu_das:21BE",
@@ -2477,7 +2477,7 @@
   "label": "tnb_g1001",
   "box": "message",
   "jp": "おかえりダス。[n]おつかれダスね。",
-  "en": ""
+  "en": "Welcome home, dasu.[n]You must be tired, dasu."
  },
  {
   "id": "GAVA_aitu_das:21D9",
@@ -2485,7 +2485,7 @@
   "label": "tnb_g1002",
   "box": "message",
   "jp": "おかえりダス。[n]むりはきんもつダスよ。",
-  "en": ""
+  "en": "Welcome home, dasu.[n]Don't push yourself[n]too hard, dasu."
  },
  {
   "id": "GAVA_aitu_das:21F6",
@@ -2493,7 +2493,7 @@
   "label": "midnight",
   "box": "message",
   "jp": "よいこは[n]ねるじかんダス。",
-  "en": ""
+  "en": "It's bedtime for[n]good children, dasu."
  },
  {
   "id": "GAVA_aitu_das:2212",
@@ -2501,7 +2501,7 @@
   "label": "midnight_good",
   "box": "message",
   "jp": "ねむれないダスか？[n]それならホットミルクを[n]つくってあげるダス。",
-  "en": ""
+  "en": "Can't you sleep, dasu?[n]Then I'll make you[n]some hot milk, dasu."
  },
  {
   "id": "GAVA_aitu_das:225B",
@@ -2509,7 +2509,7 @@
   "label": "at1000",
   "box": "message",
   "jp": "げんきダスか？",
-  "en": ""
+  "en": "How are you, dasu?"
  },
  {
   "id": "GAVA_aitu_das:226A",
@@ -2517,7 +2517,7 @@
   "label": "at1001",
   "box": "message",
   "jp": "おこめはきちんと[n]たべるダス。",
-  "en": ""
+  "en": "Be sure to eat[n]your rice, dasu."
  },
  {
   "id": "GAVA_aitu_das:2281",
@@ -2525,7 +2525,7 @@
   "label": "at1002",
   "box": "message",
   "jp": "ネクタイは[n]きぎょうせんしの[n]せんとうふくダス。",
-  "en": ""
+  "en": "A necktie is a[n]corporate warrior's[n]battle dress, dasu."
  },
  {
   "id": "GAVA_aitu_das:22A1",
@@ -2533,7 +2533,7 @@
   "label": "at1003",
   "box": "message",
   "jp": "りょうりはアートダス。",
-  "en": ""
+  "en": "Cooking is art, dasu."
  },
  {
   "id": "GAVA_aitu_das:22AD",
@@ -2541,7 +2541,7 @@
   "label": "at1003",
   "box": "message",
   "jp": "できあがりをそうぞうしながら[n]あじとみためをよくしていく[n]アートなんダス。",
-  "en": ""
+  "en": "You picture the[n]finished dish and keep[n]improving its taste and[n]looks. That's art, dasu."
  },
  {
   "id": "GAVA_aitu_das:22DA",
@@ -2549,7 +2549,7 @@
   "label": "at1004",
   "box": "message",
   "jp": "かたこりには[n]おふろがきくダスよ。",
-  "en": ""
+  "en": "A bath is good for[n]stiff shoulders, dasu."
  },
  {
   "id": "GAVA_aitu_das:22F3",
@@ -2557,7 +2557,7 @@
   "label": "at1005",
   "box": "message",
   "jp": "たまごずしは、あまいたまごと[n]あまずっぱいすしめしが[n]かなでるハーモニーダス。",
-  "en": ""
+  "en": "Egg sushi is a[n]harmony of sweet[n]egg and tangy-sweet[n]sushi rice, dasu."
  },
  {
   "id": "GAVA_aitu_das:2322",
@@ -2565,7 +2565,7 @@
   "label": "at1006",
   "box": "message",
   "jp": "の～は[n]アイスクリームごっこが[n]すきらしいダス。",
-  "en": ""
+  "en": "No~ seems to like playing[n]ice cream cone, dasu."
  },
  {
   "id": "GAVA_aitu_das:233B",
@@ -2573,7 +2573,7 @@
   "label": "at1006",
   "box": "message",
   "jp": "アイスクリームをつくったら[n]いっしょにあそんで[n]くれるダスか…？",
-  "en": ""
+  "en": "If I made ice cream, would[n]No~ play with me, dasu...?"
  },
  {
   "id": "GAVA_aitu_das:2363",
@@ -2581,7 +2581,7 @@
   "label": "at1007",
   "box": "message",
   "jp": "しろくろはっきり[n]つけるダス。",
-  "en": ""
+  "en": "I like to settle things in[n]black and white, dasu."
  },
  {
   "id": "GAVA_aitu_das:237A",
@@ -2589,7 +2589,7 @@
   "label": "at1008",
   "box": "message",
   "jp": "おこめは[n]よくかんでたべると[n]けんこうにいいダス。",
-  "en": ""
+  "en": "Rice is good for[n]your health if you[n]chew it well, dasu."
  },
  {
   "id": "GAVA_aitu_das:239B",
@@ -2597,7 +2597,7 @@
   "label": "at1009",
   "box": "message",
   "jp": "すきなたべものは[n]たまごずしダス。",
-  "en": ""
+  "en": "My favorite food[n]is egg sushi, dasu."
  },
  {
   "id": "GAVA_aitu_das:23B4",
@@ -2605,7 +2605,7 @@
   "label": "at1010",
   "box": "message",
   "jp": "たまごずしの[n]けいたいストラップを[n]つかっているダス。",
-  "en": ""
+  "en": "I use an egg sushi[n]phone strap, dasu."
  },
  {
   "id": "GAVA_aitu_das:23D7",
@@ -2613,7 +2613,7 @@
   "label": "at1011",
   "box": "message",
   "jp": "そだったのは[n]あきたダス。",
-  "en": ""
+  "en": "I grew up in Akita, dasu."
  },
  {
   "id": "GAVA_aitu_das:23EC",
@@ -2621,7 +2621,7 @@
   "label": "at1012",
   "box": "message",
   "jp": "あきたのおこめは[n]さいこうダス。",
-  "en": ""
+  "en": "Akita rice is the best, dasu."
  },
  {
   "id": "GAVA_aitu_das:2404",
@@ -2629,7 +2629,7 @@
   "label": "at1013",
   "box": "message",
   "jp": "うめぼしを[n]てづくりしているダス。",
-  "en": ""
+  "en": "I make my own[n]pickled plums, dasu."
  },
  {
   "id": "GAVA_aitu_das:241D",
@@ -2637,7 +2637,7 @@
   "label": "at1014",
   "box": "message",
   "jp": "みそをつくるのが[n]すきダス。",
-  "en": ""
+  "en": "I like making miso, dasu."
  },
  {
   "id": "GAVA_aitu_das:2433",
@@ -2645,7 +2645,7 @@
   "label": "at1015",
   "box": "message",
   "jp": "おんがくは[n]あきたみんようが[n]おすすめダス。",
-  "en": ""
+  "en": "For music, I recommend[n]Akita folk songs, dasu."
  },
  {
   "id": "GAVA_aitu_das:2451",
@@ -2653,7 +2653,7 @@
   "label": "at1016",
   "box": "message",
   "jp": "おもいやりが[n]たいせつダス。",
-  "en": ""
+  "en": "It's important to be[n]kind to others, dasu."
  },
  {
   "id": "GAVA_aitu_das:2467",
@@ -2661,7 +2661,7 @@
   "label": "at1017",
   "box": "message",
   "jp": "まいにち[n]あさごはんを[n]たべているダスか？",
-  "en": ""
+  "en": "Do you eat breakfast[n]every day, dasu?"
  },
  {
   "id": "GAVA_aitu_das:247D",
@@ -2669,7 +2669,7 @@
   "label": "at1017",
   "box": "message",
   "jp": "あさごはんをたべると[n]あたまがスッキリするダス。",
-  "en": ""
+  "en": "Eating breakfast[n]clears your head, dasu."
  },
  {
   "id": "GAVA_aitu_das:249D",
@@ -2677,7 +2677,7 @@
   "label": "at1018",
   "box": "message",
   "jp": "ごはんは３しょく[n]きちんとたべるのが[n]いいダスよ。",
-  "en": ""
+  "en": "It's best to eat three[n]proper meals a day, dasu."
  },
  {
   "id": "GAVA_aitu_das:24BE",
@@ -2685,7 +2685,7 @@
   "label": "at1019",
   "box": "message",
   "jp": "あめのひは[n]かっぱをきるダス。",
-  "en": ""
+  "en": "On rainy days I wear[n]a raincoat, dasu."
  },
  {
   "id": "GAVA_aitu_das:24CE",
@@ -2693,7 +2693,7 @@
   "label": "at1019",
   "box": "message",
   "jp": "そのとき[n]しっぽがぬれないように[n]しばっているダス。",
-  "en": ""
+  "en": "And I tie up my tail so[n]it won't get wet, dasu."
  },
  {
   "id": "GAVA_aitu_das:24F0",
@@ -2701,7 +2701,7 @@
   "label": "at1020",
   "box": "message",
   "jp": "かもはどんなにふかく[n]ねているときでも…",
-  "en": ""
+  "en": "No matter how deeply[n]Kamo is sleeping..."
  },
  {
   "id": "GAVA_aitu_das:2505",
@@ -2709,7 +2709,7 @@
   "label": "at1020",
   "box": "message",
   "jp": "メロンパンの[n]かおりをかがせると[n]おきるダス。",
-  "en": ""
+  "en": "...one sniff of melon bread[n]and Kamo wakes up, dasu."
  },
  {
   "id": "GAVA_aitu_das:2524",
@@ -2717,7 +2717,7 @@
   "label": "at1021",
   "box": "message",
   "jp": "あきたそだちの[n]かものはしとして…",
-  "en": ""
+  "en": "As a platypus[n]raised in Akita..."
  },
  {
   "id": "GAVA_aitu_das:2536",
@@ -2725,7 +2725,7 @@
   "label": "at1021",
   "box": "message",
   "jp": "ひとまえであくびは[n]しないダス。",
-  "en": ""
+  "en": "...I don't yawn in front[n]of others, dasu."
  },
  {
   "id": "GAVA_aitu_das:254E",
@@ -2733,7 +2733,7 @@
   "label": "at1022",
   "box": "message",
   "jp": "けんこうのために[n]あおじるを[n]のんでいるダス。",
-  "en": ""
+  "en": "I drink green juice[n]for my health, dasu."
  },
  {
   "id": "GAVA_aitu_das:256D",
@@ -2741,7 +2741,7 @@
   "label": "at1023",
   "box": "message",
   "jp": "さいきんどうダスか？",
-  "en": ""
+  "en": "How have you[n]been lately, dasu?"
  },
  {
   "id": "GAVA_aitu_das:257F",
@@ -2749,7 +2749,7 @@
   "label": "at1024",
   "box": "message",
   "jp": "にくやさかなの[n]こげたぶぶんは[n]たべないほうがいいダス。",
-  "en": ""
+  "en": "It's better not to eat[n]the burnt parts of[n]meat and fish, dasu."
  },
  {
   "id": "GAVA_aitu_das:25A3",
@@ -2757,7 +2757,7 @@
   "label": "at1025",
   "box": "message",
   "jp": "ときには[n]いきぬきもだいじダス。",
-  "en": ""
+  "en": "Taking a break now[n]and then is[n]important, too, dasu."
  },
  {
   "id": "GAVA_aitu_das:25BB",
@@ -2765,7 +2765,7 @@
   "label": "at1026",
   "box": "message",
   "jp": "りょうりのレシピは[n]いつもノートに[n]かいているダス。",
-  "en": ""
+  "en": "I always write my cooking[n]recipes in a notebook, dasu."
  },
  {
   "id": "GAVA_aitu_das:25DD",
@@ -2773,7 +2773,7 @@
   "label": "at1027",
   "box": "message",
   "jp": "あまいりょうりに[n]ちょっとしおをいれると[n]あまさがひきたつダス。",
-  "en": ""
+  "en": "A pinch of salt in a[n]sweet dish brings out[n]the sweetness, dasu."
  },
  {
   "id": "GAVA_aitu_das:2605",
@@ -2781,7 +2781,7 @@
   "label": "at1028",
   "box": "message",
   "jp": "カラオケはすきダス。[n]こんどいっしょに[n]うたうダス。",
-  "en": ""
+  "en": "I like karaoke, dasu.[n]Let's sing together[n]sometime, dasu."
  },
  {
   "id": "GAVA_aitu_das:2627",
@@ -2789,7 +2789,7 @@
   "label": "at1029",
   "box": "message",
   "jp": "りょうりもさいほうも[n]よくするダス。",
-  "en": ""
+  "en": "I do a lot of cooking[n]and sewing, dasu."
  },
  {
   "id": "GAVA_aitu_das:2641",
@@ -2797,7 +2797,7 @@
   "label": "at1030",
   "box": "message",
   "jp": "りょうりはてづくりが[n]いちばんダス。",
-  "en": ""
+  "en": "Homemade food[n]is the best, dasu."
  },
  {
   "id": "GAVA_aitu_das:265B",
@@ -2805,7 +2805,7 @@
   "label": "at1031",
   "box": "message",
   "jp": "たまごずしを[n]はつめいしたひとは[n]ひょうしょうしたいダスね。",
-  "en": ""
+  "en": "I'd like to give an award[n]to whoever invented egg[n]sushi, dasu."
  },
  {
   "id": "GAVA_aitu_das:2681",
@@ -2813,7 +2813,7 @@
   "label": "at1032",
   "box": "message",
   "jp": "コーヒーは[n]まめからいれるダス。",
-  "en": ""
+  "en": "I make my coffee from[n]whole beans, dasu."
  },
  {
   "id": "GAVA_aitu_das:2699",
@@ -2821,7 +2821,7 @@
   "label": "at1033",
   "box": "message",
   "jp": "かものかみのけは[n]ひっぱるとのびるらしいダス。",
-  "en": ""
+  "en": "I hear that Kamo's[n]hair stretches when[n]you pull it, dasu."
  },
  {
   "id": "GAVA_aitu_das:26B1",
@@ -2829,7 +2829,7 @@
   "label": "at1033",
   "box": "message",
   "jp": "どういうふうになっているのか[n]ふしぎダス。",
-  "en": ""
+  "en": "How it works is a[n]mystery, dasu."
  },
  {
   "id": "GAVA_aitu_das:26CE",
@@ -2837,7 +2837,7 @@
   "label": "at1034",
   "box": "message",
   "jp": "えがおがにあうひとは[n]すごいダス。",
-  "en": ""
+  "en": "People who look good with[n]a smile are amazing, dasu."
  },
  {
   "id": "GAVA_aitu_das:26E0",
@@ -2845,7 +2845,7 @@
   "label": "at1034",
   "box": "message",
   "jp": "$001のえがおも[n]いいダスね。",
-  "en": ""
+  "en": "Your smile is nice, too,[n]$001, dasu."
  },
  {
   "id": "GAVA_aitu_das:26F8",
@@ -2853,7 +2853,7 @@
   "label": "at1035",
   "box": "message",
   "jp": "りょうりをしっぱい[n]することもあるダス。",
-  "en": ""
+  "en": "Sometimes my cooking[n]goes wrong, dasu."
  },
  {
   "id": "GAVA_aitu_das:270D",
@@ -2861,7 +2861,7 @@
   "label": "at1035",
   "box": "message",
   "jp": "そういうひも[n]あるんダス。",
-  "en": ""
+  "en": "There are days[n]like that, dasu."
  },
  {
   "id": "GAVA_aitu_das:2722",
@@ -2869,7 +2869,7 @@
   "label": "at1036",
   "box": "message",
   "jp": "りょうりはおくが[n]ふかいダス。",
-  "en": ""
+  "en": "There is great depth[n]to cooking, dasu."
  },
  {
   "id": "GAVA_aitu_das:2732",
@@ -2877,7 +2877,7 @@
   "label": "at1036",
   "box": "message",
   "jp": "スパイスを[n]すこしかえただけでも[n]あじがかわるダス。",
-  "en": ""
+  "en": "Even a small change[n]of spices changes[n]the taste, dasu."
  },
  {
   "id": "GAVA_aitu_das:2754",
@@ -2885,7 +2885,7 @@
   "label": "at1037",
   "box": "message",
   "jp": "きじをこおらせてから[n]やいたクッキーを[n]アイスボックスというダス。",
-  "en": ""
+  "en": "When you freeze the dough[n]before you bake it, you[n]get icebox cookies, dasu."
  },
  {
   "id": "GAVA_aitu_das:2776",
@@ -2893,7 +2893,7 @@
   "label": "at1037",
   "box": "message",
   "jp": "こおらせてやくって[n]おもしろいダスね。",
-  "en": ""
+  "en": "Freezing it and then baking[n]it... How interesting, dasu."
  },
  {
   "id": "GAVA_aitu_das:2791",
@@ -2901,7 +2901,7 @@
   "label": "at1038",
   "box": "message",
   "jp": "たいたおこめは[n]れいとうすると[n]ながもちするダス。",
-  "en": ""
+  "en": "Cooked rice keeps for a long[n]time if you freeze it, dasu."
  },
  {
   "id": "GAVA_aitu_das:27B2",
@@ -2909,7 +2909,7 @@
   "label": "at1039",
   "box": "message",
   "jp": "さかなのすりみは[n]えいごでフィッシュケーキと[n]いうダス。",
-  "en": ""
+  "en": "In English, minced fish paste[n]is called \"fish cake,\" dasu."
  },
  {
   "id": "GAVA_aitu_das:27CF",
@@ -2917,7 +2917,7 @@
   "label": "at1039",
   "box": "message",
   "jp": "おいしそうな[n]なまえダスね。",
-  "en": ""
+  "en": "What a tasty name, dasu."
  },
  {
   "id": "GAVA_aitu_das:27E5",
@@ -2925,7 +2925,7 @@
   "label": "at1040",
   "box": "message",
   "jp": "りょうりをつくるとき、[n]おいしくなれとねがうのが[n]コツダス。",
-  "en": ""
+  "en": "The trick to cooking is[n]to wish for the food to[n]turn out tasty, dasu."
  },
  {
   "id": "GAVA_aitu_das:280B",
@@ -2933,7 +2933,7 @@
   "label": "at1041",
   "box": "message",
   "jp": "おこめは[n]にほんのこころダス。",
-  "en": ""
+  "en": "Rice is the heart[n]of Japan, dasu."
  },
  {
   "id": "GAVA_aitu_das:2822",
@@ -2941,7 +2941,7 @@
   "label": "at1042",
   "box": "message",
   "jp": "かるいうんどうをすると[n]よくねむれるダス。",
-  "en": ""
+  "en": "Light exercise helps[n]you sleep well, dasu."
  },
  {
   "id": "GAVA_aitu_das:283F",
@@ -2949,7 +2949,7 @@
   "label": "at1043",
   "box": "message",
   "jp": "みんなのけんこうのために[n]おいしいあおじるを[n]つくろうとおもうダス。",
-  "en": ""
+  "en": "For everyone's health,[n]I'm going to make a[n]tasty green juice, dasu."
  },
  {
   "id": "GAVA_aitu_das:287C",
@@ -2957,7 +2957,7 @@
   "label": "treasure_W",
   "box": "message",
   "jp": "アタリダス！　やるダスね。[n]の～のたからを[n]たしかにあずかっているダス。",
-  "en": ""
+  "en": "You got it, dasu! Well[n]done, dasu. I do have[n]No~'s treasure here[n]with me, dasu."
  },
  {
   "id": "GAVA_aitu_das:28A1",
@@ -2965,7 +2965,7 @@
   "label": "treasure_W",
   "box": "message",
   "jp": "このたからをの～に[n]わたしてあげてほしいダス。",
-  "en": ""
+  "en": "Please give this[n]treasure to No~, dasu."
  },
  {
   "id": "GAVA_aitu_das:28B9",
@@ -2973,7 +2973,7 @@
   "label": "treasure_W",
   "box": "message",
   "jp": "かものはしダス。から[n]「たいやきにっき」を[n]あずかった！",
-  "en": ""
+  "en": "Kamonohashidasu[n]trusted you with[n]the \"Taiyaki Diary\"!"
  },
  {
   "id": "GAVA_aitu_das:28E1",
@@ -2981,7 +2981,7 @@
   "label": "treasure_L",
   "box": "message",
   "jp": "ざんねん、ハズレダス。",
-  "en": ""
+  "en": "Too bad, that's[n]wrong, dasu."
  },
  {
   "id": "GAVA_aitu_das:28ED",
@@ -2989,7 +2989,7 @@
   "label": "treasure_L",
   "box": "message",
   "jp": "たからさがしごっこは[n]おわりダス。[n]またこんどあそぶダス。",
-  "en": ""
+  "en": "The treasure hunt is[n]over, dasu. Let's play[n]again sometime, dasu."
  },
  {
   "id": "GAVA_aitu_das:291A",
@@ -2997,7 +2997,7 @@
   "label": "atf05_00",
   "box": "message",
   "jp": "かなは、[n]あたまからおちないように[n]きをつけるダス。",
-  "en": ""
+  "en": "Kana, be careful not to[n]fall off my head, dasu."
  },
  {
   "id": "GAVA_aitu_das:2935",
@@ -3005,7 +3005,7 @@
   "label": "atf05_00",
   "box": "message",
   "jp": "ありがとうかな。",
-  "en": ""
+  "en": "Thank you, I wonder."
  },
  {
   "id": "GAVA_aitu_das:2947",
@@ -3013,7 +3013,7 @@
   "label": "atf05_01",
   "box": "message",
   "jp": "かなはりょうりが[n]すきダスか？",
-  "en": ""
+  "en": "Do you like cooking,[n]Kana, dasu?"
  },
  {
   "id": "GAVA_aitu_das:2957",
@@ -3021,7 +3021,7 @@
   "label": "atf05_01",
   "box": "message",
   "jp": "すきかな。[n]おかしをつくる[n]あまいにおいや…。",
-  "en": ""
+  "en": "I like it, I wonder.[n]The sweet smell of[n]making treats..."
  },
  {
   "id": "GAVA_aitu_das:296F",
@@ -3029,7 +3029,7 @@
   "label": "atf05_01",
   "box": "message",
   "jp": "やさいをにるおとが[n]ワクワクするかな。",
-  "en": ""
+  "en": "...and the sound of[n]vegetables simmering[n]are exciting, I wonder."
  },
  {
   "id": "GAVA_aitu_das:298C",
@@ -3037,7 +3037,7 @@
   "label": "atf05_02",
   "box": "message",
   "jp": "こんどあおじるに[n]りんごジュースを[n]いれてみようとおもうダス。",
-  "en": ""
+  "en": "Next time, I think I'll[n]try adding apple juice[n]to my green juice, dasu."
  },
  {
   "id": "GAVA_aitu_das:29AC",
@@ -3045,7 +3045,7 @@
   "label": "atf05_02",
   "box": "message",
   "jp": "それはおいしいのかな？",
-  "en": ""
+  "en": "Would that be[n]tasty, I wonder?"
  },
  {
   "id": "GAVA_aitu_das:29C1",
@@ -3053,7 +3053,7 @@
   "label": "atf05_03",
   "box": "message",
   "jp": "あたらしいりょうりを[n]かんがえてみたダス。",
-  "en": ""
+  "en": "I came up with[n]a new dish, dasu."
  },
  {
   "id": "GAVA_aitu_das:29D7",
@@ -3061,7 +3061,7 @@
   "label": "atf05_03",
   "box": "message",
   "jp": "うさぎがたにきったりんごを[n]パイのうえにならべる[n]アップルパイダス。",
-  "en": ""
+  "en": "It's an apple pie topped[n]with rows of apple slices cut[n]to look like rabbits, dasu."
  },
  {
   "id": "GAVA_aitu_das:29FA",
@@ -3069,7 +3069,7 @@
   "label": "atf05_03",
   "box": "message",
   "jp": "すごいかな～！[n]ぜひつくってほしいかな。",
-  "en": ""
+  "en": "Wow~! That's amazing, I[n]wonder! I'd really love[n]you to make it, I wonder."
  },
  {
   "id": "GAVA_aitu_das:2A18",
@@ -3077,7 +3077,7 @@
   "label": "atf05_04",
   "box": "message",
   "jp": "みはらしは[n]いいダスか？",
-  "en": ""
+  "en": "Is the view nice[n]up there, dasu?"
  },
  {
   "id": "GAVA_aitu_das:2A25",
@@ -3085,7 +3085,7 @@
   "label": "atf05_04",
   "box": "message",
   "jp": "さいこうかな。",
-  "en": ""
+  "en": "It's the best, I wonder."
  },
  {
   "id": "GAVA_aitu_das:2A4A",
@@ -3093,7 +3093,7 @@
   "label": "atf12_00",
   "box": "message",
   "jp": "さいきん、えがおの[n]れんしゅうをしているダス。",
-  "en": ""
+  "en": "Lately, I've been[n]practicing my smile, dasu."
  },
  {
   "id": "GAVA_aitu_das:2A62",
@@ -3101,7 +3101,7 @@
   "label": "atf12_00",
   "box": "message",
   "jp": "にやりダス。",
-  "en": ""
+  "en": "Griiin, dasu."
  },
  {
   "id": "GAVA_aitu_das:2A69",
@@ -3109,7 +3109,7 @@
   "label": "atf12_00",
   "box": "message",
   "jp": "もももっ！？",
-  "en": ""
+  "en": "Momomo!?"
  },
  {
   "id": "GAVA_aitu_das:2A70",
@@ -3117,7 +3117,7 @@
   "label": "atf12_00",
   "box": "message",
   "jp": "ご…ごめんかも。[n]ゆるしてかも？",
-  "en": ""
+  "en": "I-I'm sorry, maybe. Please[n]forgive me, maybe?"
  },
  {
   "id": "GAVA_aitu_das:2A81",
@@ -3125,7 +3125,7 @@
   "label": "atf12_00",
   "box": "message",
   "jp": "なんでダスっ。",
-  "en": ""
+  "en": "What for, dasu!"
  },
  {
   "id": "GAVA_aitu_das:2A92",
@@ -3133,7 +3133,7 @@
   "label": "atf12_01",
   "box": "message",
   "jp": "かもは、つまみぐいの[n]めいじんダス。",
-  "en": ""
+  "en": "Kamo is a master[n]of sneaking bites[n]of food, dasu."
  },
  {
   "id": "GAVA_aitu_das:2AA5",
@@ -3141,7 +3141,7 @@
   "label": "atf12_01",
   "box": "message",
   "jp": "ほめられたかも？",
-  "en": ""
+  "en": "Was that a[n]compliment, maybe?"
  },
  {
   "id": "GAVA_aitu_das:2AAE",
@@ -3149,7 +3149,7 @@
   "label": "atf12_01",
   "box": "message",
   "jp": "どうつっこめば[n]いいダスか…。",
-  "en": ""
+  "en": "I don't even know what[n]to say to that, dasu..."
  },
  {
   "id": "GAVA_aitu_das:2AC7",
@@ -3157,7 +3157,7 @@
   "label": "atf12_02",
   "box": "message",
   "jp": "$203を[n]かくしあじにしたメロンパンを[n]つくろうとおもうダス。",
-  "en": ""
+  "en": "I'm thinking of making melon[n]bread with $203 as[n]the secret ingredient, dasu."
  },
  {
   "id": "GAVA_aitu_das:2AE8",
@@ -3165,7 +3165,7 @@
   "label": "atf12_02",
   "box": "message",
   "jp": "すごいかも！[n]ダスはなんでも[n]できるかも！",
-  "en": ""
+  "en": "Amazing, maybe! Dasu[n]can do anything, maybe!"
  },
  {
   "id": "GAVA_aitu_das:2AFE",
@@ -3173,7 +3173,7 @@
   "label": "atf12_02",
   "box": "message",
   "jp": "てれるダス。",
-  "en": ""
+  "en": "You're making[n]me blush, dasu."
  },
  {
   "id": "GAVA_aitu_das:2B14",
@@ -3181,7 +3181,7 @@
   "label": "atf13_00",
   "box": "message",
   "jp": "わらうとよく[n]こわがられるから…。",
-  "en": ""
+  "en": "People often get[n]scared when I smile, so..."
  },
  {
   "id": "GAVA_aitu_das:2B26",
@@ -3189,7 +3189,7 @@
   "label": "atf13_00",
   "box": "message",
   "jp": "えがおのれんしゅうを[n]しているダス。",
-  "en": ""
+  "en": "...I've been practicing[n]my smile, dasu."
  },
  {
   "id": "GAVA_aitu_das:2B39",
@@ -3197,7 +3197,7 @@
   "label": "atf13_00",
   "box": "message",
   "jp": "どうダスか？",
-  "en": ""
+  "en": "How is it, dasu?"
  },
  {
   "id": "GAVA_aitu_das:2B40",
@@ -3205,7 +3205,7 @@
   "label": "atf13_00",
   "box": "message",
   "jp": "こ…。[n]こわくない………。[n]かな？",
-  "en": ""
+  "en": "Sc... Not scary.........[n]I wonder?"
  },
  {
   "id": "GAVA_aitu_das:2B52",
@@ -3213,7 +3213,7 @@
   "label": "atf13_00",
   "box": "message",
   "jp": "れんしゅうのせいかが[n]あったダス。",
-  "en": ""
+  "en": "My practice paid off, dasu."
  },
  {
   "id": "GAVA_aitu_das:2B6D",
@@ -3221,7 +3221,7 @@
   "label": "atf13_01",
   "box": "message",
   "jp": "りんごはおかしにもできるし[n]りょうりのかくしあじにも[n]つかえる、いいくだものダス。",
-  "en": ""
+  "en": "Apples are a fine fruit,[n]good in sweets or as a[n]secret ingredient in[n]cooking, dasu."
  },
  {
   "id": "GAVA_aitu_das:2B97",
@@ -3229,7 +3229,7 @@
   "label": "atf13_01",
   "box": "message",
   "jp": "りんごはさいこうかな。",
-  "en": ""
+  "en": "Apples are the[n]best, I wonder."
  },
  {
   "id": "GAVA_aitu_das:2BAC",
@@ -3237,7 +3237,7 @@
   "label": "atf13_02",
   "box": "message",
   "jp": "かなはおどろくと[n]けがちくちくひろがるダス。",
-  "en": ""
+  "en": "When Kana is surprised,[n]all that prickly fur[n]spreads out, dasu."
  },
  {
   "id": "GAVA_aitu_das:2BC3",
@@ -3245,7 +3245,7 @@
   "label": "atf13_02",
   "box": "message",
   "jp": "ぜんしんで[n]おどろきをひょうげん[n]しているかな。",
-  "en": ""
+  "en": "I show my surprise with[n]my whole body, I wonder."
  },
  {
   "id": "GAVA_aitu_das:2BEB",
@@ -3253,7 +3253,7 @@
   "label": "atf14_00",
   "box": "message",
   "jp": "きょうは、ワンポイント[n]えいごレッスンを[n]するダス。",
-  "en": ""
+  "en": "Today I'm giving a quick[n]English lesson, dasu."
  },
  {
   "id": "GAVA_aitu_das:2C06",
@@ -3261,7 +3261,7 @@
   "label": "atf14_00",
   "box": "message",
   "jp": "「りんご」はえいごで[n]｢アップル｣というダスが…",
-  "en": ""
+  "en": "The English word for \"ringo\"[n]is \"apple,\" dasu, but..."
  },
  {
   "id": "GAVA_aitu_das:2C1F",
@@ -3269,7 +3269,7 @@
   "label": "atf14_00",
   "box": "message",
   "jp": "アップルの「ア」は、[n]アとエのちゅうかんのような[n]おとをだすダス。",
-  "en": ""
+  "en": "The \"a\" in \"apple\" is[n]halfway from \"ah\" to[n]\"eh\". Just a dash, dasu."
  },
  {
   "id": "GAVA_aitu_das:2C41",
@@ -3277,7 +3277,7 @@
   "label": "atf14_00",
   "box": "message",
   "jp": "だすダスって[n]しゃれなの？",
-  "en": ""
+  "en": "A \"dash, dasu\"? Is[n]that a pun, nano?"
  },
  {
   "id": "GAVA_aitu_das:2C4F",
@@ -3285,7 +3285,7 @@
   "label": "atf14_00",
   "box": "message",
   "jp": "たぶん、しゃれなの。",
-  "en": ""
+  "en": "It's probably a pun, nano."
  },
  {
   "id": "GAVA_aitu_das:2C5A",
@@ -3293,7 +3293,7 @@
   "label": "atf14_00",
   "box": "message",
   "jp": "しゃれじゃないダス…。",
-  "en": ""
+  "en": "It's not a pun, dasu..."
  },
  {
   "id": "GAVA_aitu_das:2C6F",
@@ -3301,7 +3301,7 @@
   "label": "atf14_01",
   "box": "message",
   "jp": "いっしょにあそぶダス。",
-  "en": ""
+  "en": "Let's play together, dasu."
  },
  {
   "id": "GAVA_aitu_das:2C7B",
@@ -3309,7 +3309,7 @@
   "label": "atf14_01",
   "box": "message",
   "jp": "うぐっ…。",
-  "en": ""
+  "en": "Urk..."
  },
  {
   "id": "GAVA_aitu_das:2C81",
@@ -3317,7 +3317,7 @@
   "label": "atf14_01",
   "box": "message",
   "jp": "こわがられちゃったダス…。",
-  "en": ""
+  "en": "Oh no, I've scared[n]No~, dasu..."
  },
  {
   "id": "GAVA_aitu_das:2C98",
@@ -3325,7 +3325,7 @@
   "label": "atf14_02",
   "box": "message",
   "jp": "たまごりょうりは[n]ひかげんが[n]ポイントダス。",
-  "en": ""
+  "en": "The key to egg[n]dishes is getting the[n]heat right, dasu."
  },
  {
   "id": "GAVA_aitu_das:2CAF",
@@ -3333,7 +3333,7 @@
   "label": "atf14_02",
   "box": "message",
   "jp": "………じ～。[n]たべるの？",
-  "en": ""
+  "en": ".........Staaare. Will[n]you eat us, nano?"
  },
  {
   "id": "GAVA_aitu_das:2CBC",
@@ -3341,7 +3341,7 @@
   "label": "atf14_02",
   "box": "message",
   "jp": "………じじ～。[n]たべちゃうの？",
-  "en": ""
+  "en": ".........Staaaaare. Will[n]you eat us all up, nano?"
  },
  {
   "id": "GAVA_aitu_das:2CCC",
@@ -3349,7 +3349,7 @@
   "label": "atf14_02",
   "box": "message",
   "jp": "ふ、ふたりは[n]たべないから[n]あんしんするダス。",
-  "en": ""
+  "en": "I-I won't eat you two,[n]so don't worry, dasu."
  },
  {
   "id": "GAVA_aitu_das:2CE4",
@@ -3357,7 +3357,7 @@
   "label": "atf14_02",
   "box": "message",
   "jp": "こわいの～！",
-  "en": ""
+  "en": "Scary, nano~!"
  },
  {
   "id": "GAVA_aitu_das:2CEB",
@@ -3365,7 +3365,7 @@
   "label": "atf14_02",
   "box": "message",
   "jp": "ほ…ほんとうに[n]たべないから[n]なきやむダス…。",
-  "en": ""
+  "en": "I r-really won't eat you, so[n]please stop crying, dasu..."
  },
  {
   "id": "GAVA_aitu_das:2D0C",
@@ -3373,7 +3373,7 @@
   "label": "atf14_03",
   "box": "message",
   "jp": "たいやきには[n]ようしょくものと[n]てんねんものがあるダス。",
-  "en": ""
+  "en": "There are farmed taiyaki[n]and wild taiyaki, dasu."
  },
  {
   "id": "GAVA_aitu_das:2D29",
@@ -3381,7 +3381,7 @@
   "label": "atf14_03",
   "box": "message",
   "jp": "ようしょくものと[n]いうのは…",
-  "en": ""
+  "en": "The farmed ones are..."
  },
  {
   "id": "GAVA_aitu_das:2D38",
@@ -3389,7 +3389,7 @@
   "label": "atf14_03",
   "box": "message",
   "jp": "きかいをつかって、[n]いちどにたくさんつくった[n]たいやきのことダス。",
-  "en": ""
+  "en": "...taiyaki made with a[n]machine, lots of them[n]at a time, dasu."
  },
  {
   "id": "GAVA_aitu_das:2D5A",
@@ -3397,7 +3397,7 @@
   "label": "atf14_03",
   "box": "message",
   "jp": "てんねんものは、[n]ひとつひとつやいた[n]ものをいうダス。",
-  "en": ""
+  "en": "The wild ones are cooked[n]one by one, dasu."
  },
  {
   "id": "GAVA_aitu_das:2D76",
@@ -3405,7 +3405,7 @@
   "label": "atf14_03",
   "box": "message",
   "jp": "な？",
-  "en": ""
+  "en": "Na~?"
  },
  {
   "id": "GAVA_aitu_das:2D79",
@@ -3413,7 +3413,7 @@
   "label": "atf14_03",
   "box": "message",
   "jp": "の？？",
-  "en": ""
+  "en": "No~??"
  },
  {
   "id": "GAVA_aitu_das:2D7D",
@@ -3421,7 +3421,7 @@
   "label": "atf14_03",
   "box": "message",
   "jp": "てんねんものの[n]たいやきは[n]てがかかるダスが…",
-  "en": ""
+  "en": "Wild taiyaki are a lot[n]of work, dasu, but..."
  },
  {
   "id": "GAVA_aitu_das:2D95",
@@ -3429,7 +3429,7 @@
   "label": "atf14_03",
   "box": "message",
   "jp": "とってもおいしいダス。[n]こんどつくってあげるダス。",
-  "en": ""
+  "en": "...they're really tasty,[n]dasu. I'll make you[n]some next time, dasu."
  },
  {
   "id": "GAVA_aitu_das:2DAF",
@@ -3437,7 +3437,7 @@
   "label": "atf14_03",
   "box": "message",
   "jp": "じ～んなの…。",
-  "en": ""
+  "en": "I'm so touched, nano..."
  },
  {
   "id": "GAVA_aitu_das:2DB7",
@@ -3445,7 +3445,7 @@
   "label": "atf14_03",
   "box": "message",
   "jp": "ありがとなの～！",
-  "en": ""
+  "en": "Thank you, nano~!"
  },
  {
   "id": "GAVA_aitu_das:2DD7",
@@ -3453,6 +3453,6 @@
   "label": "motenai",
   "box": "message",
   "jp": "このアイテムは[n]もうもっているから[n]うけとれなかったよ。",
-  "en": ""
+  "en": "You already have[n]this item, so you[n]couldn't take it."
  }
 ]

@@ -1,0 +1,348 @@
+"""Redraw textures in English from gfx/<group>.tsv into gfx/out/<group>/<folder>/<file>__<texture>.png (tools/texin.py puts them in).
+
+    python -X utf8 tools/gfx.py draw GROUP ..      write the PNGs of these groups
+    python -X utf8 tools/gfx.py sheet GROUP .. --out FILE.png [--zoom 3] [--ids REGEX]   original beside English as the ROM will
+                                                   show it (after the palette limits), one pair per texture
+    python -X utf8 tools/gfx.py colours ID [x,y,w,h]   the colours of a texture or a part of it, commonest first
+    python -X utf8 tools/gfx.py check              every survey row (docs/re/graphics.tsv) is drawn or has a reason in gfx/keep.tsv,
+                                                   and gfx/out is what the tsv files give; exit 1 otherwise
+
+A group file has one operation per line, tab-separated: id, operation, rectangle x,y,w,h, arguments, text. A line with only a
+new id's operations starts from that texture's original picture; # starts a comment line. Operations, in order of the file:
+  clear  rect  MODE     none = transparent; #rrggbb; row = each pixel row takes the colour just left of the rect (right with
+                        `row right`); col = each column takes the colour just above (`col below`); mix = blend from all sides;
+                        from X,Y = copy the original's pixels at X,Y (same size)
+  text   rect  STYLE [key=value ..]  the text, centred in the rect, narrowed and then shrunk until it fits. | = new line.
+                        STYLES below; keys: size, min (smallest size), weight 300-700, fill, line, px (outline width), line2,
+                        px2 (a second outline), align left/centre/right, valign top/middle/bottom, gap (line height), rot (degrees),
+                        fills=#..,#.. (one colour per letter, in turn)
+  strip  W,H   sx,sy,w,h>dx,dy[,rot] ..   a banner stored in pieces: join the pieces of the texture on a W x H strip (rot 90 =
+                        the piece is stored turned clockwise), work on the strip, and
+  strip  -     auto     the same, W, H and the pieces read from the model (tools/uv.py lists them)
+  end                   cut the strip up again
+draw and check complain about text outside the part of a texture that the game's models show.
+Font: Fredoka (OFL, fonts/), the only one. Needs work/tex (tools/tex.py export).
+"""
+import re
+import sys
+from collections import Counter
+from functools import lru_cache
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+import tex
+import texin
+import uv
+
+ROOT = Path(__file__).resolve().parent.parent
+GFX = ROOT / "gfx"
+SURVEY = ROOT / "docs" / "re" / "graphics.tsv"
+SS = 8  # text is drawn this much larger, then averaged down
+BASE = dict(size=12, min=8, weight=600, fill="#ffffff", line="", px=0, line2="", px2=0, align="centre", valign="middle",
+            gap=0, rot=0, fills="")
+STYLES = {  # label classes; colours from the originals
+    "label": dict(size=13, min=9, line="#7b4a21", px=1.5),              # under an icon: white, brown outline
+    "title": dict(size=20, min=13, line="#632921", px=2),               # screen title on a yellow plate
+    "prompt": dict(size=15, min=10, line="#632921", px=2),              # "Choose ..." bar on the lower screen
+    "button": dict(size=13, min=9, fill="#632921"),                     # plain dark letters on a button or tab
+    "page": dict(size=14, min=11, fill="#6b4231", weight=500, align="left", valign="top", gap=18),  # rules pages
+}
+
+
+@lru_cache(None)
+def font(px, weight, width):
+    f = ImageFont.truetype(str(ROOT / "fonts/Fredoka-wdth-wght.ttf"), px)
+    f.set_variation_by_axes([weight, width])
+    return f
+
+
+def rect(text):
+    return tuple(int(v) for v in text.split(","))
+
+
+def rgba(colour):
+    return tuple(int(colour[i:i + 2], 16) for i in (1, 3, 5)) + (255,)
+
+
+def layout(lines, st, w, h):
+    """(size, width axis) that fits the box: the full width first, then narrower letters, then smaller ones."""
+    edge = 2 * max(st["px"], st["px2"])
+    size = float(st["size"])
+    while size >= st["min"]:
+        gap = st["gap"] or size * 1.1
+        for width in (100, 94, 88, 82, 75):
+            f = font(round(size * SS), int(st["weight"]), width)
+            if max(f.getlength(t) for t in lines) / SS + edge <= w and gap * (len(lines) - 1) + size * 0.95 + edge <= h + 1:
+                return size, width
+        size -= 0.5
+    return None
+
+
+def draw_text(im, box, st, text):
+    """Text into the box; returns a complaint or None."""
+    x, y, w, h = box
+    lines = text.split("|")
+    turned = int(st["rot"]) % 180 == 90
+    bw, bh = (h, w) if turned else (w, h)
+    found = layout(lines, st, bw, bh)
+    if not found:
+        return f"{text!r} does not fit {w}x{h} at size {st['min']}"
+    size, width = found
+    f = font(round(size * SS), int(st["weight"]), width)
+    gap = st["gap"] or size * 1.1
+    edge = max(st["px"], st["px2"])
+    cap = -f.getbbox("H", anchor="ls")[1] / SS  # height of capitals
+    total = gap * (len(lines) - 1) + cap
+    top = {"top": edge + (size - cap) / 2, "middle": (bh - total) / 2, "bottom": bh - total - edge - size * 0.2}[st["valign"]]
+    layer = Image.new("RGBA", (bw * SS, bh * SS))
+    fills = [rgba(c) for c in st["fills"].split(",")] if st["fills"] else [rgba(st["fill"])]
+    for colour, px in ((st["line2"], st["px2"]), (st["line"], st["px"]), (None, 0)):
+        if colour == "" or colour is None and px:
+            continue
+        part = Image.new("RGBA", layer.size, (rgba(colour) if colour else fills[0])[:3] + (0,))
+        d = ImageDraw.Draw(part)
+        k = 0
+        for i, t in enumerate(lines):
+            long = f.getlength(t) / SS
+            left = {"left": edge, "centre": (bw - long) / 2, "right": bw - long - edge}[st["align"]]
+            base = (top + cap + i * gap) * SS
+            if colour or len(fills) == 1:
+                c = rgba(colour) if colour else fills[0]
+                d.text((left * SS, base), t, font=f, fill=c, anchor="ls", stroke_width=round(px * SS), stroke_fill=c)
+            else:
+                for n, ch in enumerate(t):
+                    d.text((left * SS + f.getlength(t[:n]), base), ch, font=f, fill=fills[k % len(fills)], anchor="ls")
+                    k += ch != " "
+        layer.alpha_composite(part)
+    a = np.asarray(layer, float).reshape(bh, SS, bw, SS, 4)
+    alpha = a[..., 3:].sum((1, 3))
+    colour = (a[..., :3] * a[..., 3:]).sum((1, 3)) / np.maximum(alpha, 1)
+    small = Image.fromarray(np.dstack([colour, alpha / SS ** 2]).round().astype(np.uint8))
+    if st["rot"]:
+        small = small.rotate(-float(st["rot"]), expand=turned, resample=Image.NEAREST if turned else Image.BICUBIC)
+    im.alpha_composite(small, (x, y))
+    return None
+
+
+def clear(im, box, mode, orig):
+    x, y, w, h = box
+    a = np.asarray(im).copy()
+    part = a[y:y + h, x:x + w]
+    word, _, arg = mode.partition(" ")
+    if word == "none":
+        part[:] = 0
+    elif word.startswith("#"):
+        part[:] = rgba(word)
+    elif word == "row":
+        part[:] = a[y:y + h, x + w if arg == "right" else x - 1][:, None]
+    elif word == "col":
+        part[:] = a[y + h if arg == "below" else y - 1, x:x + w][None]
+    elif word == "from":
+        sx, sy = rect(arg)
+        part[:] = np.asarray(orig)[sy:sy + h, sx:sx + w]
+    elif word == "mix":
+        big = a[max(y - 1, 0):y + h + 1, max(x - 1, 0):x + w + 1].astype(float)
+        oy, ox = y - max(y - 1, 0), x - max(x - 1, 0)
+        hole = np.zeros(big.shape[:2], bool)
+        hole[oy:oy + h, ox:ox + w] = True
+        big[hole] = big[~hole].mean(0)
+        for _ in range(4 * max(w, h)):
+            p = np.pad(big, ((1, 1), (1, 1), (0, 0)), "edge")
+            big[hole] = ((p[:-2, 1:-1] + p[2:, 1:-1] + p[1:-1, :-2] + p[1:-1, 2:]) / 4)[hole]
+        part[:] = big[oy:oy + h, ox:ox + w].round().astype(np.uint8)
+    else:
+        raise ValueError(f"unknown clear mode {mode!r}")
+    im.paste(Image.fromarray(a))
+
+
+def style(args):
+    name, *pairs = args.split()
+    st = BASE | STYLES[name]
+    for p in pairs:
+        k, v = p.split("=")
+        if k not in BASE:
+            raise ValueError(f"unknown key {k!r}")
+        st[k] = float(v) if isinstance(BASE[k], (int, float)) else v
+    return st
+
+
+def pieces(args):
+    out = []
+    for p in args.split():
+        src, dst = p.split(">")
+        dx, dy, rot = (rect(dst) + (0,))[:3]
+        out.append((rect(src), (dx, dy), rot))
+    return out
+
+
+def original(key):
+    return Image.open(tex.OUT / f"{key}.png").convert("RGBA")
+
+
+def group_rows(group):
+    """id -> [(line number, op, rect text, args, text)]"""
+    out = {}
+    for n, line in enumerate((GFX / f"{group}.tsv").read_text(encoding="utf-8").splitlines(), 1):
+        if line.strip() and not line.startswith("#"):
+            key, op, box, args, text = (line.split("\t") + [""] * 5)[:5]
+            out.setdefault(key, []).append((n, op, box, args, text))
+    return out
+
+
+def hidden(ink, boxes):
+    """How many inked pixels (alpha image) lie outside all boxes."""
+    a = np.asarray(ink).copy()
+    for x, y, w, h in boxes:
+        a[max(int(y), 0):int(np.ceil(y + h)), max(int(x), 0):int(np.ceil(x + w))] = 0
+    return int((a > 96).sum())
+
+
+def shown(key):
+    """Parts of the texture its models draw; None when no model names it."""
+    rel, name = key.split("__", 1)
+    rows = [r[:4] for (_, t), rs in uv.table(rel).items() if t == name for r in rs]
+    return rows or None
+
+
+def render(key, ops):
+    """(image, complaints)"""
+    im, bad, whole = original(key), [], None
+    orig, ink = im.copy(), Image.new("RGBA", im.size)
+    for n, op, box, args, text in ops:
+        try:
+            if op == "clear":
+                clear(im, rect(box), args, orig)
+            elif op == "text":
+                if said := draw_text(im, rect(box), style(args), text):
+                    bad.append(f"line {n}: {said}")
+                else:
+                    draw_text(ink, rect(box), style(args), text)
+            elif op == "strip":
+                size, parts = uv.strip(*key.split("__", 1)) if args == "auto" else (rect(box), pieces(args))
+                whole, base, im, ink = im, ink, Image.new("RGBA", size), Image.new("RGBA", size)
+                for (x, y, w, h), to, rot in parts:
+                    im.paste(whole.crop((x, y, x + w, y + h)).rotate(rot, expand=True), to)
+                orig = im.copy()
+            elif op == "end":
+                cuts = [(x, y, dx, dy, *((h, w) if rot % 180 else (w, h)), rot) for (x, y, w, h), (dx, dy), rot in parts]
+                if lost := hidden(ink.getchannel("A"), [c[2:6] for c in cuts]):
+                    bad.append(f"line {n}: {lost} pixels of the text are outside the pieces of the strip")
+                for x, y, dx, dy, w, h, rot in cuts:
+                    for part, to in ((im, whole), (ink, base)):
+                        to.paste(part.crop((dx, dy, dx + w, dy + h)).rotate(-rot, expand=True), (x, y))
+                im, ink, whole = whole, base, None
+                orig = original(key)
+            else:
+                raise ValueError(f"unknown operation {op!r}")
+        except (ValueError, KeyError, IndexError, StopIteration) as e:
+            bad.append(f"line {n}: {e!r}")
+    if whole is not None:
+        bad.append("strip without end")
+    elif (parts := shown(key)) and (lost := hidden(ink.getchannel("A"), parts)):
+        bad.append(f"{lost} pixels of the text are where the game doesn't show the texture; shown: "
+                   + " ".join(",".join(f"{v:g}" for v in p) for p in parts))
+    return im, bad
+
+
+def draw(groups):
+    bad = []
+    for g in groups:
+        for key, ops in group_rows(g).items():
+            im, said = render(key, ops)
+            bad += [f"{g}.tsv {key} {s}" for s in said]
+            path = GFX / "out" / g / f"{key}.png"
+            path.parent.mkdir(parents=True, exist_ok=True)
+            im.save(path)
+    print("\n".join(bad + [f"{len(bad)} problems"]))
+    return 1 if bad else 0
+
+
+def as_stored(keys, pngs):
+    """id -> the picture the game will show, after encoding"""
+    return {f"{f}__{s.name}": Image.fromarray(im) for f, (files, _) in texin.encode_all(pngs).items()
+            for _, data in files if data[:4] in (b"BMD0", b"BTX0") for s, im in tex.slots(data)}
+
+
+def sheet(groups, out, zoom, ids):
+    pngs = texin.redrawn()
+    keys = [k for g in groups for k in group_rows(g) if re.search(ids, k)]
+    stored = as_stored(keys, {k: pngs[k] for k in keys})
+    cells = []
+    for k in keys:
+        a = original(k)
+        w, h = a.size
+        cell = Image.new("RGB", ((2 * w + 6) * zoom, h * zoom + 13), (70, 90, 110))
+        for i, im in enumerate((a, stored[k])):
+            im = im.resize((w * zoom, h * zoom), 0)
+            cell.paste(im, (i * (w + 6) * zoom, 13), im)
+        ImageDraw.Draw(cell).text((0, 0), k, fill=(255, 255, 0))
+        cells.append(cell)
+    width = max(1500, max(c.width for c in cells))
+    page, x, y, row = Image.new("RGB", (width, sum(c.height + 6 for c in cells)), (30, 30, 30)), 0, 0, 0
+    for c in cells:
+        if x + c.width > width:
+            x, y, row = 0, y + row + 6, 0
+        page.paste(c, (x, y))
+        x, row = x + c.width + 10, max(row, c.height)
+    page.crop((0, 0, width, y + row)).save(out)
+    print(f"{len(cells)} pairs, {width}x{y + row}: {out}")
+    return 0
+
+
+def colours(key, box=None):
+    im = original(key)
+    if box:
+        x, y, w, h = rect(box)
+        im = im.crop((x, y, x + w, y + h))
+    for (r, g, b, a), n in Counter(im.getdata()).most_common(16):
+        print(f"#{r:02x}{g:02x}{b:02x} alpha {a}: {n}")
+    return 0
+
+
+def check():
+    want = [ln.split("\t")[0] for ln in SURVEY.read_text(encoding="utf-8").splitlines()[1:]]
+    keep = dict(ln.split("\t") for ln in (GFX / "keep.tsv").read_text(encoding="utf-8").splitlines() if ln[:1] not in ("", "#"))
+    have, bad, seen = texin.redrawn(), [], set()
+    for f in sorted(GFX.glob("*.tsv")):
+        if f.name == "keep.tsv":
+            continue
+        for key, ops in group_rows(f.stem).items():
+            im, said = render(key, ops)
+            bad += [f"{f.name} {key} {s}" for s in said]
+            if key in seen:
+                bad.append(f"{key}: in two group files")
+            seen.add(key)
+            png = GFX / "out" / f.stem / f"{key}.png"
+            if not png.is_file() or Image.open(png).convert("RGBA").tobytes() != im.tobytes():
+                bad.append(f"{key}: gfx/out is out of date (gfx.py draw {f.stem})")
+    bad += [f"{k}: not redrawn, no reason in gfx/keep.tsv" for k in want if k not in seen and k not in keep]
+    bad += [f"{k}: PNG without a line in a group file" for k in have.keys() - seen]
+    bad += [f"{k}: kept without a reason" for k, why in keep.items() if not why.strip()]
+    print("\n".join(bad + [f"{len(seen)} redrawn, {len(keep)} kept, {len(want)} in the survey, {len(bad)} problems"]))
+    return 1 if bad else 0
+
+
+def main(argv):
+    opts = {}
+    for flag, default in (("--out", None), ("--zoom", "3"), ("--ids", "")):
+        opts[flag] = default
+        if flag in argv:
+            i = argv.index(flag)
+            opts[flag] = argv[i + 1]
+            argv = argv[:i] + argv[i + 2:]
+    cmd, args = (argv or [""])[0], argv[1:]
+    if cmd == "draw" and args:
+        return draw(args)
+    if cmd == "sheet" and args and opts["--out"]:
+        return sheet(args, opts["--out"], int(opts["--zoom"]), opts["--ids"])
+    if cmd == "colours" and args:
+        return colours(*args)
+    if cmd == "check":
+        return check()
+    sys.exit(__doc__)
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

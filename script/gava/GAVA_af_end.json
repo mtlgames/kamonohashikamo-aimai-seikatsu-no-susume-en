@@ -5,7 +5,7 @@
   "label": "af_end01",
   "box": "message",
   "jp": "かものはしかも。[n]たちはいない…。",
-  "en": ""
+  "en": "Kamonohashikamo[n]and friends are gone..."
  },
  {
   "id": "GAVA_af_end:0028",
@@ -13,7 +13,7 @@
   "label": "af_end01",
   "box": "message",
   "jp": "けれど…[n]あっ！",
-  "en": ""
+  "en": "But then... Oh!"
  },
  {
   "id": "GAVA_af_end:0031",
@@ -21,7 +21,7 @@
   "label": "af_end01",
   "box": "message",
   "jp": "へやのすみにメロンパンの[n]けいたいストラップが[n]おちていたよ。",
-  "en": ""
+  "en": "In a corner of the room lay[n]a melon bread phone strap."
  },
  {
   "id": "GAVA_af_end:0051",
@@ -29,7 +29,7 @@
   "label": "af_end01",
   "box": "message",
   "jp": "かものはしかも。の[n]おとしものみたい。",
-  "en": ""
+  "en": "It looks like[n]Kamonohashikamo[n]dropped it."
  },
  {
   "id": "GAVA_af_end:0065",
@@ -37,7 +37,7 @@
   "label": "af_end01",
   "box": "message",
   "jp": "…もしかしたら[n]おとしものにきづいて[n]とりにくるかも…？",
-  "en": ""
+  "en": "...Maybe Kamo will[n]notice it's missing and[n]come back for it...?"
  },
  {
   "id": "GAVA_af_end:008B",
@@ -45,7 +45,7 @@
   "label": "af_end02",
   "box": "message",
   "jp": "おとしものに[n]まだきづいて[n]いないのかな？",
-  "en": ""
+  "en": "Hasn't Kamo noticed that[n]the strap is missing yet?"
  },
  {
   "id": "GAVA_af_end:00A1",
@@ -53,7 +53,7 @@
   "label": "af_end02",
   "box": "message",
   "jp": "だけどおきにいりの[n]ストラップだから[n]きっともどってくるはず…。",
-  "en": ""
+  "en": "But it's a favorite[n]strap, so its owner is[n]sure to come back..."
  },
  {
   "id": "GAVA_af_end:00CB",
@@ -61,7 +61,7 @@
   "label": "af_end03",
   "box": "message",
   "jp": "もももっ？",
-  "en": ""
+  "en": "Momomo?"
  },
  {
   "id": "GAVA_af_end:00D1",
@@ -69,7 +69,7 @@
   "label": "af_end03",
   "box": "message",
   "jp": "よかった、[n]またあえたかも！",
-  "en": ""
+  "en": "I'm so glad. We meet[n]again, maybe!"
  },
  {
   "id": "GAVA_af_end:00E0",
@@ -77,7 +77,7 @@
   "label": "af_end03",
   "box": "message",
   "jp": "…メロンパンストラップ？",
-  "en": ""
+  "en": "...A melon bread strap?"
  },
  {
   "id": "GAVA_af_end:00ED",
@@ -85,7 +85,7 @@
   "label": "af_end03",
   "box": "message",
   "jp": "ひろってくれてありがとかも。[n]おとしてたなんて[n]きづかなかったかも！",
-  "en": ""
+  "en": "Thank you for picking it up,[n]maybe. I never even[n]noticed I dropped it, maybe!"
  },
  {
   "id": "GAVA_af_end:0110",
@@ -93,7 +93,7 @@
   "label": "af_end03",
   "box": "message",
   "jp": "それより…[n]またあいたくて[n]もどってきたかも！",
-  "en": ""
+  "en": "But never mind that...[n]I came back because[n]I wanted to see you[n]again, maybe!"
  },
  {
   "id": "GAVA_af_end:0128",
@@ -101,7 +101,7 @@
   "label": "af_end03",
   "box": "message",
   "jp": "このにもつダスか？",
-  "en": ""
+  "en": "These bags, dasu?"
  },
  {
   "id": "GAVA_af_end:0132",
@@ -109,7 +109,7 @@
   "label": "af_end03",
   "box": "message",
   "jp": "[n]…じつは、たびにでるのを[n]やめたんダス。",
-  "en": ""
+  "en": "[n]...The truth is, we[n]decided not to go on[n]the journey, dasu."
  },
  {
   "id": "GAVA_af_end:0148",
@@ -117,7 +117,7 @@
   "label": "af_end03",
   "box": "message",
   "jp": "とちゅうで、[n]みんながもどりたいと[n]いいはじめたダスよ。",
-  "en": ""
+  "en": "Along the way, everyone[n]started saying they[n]wanted to go back, dasu."
  },
  {
   "id": "GAVA_af_end:0165",
@@ -125,7 +125,7 @@
   "label": "af_end03",
   "box": "message",
   "jp": "$001と、[n]もっといっしょにいたいの～。",
-  "en": ""
+  "en": "Na~ wants to be[n]with $001[n]a lot more, nano~!"
  },
  {
   "id": "GAVA_af_end:017B",
@@ -133,7 +133,7 @@
   "label": "af_end03",
   "box": "message",
   "jp": "そうなの～。",
-  "en": ""
+  "en": "That's right, nano~!"
  },
  {
   "id": "GAVA_af_end:0182",
@@ -141,7 +141,7 @@
   "label": "af_end03",
   "box": "message",
   "jp": "かなも、ここにいたいかな。",
-  "en": ""
+  "en": "I want to stay[n]here, too, I wonder."
  },
  {
   "id": "GAVA_af_end:0190",
@@ -149,7 +149,7 @@
   "label": "af_end03",
   "box": "message",
   "jp": "もっといっしょに[n]あそぶかも。",
-  "en": ""
+  "en": "Let's play together[n]a lot more, maybe."
  },
  {
   "id": "GAVA_af_end:01A0",
@@ -157,7 +157,7 @@
   "label": "af_end03",
   "box": "message",
   "jp": "どうかんダス。[n]…というわけで…",
-  "en": ""
+  "en": "I feel the same, dasu.[n]...And so..."
  },
  {
   "id": "GAVA_af_end:01B1",
@@ -165,6 +165,6 @@
   "label": "af_end03",
   "box": "message",
   "jp": "これからも[n]よろしくかも。",
-  "en": ""
+  "en": "Let's stay good friends[n]from now on, too, maybe."
  }
 ]

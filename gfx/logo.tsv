@@ -1,0 +1,3 @@
+# Company splash: only the company name under the San-X mark
+menu/tyi000__tyi000	clear	64,111,128,13	#ffffff
+menu/tyi000__tyi000	text	60,110,136,15	button size=12 fill=#0094de weight=600	SAN-X CO., LTD.

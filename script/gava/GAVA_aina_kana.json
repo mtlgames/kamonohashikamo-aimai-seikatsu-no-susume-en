@@ -5,7 +5,7 @@
   "label": "an2000",
   "box": "message",
   "jp": "くすぐったいかな。",
-  "en": ""
+  "en": "That tickles, I wonder."
  },
  {
   "id": "GAVA_aina_kana:0018",
@@ -13,7 +13,7 @@
   "label": "an2001",
   "box": "message",
   "jp": "てれるかな。",
-  "en": ""
+  "en": "You're making me[n]blush, I wonder."
  },
  {
   "id": "GAVA_aina_kana:0026",
@@ -21,7 +21,7 @@
   "label": "an2002",
   "box": "message",
   "jp": "あったかいかな。",
-  "en": ""
+  "en": "It's so warm, I wonder."
  },
  {
   "id": "GAVA_aina_kana:0036",
@@ -29,7 +29,7 @@
   "label": "an2003",
   "box": "message",
   "jp": "いいかんじかな。",
-  "en": ""
+  "en": "That feels nice, I wonder."
  },
  {
   "id": "GAVA_aina_kana:0046",
@@ -37,7 +37,7 @@
   "label": "an2004",
   "box": "message",
   "jp": "このままなでられて[n]いたいかな。",
-  "en": ""
+  "en": "I want to stay here[n]and be petted, I wonder."
  },
  {
   "id": "GAVA_aina_kana:005E",
@@ -45,7 +45,7 @@
   "label": "an2005",
   "box": "message",
   "jp": "しあわせかな。",
-  "en": ""
+  "en": "This is happiness, I wonder."
  },
  {
   "id": "GAVA_aina_kana:006D",
@@ -53,7 +53,7 @@
   "label": "an2006",
   "box": "message",
   "jp": "なでるのが[n]じょうずかな。",
-  "en": ""
+  "en": "You're good at[n]petting, I wonder."
  },
  {
   "id": "GAVA_aina_kana:0082",
@@ -61,7 +61,7 @@
   "label": "an2007",
   "box": "message",
   "jp": "もうすこし[n]なでてほしいかな。",
-  "en": ""
+  "en": "I'd like you to pet me[n]a little more, I wonder."
  },
  {
   "id": "GAVA_aina_kana:0099",
@@ -69,7 +69,7 @@
   "label": "an2008",
   "box": "message",
   "jp": "ありがとうかな。",
-  "en": ""
+  "en": "Thank you, I wonder."
  },
  {
   "id": "GAVA_aina_kana:00A9",
@@ -77,6 +77,6 @@
   "label": "an2009",
   "box": "message",
   "jp": "うれしいかな。",
-  "en": ""
+  "en": "I'm so glad, I wonder."
  }
 ]

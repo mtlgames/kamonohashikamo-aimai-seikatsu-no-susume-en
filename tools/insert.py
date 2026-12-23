@@ -11,7 +11,7 @@ import struct
 from pathlib import Path
 
 import ndspy.code
-from PIL import Image
+from PIL import Image, ImageChops
 
 import codestr
 import extract
@@ -26,15 +26,26 @@ SPACE = 5              # advance of U+0020, which the dump's font lacks
 MARKER = "The quick brown fox jumps over the lazy dog. "
 CODES = r"@[a-z]\d+"
 PRINTF = r"%[0-9]*l?[ds]"
+# a second, condensed Latin alphabet for names too long for their list, in the cells of the first 95 kanji (no text left
+# uses them): U+0020-U+007E -> 亜...
+NARROW = {0x20 + i: ord(c) for i, c in enumerate(bytes(b for i in range(94) for b in (0x88, 0x9F + i)).decode("cp932") + "院")}
+NARROW_BOXES = {"item_name", "snack_name"}
+NARROW_SCALE = 0.7
 
 
 def entries():
     return [e for p in sorted(extract.SCRIPT.rglob("*.json")) for e in json.loads(p.read_text(encoding="utf-8"))]
 
 
-def english():
-    """id -> English, only where there is some."""
-    return {e["id"]: e["en"] for e in entries() if e["en"]}
+def condensed(group, text, metrics, px):
+    """The text in condensed letters if it is a name wider than px, else as it is."""
+    return text.translate(NARROW) if group in NARROW_BOXES and metrics.line(text) > px else text
+
+
+def english(metrics):
+    """id -> English as it goes into the ROM, only where there is some."""
+    box = boxes()
+    return {e["id"]: condensed(e["box"], e["en"], metrics, box[e["box"]].px) for e in entries() if e["en"]}
 
 
 Box = collections.namedtuple("Box", "px shot lines bytes note")
@@ -52,20 +63,34 @@ def boxes():
 
 def latin(data):
     """kamo.NFTR with proportional Latin letters, ASCII and full-width (typed names hold those): each one's advance is
-    its ink plus one pixel. ' and " are the comma raised to the capitals' height; the dump's are thin and too high."""
+    its ink plus one pixel. ' and " are the comma raised to the capitals' height; the dump's are thin and too high. - is drawn
+    two pixels longer: the dump's reads as a dot."""
     f = nftr.Nftr(data)
     comma = f.glyph(f.map[ord(",")])
     left, top, right, bottom = comma.getbbox()
+    dash = f.glyph(f.map[ord("-")])
+    cells = {}
     for code, marks in ((ord("'"), 1), (ord('"'), 2)):
-        cell = Image.new("L", comma.size)
+        cells[code] = Image.new("L", comma.size)
         for k in range(marks):
-            cell.paste(comma.crop((left, top, right, bottom)), (k * (right - left + 1), 2))
+            cells[code].paste(comma.crop((left, top, right, bottom)), (k * (right - left + 1), 2))
+    cells[ord("-")] = ImageChops.lighter(dash, ImageChops.lighter(ImageChops.offset(dash, 1, 0), ImageChops.offset(dash, 2, 0)))
+    for code in range(0x21, 0x7F):
+        cell = cells.get(code) or f.glyph(f.map[code])
+        slim = Image.new("L", cell.size)
+        if ink := cell.getbbox():
+            wide = ink[2] - ink[0]
+            stem = cell.crop((ink[0], 0, ink[2], f.ch)).resize((round(wide * NARROW_SCALE) if wide > 3 else wide, f.ch), Image.BOX)
+            slim.paste(stem.point(lambda p: min(255, int(p * 1.25) + 42)), (0, 0))  # thinned strokes back to full weight
+        cells[NARROW[code]] = slim
+    for code, cell in cells.items():
         value = 0
         for p in cell.getdata():
             value = value << 2 | p // 85
         at = f.map[code] * f.cell
         f.bits = f.bits[:at] + (value << -2 * f.cw * f.ch % 8).to_bytes(f.cell, "big") + f.bits[at + f.cell:]
-    for code in [*range(0x21, 0x7F), *range(0xFF01, 0xFF5F)]:
+    f.widths[f.map[NARROW[0x20]]] = (0, 0, SPACE - 2)
+    for code in [*range(0x21, 0x7F), *range(0xFF01, 0xFF5F), *(NARROW[c] for c in range(0x21, 0x7F))]:
         g = f.map.get(code)
         if g is None:
             continue

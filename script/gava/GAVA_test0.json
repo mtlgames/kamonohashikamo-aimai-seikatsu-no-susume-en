@@ -5,7 +5,7 @@
   "label": "LB_KAMO",
   "box": "message",
   "jp": "こんにちはかも",
-  "en": ""
+  "en": "Hello, maybe"
  },
  {
   "id": "GAVA_test0:0020",
@@ -13,7 +13,7 @@
   "label": "LB_DASU",
   "box": "message",
   "jp": "おなかすいたダス",
-  "en": ""
+  "en": "I'm hungry, dasu."
  },
  {
   "id": "GAVA_test0:0031",
@@ -21,7 +21,7 @@
   "label": "LB_KANA",
   "box": "message",
   "jp": "よんだかな？",
-  "en": ""
+  "en": "Did you call me, I wonder?"
  },
  {
   "id": "GAVA_test0:003E",
@@ -29,7 +29,7 @@
   "label": "LB_NA",
   "box": "message",
   "jp": "おはようございますなの～",
-  "en": ""
+  "en": "Good morning, nano~!"
  },
  {
   "id": "GAVA_test0:0051",
@@ -37,6 +37,6 @@
   "label": "LB_NO",
   "box": "message",
   "jp": "こんにちはなの～",
-  "en": ""
+  "en": "Hello, nano~!"
  }
 ]

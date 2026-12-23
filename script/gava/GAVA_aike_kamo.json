@@ -5,7 +5,7 @@
   "label": "ak0000",
   "box": "message",
   "jp": "あたまになにかとまったかも？",
-  "en": ""
+  "en": "Did something land[n]on my head, maybe?"
  },
  {
   "id": "GAVA_aike_kamo:001D",
@@ -13,7 +13,7 @@
   "label": "ak0001",
   "box": "message",
   "jp": "きょうは[n]けのちょうしが[n]いいかも。",
-  "en": ""
+  "en": "My fur is in good[n]shape today, maybe."
  },
  {
   "id": "GAVA_aike_kamo:0037",
@@ -21,7 +21,7 @@
   "label": "ak0002",
   "box": "message",
   "jp": "なにかがのびたかも。",
-  "en": ""
+  "en": "Something got[n]longer, maybe."
  },
  {
   "id": "GAVA_aike_kamo:0049",
@@ -29,7 +29,7 @@
   "label": "ak0003",
   "box": "message",
   "jp": "それをひっぱっても[n]たべられないかも。",
-  "en": ""
+  "en": "You can pull on that, but[n]you can't eat it, maybe."
  },
  {
   "id": "GAVA_aike_kamo:0064",
@@ -37,7 +37,7 @@
   "label": "ak0004",
   "box": "message",
   "jp": "そこは[n]まいにちトリートメント[n]しているかも。",
-  "en": ""
+  "en": "I use conditioner on that[n]spot every day, maybe."
  },
  {
   "id": "GAVA_aike_kamo:0083",
@@ -45,7 +45,7 @@
   "label": "ak0005",
   "box": "message",
   "jp": "あそんでいるかも？",
-  "en": ""
+  "en": "Are you playing, maybe?"
  },
  {
   "id": "GAVA_aike_kamo:0094",
@@ -53,7 +53,7 @@
   "label": "ak0006",
   "box": "message",
   "jp": "よんだかも？",
-  "en": ""
+  "en": "Did you call me, maybe?"
  },
  {
   "id": "GAVA_aike_kamo:00A2",
@@ -61,7 +61,7 @@
   "label": "ak0007",
   "box": "message",
   "jp": "スキンシップかも。",
-  "en": ""
+  "en": "This is bonding time, maybe."
  },
  {
   "id": "GAVA_aike_kamo:00B3",
@@ -69,7 +69,7 @@
   "label": "ak0008",
   "box": "message",
   "jp": "きょうの[n]ヘアスタイルは[n]まあまあかも。",
-  "en": ""
+  "en": "Today's hairstyle[n]is so-so, maybe."
  },
  {
   "id": "GAVA_aike_kamo:00CF",
@@ -77,7 +77,7 @@
   "label": "ak0009",
   "box": "message",
   "jp": "ももっ？",
-  "en": ""
+  "en": "Momo?"
  },
  {
   "id": "GAVA_aike_kamo:00DB",
@@ -85,6 +85,6 @@
   "label": "ak0010",
   "box": "message",
   "jp": "きょうのヘアスタイルは[n]かんぺきかも。",
-  "en": ""
+  "en": "Today's hairstyle[n]is perfect, maybe."
  }
 ]

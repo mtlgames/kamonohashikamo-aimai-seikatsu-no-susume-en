@@ -85,7 +85,17 @@ def test_latin_font(dump):
         assert advance == (ink[2] - ink[0] + 1 if ink else insert.SPACE) and left == (-ink[0] if ink else 0), hex(code)
     assert new.widths[new.map[0x3042]] == old.widths[old.map[0x3042]]
     changed = [g for g in range(old.count) if old.bits[g * old.cell:(g + 1) * old.cell] != new.bits[g * new.cell:(g + 1) * new.cell]]
-    assert sorted(changed) == sorted(new.map[ord(c)] for c in "'\"")
+    slim = set(insert.NARROW.values())
+    assert len(slim) == 95 and set(changed) - {new.map[c] for c in slim} == {new.map[ord(c)] for c in "'\"-"}
+
+
+def test_only_a_name_over_its_box_is_condensed():
+    m = build.latin_metrics()
+    long = "Headphones Kamo Sticker"
+    slim = insert.condensed("item_name", long, m, 166)
+    assert m.line(long) > 166 >= m.line(slim) and slim != long and len(slim.encode("cp932")) == 2 * len(long)
+    assert insert.condensed("item_name", "Blue Vase", m, 166) == "Blue Vase"
+    assert insert.condensed("message", long * 3, m, 166) == long * 3
 
 
 def test_patches_go_in_once(dump):

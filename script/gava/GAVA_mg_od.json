@@ -5,7 +5,7 @@
   "label": "af_od",
   "box": "message",
   "jp": "おだんごが[n]おいしくできたかな。",
-  "en": ""
+  "en": "The dango turned[n]out tasty, I wonder."
  },
  {
   "id": "GAVA_mg_od:0017",
@@ -13,7 +13,7 @@
   "label": "af_od",
   "box": "message",
   "jp": "われながら[n]うまくいったダス。",
-  "en": ""
+  "en": "They came out well, if I[n]do say so myself, dasu."
  },
  {
   "id": "GAVA_mg_od:0027",
@@ -21,7 +21,7 @@
   "label": "af_od",
   "box": "message",
   "jp": "ダスはどうして[n]こんなにりょうりが[n]じょうずなのかな？",
-  "en": ""
+  "en": "Why is Dasu so good[n]at cooking, I wonder?"
  },
  {
   "id": "GAVA_mg_od:0043",
@@ -29,7 +29,7 @@
   "label": "af_od",
   "box": "message",
   "jp": "それほどでも[n]ないダス。",
-  "en": ""
+  "en": "Oh, I'm not that good, dasu."
  },
  {
   "id": "GAVA_mg_od:0050",
@@ -37,7 +37,7 @@
   "label": "af_od",
   "box": "message",
   "jp": "じつは…",
-  "en": ""
+  "en": "Actually..."
  },
  {
   "id": "GAVA_mg_od:0055",
@@ -45,7 +45,7 @@
   "label": "af_od",
   "box": "message",
   "jp": "[n]このごろ、おだんごのみせで[n]しゅぎょうをしているダス。",
-  "en": ""
+  "en": "[n]I've been training at a[n]dango shop lately, dasu."
  },
  {
   "id": "GAVA_mg_od:0072",
@@ -53,7 +53,7 @@
   "label": "af_od",
   "box": "message",
   "jp": "すごいかな～",
-  "en": ""
+  "en": "That's amazing, I wonder~"
  },
  {
   "id": "GAVA_mg_od:0079",
@@ -61,7 +61,7 @@
   "label": "af_od",
   "box": "message",
   "jp": "よかったら、[n]こんどおみせに[n]きてほしいダス。",
-  "en": ""
+  "en": "If you like, please come by[n]the shop sometime, dasu."
  },
  {
   "id": "GAVA_mg_od:0091",
@@ -69,7 +69,7 @@
   "label": "af_od",
   "box": "message",
   "jp": "いま、ひとでがたりなくて…[n]てつだってもらえると[n]うれしいダス。",
-  "en": ""
+  "en": "We're short of hands[n]right now... I'd be happy if[n]you could help out, dasu."
  },
  {
   "id": "GAVA_mg_od:00B2",
@@ -77,7 +77,7 @@
   "label": "af_od",
   "box": "message",
   "jp": "ぜひいくかな。",
-  "en": ""
+  "en": "I'd love to come, I wonder."
  },
  {
   "id": "GAVA_mg_od:00BA",
@@ -85,7 +85,7 @@
   "label": "af_od",
   "box": "message",
   "jp": "「おだんごゲーム」が[n]あそべるようになったよ。",
-  "en": ""
+  "en": "You can now play the[n]game \"Dango Game\"!"
  },
  {
   "id": "GAVA_mg_od:00D2",
@@ -93,6 +93,6 @@
   "label": "af_od",
   "box": "message",
   "jp": "メニューの「ゲーム」から[n]「おだんごゲーム」を[n]えらんであそんでね。",
-  "en": ""
+  "en": "Choose \"Games\" from[n]the menu, then \"Dango[n]Game\" to play."
  }
 ]

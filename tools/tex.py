@@ -128,8 +128,17 @@ def decode(tex, fmt, w, h, pal, c0, info=None):
     return np.dstack([rgb(pal[idx[:w * h]]).reshape(h, w, 3), a[:w * h].reshape(h, w)])
 
 
+Slot = collections.namedtuple("Slot", "name pal fmt w h base size info c0 palbase palend")
+
+
 def textures(d):
     """(name, palette name, format, width, height, texture data offset in d, RGBA array or None)"""
+    for s, im in slots(d):
+        yield s.name, s.pal, s.fmt, s.w, s.h, s.base, im
+
+
+def slots(d):
+    """(Slot, RGBA array) per texture; Slot's base, info (block data of format 5), palbase and palend are offsets in d."""
     b = blocks(d)
     if b"TEX0" not in b:
         return
@@ -153,7 +162,10 @@ def textures(d):
         info = d[info4 + off // 2:info4 + off // 2 + size // 2] if fmt == 5 else None
         for pn in want or [""]:
             pal = np.frombuffer(d[paldata + byname.get(pn, 0):len(d) // 2 * 2], "<u2") if pn else np.zeros(256, "<u2")
-            yield name, pn, fmt, w, h, base, decode(d[base:base + size], fmt, w, h, pal, c0, info)
+            at = byname.get(pn, 0)
+            end = min([o for o in byname.values() if o > at] + [t + struct.unpack_from("<I", d, t + 4)[0] - paldata])
+            yield Slot(name, pn, fmt, w, h, base, size, info4 + off // 2, c0, paldata + at, paldata + end), \
+                decode(d[base:base + size], fmt, w, h, pal, c0, info)
 
 
 def main():

@@ -5,7 +5,7 @@
   "label": "stut_kamo1",
   "box": "message",
   "jp": "ここは、はたけかも。",
-  "en": ""
+  "en": "This is the field, maybe."
  },
  {
   "id": "GAVA_satu_kamo:0021",
@@ -13,7 +13,7 @@
   "label": "stut_kamo2",
   "box": "message",
   "jp": "しょくぶつのたねは、[n]コンビニでかうといいかも。",
-  "en": ""
+  "en": "You can buy plant seeds[n]at the convenience[n]store, maybe."
  },
  {
   "id": "GAVA_satu_kamo:0045",
@@ -21,7 +21,7 @@
   "label": "stut_kamo3",
   "box": "message",
   "jp": "はたけのそうさは、[n]あいまいせいかつと[n]にているかも。",
-  "en": ""
+  "en": "The controls in the[n]field are like the ones[n]in Vague Life, maybe."
  },
  {
   "id": "GAVA_satu_kamo:0061",
@@ -29,7 +29,7 @@
   "label": "stut_kamo3",
   "box": "message",
   "jp": "スプリンクラーやしょくぶつに[n]ちかよってからタッチすると、[n]いろいろできるかも。",
-  "en": ""
+  "en": "Move close to a sprinkler or[n]a plant, then touch it to do[n]all sorts of things, maybe."
  },
  {
   "id": "GAVA_satu_kamo:0095",
@@ -37,7 +37,7 @@
   "label": "stut_kamo4",
   "box": "message",
   "jp": "しょくぶつは、だいたい[n]すうじつでみのるかも。",
-  "en": ""
+  "en": "Most plants bear fruit[n]in a few days, maybe."
  },
  {
   "id": "GAVA_satu_kamo:00AD",
@@ -45,7 +45,7 @@
   "label": "stut_kamo4",
   "box": "message",
   "jp": "みのったしょくぶつに[n]ちかづいてタッチすれば[n]しゅうかくできるかも。",
-  "en": ""
+  "en": "When a plant has fruit,[n]move close and touch it[n]to harvest it, maybe."
  },
  {
   "id": "GAVA_satu_kamo:00DB",
@@ -53,7 +53,7 @@
   "label": "stut_kamo5",
   "box": "message",
   "jp": "くさは、みをしゅうかくすると[n]なくなるかも。",
-  "en": ""
+  "en": "Small plants disappear[n]once you harvest[n]their fruit, maybe."
  },
  {
   "id": "GAVA_satu_kamo:00F2",
@@ -61,7 +61,7 @@
   "label": "stut_kamo5",
   "box": "message",
   "jp": "きは、みをしゅうかくしても[n]のこるかも？",
-  "en": ""
+  "en": "Trees stay even[n]after you harvest[n]their fruit, maybe?"
  },
  {
   "id": "GAVA_satu_kamo:011C",
@@ -69,7 +69,7 @@
   "label": "st0000",
   "box": "message",
   "jp": "はたけのしょくぶつは[n]だいちのめぐみかも。",
-  "en": ""
+  "en": "The plants in the[n]field are a gift from[n]the earth, maybe."
  },
  {
   "id": "GAVA_satu_kamo:0139",
@@ -77,7 +77,7 @@
   "label": "st0001",
   "box": "message",
   "jp": "くだもののつまみぐいは、[n]たぶんしないかも。",
-  "en": ""
+  "en": "I probably won't sneak a[n]bite of the fruit, maybe."
  },
  {
   "id": "GAVA_satu_kamo:0157",
@@ -85,7 +85,7 @@
   "label": "st0002",
   "box": "message",
   "jp": "はたけのオーナーとして[n]みまわりをするかも。",
-  "en": ""
+  "en": "As the owner of the[n]field, I'm making my[n]rounds, maybe."
  },
  {
   "id": "GAVA_satu_kamo:0175",
@@ -93,7 +93,7 @@
   "label": "st0003",
   "box": "message",
   "jp": "ねむいかも…。",
-  "en": ""
+  "en": "I'm sleepy, maybe..."
  },
  {
   "id": "GAVA_satu_kamo:017D",
@@ -101,7 +101,7 @@
   "label": "st0003",
   "box": "message",
   "jp": "…………。",
-  "en": ""
+  "en": "............"
  },
  {
   "id": "GAVA_satu_kamo:0183",
@@ -109,7 +109,7 @@
   "label": "st0003",
   "box": "message",
   "jp": "メニューをとじた[n]じょうたいで…",
-  "en": ""
+  "en": "When the menu is closed..."
  },
  {
   "id": "GAVA_satu_kamo:0194",
@@ -117,7 +117,7 @@
   "label": "st0003",
   "box": "message",
   "jp": "じゅうじボタンで[n]カーソルをうごかし、[n]Ａボタンでけっていすれば…",
-  "en": ""
+  "en": "Move the cursor with the[n]+Control Pad and confirm[n]with the A Button..."
  },
  {
   "id": "GAVA_satu_kamo:01B6",
@@ -125,7 +125,7 @@
   "label": "st0003",
   "box": "message",
   "jp": "しょくぶつやスプリンクラーを[n]えらびやすいだろう…。",
-  "en": ""
+  "en": "And plants and sprinklers[n]shall be easier to select..."
  },
  {
   "id": "GAVA_satu_kamo:01D1",
@@ -133,7 +133,7 @@
   "label": "st0003",
   "box": "message",
   "jp": "…もももっ？",
-  "en": ""
+  "en": "...Momomo?"
  },
  {
   "id": "GAVA_satu_kamo:01D8",
@@ -141,7 +141,7 @@
   "label": "st0003",
   "box": "message",
   "jp": "いま、なにかのおつげをきく[n]ゆめをみていたかも…。",
-  "en": ""
+  "en": "Just now, I was dreaming[n]that I heard some kind[n]of prophecy, maybe..."
  },
  {
   "id": "GAVA_satu_kamo:01F9",
@@ -149,7 +149,7 @@
   "label": "st0004",
   "box": "message",
   "jp": "メロンをそだてたいかも。",
-  "en": ""
+  "en": "I want to grow[n]melons, maybe."
  },
  {
   "id": "GAVA_satu_kamo:0216",
@@ -157,7 +157,7 @@
   "label": "atf11_000",
   "box": "message",
   "jp": "あぶないから[n]はしらないようにするかも。",
-  "en": ""
+  "en": "Running is dangerous, so[n]please don't run, maybe."
  },
  {
   "id": "GAVA_satu_kamo:022B",
@@ -165,7 +165,7 @@
   "label": "atf11_000",
   "box": "message",
   "jp": "わかったの～。",
-  "en": ""
+  "en": "Okay, nano~!"
  },
  {
   "id": "GAVA_satu_kamo:0233",
@@ -173,7 +173,7 @@
   "label": "atf11_000",
   "box": "message",
   "jp": "まかせてなの～。",
-  "en": ""
+  "en": "Leave it to us, nano~!"
  },
  {
   "id": "GAVA_satu_kamo:0246",
@@ -181,7 +181,7 @@
   "label": "atf11_001",
   "box": "message",
   "jp": "しぜんとふれあうかも。",
-  "en": ""
+  "en": "Let's get in touch[n]with nature, maybe."
  },
  {
   "id": "GAVA_satu_kamo:0252",
@@ -189,7 +189,7 @@
   "label": "atf11_001",
   "box": "message",
   "jp": "ふれあうってなんなの？",
-  "en": ""
+  "en": "What does \"get in[n]touch\" mean, nano?"
  },
  {
   "id": "GAVA_satu_kamo:025E",
@@ -197,7 +197,7 @@
   "label": "atf11_001",
   "box": "message",
   "jp": "ももっ？",
-  "en": ""
+  "en": "Momo?"
  },
  {
   "id": "GAVA_satu_kamo:0263",
@@ -205,7 +205,7 @@
   "label": "atf11_001",
   "box": "message",
   "jp": "おしえてほしいの～。",
-  "en": ""
+  "en": "Please tell us, nano~!"
  },
  {
   "id": "GAVA_satu_kamo:026E",
@@ -213,7 +213,7 @@
   "label": "atf11_001",
   "box": "message",
   "jp": "も………。",
-  "en": ""
+  "en": "Mo..."
  },
  {
   "id": "GAVA_satu_kamo:0274",
@@ -221,7 +221,7 @@
   "label": "atf11_001",
   "box": "message",
   "jp": "と…ともだちになると[n]いういみかも。",
-  "en": ""
+  "en": "I-It means becoming[n]friends, maybe."
  },
  {
   "id": "GAVA_satu_kamo:0287",
@@ -229,6 +229,6 @@
   "label": "atf11_001",
   "box": "message",
   "jp": "しぜんと[n]おともだちになるの～。",
-  "en": ""
+  "en": "We'll be friends with[n]nature, nano~!"
  }
 ]

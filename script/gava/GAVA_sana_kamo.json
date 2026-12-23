@@ -5,7 +5,7 @@
   "label": "an0000",
   "box": "message",
   "jp": "くすぐったいかも？",
-  "en": ""
+  "en": "That tickles, maybe?"
  },
  {
   "id": "GAVA_sana_kamo:0018",
@@ -13,7 +13,7 @@
   "label": "an0001",
   "box": "message",
   "jp": "てれるかも。",
-  "en": ""
+  "en": "You're making[n]me blush, maybe."
  },
  {
   "id": "GAVA_sana_kamo:0026",
@@ -21,7 +21,7 @@
   "label": "an0002",
   "box": "message",
   "jp": "なでられたかも？",
-  "en": ""
+  "en": "Did I just get[n]petted, maybe?"
  },
  {
   "id": "GAVA_sana_kamo:0036",
@@ -29,7 +29,7 @@
   "label": "an0003",
   "box": "message",
   "jp": "きもちいいかも。",
-  "en": ""
+  "en": "That feels good, maybe."
  },
  {
   "id": "GAVA_sana_kamo:0046",
@@ -37,7 +37,7 @@
   "label": "an0004",
   "box": "message",
   "jp": "もうすこしみぎを[n]なでてほしいかも。",
-  "en": ""
+  "en": "I'd like you to pet[n]me a little more to[n]the right, maybe."
  },
  {
   "id": "GAVA_sana_kamo:0060",
@@ -45,7 +45,7 @@
   "label": "an0005",
   "box": "message",
   "jp": "ずっとなでられて[n]いたいかも。",
-  "en": ""
+  "en": "I want to be petted[n]forever, maybe."
  },
  {
   "id": "GAVA_sana_kamo:0077",
@@ -53,7 +53,7 @@
   "label": "an0006",
   "box": "message",
   "jp": "しあわせかも。",
-  "en": ""
+  "en": "This is happiness, maybe."
  },
  {
   "id": "GAVA_sana_kamo:0086",
@@ -61,7 +61,7 @@
   "label": "an0007",
   "box": "message",
   "jp": "なでかたに[n]キラリとひかるものを[n]かんじるかも。",
-  "en": ""
+  "en": "I sense a spark of brilliance[n]in the way you pet, maybe."
  },
  {
   "id": "GAVA_sana_kamo:00A6",
@@ -69,7 +69,7 @@
   "label": "an0008",
   "box": "message",
   "jp": "ごきげんかも。",
-  "en": ""
+  "en": "I'm in a great[n]mood, maybe."
  },
  {
   "id": "GAVA_sana_kamo:00B5",
@@ -77,7 +77,7 @@
   "label": "an0009",
   "box": "message",
   "jp": "なでるのは[n]いいことかも。",
-  "en": ""
+  "en": "Petting is a good[n]thing, maybe."
  },
  {
   "id": "GAVA_sana_kamo:00CA",
@@ -85,7 +85,7 @@
   "label": "an0010",
   "box": "message",
   "jp": "もっとなでても[n]ＯＫかも。",
-  "en": ""
+  "en": "It's OK to pet[n]me more, maybe."
  },
  {
   "id": "GAVA_sana_kamo:00DF",
@@ -93,7 +93,7 @@
   "label": "an0011",
   "box": "message",
   "jp": "ありがとかも。",
-  "en": ""
+  "en": "Thank you, maybe."
  },
  {
   "id": "GAVA_sana_kamo:00EE",
@@ -101,7 +101,7 @@
   "label": "an0012",
   "box": "message",
   "jp": "うれしいかも。",
-  "en": ""
+  "en": "I'm so glad, maybe."
  },
  {
   "id": "GAVA_sana_kamo:00FD",
@@ -109,7 +109,7 @@
   "label": "an0013",
   "box": "message",
   "jp": "ほんじつの[n]なでうらないを[n]するかも。",
-  "en": ""
+  "en": "I'll read today's petting[n]fortune, maybe."
  },
  {
   "id": "GAVA_sana_kamo:011A",
@@ -117,7 +117,7 @@
   "label": "an0013_1",
   "box": "message",
   "jp": "じょうねつてきな[n]なでかたをする[n]$001には…",
-  "en": ""
+  "en": "For $001, who[n]has a passionate[n]way of petting..."
  },
  {
   "id": "GAVA_sana_kamo:0133",
@@ -125,7 +125,7 @@
   "label": "an0013_1",
   "box": "message",
   "jp": "おもわぬこううんが[n]やってくるかも。",
-  "en": ""
+  "en": "Unexpected good luck[n]is on its way, maybe."
  },
  {
   "id": "GAVA_sana_kamo:014F",
@@ -133,7 +133,7 @@
   "label": "an0013_2",
   "box": "message",
   "jp": "やさしい[n]なでかたをする[n]$001は…",
-  "en": ""
+  "en": "$001, who has a[n]gentle way of petting..."
  },
  {
   "id": "GAVA_sana_kamo:0163",
@@ -141,7 +141,7 @@
   "label": "an0013_2",
   "box": "message",
   "jp": "ともだちと[n]もっとなかよくなれるかも。",
-  "en": ""
+  "en": "could grow even closer[n]to a friend, maybe."
  },
  {
   "id": "GAVA_sana_kamo:0180",
@@ -149,7 +149,7 @@
   "label": "an0013_3",
   "box": "message",
   "jp": "こせいてきな[n]なでかたをする[n]$001は…",
-  "en": ""
+  "en": "$001, who has a[n]unique way of petting..."
  },
  {
   "id": "GAVA_sana_kamo:0196",
@@ -157,7 +157,7 @@
   "label": "an0013_3",
   "box": "message",
   "jp": "あたらしいことに[n]チャレンジすると[n]いいかも。",
-  "en": ""
+  "en": "would do well to try[n]something new, maybe."
  },
  {
   "id": "GAVA_sana_kamo:01B7",
@@ -165,7 +165,7 @@
   "label": "an0013_4",
   "box": "message",
   "jp": "いいかんじの[n]なでかたをする[n]$001には…",
-  "en": ""
+  "en": "For $001, who has a[n]very nice way of petting..."
  },
  {
   "id": "GAVA_sana_kamo:01CE",
@@ -173,7 +173,7 @@
   "label": "an0013_4",
   "box": "message",
   "jp": "いっぱいポイントを[n]あげるかも！",
-  "en": ""
+  "en": "I might just give lots[n]of points, maybe!"
  },
  {
   "id": "GAVA_sana_kamo:01E6",
@@ -181,7 +181,7 @@
   "label": "an0014",
   "box": "message",
   "jp": "いまのなでかたは[n]さいこうかも！",
-  "en": ""
+  "en": "The way you petted[n]me just now was the[n]best, maybe!"
  },
  {
   "id": "GAVA_sana_kamo:01FE",
@@ -189,7 +189,7 @@
   "label": "an0015",
   "box": "message",
   "jp": "きゅうきょくの[n]なでかたかも。",
-  "en": ""
+  "en": "That was the ultimate[n]way of petting, maybe."
  },
  {
   "id": "GAVA_sana_kamo:0215",
@@ -197,7 +197,7 @@
   "label": "an0016",
   "box": "message",
   "jp": "なでられるのは[n]すきかも。",
-  "en": ""
+  "en": "I like being petted, maybe."
  },
  {
   "id": "GAVA_sana_kamo:022A",
@@ -205,6 +205,6 @@
   "label": "an0017",
   "box": "message",
   "jp": "なでられると[n]しっぽがゆれるかも。",
-  "en": ""
+  "en": "My tail wags when[n]I'm petted, maybe."
  }
 ]

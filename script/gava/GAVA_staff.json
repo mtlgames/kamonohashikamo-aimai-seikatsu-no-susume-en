@@ -4,174 +4,174 @@
   "label": "staff",
   "box": "credits",
   "jp": "@c10げんあん[n]キャラクターデザイン@c1[n]あべ　ちあき",
-  "en": ""
+  "en": "@c10Original Concept[n]Character Design@c1[n]Chiaki Abe"
  },
  {
   "id": "GAVA_staff:0024",
   "label": "staff",
   "box": "credits",
   "jp": "@c10ディレクター@c1[n]こじま　さきこ",
-  "en": ""
+  "en": "@c10Director@c1[n]Sakiko Kojima"
  },
  {
   "id": "GAVA_staff:003A",
   "label": "staff",
   "box": "credits",
   "jp": "@c10きかく@c1[n]こじま　さきこ[n]きくち　まこと[n]いしかわ　けんじ",
-  "en": ""
+  "en": "@c10Planning@c1[n]Sakiko Kojima[n]Makoto Kikuchi[n]Kenji Ishikawa"
  },
  {
   "id": "GAVA_staff:005E",
   "label": "staff",
   "box": "credits",
   "jp": "@c10グラフィックリーダー@c1[n]たかやま　しゅうご",
-  "en": ""
+  "en": "@c10Lead Graphic Artist@c1[n]Shugo Takayama"
  },
  {
   "id": "GAVA_staff:007A",
   "label": "staff",
   "box": "credits",
   "jp": "@c10グラフィック@c1[n]たかやま　しゅうご[n]こさか　みのる[n]うえの　ようすけ[n]ひやま　たつき[n]はしもと　ひとみ[n]りー　ぐうりゅう",
-  "en": ""
+  "en": "@c10Graphics@c1[n]Shugo Takayama[n]Minoru Kosaka[n]Yosuke Ueno[n]Tatsuki Hiyama[n]Hitomi Hashimoto[n]Guryu Lee"
  },
  {
   "id": "GAVA_staff:00BD",
   "label": "staff",
   "box": "credits",
   "jp": "@c10グラフィック@c1[n]いたがき　ようせい[n]ジェーソン　ジョン[n]うちだ　えり[n]おかざき　あきひろ[n]くろす　ありさ[n]さとう　たかゆき",
-  "en": ""
+  "en": "@c10Graphics@c1[n]Yosei Itagaki[n]Jason John[n]Eri Uchida[n]Akihiro Okazaki[n]Arisa Kurosu[n]Takayuki Sato"
  },
  {
   "id": "GAVA_staff:0101",
   "label": "staff",
   "box": "credits",
   "jp": "@c10メインプログラム@c1[n]ひだか　けんいちろう",
-  "en": ""
+  "en": "@c10Main Programmer@c1[n]Kenichiro Hidaka"
  },
  {
   "id": "GAVA_staff:011C",
   "label": "staff",
   "box": "credits",
   "jp": "@c10プログラム@c1[n]あさだ　かつあき[n]たけい　かずき",
-  "en": ""
+  "en": "@c10Programmers@c1[n]Katsuaki Asada[n]Kazuki Takei"
  },
  {
   "id": "GAVA_staff:013A",
   "label": "staff",
   "box": "credits",
   "jp": "@c10スーパーバイザー@c1[n]いしい　せいいち[n]きたむら　ちえこ[n]やまもと　よしひろ[n]たかはし　ひろし",
-  "en": ""
+  "en": "@c10Supervisors@c1[n]Seiichi Ishii[n]Chieko Kitamura[n]Yoshihiro Yamamoto[n]Hiroshi Takahashi"
  },
  {
   "id": "GAVA_staff:016F",
   "label": "staff",
   "box": "credits",
   "jp": "@c10サウンド@c1[n]ＴＷＯＦＩＶＥ",
-  "en": ""
+  "en": "@c10Sound@c1[n]TWOFIVE"
  },
  {
   "id": "GAVA_staff:0183",
   "label": "staff",
   "box": "credits",
   "jp": "@c10スペシャルサンクス@c1[n]サンエックス[n]システムサービス[n]イマジニア",
-  "en": ""
+  "en": "@c10Special Thanks@c1[n]San-X[n]System Service[n]Imagineer"
  },
  {
   "id": "GAVA_staff:01AA",
   "label": "staff",
   "box": "credits",
   "jp": "@c10スペシャルサンクス@c1[n]キャラぱふぇ　へんしゅうぶ[n]さとう　とおる[n]ぬのかわ　なおと",
-  "en": ""
+  "en": "@c10Special Thanks@c1[n]Chara Parfait[n]Editorial Department[n]Toru Sato[n]Naoto Nunokawa"
  },
  {
   "id": "GAVA_staff:01DA",
   "label": "staff",
   "box": "credits",
   "jp": "@c10スペシャルサンクス@c1[n]すぎもと　しげき[n]ひらまつ　まさゆき[n]みわ　たつや[n]いしざわ　せいぞう",
-  "en": ""
+  "en": "@c10Special Thanks@c1[n]Shigeki Sugimoto[n]Masayuki Hiramatsu[n]Tatsuya Miwa[n]Seizo Ishizawa"
  },
  {
   "id": "GAVA_staff:020F",
   "label": "staff",
   "box": "credits",
   "jp": "@c10かんしゅう@c1[n]あべ　ちあき[n]ふるもち　ゆかこ[n]くぼた　あいみ",
-  "en": ""
+  "en": "@c10Editorial Supervision@c1[n]Chiaki Abe[n]Yukako Furumochi[n]Aimi Kubota"
  },
  {
   "id": "GAVA_staff:0234",
   "label": "staff",
   "box": "credits",
   "jp": "@c10はんけんかんり@c1[n]やました　たくのすけ",
-  "en": ""
+  "en": "@c10Rights Management@c1[n]Takunosuke Yamashita"
  },
  {
   "id": "GAVA_staff:024E",
   "label": "staff",
   "box": "credits",
   "jp": "@c10せんでん@c1[n]ふじもと　ひろこ[n]やぐち　やすゆき[n]きたしま　みきお",
-  "en": ""
+  "en": "@c10Publicity@c1[n]Hiroko Fujimoto[n]Yasuyuki Yaguchi[n]Mikio Kitashima"
  },
  {
   "id": "GAVA_staff:0275",
   "label": "staff",
   "box": "credits",
   "jp": "@c10えいぎょう@c1[n]もちづき　あきよし",
-  "en": ""
+  "en": "@c10Sales@c1[n]Akiyoshi Mochizuki"
  },
  {
   "id": "GAVA_staff:028C",
   "label": "staff",
   "box": "credits",
   "jp": "@c10えいぎょう[n]かどかわゲームス@c1[n]たかはし　こうぞう[n]おぐま　たかひろ[n]なかた　ひさえ[n]やまぞえ　としなお[n]のぐち　まさき",
-  "en": ""
+  "en": "@c10Sales[n]Kadokawa Games@c1[n]Kozo Takahashi[n]Takahiro Oguma[n]Hisae Nakata[n]Toshinao Yamazoe[n]Masaki Noguchi"
  },
  {
   "id": "GAVA_staff:02CF",
   "label": "staff",
   "box": "credits",
   "jp": "@c10アシスタント@c1[n]おおねた　りえ",
-  "en": ""
+  "en": "@c10Assistant@c1[n]Rie Oneta"
  },
  {
   "id": "GAVA_staff:02E5",
   "label": "staff",
   "box": "credits",
   "jp": "@c10アシスタントプロデューサー@c1[n]まるお　かなえ",
-  "en": ""
+  "en": "@c10Assistant Producer@c1[n]Kanae Maruo"
  },
  {
   "id": "GAVA_staff:0302",
   "label": "staff",
   "box": "credits",
   "jp": "@c10プロデューサー@c1[n]みやした　ともゆき",
-  "en": ""
+  "en": "@c10Producer@c1[n]Tomoyuki Miyashita"
  },
  {
   "id": "GAVA_staff:031B",
   "label": "staff",
   "box": "credits",
   "jp": "@c10とうかつプロデューサー@c1[n]すずき　のりみち[n]ふかがわ　ごろう",
-  "en": ""
+  "en": "@c10General Producers@c1[n]Norimichi Suzuki[n]Goro Fukagawa"
  },
  {
   "id": "GAVA_staff:0340",
   "label": "staff",
   "box": "credits",
   "jp": "@c10せいさくそうしき@c1[n]たかの　きよし",
-  "en": ""
+  "en": "@c10Executive Producer@c1[n]Kiyoshi Takano"
  },
  {
   "id": "GAVA_staff:0358",
   "label": "staff",
   "box": "credits",
   "jp": "@c10かいはつ@c1[n]かぶしきがいしゃ[n]キャトルコール",
-  "en": ""
+  "en": "@c10Development@c1[n]Cattle Call, Inc."
  },
  {
   "id": "GAVA_staff:0375",
   "label": "staff",
   "box": "credits",
   "jp": "@c10きかく・せいさく@c1[n]かぶしきがいしゃ[n]アスキー・メディアワークス",
-  "en": ""
+  "en": "@c10Planning & Production@c1[n]ASCII Media Works, Inc."
  }
 ]

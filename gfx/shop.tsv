@@ -1,0 +1,59 @@
+# Shop: banners, prompts, labels, buttons
+menu/idi100__idi100	clear	38,176,56,30	#ffffff
+menu/idi100__idi100	clear	94,176,80,8	#adceff
+menu/idi100__idi100	clear	94,184,80,8	#e7f7ff
+menu/idi100__idi100	clear	94,192,80,8	#adceff
+menu/idi100__idi100	clear	94,200,80,6	#e7f7ff
+menu/idi100__idi100	text	26,177,158,29	title size=24 fill=#4a84c6 line=#ffffff px=3	Furniture Shop
+menu/idi102__idi102	clear	32,145,166,7	#ffced6
+menu/idi102__idi102	clear	32,152,166,8	#ffeff7
+menu/idi102__idi102	clear	32,160,166,8	#ffced6
+menu/idi102__idi102	clear	32,168,166,6	#ffeff7
+menu/idi102__idi102	text	30,145,166,29	title size=24 fill=#ef6b8c line=#ffffff px=3	Fashion Shop
+menu/idi104__idi104	clear	34,141,165,21	#ffffff
+menu/idi104__idi104	clear	34,162,165,6	#cebdff
+menu/idi104__idi104	clear	34,168,165,6	#efefff
+menu/idi104__idi104	text	32,143,166,30	title size=24 fill=#847bbd line=#ffffff px=3	Deco Shop
+menu/idi106__idi106	clear	40,177,106,7	#b5f7ad
+menu/idi106__idi106	clear	40,184,106,8	#efffe7
+menu/idi106__idi106	clear	40,192,106,8	#b5f7ad
+menu/idi106__idi106	clear	40,200,106,6	#efffe7
+menu/idi106__idi106	text	40,177,102,29	title size=24 fill=#6b9c31 line=#ffffff px=3	Store
+menu/idi108__idi108	clear	24,175,208,1	#ffffef
+menu/idi108__idi108	clear	24,176,208,8	#f7d694
+menu/idi108__idi108	clear	24,184,208,8	#ffffef
+menu/idi108__idi108	clear	24,192,208,8	#f7d694
+menu/idi108__idi108	clear	24,200,208,6	#ffffef
+menu/idi108__idi108	text	24,177,208,29	title size=24 fill=#a58431 line=#ffffff px=3	Recycle Shop
+menu/idi110__idi110	clear	40,0,177,19	none
+menu/idi110__idi110	text	41,0,175,19	prompt size=14	Choose what to buy!
+menu/idi111__idi111	clear	40,0,177,19	none
+menu/idi111__idi111	text	41,0,175,19	prompt size=14	Choose what to sell!
+menu/idi113__idi113	clear	0,0,56,16	#e7de9c
+menu/idi113__idi113	text	0,0,56,16	button fill=#6b4242 line=#ffffef px=1.5	To Buy
+menu/idi119__idi119	clear	0,19,210,13	#ffffbd
+menu/idi119__idi119	clear	84,18,8,1	#ffffbd
+menu/idi119__idi119	clear	211,8,12,11	#ffffbd
+menu/idi119__idi119	text	15,19,80,13	button size=12 fill=#6b4239	You Have
+menu/idi119__idi119	text	97,19,112,13	button size=12 fill=#6b4239	Your Points
+menu/idi120__idi120	clear	0,0,106,16	#e7de9c
+menu/idi120__idi120	text	1,0,104,16	button fill=#6b4242 line=#ffffef px=1.5	Points Needed
+menu/idi121__idi121	clear	26,0,193,16	#e7de9c
+menu/idi121__idi121	text	32,0,72,16	button fill=#6b4242 line=#ffffef px=1.5	To Sell
+menu/idi121__idi121	text	118,0,96,16	button fill=#6b4242 line=#ffffef px=1.5	Points Earned
+menu/idi128__idi128	clear	28,5,26,16	#ffb5f7
+menu/idi128__idi128	text	29,4,25,18	button fill=#5a5229 line=#ffffff px=1.5	Buy
+menu/idi129__idi129	clear	28,5,26,16	#ffb5f7
+menu/idi129__idi129	text	29,4,25,18	button fill=#5a5229 line=#ffffff px=1.5	Sell
+menu/idi130__idi130	clear	18,5,36,16	#ffb5f7
+menu/idi130__idi130	text	18,4,36,18	button fill=#5a5229 line=#ffffff px=1.5	Cancel
+menu/idi135__idi135	clear	28,5,26,16	#a58c94
+menu/idi135__idi135	text	29,4,25,18	button fill=#ffffff line=#736339 px=1.5	Buy
+menu/idi136__idi136	clear	24,9,208,15	#ffe7ff
+menu/idi136__idi136	text	22,8,212,17	button size=13 fill=#6b4242	You can't carry any more.
+menu/idi137__idi137	clear	24,9,208,15	#ffe7ff
+menu/idi137__idi137	text	22,8,212,17	button size=13 fill=#6b4242	No points left to buy more.
+menu/idi160__idi160	clear	0,0,55,16	none
+menu/idi160__idi160	text	0,0,55,16	button fill=#6b4242 line=#fff7d6 px=1.5	Points
+menu/idi162__idi162	clear	24,9,208,15	#ffe7ff
+menu/idi162__idi162	text	22,8,212,17	button size=13 fill=#6b4242	Furniture in your room can't be sold.

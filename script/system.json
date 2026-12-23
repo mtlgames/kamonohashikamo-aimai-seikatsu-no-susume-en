@@ -3,295 +3,295 @@
   "id": "arm9:0208ABAC",
   "box": "dialog",
   "jp": "データにアクセス[n]できなかったよ。[n]でんげんをきって、[n]カードをさしこみなおしてね。",
-  "en": ""
+  "en": "Couldn't access the data.[n]Turn off the power and[n]reinsert the Game Card."
  },
  {
   "id": "arm9:0208AC3C",
   "box": "unused",
   "jp": "夜",
-  "en": ""
+  "en": "Night"
  },
  {
   "id": "arm9:0208AC40",
   "box": "unused",
   "jp": "昼",
-  "en": ""
+  "en": "Day"
  },
  {
   "id": "arm9:0208AC44",
   "box": "unused",
   "jp": "夕",
-  "en": ""
+  "en": "Evening"
  },
  {
   "id": "arm9:0208B25C",
   "box": "unused",
   "jp": "和風窓",
-  "en": ""
+  "en": "Japanese Window"
  },
  {
   "id": "arm9:0208B2B0",
   "box": "unused",
   "jp": "オフィス窓",
-  "en": ""
+  "en": "Office Window"
  },
  {
   "id": "arm9:0208B2BC",
   "box": "unused",
   "jp": "ごうかな窓",
-  "en": ""
+  "en": "Luxury Window"
  },
  {
   "id": "arm9:0208B2C8",
   "box": "unused",
   "jp": "お菓子の窓",
-  "en": ""
+  "en": "Candy Window"
  },
  {
   "id": "arm9:0208B2E4",
   "box": "unused",
   "jp": "デフォルトの窓",
-  "en": ""
+  "en": "Default Window"
  },
  {
   "id": "arm9:0207CF6C",
   "box": "comm_lost",
   "jp": "つうしんが[n]せつだんされました[n]タッチすると[n]でんげんをＯＦＦにします",
-  "en": ""
+  "en": "The connection[n]was cut off.[n]Touch the screen to[n]turn off the power."
  },
  {
   "id": "ov000:02150C80",
   "box": "count",
   "jp": "×%d",
-  "en": ""
+  "en": "×%d"
  },
  {
   "id": "ov000:02150C9C",
   "box": "count",
   "jp": "×%d",
-  "en": ""
+  "en": "×%d"
  },
  {
   "id": "ov000:02150CB8",
   "box": "count",
   "jp": "×%d",
-  "en": ""
+  "en": "×%d"
  },
  {
   "id": "ov000:02150CD4",
   "box": "count",
   "jp": "×%d",
-  "en": ""
+  "en": "×%d"
  },
  {
   "id": "ov000:02150CF0",
   "box": "count",
   "jp": "×%d",
-  "en": ""
+  "en": "×%d"
  },
  {
   "id": "ov000:02150D0C",
   "box": "count",
   "jp": "×%d",
-  "en": ""
+  "en": "×%d"
  },
  {
   "id": "ov000:02150D28",
   "box": "count",
   "jp": "×%d",
-  "en": ""
+  "en": "×%d"
  },
  {
   "id": "ov000:02150D70",
   "box": "balloon",
   "jp": "これいじょう[n]かぐをおくことができません",
-  "en": ""
+  "en": "You can't place any[n]more furniture."
  },
  {
   "id": "ov000:02150D98",
   "box": "balloon",
   "jp": "そのアイテムは[n]これいじょうおけません。",
-  "en": ""
+  "en": "You can't place any[n]more of that item."
  },
  {
   "id": "ov000:02150DC0",
   "box": "balloon",
   "jp": "これいじょう[n]かぐをおくことができません",
-  "en": ""
+  "en": "You can't place any[n]more furniture."
  },
  {
   "id": "ov000:02150DE8",
   "box": "balloon",
   "jp": "そのアイテムは[n]これいじょうおけません。",
-  "en": ""
+  "en": "You can't place any[n]more of that item."
  },
  {
   "id": "ov001:0215B774",
   "box": "memo_dialog",
   "jp": "つうしんをやめたよ。",
-  "en": ""
+  "en": "You stopped[n]the connection."
  },
  {
   "id": "ov001:0215B78A",
   "box": "memo_dialog",
   "jp": "このメモをけしたよ。",
-  "en": ""
+  "en": "This memo was deleted."
  },
  {
   "id": "ov001:0215B7D0",
   "box": "memo_dialog",
   "jp": "つうしんがとだえたよ。",
-  "en": ""
+  "en": "The connection was lost."
  },
  {
   "id": "ov001:0215B7E8",
   "box": "memo_dialog",
   "jp": "%lsに[n]メモをおくったよ",
-  "en": ""
+  "en": "You sent a memo[n]to %ls."
  },
  {
   "id": "ov001:0215B804",
   "box": "memo_dialog",
   "jp": "%lsから[n]メモがとどいたよ。",
-  "en": ""
+  "en": "A memo arrived[n]from %ls."
  },
  {
   "id": "ov001:0215B824",
   "box": "memo_dialog",
   "jp": "シールはこれいじょう[n]おけないよ。",
-  "en": ""
+  "en": "You can't place[n]any more stickers."
  },
  {
   "id": "ov001:0215B848",
   "box": "memo_dialog",
   "jp": "このメモをほんとうに[n]けしてもいい？",
-  "en": ""
+  "en": "Do you really want[n]to delete this memo?"
  },
  {
   "id": "ov001:0215B86E",
   "box": "memo_dialog",
   "jp": "シールのいちを[n]もとにもどしておわる？",
-  "en": ""
+  "en": "Put the sticker back[n]where it was and finish?"
  },
  {
   "id": "ov001:0215B896",
   "box": "memo_dialog",
   "jp": "メモをへんこうするのを[n]やめて、もどっていい？",
-  "en": ""
+  "en": "Stop changing the[n]memo and go back?"
  },
  {
   "id": "ov001:0215B8C6",
   "box": "memo_dialog",
   "jp": "つうしんちゅう…[n]%lsに[n]メモをおくっています。",
-  "en": ""
+  "en": "Connecting...[n]Sending a memo[n]to %ls."
  },
  {
   "id": "ov001:0215B8FA",
   "box": "memo_dialog",
   "jp": "つうしんちゅう…[n]メモをくれるあいてを[n]さがしているよ。",
-  "en": ""
+  "en": "Connecting...[n]Looking for someone[n]to give you a memo."
  },
  {
   "id": "ov001:0215B934",
   "box": "memo_dialog",
   "jp": "メモがないよ。[n]「メモをかく」をえらんで[n]メモをつくってね。",
-  "en": ""
+  "en": "There are no memos.[n]Choose \"Write a[n]Memo\" and make one."
  },
  {
   "id": "ov001:0215B972",
   "box": "memo_dialog",
   "jp": "メモをもらうために[n]ＤＳワイヤレスつうしんを[n]はじめていい？",
-  "en": ""
+  "en": "Start DS Wireless[n]Communications to[n]receive a memo?"
  },
  {
   "id": "ov001:0215B9B0",
   "box": "memo_dialog",
   "jp": "うえがめんにでている[n]つくりかけのメモをけして[n]もどっていい？",
-  "en": ""
+  "en": "Delete the unfinished[n]memo on the top[n]screen and go back?"
  },
  {
   "id": "ov001:0215B9F0",
   "box": "memo_dialog",
   "jp": "このメモをおくるために[n]ＤＳワイヤレスつうしんを[n]はじめていい？",
-  "en": ""
+  "en": "Start DS Wireless[n]Communications to[n]send this memo?"
  },
  {
   "id": "ov001:0215BA32",
   "box": "memo_dialog",
   "jp": "メモをけしているよ。[n]でんげんをきったり、[n]カードをぬいたりしないでね。",
-  "en": ""
+  "en": "Deleting the memo. Don't[n]turn off the power or[n]remove the Game Card."
  },
  {
   "id": "ov001:0215BA7C",
   "box": "memo_dialog",
   "jp": "メモをほぞんしているよ。[n]でんげんをきったり、[n]カードをぬいたりしないでね。",
-  "en": ""
+  "en": "Saving the memo. Don't[n]turn off the power or[n]remove the Game Card."
  },
  {
   "id": "ov001:0215BACA",
   "box": "memo_dialog",
   "jp": "データにアクセス[n]できなかったよ。[n]でんげんをきって、[n]カードをさしこみなおしてね。",
-  "en": ""
+  "en": "Couldn't access the data.[n]Turn off the power and[n]reinsert the Game Card."
  },
  {
   "id": "ov001:0215BB20",
   "box": "memo_dialog",
   "jp": "このメモをけしたよ。[n]つくったメモは[n]ぜんぶけしたから、[n]デコメモのさいしょの[n]メニューにもどるよ。",
-  "en": ""
+  "en": "This memo was deleted.[n]\"My Memos\" is now empty,[n]so you'll go back to the[n]first Deco Memo menu."
  },
  {
   "id": "ov001:0215BB86",
   "box": "memo_dialog",
   "jp": "このメモをけしたよ。[n]もらったメモは[n]ぜんぶけしたから、[n]デコメモのさいしょの[n]メニューにもどるよ。",
-  "en": ""
+  "en": "This memo was[n]deleted. \"Received[n]Memos\" is now empty,[n]so you'll go back to the[n]first Deco Memo menu."
  },
  {
   "id": "ov001:0215BBEC",
   "box": "memo_dialog",
   "jp": "もらったメモはないよ。[n]「つうしん」でメモをもらうと[n]ここでもらったメモをみたり、[n]けすことができるよ。",
-  "en": ""
+  "en": "You have no received[n]memos. When you get[n]memos by \"Wireless\",[n]you can view and[n]delete them here."
  },
  {
   "id": "ov001:0215BC56",
   "box": "memo_dialog",
   "jp": "つくったメモはないよ。[n]メモをかいてほぞんすると[n]ここでつくったメモをみたり、[n]なおす、けすことができるよ。",
-  "en": ""
+  "en": "You have made no[n]memos. When you write[n]and save memos, you[n]can view, edit and[n]delete them here."
  },
  {
   "id": "ov001:0215BCC4",
   "box": "memo_dialog",
   "jp": "メモがいっぱいだよ。[n]メモをもらうまえに[n]「つくったメモ」か[n]「もらったメモ」をえらんで、[n]いらないメモをけしてね。",
-  "en": ""
+  "en": "Memos are full. Before[n]getting one, choose \"My[n]Memos\" or \"Received[n]Memos\" and delete any[n]you don't need."
  },
  {
   "id": "ov001:0215BD3A",
   "box": "memo_dialog",
   "jp": "メモがいっぱいだよ。[n]あたらしいメモをかくまえに[n]「つくったメモ」か[n]「もらったメモ」をえらんで、[n]いらないメモをけしてね。",
-  "en": ""
+  "en": "Memos are full. Before[n]writing one, choose \"My[n]Memos\" or \"Received[n]Memos\" and delete[n]any you don't need."
  },
  {
   "id": "ov001:0215BEB0",
   "box": "memo_title",
   "jp": "むだい",
-  "en": ""
+  "en": "Untitled"
  },
  {
   "id": "ov001:0215C2F0",
   "box": "memo_label",
   "jp": "%lsのメモ[n]%ls",
-  "en": ""
+  "en": "%ls's Memo[n]%ls"
  },
  {
   "id": "ov001:0215C5D4",
   "box": "memo_title",
   "jp": "むだい",
-  "en": ""
+  "en": "Untitled"
  },
  {
   "id": "ov002:02150404",
   "box": "save_slot",
   "jp": "はじめから",
-  "en": ""
+  "en": "New Game"
  },
  {
   "id": "ov002:02150420",
@@ -303,378 +303,378 @@
   "id": "ov002:021504D8",
   "box": "dialog",
   "jp": "[n]%02d/%02d/%02d　%02d:%02d[n]このデータでなにをする？",
-  "en": ""
+  "en": "[n]%02d/%02d/%02d  %02d:%02d[n]What will you do[n]with this data?"
  },
  {
   "id": "ov002:0215053C",
   "box": "dialog",
   "jp": "[n]%02d/%02d/%02d　%02d:%02d[n]をけしていい？",
-  "en": ""
+  "en": "[n]%02d/%02d/%02d  %02d:%02d[n]Delete this data?"
  },
  {
   "id": "ov002:02150588",
   "box": "dialog",
   "jp": "[n]%02d/%02d/%02d　%02d:%02d[n]このデータでなにをする？",
-  "en": ""
+  "en": "[n]%02d/%02d/%02d  %02d:%02d[n]What will you do[n]with this data?"
  },
  {
   "id": "ov002:021505BC",
   "box": "dialog",
   "jp": "はじめから[n]にコピーしていい？",
-  "en": ""
+  "en": "Copy to the \"New[n]Game\" slot?"
  },
  {
   "id": "ov002:021505EC",
   "box": "dialog",
   "jp": "[n]%02d/%02d/%02d　%02d:%02d[n]にうわがきしていい？",
-  "en": ""
+  "en": "[n]%02d/%02d/%02d  %02d:%02d[n]Overwrite this data?"
  },
  {
   "id": "ov002:02150634",
   "box": "dialog",
   "jp": "[n]%02d/%02d/%02d　%02d:%02d[n]このデータでなにをする？",
-  "en": ""
+  "en": "[n]%02d/%02d/%02d  %02d:%02d[n]What will you do[n]with this data?"
  },
  {
   "id": "ov002:02150678",
   "box": "dialog",
   "jp": "データをけしているよ。[n]でんげんをきったり[n]カードをぬいたりしないでね。",
-  "en": ""
+  "en": "Deleting the data. Don't[n]turn off the power or[n]remove the Game Card."
  },
  {
   "id": "ov002:021506C0",
   "box": "dialog",
   "jp": "データをほぞんしているよ。[n]でんげんをきったり[n]カードをぬいたりしないでね。",
-  "en": ""
+  "en": "Saving the data. Don't[n]turn off the power or[n]remove the Game Card."
  },
  {
   "id": "ov002:0215070C",
   "box": "dialog",
   "jp": "データをけしたよ。",
-  "en": ""
+  "en": "The data was deleted."
  },
  {
   "id": "ov002:02150720",
   "box": "dialog",
   "jp": "データをコピーしたよ。",
-  "en": ""
+  "en": "The data was copied."
  },
  {
   "id": "ov002:02150738",
   "box": "dialog",
   "jp": "データにアクセス[n]できなかったよ。[n]でんげんをきって、[n]カードをさしこみなおしてね。",
-  "en": ""
+  "en": "Couldn't access the data.[n]Turn off the power and[n]reinsert the Game Card."
  },
  {
   "id": "ov002:0215078C",
   "box": "dialog",
   "jp": "データをかきこめなかったよ。[n]でんげんをきって、[n]カードをさしこみなおしてね。",
-  "en": ""
+  "en": "Couldn't write the data.[n]Turn off the power and[n]reinsert the Game Card."
  },
  {
   "id": "ov002:02150410",
   "box": "save_slot",
   "jp": "　ゲームクリア",
-  "en": ""
+  "en": "  Game Cleared"
  },
  {
   "id": "ov002:021504C8",
   "box": "dialog",
   "jp": "　ゲームクリア",
-  "en": ""
+  "en": "  Game Cleared"
  },
  {
   "id": "ov002:0215052C",
   "box": "dialog",
   "jp": "　ゲームクリア",
-  "en": ""
+  "en": "  Game Cleared"
  },
  {
   "id": "ov002:02150578",
   "box": "dialog",
   "jp": "　ゲームクリア",
-  "en": ""
+  "en": "  Game Cleared"
  },
  {
   "id": "ov002:021505DC",
   "box": "dialog",
   "jp": "　ゲームクリア",
-  "en": ""
+  "en": "  Game Cleared"
  },
  {
   "id": "ov002:02150624",
   "box": "dialog",
   "jp": "　ゲームクリア",
-  "en": ""
+  "en": "  Game Cleared"
  },
  {
   "id": "ov003:021491B0",
   "box": "dialog",
   "jp": "データをよめなかったよ。[n]でんげんをきって、[n]カードをさしこみなおしてね。",
-  "en": ""
+  "en": "Couldn't read the data.[n]Turn off the power and[n]reinsert the Game Card."
  },
  {
   "id": "ov004:02149E00",
   "box": "dialog",
   "jp": "はじめからに[n]きろくをうわがきしていい？",
-  "en": ""
+  "en": "Save your progress over[n]the \"New Game\" slot?"
  },
  {
   "id": "ov004:02149E38",
   "box": "dialog",
   "jp": "[n]%02d/%02d/%02d　%02d:%02d[n]きろくをうわがきしていい？",
-  "en": ""
+  "en": "[n]%02d/%02d/%02d  %02d:%02d[n]Save your[n]progress over this?"
  },
  {
   "id": "ov004:02149E70",
   "box": "dialog",
   "jp": "タイトルにもどるよ。[n]セーブしていないデータは[n]なくなってしまうけど、いい？",
-  "en": ""
+  "en": "Going back to the title. Any[n]data you haven't saved[n]will be lost. Is that OK?"
  },
  {
   "id": "ov004:02149EBC",
   "box": "dialog",
   "jp": "ほぞんしているよ。[n]でんげんをきったり[n]カードをぬいたりしないでね。",
-  "en": ""
+  "en": "Saving. Don't turn off[n]the power or remove[n]the Game Card."
  },
  {
   "id": "ov004:02149F00",
   "box": "dialog",
   "jp": "セーブがおわったよ。",
-  "en": ""
+  "en": "Your game was saved."
  },
  {
   "id": "ov004:02149F18",
   "box": "dialog",
   "jp": "データをかきこめなかったよ。[n]でんげんをきって、[n]カードをさしこみなおしてね。",
-  "en": ""
+  "en": "Couldn't write the data.[n]Turn off the power and[n]reinsert the Game Card."
  },
  {
   "id": "ov004:02149E28",
   "box": "dialog",
   "jp": "　ゲームクリア",
-  "en": ""
+  "en": "  Game Cleared"
  },
  {
   "id": "ov005:0214A06C",
   "box": "count",
   "jp": "×%d",
-  "en": ""
+  "en": "×%d"
  },
  {
   "id": "ov005:0214A084",
   "box": "password_error",
   "jp": "データにアクセス[n]できなかったよ。[n]でんげんをきって、[n]カードを[n]さしこみなおしてね。",
-  "en": ""
+  "en": "Couldn't access the[n]data. Turn off the[n]power and reinsert[n]the Game Card."
  },
  {
   "id": "ov006:02150DA0",
   "box": "balloon",
   "jp": "つくりたいおやつを[n]えらんでほしいかな",
-  "en": ""
+  "en": "Please choose the[n]snack you want[n]to make, I wonder."
  },
  {
   "id": "ov006:02150DC8",
   "box": "balloon",
   "jp": "ざいりょうをえらんでくれたら[n]なにかつくるダスよ",
-  "en": ""
+  "en": "Choose the ingredients, and[n]I'll make something, dasu."
  },
  {
   "id": "ov006:02150DF8",
   "box": "balloon",
   "jp": "「びみょうなもの」いがいの[n]おやつをつくったら、レシピを[n]つかえるようになるダス",
-  "en": ""
+  "en": "Make any snack but an[n]\"Iffy Thing\" and you[n]can use its recipe, dasu."
  },
  {
   "id": "ov006:02150EA4",
   "box": "balloon",
   "jp": "りょうりをするダスか？[n]いちどつくったりょうりは[n]レシピをみてつくるとラクダス",
-  "en": ""
+  "en": "Want to cook, dasu? For a[n]dish you've made before,[n]use the recipe, dasu."
  },
  {
   "id": "ov006:02150F08",
   "box": "count",
   "jp": "Ｘ%d",
-  "en": ""
+  "en": "×%d"
  },
  {
   "id": "ov006:02150F3C",
   "box": "balloon",
   "jp": "%sが[n]できたダス　",
-  "en": ""
+  "en": "%s[n]is ready, dasu."
  },
  {
   "id": "ov006:02150F5C",
   "box": "count",
   "jp": "Ｘ%d",
-  "en": ""
+  "en": "×%d"
  },
  {
   "id": "ov006:02150F68",
   "box": "balloon",
   "jp": "[n]いま、そのざいりょうは[n]ないダス",
-  "en": ""
+  "en": "[n]We don't have that[n]ingredient right now, dasu."
  },
  {
   "id": "ov006:02150F90",
   "box": "balloon",
   "jp": "そのくみあわせでつくれるのは[n]%sダスが[n]これいじょうもてないダスよ",
-  "en": ""
+  "en": "That mix makes[n]%s, but you[n]can't carry more, dasu."
  },
  {
   "id": "ov008:021509D4",
   "box": "price",
   "jp": "[n]%dＰ",
-  "en": ""
+  "en": "[n]%dP"
  },
  {
   "id": "ov009:0214DDCC",
   "box": "count",
   "jp": "Ｘ%d",
-  "en": ""
+  "en": "[n]×%d"
  },
  {
   "id": "ov009:0214DDD4",
   "box": "price",
   "jp": "[n]%dＰ",
-  "en": ""
+  "en": "[n]%dP"
  },
  {
   "id": "ov013:02153498",
   "box": "count",
   "jp": "×%d",
-  "en": ""
+  "en": "×%d "
  },
  {
   "id": "ov014:0214CCF4",
   "box": "dressup",
   "jp": "の～",
-  "en": ""
+  "en": "No~"
  },
  {
   "id": "ov014:0214CCFC",
   "box": "dressup",
   "jp": "な～",
-  "en": ""
+  "en": "Na~"
  },
  {
   "id": "ov014:0214CDB4",
   "box": "dressup",
   "jp": "かものはしかも。",
-  "en": ""
+  "en": "Kamonohashikamo"
  },
  {
   "id": "ov014:0214CDC8",
   "box": "dressup",
   "jp": "かものはしダス。",
-  "en": ""
+  "en": "Kamonohashidasu"
  },
  {
   "id": "ov014:0214CDDC",
   "box": "dressup",
   "jp": "はりねずみかな。",
-  "en": ""
+  "en": "Harinezumikana"
  },
  {
   "id": "ov014:0214D4C8",
   "box": "dressup",
   "jp": "だれがおしゃれする？",
-  "en": ""
+  "en": "Who will dress up?"
  },
  {
   "id": "ov021:0214C4D8",
   "box": "balloon",
   "jp": "おやつがあるいれものを[n]よくおぼえてほしいかも",
-  "en": ""
+  "en": "Please remember[n]which container has[n]the snack, maybe."
  },
  {
   "id": "ov021:0214C508",
   "box": "balloon",
   "jp": "おやつがどのいれものに[n]はいっているか、[n]タッチしてあててほしいかも。",
-  "en": ""
+  "en": "Guess which container[n]the snack is in and[n]touch it, maybe."
  },
  {
   "id": "ov023:0214DED0",
   "box": "crop_name",
   "jp": "メロン",
-  "en": ""
+  "en": "Melon"
  },
  {
   "id": "ov023:0214DEE8",
   "box": "crop_name",
   "jp": "りんご",
-  "en": ""
+  "en": "Apple"
  },
  {
   "id": "ov023:0214DF00",
   "box": "crop_name",
   "jp": "カカオ",
-  "en": ""
+  "en": "Cacao"
  },
  {
   "id": "ov023:0214DF08",
   "box": "crop_name",
   "jp": "あずき",
-  "en": ""
+  "en": "Azuki Bean"
  },
  {
   "id": "ov023:0214DF18",
   "box": "crop_name",
   "jp": "いちご",
-  "en": ""
+  "en": "Strawberry"
  },
  {
   "id": "ov023:0214DF48",
   "box": "crop_name",
   "jp": "レモン",
-  "en": ""
+  "en": "Lemon"
  },
  {
   "id": "ov023:0214DFB8",
   "box": "crop_name",
   "jp": "とうがらし",
-  "en": ""
+  "en": "Chili Pepper"
  },
  {
   "id": "ov023:0214E09C",
   "box": "crop_name",
   "jp": "でんせつのメロン",
-  "en": ""
+  "en": "Legendary Melon"
  },
  {
   "id": "ov023:0214E198",
   "box": "balloon",
   "jp": "%sは、[n]これいじょうもてないかも",
-  "en": ""
+  "en": "%s:[n]you can't carry any[n]more of these, maybe."
  },
  {
   "id": "ov023:0214E1B8",
   "box": "balloon",
   "jp": "%sを、[n]しゅうかくしたかも",
-  "en": ""
+  "en": "%s[n]harvested, maybe."
  },
  {
   "id": "ov024:0214E85C",
   "box": "count",
   "jp": "×%d",
-  "en": ""
+  "en": "×%d"
  },
  {
   "id": "ov024:0214E864",
   "box": "cut_question",
   "jp": "しょくぶつをかるときえて[n]しまうよ。ほんとうにかる？",
-  "en": ""
+  "en": "If you cut a plant, it's[n]gone. Really cut it?"
  },
  {
   "id": "ov024:0214E898",
   "box": "balloon",
   "jp": "これいじょう[n]たねをまくことができません",
-  "en": ""
+  "en": "You can't plant[n]any more seeds."
  },
  {
   "id": "banner:title",
   "box": "banner",
   "jp": "かものはしかも。[n]あいまいせいかつのすすめ[n]アスキー・メディアワークス",
-  "en": ""
+  "en": "Kamonohashikamo.[n]A Guide to the Vague Life[n]ASCII Media Works"
  }
 ]

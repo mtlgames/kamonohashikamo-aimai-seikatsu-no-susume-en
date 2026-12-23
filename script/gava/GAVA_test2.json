@@ -5,7 +5,7 @@
   "label": "LB_KAMO",
   "box": "message",
   "jp": "くすぐったいかも？",
-  "en": ""
+  "en": "That tickles, maybe?"
  },
  {
   "id": "GAVA_test2:0022",
@@ -13,7 +13,7 @@
   "label": "LB_DASU",
   "box": "message",
   "jp": "くすぐったいダス",
-  "en": ""
+  "en": "That tickles, dasu."
  },
  {
   "id": "GAVA_test2:0033",
@@ -21,7 +21,7 @@
   "label": "LB_KANA",
   "box": "message",
   "jp": "くすぐったいかな",
-  "en": ""
+  "en": "That tickles, I wonder."
  },
  {
   "id": "GAVA_test2:0042",
@@ -29,6 +29,6 @@
   "label": "LB_NA",
   "box": "message",
   "jp": "くすぐったいの～",
-  "en": ""
+  "en": "That tickles, nano~!"
  }
 ]

@@ -5,7 +5,7 @@
   "label": "af_to",
   "box": "message",
   "jp": "トーストのにおいが[n]するの～！",
-  "en": ""
+  "en": "I smell toast, nano~!"
  },
  {
   "id": "GAVA_mg_to:0016",
@@ -13,7 +13,7 @@
   "label": "af_to",
   "box": "message",
   "jp": "ほんじつのおすすめの[n]じつりょくなの～！",
-  "en": ""
+  "en": "That's the power of[n]Today's Special, nano~!"
  },
  {
   "id": "GAVA_mg_to:002B",
@@ -21,7 +21,7 @@
   "label": "af_to",
   "box": "message",
   "jp": "ダスのじつりょくじゃ[n]ないの？",
-  "en": ""
+  "en": "Isn't it Dasu's[n]talent, nano?"
  },
  {
   "id": "GAVA_mg_to:003B",
@@ -29,7 +29,7 @@
   "label": "af_to",
   "box": "message",
   "jp": "やっぱりダスの[n]じつりょくなの～。",
-  "en": ""
+  "en": "It's Dasu's talent[n]after all, nano~!"
  },
  {
   "id": "GAVA_mg_to:004D",
@@ -37,7 +37,7 @@
   "label": "af_to",
   "box": "message",
   "jp": "ほんじつのおすすめは[n]イーストだったダス。",
-  "en": ""
+  "en": "Today's Special[n]was yeast, dasu."
  },
  {
   "id": "GAVA_mg_to:0063",
@@ -45,7 +45,7 @@
   "label": "af_to",
   "box": "message",
   "jp": "だから、そとはカリッと、[n]なかはもっちりとした[n]トーストにしてみたダス。",
-  "en": ""
+  "en": "So I tried making toast[n]that's crispy outside[n]and chewy inside, dasu."
  },
  {
   "id": "GAVA_mg_to:0088",
@@ -53,7 +53,7 @@
   "label": "af_to",
   "box": "message",
   "jp": "もっちりトースト[n]たくさんつくるの～！",
-  "en": ""
+  "en": "Let's make lots of[n]chewy toast, nano~!"
  },
  {
   "id": "GAVA_mg_to:009C",
@@ -61,7 +61,7 @@
   "label": "af_to",
   "box": "message",
   "jp": "なのもてつだうの～！",
-  "en": ""
+  "en": "We'll help, too, nano~!"
  },
  {
   "id": "GAVA_mg_to:00A7",
@@ -69,7 +69,7 @@
   "label": "af_to",
   "box": "message",
   "jp": "「トーストゲーム」が[n]あそべるようになったよ。",
-  "en": ""
+  "en": "You can now play the[n]game \"Toast Game\"!"
  },
  {
   "id": "GAVA_mg_to:00BF",
@@ -77,6 +77,6 @@
   "label": "af_to",
   "box": "message",
   "jp": "メニューの「ゲーム」から[n]「トーストゲーム」を[n]えらんであそんでね。",
-  "en": ""
+  "en": "Choose \"Games\" from[n]the menu, then \"Toast[n]Game\" to play."
  }
 ]

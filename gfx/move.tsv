@@ -1,0 +1,18 @@
+# Pilot group: a screen title on a plate, icons with a label
+menu/idi001__idi001	clear	118,16,56,26	#ffff18
+menu/idi001__idi001	text	106,14,88,28	title	Travel
+menu/idi002__idi002	clear	8,29,29,13	mix
+menu/idi002__idi002	text	0,28,48,17	label	Field
+menu/idi003__idi003	clear	4,35,39,11	mix
+menu/idi003__idi003	text	0,31,49,18	label	Store
+menu/idi004__idi004	clear	12,37,47,11	mix
+menu/idi004__idi004	clear	46,37,18,13	none
+menu/idi004__idi004	text	0,28,64,26	label gap=11	Furniture|Shop
+menu/idi006__idi006	clear	0,20,48,44	none
+menu/idi006__idi006	text	0,18,51,27	label gap=11	Recycle|Shop
+menu/idi007__idi007	clear	0,25,48,39	none
+menu/idi007__idi007	text	0,22,45,27	label gap=11	Fashion|Shop
+menu/idi008__idi008	clear	2,30,57,9	mix
+menu/idi008__idi008	text	0,27,61,17	label	Deco Shop
+menu/idi011__idi011	clear	8,29,29,13	mix
+menu/idi011__idi011	text	0,28,48,17	label line=#4a4a4a	Field

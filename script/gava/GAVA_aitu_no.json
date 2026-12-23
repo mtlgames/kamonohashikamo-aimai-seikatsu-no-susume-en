@@ -5,7 +5,7 @@
   "label": "tut_no1",
   "box": "message",
   "jp": "セーブのほうほうを[n]おしえてあげるの。",
-  "en": ""
+  "en": "No~ will teach you[n]how to save, nano."
  },
  {
   "id": "GAVA_aitu_no:001C",
@@ -13,7 +13,7 @@
   "label": "tut_no1",
   "box": "message",
   "jp": "みぎうえにある[n]「メニュー」をタッチしてから[n]「システム」をタッチするの。",
-  "en": ""
+  "en": "Tap \"Menu\" at the top[n]right, and after that,[n]tap \"System\", nano."
  },
  {
   "id": "GAVA_aitu_no:0042",
@@ -21,7 +21,7 @@
   "label": "tut_no1",
   "box": "message",
   "jp": "それから、[n]「セーブをする」をタッチ[n]すれば、セーブできるの。",
-  "en": ""
+  "en": "Then just tap \"Save\"[n]and you can save, nano."
  },
  {
   "id": "GAVA_aitu_no:0062",
@@ -29,7 +29,7 @@
   "label": "tut_no1",
   "box": "message",
   "jp": "あとね、[n]みんなにはなしかけて[n]ほしいの～。",
-  "en": ""
+  "en": "Oh, and No~ wants you to[n]talk to everyone, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0079",
@@ -37,7 +37,7 @@
   "label": "tut_no1",
   "box": "message",
   "jp": "みぎうえの「ズーム」を[n]タッチすると、[n]へやぜんたいをみれるから…",
-  "en": ""
+  "en": "If you tap \"Zoom\" at[n]the top right, you can[n]see the whole room, so..."
  },
  {
   "id": "GAVA_aitu_no:009B",
@@ -45,7 +45,7 @@
   "label": "tut_no1",
   "box": "message",
   "jp": "みんなをさがしやすいの。",
-  "en": ""
+  "en": "It's easy to find[n]everyone, nano."
  },
  {
   "id": "GAVA_aitu_no:00B0",
@@ -53,7 +53,7 @@
   "label": "tut_no2",
   "box": "message",
   "jp": "セーブのほうほうを[n]ききたいの？",
-  "en": ""
+  "en": "Do you want to hear[n]how to save, nano?"
  },
  {
   "id": "GAVA_aitu_no:00C1",
@@ -61,7 +61,7 @@
   "label": "tut_no2",
   "box": "choice",
   "jp": "はい",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "GAVA_aitu_no:00C4",
@@ -69,7 +69,7 @@
   "label": "tut_no2",
   "box": "choice",
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "GAVA_aitu_no:00D4",
@@ -77,7 +77,7 @@
   "label": "tut_no2_yes",
   "box": "message",
   "jp": "それから、「セーブをする」を[n]タッチすればセーブできるの。",
-  "en": ""
+  "en": "Then just tap \"Save\"[n]and you can save, nano."
  },
  {
   "id": "GAVA_aitu_no:00FD",
@@ -85,7 +85,7 @@
   "label": "tut_no2_no",
   "box": "message",
   "jp": "おひっこしは[n]どきどきなの。",
-  "en": ""
+  "en": "Moving house makes[n]No~'s heart go[n]thump-thump, nano."
  },
  {
   "id": "GAVA_aitu_no:010C",
@@ -93,7 +93,7 @@
   "label": "tut_no2_no",
   "box": "message",
   "jp": "これからかぐをそろえて[n]しんせいかつがはじまるの～。",
-  "en": ""
+  "en": "Now we'll get some[n]furniture and start[n]our new life, nano~!"
  },
  {
   "id": "GAVA_aitu_no:012F",
@@ -101,7 +101,7 @@
   "label": "tut_no3",
   "box": "message",
   "jp": "かもが[n]おはなししたいって[n]いってたの～。",
-  "en": ""
+  "en": "Kamo said Kamo wants[n]to talk with you, nano~!"
  },
  {
   "id": "GAVA_aitu_no:014D",
@@ -109,7 +109,7 @@
   "label": "tut_no4",
   "box": "message",
   "jp": "おやつをわたすときの[n]ひみつをおしえてあげるの。",
-  "en": ""
+  "en": "No~ will tell you a secret[n]about giving snacks, nano."
  },
  {
   "id": "GAVA_aitu_no:0166",
@@ -117,7 +117,7 @@
   "label": "tut_no4",
   "box": "message",
   "jp": "おやつをわたすときは、[n]したがめんのみぎしたに…",
-  "en": ""
+  "en": "When you give someone a[n]snack, at the bottom[n]right of the lower screen..."
  },
  {
   "id": "GAVA_aitu_no:017F",
@@ -125,7 +125,7 @@
   "label": "tut_no4",
   "box": "message",
   "jp": "ふたがついたおさらの[n]アイコンがでてくるの。",
-  "en": ""
+  "en": "An icon of a plate with a[n]lid on it appears, nano."
  },
  {
   "id": "GAVA_aitu_no:0196",
@@ -133,7 +133,7 @@
   "label": "tut_no4",
   "box": "message",
   "jp": "もし、ちがうあいてに[n]おやつをわたしちゃったら、[n]たべられるまえに…",
-  "en": ""
+  "en": "If you give a snack to[n]the wrong one by mistake,[n]before it gets eaten..."
  },
  {
   "id": "GAVA_aitu_no:01B9",
@@ -141,7 +141,7 @@
   "label": "tut_no4",
   "box": "message",
   "jp": "このおさらアイコンを[n]タッチすると[n]おやつをしまえるの。",
-  "en": ""
+  "en": "Tap this plate icon[n]and you can put the[n]snack away, nano."
  },
  {
   "id": "GAVA_aitu_no:01D6",
@@ -149,7 +149,7 @@
   "label": "tut_no4",
   "box": "message",
   "jp": "しまったおやつは、[n]おさらアイコンをタッチすると[n]また、だせるの。",
-  "en": ""
+  "en": "Tap the plate icon to[n]bring out the snack you[n]put away again, nano."
  },
  {
   "id": "GAVA_aitu_no:01F8",
@@ -157,7 +157,7 @@
   "label": "tut_no4",
   "box": "message",
   "jp": "でも、これをの～がされたら[n]ショックなの。",
-  "en": ""
+  "en": "But if somebody did[n]this to No~, it would[n]be a shock, nano."
  },
  {
   "id": "GAVA_aitu_no:0216",
@@ -165,7 +165,7 @@
   "label": "tut_no5",
   "box": "message",
   "jp": "かもはおやつが[n]だいすきなの。",
-  "en": ""
+  "en": "Kamo loves snacks, nano."
  },
  {
   "id": "GAVA_aitu_no:023D",
@@ -173,7 +173,7 @@
   "label": "oy_no_hint1",
   "box": "message",
   "jp": "だいはっけんなの～。",
-  "en": ""
+  "en": "It's a big discovery, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0248",
@@ -181,7 +181,7 @@
   "label": "oy_no_hint1",
   "box": "message",
   "jp": "コンビニにいったら、[n]「はたけのけんり」が[n]うってたの～。",
-  "en": ""
+  "en": "No~ went to the[n]convenience store,[n]and a \"Field Deed\"[n]was for sale, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0272",
@@ -189,7 +189,7 @@
   "label": "oy_no_hint2",
   "box": "message",
   "jp": "「はたけのけんり」をかえば、[n]じぶんだけのはたけが[n]つくれるの。",
-  "en": ""
+  "en": "If you buy the \"Field[n]Deed\", you can make a[n]field all your own, nano."
  },
  {
   "id": "GAVA_aitu_no:0293",
@@ -197,7 +197,7 @@
   "label": "oy_no_hint2",
   "box": "message",
   "jp": "はたけにたねをうえて、[n]くだものとかを[n]そだてられるの～。",
-  "en": ""
+  "en": "You can plant seeds in[n]the field and grow fruit[n]and things, nano~!"
  },
  {
   "id": "GAVA_aitu_no:02BD",
@@ -205,7 +205,7 @@
   "label": "to_no_hint1",
   "box": "message",
   "jp": "ほんじつのおすすめって[n]しってる？",
-  "en": ""
+  "en": "Do you know about[n]Today's Special?"
  },
  {
   "id": "GAVA_aitu_no:02CF",
@@ -213,7 +213,7 @@
   "label": "to_no_hint1",
   "box": "message",
   "jp": "コンビニのてんちょうが[n]きまぐれではじめた[n]しょうひんなの。",
-  "en": ""
+  "en": "It's something the[n]convenience store[n]manager started[n]selling on a whim, nano."
  },
  {
   "id": "GAVA_aitu_no:02EE",
@@ -221,7 +221,7 @@
   "label": "to_no_hint1",
   "box": "message",
   "jp": "リボンがついたふくろのなかに[n]ひみつのおやつのざいりょうが[n]はいってるの～。",
-  "en": ""
+  "en": "There's a secret snack[n]ingredient inside a bag[n]with a ribbon on it, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0321",
@@ -229,7 +229,7 @@
   "label": "to_no_hint2",
   "box": "message",
   "jp": "ほんじつのおすすめの[n]なかみは、そのときによって[n]かわるらしいの。",
-  "en": ""
+  "en": "They say what's inside[n]Today's Special changes[n]each time, nano."
  },
  {
   "id": "GAVA_aitu_no:035D",
@@ -237,7 +237,7 @@
   "label": "word_q03",
   "box": "message",
   "jp": "え～と…。",
-  "en": ""
+  "en": "Ummm..."
  },
  {
   "id": "GAVA_aitu_no:0363",
@@ -245,7 +245,7 @@
   "label": "word_q03",
   "box": "message",
   "jp": "いま、おみくじを[n]つくっているの。",
-  "en": ""
+  "en": "No~ is making fortune[n]slips right now, nano."
  },
  {
   "id": "GAVA_aitu_no:0375",
@@ -253,7 +253,7 @@
   "label": "word_q03",
   "box": "message",
   "jp": "$001に[n]きょうりょくして[n]ほしいの～。",
-  "en": ""
+  "en": "No~ wants $001[n]to help, nano~!"
  },
  {
   "id": "GAVA_aitu_no:038B",
@@ -261,7 +261,7 @@
   "label": "word_q03",
   "box": "message",
   "jp": "すごくうんがわるいひとがひく[n]「だいきょう」っていうくじに[n]かく…。",
-  "en": ""
+  "en": "For the \"Terrible[n]Luck\" slip, which super[n]unlucky people draw..."
  },
  {
   "id": "GAVA_aitu_no:03AE",
@@ -269,7 +269,7 @@
   "label": "word_q03",
   "box": "message",
   "jp": "さいこうのラッキーアイテムの[n]アイデアがほしいの。",
-  "en": ""
+  "en": "No~ wants an idea for[n]the best lucky item ever[n]to write on it, nano."
  },
  {
   "id": "GAVA_aitu_no:03D7",
@@ -277,7 +277,7 @@
   "label": "lucky_question",
   "box": "message",
   "jp": "ありがとうなの～。",
-  "en": ""
+  "en": "Thank you, nano~!"
  },
  {
   "id": "GAVA_aitu_no:03ED",
@@ -285,7 +285,7 @@
   "label": "word_q03_02",
   "box": "message",
   "jp": "ラッキーアイテムを[n]かんがえてくれるの？",
-  "en": ""
+  "en": "Will you think up a[n]lucky item, nano?"
  },
  {
   "id": "GAVA_aitu_no:040E",
@@ -293,7 +293,7 @@
   "label": "word_q03_no",
   "box": "message",
   "jp": "だめなの？[n]なにかおもいついたら[n]こえをかけてなの。",
-  "en": ""
+  "en": "No good, nano? If you[n]come up with something,[n]talk to No~, nano."
  },
  {
   "id": "GAVA_aitu_no:043A",
@@ -301,7 +301,7 @@
   "label": "word_12b",
   "box": "message",
   "jp": "の～も$301を[n]たべてみたいの～。",
-  "en": ""
+  "en": "No~ wants to try eating[n]$301, too, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0455",
@@ -309,7 +309,7 @@
   "label": "word_14",
   "box": "message",
   "jp": "な～から$001の[n]ともだちのなまえを[n]おしえてもらったの。",
-  "en": ""
+  "en": "Na~ told No~ the name of[n]$001's friend, nano."
  },
  {
   "id": "GAVA_aitu_no:0474",
@@ -317,7 +317,7 @@
   "label": "word_14",
   "box": "message",
   "jp": "きもちいいなまえだと[n]おもったの～。",
-  "en": ""
+  "en": "No~ thought it was a[n]nice-sounding name, nano~!"
  },
  {
   "id": "GAVA_aitu_no:048F",
@@ -325,7 +325,7 @@
   "label": "word_15",
   "box": "message",
   "jp": "$402は[n]かけっこってとくいなの？",
-  "en": ""
+  "en": "Is $402 good at[n]running races, nano?"
  },
  {
   "id": "GAVA_aitu_no:04A2",
@@ -333,7 +333,7 @@
   "label": "word_15",
   "box": "choice",
   "jp": "とくい",
-  "en": ""
+  "en": "Good at it"
  },
  {
   "id": "GAVA_aitu_no:04A6",
@@ -341,7 +341,7 @@
   "label": "word_15",
   "box": "choice",
   "jp": "にがて",
-  "en": ""
+  "en": "Bad at it"
  },
  {
   "id": "GAVA_aitu_no:04AA",
@@ -349,7 +349,7 @@
   "label": "word_15",
   "box": "choice",
   "jp": "わからない",
-  "en": ""
+  "en": "I don't know"
  },
  {
   "id": "GAVA_aitu_no:04BD",
@@ -357,7 +357,7 @@
   "label": "select_tokui",
   "box": "message",
   "jp": "それならうんどうかいで[n]だいかつやくなの。",
-  "en": ""
+  "en": "Then your friend will[n]be the star of the[n]sports meet, nano."
  },
  {
   "id": "GAVA_aitu_no:04E1",
@@ -365,7 +365,7 @@
   "label": "select_nigate",
   "box": "message",
   "jp": "じゃあ、はやくはしるコツを[n]おしえてあげるの。",
-  "en": ""
+  "en": "Then No~ will teach[n]you the trick to[n]running fast, nano."
  },
  {
   "id": "GAVA_aitu_no:04F9",
@@ -373,7 +373,7 @@
   "label": "select_nigate",
   "box": "message",
   "jp": "こうやって、[n]はねをバタバタさせて[n]はしるといいの～。",
-  "en": ""
+  "en": "It's good to flap[n]your wings like this[n]when you run, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0524",
@@ -381,7 +381,7 @@
   "label": "select_wakaran",
   "box": "message",
   "jp": "そしたらこんど[n]$402も[n]いっしょにあそぶの。",
-  "en": ""
+  "en": "Then let's play together[n]with $402 next[n]time, too, nano."
  },
  {
   "id": "GAVA_aitu_no:053D",
@@ -389,7 +389,7 @@
   "label": "select_wakaran",
   "box": "message",
   "jp": "おにごっこをすれば[n]かけっこがとくいかどうか[n]わかるの～。",
-  "en": ""
+  "en": "If we play tag, we'll[n]find out who's good at[n]running races, nano~!"
  },
  {
   "id": "GAVA_aitu_no:056C",
@@ -397,7 +397,7 @@
   "label": "word_13b",
   "box": "message",
   "jp": "$301って[n]むずかしいの？",
-  "en": ""
+  "en": "Is $301[n]hard to do, nano?"
  },
  {
   "id": "GAVA_aitu_no:0583",
@@ -405,7 +405,7 @@
   "label": "word_16",
   "box": "message",
   "jp": "$103って[n]$001がかんがえた[n]ことばなの？",
-  "en": ""
+  "en": "Is \"$103\"[n]something $001[n]made up, nano?"
  },
  {
   "id": "GAVA_aitu_no:05A4",
@@ -413,7 +413,7 @@
   "label": "word_17",
   "box": "message",
   "jp": "の～は[n]$303なんか[n]こわくない…こわくない…。",
-  "en": ""
+  "en": "No~ isn't scared of[n]$303 at all... Not[n]scared... Not scared..."
  },
  {
   "id": "GAVA_aitu_no:05BE",
@@ -421,7 +421,7 @@
   "label": "word_17",
   "box": "message",
   "jp": "$303なんか…[n]…………。",
-  "en": ""
+  "en": "$303 is[n]nothing... ............"
  },
  {
   "id": "GAVA_aitu_no:05CD",
@@ -429,7 +429,7 @@
   "label": "word_17",
   "box": "message",
   "jp": "びゃ～ん！",
-  "en": ""
+  "en": "Waaah~!"
  },
  {
   "id": "GAVA_aitu_no:05D3",
@@ -437,7 +437,7 @@
   "label": "word_17",
   "box": "message",
   "jp": "なまえをよんでたら[n]こわくなっちゃったの～！",
-  "en": ""
+  "en": "Saying the name over and[n]over got scary, nano~!"
  },
  {
   "id": "GAVA_aitu_no:05F2",
@@ -445,7 +445,7 @@
   "label": "word_11",
   "box": "message",
   "jp": "$001は[n]たからものをもってるの？",
-  "en": ""
+  "en": "Does $001 have[n]a treasure, nano?"
  },
  {
   "id": "GAVA_aitu_no:0605",
@@ -453,7 +453,7 @@
   "label": "word_11",
   "box": "message",
   "jp": "すごいの～。[n]うらやましいの～。",
-  "en": ""
+  "en": "That's amazing, nano~![n]No~ is so jealous, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0616",
@@ -461,7 +461,7 @@
   "label": "word_11",
   "box": "message",
   "jp": "の～も[n]$201みたいな[n]たからものがほしいの。",
-  "en": ""
+  "en": "No~ wants a treasure[n]like $201, too, nano."
  },
  {
   "id": "GAVA_aitu_no:0637",
@@ -469,7 +469,7 @@
   "label": "word_10",
   "box": "message",
   "jp": "$001は[n]$501が[n]すきなの？",
-  "en": ""
+  "en": "Does $001 like[n]$501, nano?"
  },
  {
   "id": "GAVA_aitu_no:0649",
@@ -477,7 +477,7 @@
   "label": "word_10",
   "box": "message",
   "jp": "それとも[n]そんけいしているの？",
-  "en": ""
+  "en": "Or is it more like[n]respect, nano?"
  },
  {
   "id": "GAVA_aitu_no:0659",
@@ -485,7 +485,7 @@
   "label": "word_10",
   "box": "choice",
   "jp": "すき",
-  "en": ""
+  "en": "I like it"
  },
  {
   "id": "GAVA_aitu_no:065C",
@@ -493,7 +493,7 @@
   "label": "word_10",
   "box": "choice",
   "jp": "そんけい",
-  "en": ""
+  "en": "Respect"
  },
  {
   "id": "GAVA_aitu_no:0661",
@@ -501,7 +501,7 @@
   "label": "word_10",
   "box": "choice",
   "jp": "ひみつ",
-  "en": ""
+  "en": "Secret"
  },
  {
   "id": "GAVA_aitu_no:066F",
@@ -509,7 +509,7 @@
   "label": "sele_suki",
   "box": "message",
   "jp": "$501は[n]もてもてなの～。",
-  "en": ""
+  "en": "$501 is super[n]popular, nano~!"
  },
  {
   "id": "GAVA_aitu_no:068A",
@@ -517,7 +517,7 @@
   "label": "sele_sonkei",
   "box": "message",
   "jp": "の～も[n]$501を[n]そんけいするの。",
-  "en": ""
+  "en": "No~ will respect[n]$501, too, nano."
  },
  {
   "id": "GAVA_aitu_no:06A9",
@@ -525,7 +525,7 @@
   "label": "sele_himitu",
   "box": "message",
   "jp": "ひみつはいやなの～。",
-  "en": ""
+  "en": "No~ doesn't like[n]secrets, nano~!"
  },
  {
   "id": "GAVA_aitu_no:06BC",
@@ -533,7 +533,7 @@
   "label": "word_09",
   "box": "message",
   "jp": "$001は[n]$401のゆめを[n]みたりする？",
-  "en": ""
+  "en": "Does $001 ever[n]dream about $401?"
  },
  {
   "id": "GAVA_aitu_no:06D2",
@@ -541,7 +541,7 @@
   "label": "word_09",
   "box": "message",
   "jp": "$401のことは[n]な～からきいたの～。",
-  "en": ""
+  "en": "No~ heard about[n]$401 from[n]Na~, nano~!"
  },
  {
   "id": "GAVA_aitu_no:06EF",
@@ -549,7 +549,7 @@
   "label": "word_q01",
   "box": "message",
   "jp": "テレビで、すきなひとと[n]いっしょだとうれしいっていう[n]ドラマをみたの。",
-  "en": ""
+  "en": "No~ saw a TV drama that[n]said it's nice to be with[n]someone you like, nano."
  },
  {
   "id": "GAVA_aitu_no:0713",
@@ -557,7 +557,7 @@
   "label": "word_q01",
   "box": "message",
   "jp": "$001は[n]すきなひとっているの？",
-  "en": ""
+  "en": "Is there someone[n]$001 likes, nano?"
  },
  {
   "id": "GAVA_aitu_no:0725",
@@ -565,7 +565,7 @@
   "label": "word_q01",
   "box": "choice",
   "jp": "いる",
-  "en": ""
+  "en": "There is"
  },
  {
   "id": "GAVA_aitu_no:0728",
@@ -573,7 +573,7 @@
   "label": "word_q01",
   "box": "choice",
   "jp": "いない",
-  "en": ""
+  "en": "There isn't"
  },
  {
   "id": "GAVA_aitu_no:0737",
@@ -581,7 +581,7 @@
   "label": "word_q01_a",
   "box": "message",
   "jp": "だれがすきなの？",
-  "en": ""
+  "en": "Who do you like, nano?"
  },
  {
   "id": "GAVA_aitu_no:0740",
@@ -589,7 +589,7 @@
   "label": "word_q01_a",
   "box": "message",
   "jp": "このなまえは[n]みんなにひみつなの？",
-  "en": ""
+  "en": "Is this name a secret[n]from everybody, nano?"
  },
  {
   "id": "GAVA_aitu_no:0752",
@@ -597,7 +597,7 @@
   "label": "word_q01_a",
   "box": "message",
   "jp": "わかったの、[n]ひみつにするの～。",
-  "en": ""
+  "en": "Got it, nano. No~ will[n]keep it a secret, nano~!"
  },
  {
   "id": "GAVA_aitu_no:076E",
@@ -605,7 +605,7 @@
   "label": "word_q01_b",
   "box": "message",
   "jp": "そうなの？",
-  "en": ""
+  "en": "Is that so, nano?"
  },
  {
   "id": "GAVA_aitu_no:0782",
@@ -613,7 +613,7 @@
   "label": "word_q01_a_no",
   "box": "message",
   "jp": "おしえてほしかったの…。",
-  "en": ""
+  "en": "No~ wanted you[n]to tell, nano..."
  },
  {
   "id": "GAVA_aitu_no:0798",
@@ -621,7 +621,7 @@
   "label": "word_q02",
   "box": "message",
   "jp": "きのう、テレビで[n]おわらいをみたの。",
-  "en": ""
+  "en": "No~ watched a[n]comedy show on TV[n]yesterday, nano."
  },
  {
   "id": "GAVA_aitu_no:07AB",
@@ -629,7 +629,7 @@
   "label": "word_q02",
   "box": "message",
   "jp": "おわらいのひとがポーズを[n]とって、「クエーッ」とか[n]さけんでたの。",
-  "en": ""
+  "en": "The comedian struck a[n]pose and shouted things[n]like \"Kweeeh!\", nano."
  },
  {
   "id": "GAVA_aitu_no:07CD",
@@ -637,7 +637,7 @@
   "label": "word_q02",
   "box": "message",
   "jp": "の～もなにか[n]おわらいを[n]やってみたいの～。",
-  "en": ""
+  "en": "No~ wants to try doing[n]some comedy, too, nano~!"
  },
  {
   "id": "GAVA_aitu_no:07E4",
@@ -645,7 +645,7 @@
   "label": "word_q02",
   "box": "message",
   "jp": "キメポーズをしてさけぶ[n]おわらいのことばを[n]おしえてほしいの。",
-  "en": ""
+  "en": "No~ wants you to teach[n]No~ a funny line to shout[n]while striking a pose, nano."
  },
  {
   "id": "GAVA_aitu_no:080E",
@@ -653,7 +653,7 @@
   "label": "owarai_qu",
   "box": "message",
   "jp": "ありがとなの。[n]さっそくやってみるの。",
-  "en": ""
+  "en": "Thank you, nano. No~ will[n]try it right away, nano."
  },
  {
   "id": "GAVA_aitu_no:0822",
@@ -661,7 +661,7 @@
   "label": "owarai_qu",
   "box": "message",
   "jp": "$503～！！",
-  "en": ""
+  "en": "$503~!!"
  },
  {
   "id": "GAVA_aitu_no:0833",
@@ -669,7 +669,7 @@
   "label": "warai_no",
   "box": "message",
   "jp": "そんなこといわないで[n]いっしょに[n]あそんでなの…。",
-  "en": ""
+  "en": "Don't say that. Play[n]with No~, nano..."
  },
  {
   "id": "GAVA_aitu_no:0857",
@@ -677,7 +677,7 @@
   "label": "word_q02b",
   "box": "message",
   "jp": "おわらいネタを[n]おしえてくれるの？",
-  "en": ""
+  "en": "Will you teach No~[n]a comedy bit, nano?"
  },
  {
   "id": "GAVA_aitu_no:0871",
@@ -685,7 +685,7 @@
   "label": "word_04",
   "box": "message",
   "jp": "$503～！[n]$503～！",
-  "en": ""
+  "en": "$503~![n]$503~!"
  },
  {
   "id": "GAVA_aitu_no:0887",
@@ -693,7 +693,7 @@
   "label": "word_05",
   "box": "message",
   "jp": "$101ってなに？",
-  "en": ""
+  "en": "What's \"$101\"?"
  },
  {
   "id": "GAVA_aitu_no:0891",
@@ -701,7 +701,7 @@
   "label": "word_05",
   "box": "message",
   "jp": "かもがねごとで[n]しゃべってたの。",
-  "en": ""
+  "en": "Kamo was saying it[n]while fast asleep, nano."
  },
  {
   "id": "GAVA_aitu_no:08A2",
@@ -709,7 +709,7 @@
   "label": "word_05",
   "box": "message",
   "jp": "$101ってなんなの？",
-  "en": ""
+  "en": "What in the world is[n]\"$101\", nano?"
  },
  {
   "id": "GAVA_aitu_no:08B6",
@@ -717,7 +717,7 @@
   "label": "word_00",
   "box": "message",
   "jp": "きょうは、[n]$502と[n]おはなしできたの？",
-  "en": ""
+  "en": "Did you get to talk with[n]$502 today, nano?"
  },
  {
   "id": "GAVA_aitu_no:08D4",
@@ -725,7 +725,7 @@
   "label": "word_01",
   "box": "message",
   "jp": "$502の[n]ことは、みんなにひみつだって[n]いっておいたの～。",
-  "en": ""
+  "en": "No~ told everybody[n]that $502 is[n]a secret, nano~!"
  },
  {
   "id": "GAVA_aitu_no:08FB",
@@ -733,7 +733,7 @@
   "label": "word_02",
   "box": "message",
   "jp": "$502と[n]あってみたいの～。",
-  "en": ""
+  "en": "No~ wants to meet[n]$502, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0913",
@@ -741,7 +741,7 @@
   "label": "word_08",
   "box": "message",
   "jp": "$001は[n]$105を[n]さがしてるの？",
-  "en": ""
+  "en": "Is $001 looking[n]for $105, nano?"
  },
  {
   "id": "GAVA_aitu_no:0927",
@@ -749,7 +749,7 @@
   "label": "word_08",
   "box": "message",
   "jp": "$105を[n]の～もさがしてみたけど[n]ぜんぜんみつからないの～。",
-  "en": ""
+  "en": "No~ looked for[n]$105, too,[n]but couldn't find it[n]anywhere, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0980",
@@ -757,7 +757,7 @@
   "label": "sealp_01",
   "box": "message",
   "jp": "$001はデコメモの[n]シールをあつめてる？",
-  "en": ""
+  "en": "Is $001 collecting[n]Deco Memo stickers?"
  },
  {
   "id": "GAVA_aitu_no:0996",
@@ -765,7 +765,7 @@
   "label": "sealp_01",
   "box": "message",
   "jp": "あつめてるなら、[n]これあげるの。",
-  "en": ""
+  "en": "If you are, No~ will[n]give you this, nano."
  },
  {
   "id": "GAVA_aitu_no:09A7",
@@ -773,7 +773,7 @@
   "label": "sealp_01",
   "box": "message",
   "jp": "の～。から[n]ななめなのシールを[n]もらったよ。",
-  "en": ""
+  "en": "You got a Slanted[n]Nano Sticker from No~!"
  },
  {
   "id": "GAVA_aitu_no:09C7",
@@ -781,7 +781,7 @@
   "label": "sealp_02",
   "box": "message",
   "jp": "の～。から[n]メロンパンなのシールを[n]もらったよ。",
-  "en": ""
+  "en": "You got a Melon Bread[n]Nano Sticker from No~!"
  },
  {
   "id": "GAVA_aitu_no:09E9",
@@ -789,7 +789,7 @@
   "label": "sealp_03",
   "box": "message",
   "jp": "きょうはステキな[n]シールをみつけたの。",
-  "en": ""
+  "en": "No~ found a lovely[n]sticker today, nano."
  },
  {
   "id": "GAVA_aitu_no:09FD",
@@ -797,7 +797,7 @@
   "label": "sealp_03",
   "box": "message",
   "jp": "だから、の～と[n]なかよしの$001に[n]あげちゃうの～。",
-  "en": ""
+  "en": "So No~ is giving it[n]to No~'s good friend[n]$001, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0A19",
@@ -805,7 +805,7 @@
   "label": "sealp_03",
   "box": "message",
   "jp": "の～。から[n]くつしたなのシールを[n]もらったよ。",
-  "en": ""
+  "en": "You got a Sock Nano[n]Sticker from No~!"
  },
  {
   "id": "GAVA_aitu_no:0A3A",
@@ -813,7 +813,7 @@
   "label": "sealp_04",
   "box": "message",
   "jp": "の～は$001が[n]だいすきなの～。",
-  "en": ""
+  "en": "No~ loves[n]$001, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0A4C",
@@ -821,7 +821,7 @@
   "label": "sealp_04",
   "box": "message",
   "jp": "だから[n]これあげるの～！",
-  "en": ""
+  "en": "So No~ will give[n]you this, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0A59",
@@ -829,7 +829,7 @@
   "label": "sealp_04",
   "box": "message",
   "jp": "の～。から[n]リーマンなのシールを[n]もらったよ。",
-  "en": ""
+  "en": "You got a Salaryman[n]Nano Sticker from No~!"
  },
  {
   "id": "GAVA_aitu_no:0A7A",
@@ -837,7 +837,7 @@
   "label": "sealp_05",
   "box": "message",
   "jp": "の～。から[n]カッパなのシールを[n]もらったよ。",
-  "en": ""
+  "en": "You got a Kappa Nano[n]Sticker from No~!"
  },
  {
   "id": "GAVA_aitu_no:0A99",
@@ -845,7 +845,7 @@
   "label": "seal_no",
   "box": "message",
   "jp": "だけどこのシールは[n]もうもっているから[n]うけとれなかったよ。",
-  "en": ""
+  "en": "But you already[n]have this sticker, so[n]you couldn't take it."
  },
  {
   "id": "GAVA_aitu_no:0AC0",
@@ -853,7 +853,7 @@
   "label": "word_06",
   "box": "message",
   "jp": "かもからきいちゃったの。",
-  "en": ""
+  "en": "No~ heard it[n]from Kamo, nano."
  },
  {
   "id": "GAVA_aitu_no:0ACD",
@@ -861,7 +861,7 @@
   "label": "word_06",
   "box": "message",
   "jp": "$001は[n]$104っていう[n]わざをもってるの？",
-  "en": ""
+  "en": "Does $001[n]have a move called[n]\"$104\", nano?"
  },
  {
   "id": "GAVA_aitu_no:0AE6",
@@ -869,7 +869,7 @@
   "label": "word_06",
   "box": "message",
   "jp": "の～はこのことを[n]わすれないように…",
-  "en": ""
+  "en": "So that No~ won't[n]forget about this..."
  },
  {
   "id": "GAVA_aitu_no:0AF9",
@@ -877,7 +877,7 @@
   "label": "word_06",
   "box": "message",
   "jp": "にっきに１０ページぶん[n]$104って[n]かいておいたの～。",
-  "en": ""
+  "en": "No~ wrote \"$104\"[n]in No~'s diary, ten whole[n]pages of it, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0B1E",
@@ -885,7 +885,7 @@
   "label": "word_07",
   "box": "message",
   "jp": "$104って[n]つよそうなひびきなの。",
-  "en": ""
+  "en": "\"$104\" sounds[n]really strong, nano."
  },
  {
   "id": "GAVA_aitu_no:0B3D",
@@ -893,7 +893,7 @@
   "label": "day_suzeme2",
   "box": "message",
   "jp": "$403は[n]ちいさくてふわふわしてて[n]かわいいの。",
-  "en": ""
+  "en": "$403 is small and[n]fluffy and cute, nano."
  },
  {
   "id": "GAVA_aitu_no:0B63",
@@ -901,7 +901,7 @@
   "label": "day_suzeme4",
   "box": "message",
   "jp": "な～との～は[n]とびかたの[n]せんせいなの～。",
-  "en": ""
+  "en": "Na~ and No~ are[n]flying teachers, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0B85",
@@ -909,7 +909,7 @@
   "label": "day_suzeme5",
   "box": "message",
   "jp": "すごいのすごいの[n]ニュースなの。[n]な～にきいてなの～！",
-  "en": ""
+  "en": "There's big, big news, nano.[n]Ask Na~ about it, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0BAD",
@@ -917,7 +917,7 @@
   "label": "day_suzeme6",
   "box": "message",
   "jp": "すごいの～。",
-  "en": ""
+  "en": "It's amazing, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0BB4",
@@ -925,7 +925,7 @@
   "label": "day_suzeme6",
   "box": "message",
   "jp": "$403が[n]ちいさいのに、すごくたかく[n]とんでったの！",
-  "en": ""
+  "en": "$403 is so little, but[n]flew up really high, nano!"
  },
  {
   "id": "GAVA_aitu_no:0BE5",
@@ -933,7 +933,7 @@
   "label": "mother_00",
   "box": "message",
   "jp": "な～との～が[n]たまごからうまれたとき[n]そばにかもがいたの。",
-  "en": ""
+  "en": "When Na~ and No~[n]hatched from their[n]eggs, Kamo was[n]right there, nano."
  },
  {
   "id": "GAVA_aitu_no:0C03",
@@ -941,7 +941,7 @@
   "label": "mother_00",
   "box": "message",
   "jp": "だから、かもは[n]な～との～の[n]おかんだとおもうの。",
-  "en": ""
+  "en": "So No~ thinks Kamo is Na~[n]and No~'s mama, nano."
  },
  {
   "id": "GAVA_aitu_no:0C27",
@@ -949,7 +949,7 @@
   "label": "mother_01",
   "box": "message",
   "jp": "かもにメロンパンを[n]プレゼントしようと[n]おもうの～。",
-  "en": ""
+  "en": "No~ wants to give[n]Kamo some melon bread[n]as a present, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0C57",
@@ -957,7 +957,7 @@
   "label": "seijin_00",
   "box": "message",
   "jp": "の～はもうおとななの。",
-  "en": ""
+  "en": "No~ is a grown-up[n]now, nano."
  },
  {
   "id": "GAVA_aitu_no:0C6D",
@@ -965,7 +965,7 @@
   "label": "seijin_01",
   "box": "message",
   "jp": "おとななら[n]おいわいなの？",
-  "en": ""
+  "en": "If No~ is a grown-up,[n]do we celebrate, nano?"
  },
  {
   "id": "GAVA_aitu_no:0C87",
@@ -973,7 +973,7 @@
   "label": "seijin_nona",
   "box": "message",
   "jp": "の～はもう[n]おとななの。",
-  "en": ""
+  "en": "No~ is a grown-up[n]now, nano."
  },
  {
   "id": "GAVA_aitu_no:0C94",
@@ -981,7 +981,7 @@
   "label": "seijin_nona",
   "box": "message",
   "jp": "ほんとなの？",
-  "en": ""
+  "en": "Really, nano?"
  },
  {
   "id": "GAVA_aitu_no:0C9B",
@@ -989,7 +989,7 @@
   "label": "seijin_nona",
   "box": "message",
   "jp": "おとなのあじの[n]コーヒーをのんだから[n]おとななの。",
-  "en": ""
+  "en": "No~ drank some coffee,[n]which is a grown-up taste,[n]so No~ is a grown-up, nano."
  },
  {
   "id": "GAVA_aitu_no:0CB5",
@@ -997,7 +997,7 @@
   "label": "seijin_nona",
   "box": "message",
   "jp": "それって[n]すごいの～。",
-  "en": ""
+  "en": "That's amazing, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0CD0",
@@ -1005,7 +1005,7 @@
   "label": "umi_00",
   "box": "message",
   "jp": "うみにいきたいの。[n]かもにおよぎを[n]おしえてあげるの。",
-  "en": ""
+  "en": "No~ wants to go to the[n]sea, nano. No~ will teach[n]Kamo to swim, nano."
  },
  {
   "id": "GAVA_aitu_no:0CF3",
@@ -1013,7 +1013,7 @@
   "label": "umi_01",
   "box": "message",
   "jp": "$001は[n]うみってすき？[n]の～はだいすきなの～。",
-  "en": ""
+  "en": "Does $001 like the[n]sea? No~ loves it, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0D20",
@@ -1021,7 +1021,7 @@
   "label": "taiku_00",
   "box": "message",
   "jp": "たいいくのひには[n]うんどうかいがあるの？",
-  "en": ""
+  "en": "Is there a sports meet[n]on Sports Day, nano?"
  },
  {
   "id": "GAVA_aitu_no:0D3E",
@@ -1029,7 +1029,7 @@
   "label": "taiku_01",
   "box": "message",
   "jp": "$001といっしょに[n]うんどうかいにでてみたいの。",
-  "en": ""
+  "en": "No~ wants to be in[n]a sports meet with[n]$001, nano."
  },
  {
   "id": "GAVA_aitu_no:0D6F",
@@ -1037,7 +1037,7 @@
   "label": "newyear_00",
   "box": "message",
   "jp": "あけましておめでとうなの。[n]あけましておめでとうなの。[n]あけましておめでとうなの。",
-  "en": ""
+  "en": "Happy New Year, nano.[n]Happy New Year, nano.[n]Happy New Year, nano."
  },
  {
   "id": "GAVA_aitu_no:0D99",
@@ -1045,7 +1045,7 @@
   "label": "newyear_00",
   "box": "message",
   "jp": "…これってはやくち[n]ことばなの？",
-  "en": ""
+  "en": "...Is this a tongue[n]twister, nano?"
  },
  {
   "id": "GAVA_aitu_no:0DB5",
@@ -1053,7 +1053,7 @@
   "label": "newyear_01",
   "box": "message",
   "jp": "おとしだまは[n]どこなの？",
-  "en": ""
+  "en": "Where's the New[n]Year's money, nano?"
  },
  {
   "id": "GAVA_aitu_no:0DCD",
@@ -1061,7 +1061,7 @@
   "label": "newyear_02",
   "box": "message",
   "jp": "おしょうがつを[n]たのしみにしていたの～。",
-  "en": ""
+  "en": "No~ was looking forward[n]to New Year's, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0DF9",
@@ -1069,7 +1069,7 @@
   "label": "setubun_00",
   "box": "message",
   "jp": "ふくはうちなの～！",
-  "en": ""
+  "en": "Luck in, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0E0E",
@@ -1077,7 +1077,7 @@
   "label": "setubun_01",
   "box": "message",
   "jp": "まめまきするの～。",
-  "en": ""
+  "en": "Let's throw beans, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0E33",
@@ -1085,7 +1085,7 @@
   "label": "barentain_00",
   "box": "message",
   "jp": "バレンタインは[n]チョコのひなの。",
-  "en": ""
+  "en": "Valentine's Day is[n]chocolate day, nano."
  },
  {
   "id": "GAVA_aitu_no:0E51",
@@ -1093,7 +1093,7 @@
   "label": "barentain_01",
   "box": "message",
   "jp": "の～は[n]チョコたいやきが[n]ほしいの。",
-  "en": ""
+  "en": "No~ wants a chocolate[n]taiyaki, nano."
  },
  {
   "id": "GAVA_aitu_no:0E73",
@@ -1101,7 +1101,7 @@
   "label": "barentain_orei",
   "box": "message",
   "jp": "チョコありがとなの。[n]あまくておいしいの～。",
-  "en": ""
+  "en": "Thank you for the[n]chocolate, nano. It's sweet[n]and yummy, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0E9B",
@@ -1109,7 +1109,7 @@
   "label": "baren_chtai_orei",
   "box": "message",
   "jp": "チョコたいやきを[n]ありがとなの。",
-  "en": ""
+  "en": "Thank you for the[n]chocolate taiyaki, nano."
  },
  {
   "id": "GAVA_aitu_no:0EAC",
@@ -1117,7 +1117,7 @@
   "label": "baren_chtai_orei",
   "box": "message",
   "jp": "すごくおいしくて[n]びっくりしたの～。",
-  "en": ""
+  "en": "It was so yummy, No~[n]was surprised, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0EC8",
@@ -1125,7 +1125,7 @@
   "label": "day_hina",
   "box": "message",
   "jp": "の～がいわってあげるの。[n]おめでとうなの～。",
-  "en": ""
+  "en": "No~ will celebrate for[n]you, nano.[n]Congratulations, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0EE8",
@@ -1133,7 +1133,7 @@
   "label": "bare_boy",
   "box": "message",
   "jp": "おめでとうなの～。[n]…あっ、まちがえたの。",
-  "en": ""
+  "en": "Congratulations,[n]nano~! ...Oh, No~ made[n]a mistake, nano."
  },
  {
   "id": "GAVA_aitu_no:0EFE",
@@ -1141,7 +1141,7 @@
   "label": "bare_boy",
   "box": "message",
   "jp": "きょうはおんなのこの[n]おまつりだったの～。",
-  "en": ""
+  "en": "Today was the festival[n]for girls, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0F27",
@@ -1149,7 +1149,7 @@
   "label": "white_00",
   "box": "message",
   "jp": "きょうはホワイトデーなの。",
-  "en": ""
+  "en": "Today is White Day, nano."
  },
  {
   "id": "GAVA_aitu_no:0F3E",
@@ -1157,7 +1157,7 @@
   "label": "white_01",
   "box": "message",
   "jp": "ホワイトデーは[n]バレンタインのおかえしに…",
-  "en": ""
+  "en": "On White Day, as[n]a thank-you for[n]Valentine's Day..."
  },
  {
   "id": "GAVA_aitu_no:0F54",
@@ -1165,7 +1165,7 @@
   "label": "white_01",
   "box": "message",
   "jp": "すきなひとに[n]おかしをあげるひなの～。",
-  "en": ""
+  "en": "You give sweets to[n]someone you like, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0F73",
@@ -1173,7 +1173,7 @@
   "label": "white_orei",
   "box": "message",
   "jp": "の～が[n]だいすきなおかしをあげるの。",
-  "en": ""
+  "en": "No~ will give you[n]some sweets that[n]No~ loves, nano."
  },
  {
   "id": "GAVA_aitu_no:0F86",
@@ -1181,7 +1181,7 @@
   "label": "white_orei",
   "box": "message",
   "jp": "の～。から[n]たいやきをもらったよ。",
-  "en": ""
+  "en": "You got a taiyaki[n]from No~!"
  },
  {
   "id": "GAVA_aitu_no:0FA6",
@@ -1189,7 +1189,7 @@
   "label": "white_orei_no",
   "box": "message",
   "jp": "の～。が[n]たいやきをくれたけど[n]もうもてなかったよ。",
-  "en": ""
+  "en": "No~ gave you a[n]taiyaki, but you[n]couldn't carry any more."
  },
  {
   "id": "GAVA_aitu_no:0FC1",
@@ -1197,7 +1197,7 @@
   "label": "white_orei_no",
   "box": "message",
   "jp": "きもちだけを[n]もらっておこう。",
-  "en": ""
+  "en": "Let's just accept[n]the kind thought."
  },
  {
   "id": "GAVA_aitu_no:0FDB",
@@ -1205,7 +1205,7 @@
   "label": "day_april",
   "box": "message",
   "jp": "うらないのほんに[n]たいやきを１００こつくると[n]ラッキーってかいてあったの。",
-  "en": ""
+  "en": "A fortune-telling book[n]said it's lucky to make[n]100 taiyaki, nano."
  },
  {
   "id": "GAVA_aitu_no:1001",
@@ -1213,7 +1213,7 @@
   "label": "day_april",
   "box": "message",
   "jp": "だからつくってほしいの。",
-  "en": ""
+  "en": "So please make some, nano."
  },
  {
   "id": "GAVA_aitu_no:100E",
@@ -1221,7 +1221,7 @@
   "label": "day_april",
   "box": "message",
   "jp": "…………。",
-  "en": ""
+  "en": "............"
  },
  {
   "id": "GAVA_aitu_no:1014",
@@ -1229,7 +1229,7 @@
   "label": "day_april",
   "box": "message",
   "jp": "[n]だまされないの？",
-  "en": ""
+  "en": "[n]You're not falling[n]for it, nano?"
  },
  {
   "id": "GAVA_aitu_no:102A",
@@ -1237,7 +1237,7 @@
   "label": "day_april_b",
   "box": "message",
   "jp": "かものおならのいろは[n]$302なの～。",
-  "en": ""
+  "en": "The color of Kamo's farts[n]is $302, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1049",
@@ -1245,7 +1245,7 @@
   "label": "day_kodomo",
   "box": "message",
   "jp": "こどものひは[n]いいひなの。",
-  "en": ""
+  "en": "Children's Day is a[n]good day, nano."
  },
  {
   "id": "GAVA_aitu_no:1062",
@@ -1253,7 +1253,7 @@
   "label": "kodomo_boy",
   "box": "message",
   "jp": "おいわいなの。[n]いっしょにあそぶの～。",
-  "en": ""
+  "en": "Let's celebrate, nano. Let's[n]play together, nano~!"
  },
  {
   "id": "GAVA_aitu_no:108F",
@@ -1261,7 +1261,7 @@
   "label": "tanabata_00",
   "box": "message",
   "jp": "おほしさまが[n]おねがいをかなえて[n]くれるの。",
-  "en": ""
+  "en": "The stars will make our[n]wishes come true, nano."
  },
  {
   "id": "GAVA_aitu_no:10A6",
@@ -1269,7 +1269,7 @@
   "label": "tanabata_00",
   "box": "message",
   "jp": "$001と[n]$502が…",
-  "en": ""
+  "en": "No~ wished that[n]$001 and[n]$502..."
  },
  {
   "id": "GAVA_aitu_no:10B3",
@@ -1277,7 +1277,7 @@
   "label": "tanabata_00",
   "box": "message",
   "jp": "ずっとなかよしで[n]いますようにって[n]ねがいごとしたの～。",
-  "en": ""
+  "en": "would always stay[n]good friends, nano~!"
  },
  {
   "id": "GAVA_aitu_no:10DC",
@@ -1285,7 +1285,7 @@
   "label": "tanabata_01",
   "box": "message",
   "jp": "$001はもう[n]おほしさまに[n]ねがいしたの？",
-  "en": ""
+  "en": "Did $001[n]already make a wish[n]to the stars, nano?"
  },
  {
   "id": "GAVA_aitu_no:1101",
@@ -1293,7 +1293,7 @@
   "label": "tanabata_nano",
   "box": "message",
   "jp": "たいやきをくださいって[n]かみにかくの。",
-  "en": ""
+  "en": "No~ will write \"Please[n]give me taiyaki\" on[n]the paper, nano."
  },
  {
   "id": "GAVA_aitu_no:1115",
@@ -1301,7 +1301,7 @@
   "label": "tanabata_nano",
   "box": "message",
   "jp": "おねがいは[n]だれがかなえてくれるの？",
-  "en": ""
+  "en": "Who makes the wishes[n]come true, nano?"
  },
  {
   "id": "GAVA_aitu_no:1128",
@@ -1309,7 +1309,7 @@
   "label": "tanabata_nano",
   "box": "message",
   "jp": "おほしさまなの。",
-  "en": ""
+  "en": "The stars do, nano."
  },
  {
   "id": "GAVA_aitu_no:1131",
@@ -1317,7 +1317,7 @@
   "label": "tanabata_nano",
   "box": "message",
   "jp": "おほしさまが[n]たいやきをかいにいって[n]くれるの？",
-  "en": ""
+  "en": "Will the stars go and buy[n]taiyaki for us, nano?"
  },
  {
   "id": "GAVA_aitu_no:114A",
@@ -1325,7 +1325,7 @@
   "label": "tanabata_nano",
   "box": "message",
   "jp": "たぶんそうなの～。",
-  "en": ""
+  "en": "Probably, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1171",
@@ -1333,7 +1333,7 @@
   "label": "natuyasumi_00",
   "box": "message",
   "jp": "もうすぐなつが[n]おわっちゃうの。",
-  "en": ""
+  "en": "Summer is almost[n]over, nano."
  },
  {
   "id": "GAVA_aitu_no:1190",
@@ -1341,7 +1341,7 @@
   "label": "natuyasumi_01",
   "box": "message",
   "jp": "しゅくだいって[n]たいへんなの？",
-  "en": ""
+  "en": "Is homework[n]hard work, nano?"
  },
  {
   "id": "GAVA_aitu_no:11BB",
@@ -1349,7 +1349,7 @@
   "label": "sitigosan_00",
   "box": "message",
   "jp": "の～は、なが～くつくった[n]ちとせたいやきがたべたいの。",
-  "en": ""
+  "en": "No~ wants to eat[n]Chitose taiyaki, made[n]extra looong, nano."
  },
  {
   "id": "GAVA_aitu_no:11E4",
@@ -1357,7 +1357,7 @@
   "label": "sitigosan_01",
   "box": "message",
   "jp": "ちとせたいやきは[n]ピンクのいちごあんと[n]しろあんでつくるの。",
-  "en": ""
+  "en": "You make Chitose taiyaki[n]with pink strawberry bean[n]paste and white bean[n]paste, nano."
  },
  {
   "id": "GAVA_aitu_no:1203",
@@ -1365,7 +1365,7 @@
   "label": "sitigosan_01",
   "box": "message",
   "jp": "これってすごくいい[n]アイデアなの～。",
-  "en": ""
+  "en": "This is a really[n]good idea, nano~!"
  },
  {
   "id": "GAVA_aitu_no:121F",
@@ -1373,7 +1373,7 @@
   "label": "day_xmas",
   "box": "message",
   "jp": "くつしたをつるすと、[n]サンタさんがプレゼントを[n]いれてくれるの。",
-  "en": ""
+  "en": "If you hang up a stocking,[n]Santa puts a present in[n]it for you, nano."
  },
  {
   "id": "GAVA_aitu_no:124B",
@@ -1381,7 +1381,7 @@
   "label": "xmas_sppre",
   "box": "message",
   "jp": "の～は$105の[n]このぼこっとしたとこを[n]つくったの～！",
-  "en": ""
+  "en": "No~ made this[n]dented-in bit here on[n]$105, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1276",
@@ -1389,7 +1389,7 @@
   "label": "xmas_nanosand",
   "box": "message",
   "jp": "ツリーに[n]たいやきをかざるの。",
-  "en": ""
+  "en": "Let's hang taiyaki[n]on the tree, nano."
  },
  {
   "id": "GAVA_aitu_no:1286",
@@ -1397,7 +1397,7 @@
   "label": "xmas_nanosand",
   "box": "message",
   "jp": "な～がかざるの。",
-  "en": ""
+  "en": "Na~ will hang it, nano."
  },
  {
   "id": "GAVA_aitu_no:128F",
@@ -1405,7 +1405,7 @@
   "label": "xmas_nanosand",
   "box": "message",
   "jp": "の～がかざるの！",
-  "en": ""
+  "en": "No~ will hang it, nano!"
  },
  {
   "id": "GAVA_aitu_no:1298",
@@ -1413,7 +1413,7 @@
   "label": "xmas_nanosand",
   "box": "message",
   "jp": "ふつう[n]たいやきはかざらない…かな？",
-  "en": ""
+  "en": "People don't usually hang[n]up taiyaki... I wonder?"
  },
  {
   "id": "GAVA_aitu_no:12C4",
@@ -1421,7 +1421,7 @@
   "label": "oomisoka_00",
   "box": "message",
   "jp": "ことしはいいとしだったの。[n]らいねんもよろしくなの。",
-  "en": ""
+  "en": "This was a good year,[n]nano. Please be nice to[n]No~ next year, too, nano."
  },
  {
   "id": "GAVA_aitu_no:12DF",
@@ -1429,7 +1429,7 @@
   "label": "oomisoka_00",
   "box": "message",
   "jp": "…このあいさつを[n]れんしゅうしたの～。",
-  "en": ""
+  "en": "...No~ practiced this[n]greeting, nano~!"
  },
  {
   "id": "GAVA_aitu_no:12FF",
@@ -1437,7 +1437,7 @@
   "label": "oomisoka_01",
   "box": "message",
   "jp": "おしょうがつはまだなの？",
-  "en": ""
+  "en": "Isn't it New[n]Year's yet, nano?"
  },
  {
   "id": "GAVA_aitu_no:1319",
@@ -1445,7 +1445,7 @@
   "label": "fuyu_00",
   "box": "message",
   "jp": "ゆきがふったら[n]ゆきがっせんを[n]したいの～。",
-  "en": ""
+  "en": "When it snows, No~[n]wants to have a[n]snowball fight, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1338",
@@ -1453,7 +1453,7 @@
   "label": "fuyu_01",
   "box": "message",
   "jp": "ことしはゆきが[n]どのくらいふるの？",
-  "en": ""
+  "en": "How much will it snow[n]this year, nano?"
  },
  {
   "id": "GAVA_aitu_no:135C",
@@ -1461,7 +1461,7 @@
   "label": "haru",
   "box": "message",
   "jp": "さくらはおしばなにすると[n]きれいなの～。",
-  "en": ""
+  "en": "Cherry blossoms are[n]pretty when you[n]press them, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1376",
@@ -1469,7 +1469,7 @@
   "label": "natu",
   "box": "message",
   "jp": "の～はふうりんの[n]おとがすきなの。",
-  "en": ""
+  "en": "No~ likes the sound[n]of wind chimes, nano."
  },
  {
   "id": "GAVA_aitu_no:138C",
@@ -1477,7 +1477,7 @@
   "label": "aki",
   "box": "message",
   "jp": "かもはいつも[n]しょくよくのあきなの。",
-  "en": ""
+  "en": "Kamo always has a big[n]autumn appetite, nano."
  },
  {
   "id": "GAVA_aitu_no:13BE",
@@ -1485,7 +1485,7 @@
   "label": "birth_00",
   "box": "message",
   "jp": "うたをプレゼントするの。",
-  "en": ""
+  "en": "No~ will give you a song[n]as a present, nano."
  },
  {
   "id": "GAVA_aitu_no:13CB",
@@ -1493,7 +1493,7 @@
   "label": "birth_00",
   "box": "message",
   "jp": "おたんじょうび～♪[n]おめでとうなの～＃",
-  "en": ""
+  "en": "Happy birthday to[n]yooou~♪ Happy[n]birthday, nano~♪"
  },
  {
   "id": "GAVA_aitu_no:13DF",
@@ -1501,7 +1501,7 @@
   "label": "birth_00",
   "box": "message",
   "jp": "うまくうたえたの～。",
-  "en": ""
+  "en": "No~ sang it well, nano~!"
  },
  {
   "id": "GAVA_aitu_no:13F3",
@@ -1509,7 +1509,7 @@
   "label": "birth_01",
   "box": "message",
   "jp": "おたんじょうび[n]おめでとうなの。",
-  "en": ""
+  "en": "Happy birthday, nano."
  },
  {
   "id": "GAVA_aitu_no:1404",
@@ -1517,7 +1517,7 @@
   "label": "birth_01",
   "box": "message",
   "jp": "いっぱい[n]おいわいするの～。",
-  "en": ""
+  "en": "Let's celebrate lots[n]and lots, nano~!"
  },
  {
   "id": "GAVA_aitu_no:141C",
@@ -1525,7 +1525,7 @@
   "label": "birth_02",
   "box": "message",
   "jp": "きょうはごちそうなの～。",
-  "en": ""
+  "en": "Today we're having[n]a feast, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1491",
@@ -1533,7 +1533,7 @@
   "label": "kh0000",
   "box": "message",
   "jp": "おなかへったの～。",
-  "en": ""
+  "en": "No~ is hungry, nano~!"
  },
  {
   "id": "GAVA_aitu_no:14A2",
@@ -1541,7 +1541,7 @@
   "label": "kh0001",
   "box": "message",
   "jp": "おなかペコペコなの。",
-  "en": ""
+  "en": "No~ is starving, nano."
  },
  {
   "id": "GAVA_aitu_no:14B4",
@@ -1549,7 +1549,7 @@
   "label": "kh0002",
   "box": "message",
   "jp": "おなかがいっぱい[n]なってるの～。",
-  "en": ""
+  "en": "No~'s tummy is[n]rumbling a lot, nano~!"
  },
  {
   "id": "GAVA_aitu_no:14CC",
@@ -1557,7 +1557,7 @@
   "label": "kh0003",
   "box": "message",
   "jp": "おやつはまだなの？",
-  "en": ""
+  "en": "Isn't it snack[n]time yet, nano?"
  },
  {
   "id": "GAVA_aitu_no:14DD",
@@ -1565,7 +1565,7 @@
   "label": "kh0004",
   "box": "message",
   "jp": "なにかたべたいの。",
-  "en": ""
+  "en": "No~ wants to eat[n]something, nano."
  },
  {
   "id": "GAVA_aitu_no:14F4",
@@ -1573,7 +1573,7 @@
   "label": "ks0000",
   "box": "message",
   "jp": "ガガガーンなの…。",
-  "en": ""
+  "en": "Sh-Sh-Shock, nano..."
  },
  {
   "id": "GAVA_aitu_no:1505",
@@ -1581,7 +1581,7 @@
   "label": "ks0001",
   "box": "message",
   "jp": "びっくりしたの。",
-  "en": ""
+  "en": "That was a surprise, nano."
  },
  {
   "id": "GAVA_aitu_no:1515",
@@ -1589,7 +1589,7 @@
   "label": "ks0002",
   "box": "message",
   "jp": "ボーゼンなの～。",
-  "en": ""
+  "en": "No~ is stunned, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1525",
@@ -1597,7 +1597,7 @@
   "label": "ks0003",
   "box": "message",
   "jp": "はわわなの…。",
-  "en": ""
+  "en": "Oh-oh-oh dear, nano..."
  },
  {
   "id": "GAVA_aitu_no:1534",
@@ -1605,7 +1605,7 @@
   "label": "ks0004",
   "box": "message",
   "jp": "びゃ～んなの～。",
-  "en": ""
+  "en": "Waaah~, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1551",
@@ -1613,7 +1613,7 @@
   "label": "kg0000",
   "box": "message",
   "jp": "の～はげんきなの。",
-  "en": ""
+  "en": "No~ is doing great, nano."
  },
  {
   "id": "GAVA_aitu_no:1562",
@@ -1621,7 +1621,7 @@
   "label": "kg0001",
   "box": "message",
   "jp": "きょうはいいひなの～。",
-  "en": ""
+  "en": "Today is a good[n]day, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1575",
@@ -1629,7 +1629,7 @@
   "label": "kg0002",
   "box": "message",
   "jp": "うたいたいきぶんなの～♪",
-  "en": ""
+  "en": "No~ feels like[n]singing, nano~♪"
  },
  {
   "id": "GAVA_aitu_no:1589",
@@ -1637,7 +1637,7 @@
   "label": "kg0003",
   "box": "message",
   "jp": "の～は[n]ごきげんなの。",
-  "en": ""
+  "en": "No~ is in a good[n]mood, nano."
  },
  {
   "id": "GAVA_aitu_no:159C",
@@ -1645,7 +1645,7 @@
   "label": "kg0004",
   "box": "message",
   "jp": "$001は[n]いいこなの～。",
-  "en": ""
+  "en": "$001 is such[n]a good kid, nano~!"
  },
  {
   "id": "GAVA_aitu_no:15CE",
@@ -1653,7 +1653,7 @@
   "label": "kl0000",
   "box": "message",
   "jp": "ねむいの…。",
-  "en": ""
+  "en": "No~ is sleepy, nano..."
  },
  {
   "id": "GAVA_aitu_no:15DC",
@@ -1661,7 +1661,7 @@
   "label": "kl0001",
   "box": "message",
   "jp": "ねむねむ…なの。",
-  "en": ""
+  "en": "Sleepy-sleepy... nano."
  },
  {
   "id": "GAVA_aitu_no:15EC",
@@ -1669,7 +1669,7 @@
   "label": "kl0002",
   "box": "message",
   "jp": "ねむくなっちゃったの～。",
-  "en": ""
+  "en": "No~ got all sleepy, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1600",
@@ -1677,7 +1677,7 @@
   "label": "kl0003",
   "box": "message",
   "jp": "ねむくて[n]トローンなの。",
-  "en": ""
+  "en": "So sleepy, No~'s eyes[n]are all droopy, nano."
  },
  {
   "id": "GAVA_aitu_no:1614",
@@ -1685,7 +1685,7 @@
   "label": "kl0004",
   "box": "message",
   "jp": "おやすみのじかんなの～。",
-  "en": ""
+  "en": "It's bedtime, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1641",
@@ -1693,7 +1693,7 @@
   "label": "tma4000",
   "box": "message",
   "jp": "おはようなの～。",
-  "en": ""
+  "en": "Good morning, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1652",
@@ -1701,7 +1701,7 @@
   "label": "tma4001",
   "box": "message",
   "jp": "あさがきたの。",
-  "en": ""
+  "en": "Morning is here, nano."
  },
  {
   "id": "GAVA_aitu_no:1662",
@@ -1709,7 +1709,7 @@
   "label": "tma4002",
   "box": "message",
   "jp": "おはようのあさなの。",
-  "en": ""
+  "en": "It's a good-morning[n]kind of morning, nano."
  },
  {
   "id": "GAVA_aitu_no:1677",
@@ -1717,7 +1717,7 @@
   "label": "morning_b",
   "box": "message",
   "jp": "おそようなの～。",
-  "en": ""
+  "en": "Good morning,[n]sleepyhead, nano~!"
  },
  {
   "id": "GAVA_aitu_no:168A",
@@ -1725,7 +1725,7 @@
   "label": "afternoon",
   "box": "message",
   "jp": "こんにちはなの～。",
-  "en": ""
+  "en": "Hello, nano~!"
  },
  {
   "id": "GAVA_aitu_no:169C",
@@ -1733,7 +1733,7 @@
   "label": "night_a",
   "box": "message",
   "jp": "こんばんはなの～。",
-  "en": ""
+  "en": "Good evening, nano~!"
  },
  {
   "id": "GAVA_aitu_no:16BD",
@@ -1741,7 +1741,7 @@
   "label": "tna_g4000",
   "box": "message",
   "jp": "おかえりなの～。",
-  "en": ""
+  "en": "Welcome back, nano~!"
  },
  {
   "id": "GAVA_aitu_no:16D0",
@@ -1749,7 +1749,7 @@
   "label": "tna_g4001",
   "box": "message",
   "jp": "おかえりなさいなの。[n]きょうはなにしてあそぶの？",
-  "en": ""
+  "en": "Welcome home, nano. What[n]shall we play today, nano?"
  },
  {
   "id": "GAVA_aitu_no:16F1",
@@ -1757,7 +1757,7 @@
   "label": "night_b",
   "box": "message",
   "jp": "すっごくよるなの～。",
-  "en": ""
+  "en": "It's super-duper late[n]at night, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1709",
@@ -1765,7 +1765,7 @@
   "label": "night_b_good",
   "box": "message",
   "jp": "おかえりなさいなの。[n]おふろにはいって[n]ゆっくりやすむの～。",
-  "en": ""
+  "en": "Welcome home, nano.[n]Take a bath and have[n]a nice rest, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1731",
@@ -1773,7 +1773,7 @@
   "label": "midnight",
   "box": "message",
   "jp": "むにゃむにゃなの…。",
-  "en": ""
+  "en": "Mumble mumble, nano..."
  },
  {
   "id": "GAVA_aitu_no:174A",
@@ -1781,7 +1781,7 @@
   "label": "midnight_good",
   "box": "message",
   "jp": "もうおそいから[n]$001と[n]いっしょにねるの～。",
-  "en": ""
+  "en": "It's late already, so[n]No~ will sleep together[n]with $001, nano~!"
  },
  {
   "id": "GAVA_aitu_no:178B",
@@ -1789,7 +1789,7 @@
   "label": "at4000",
   "box": "message",
   "jp": "あつあつのたいやきは[n]ハフハフなの。",
-  "en": ""
+  "en": "Piping hot taiyaki makes[n]you go huff, puff, nano."
  },
  {
   "id": "GAVA_aitu_no:17A5",
@@ -1797,7 +1797,7 @@
   "label": "at4001",
   "box": "message",
   "jp": "コーヒーは[n]おとなのあじなの。",
-  "en": ""
+  "en": "Coffee has a[n]grown-up taste, nano."
  },
  {
   "id": "GAVA_aitu_no:17BC",
@@ -1805,7 +1805,7 @@
   "label": "at4002",
   "box": "message",
   "jp": "わさびはどうして[n]あんなにツーンなの？",
-  "en": ""
+  "en": "Why does wasabi sting[n]your nose so much, nano?"
  },
  {
   "id": "GAVA_aitu_no:17D7",
@@ -1813,7 +1813,7 @@
   "label": "at4003",
   "box": "message",
   "jp": "な～とよく[n]おやつをはんぶんこするの。",
-  "en": ""
+  "en": "Na~ and No~ often split[n]a snack in half, nano."
  },
  {
   "id": "GAVA_aitu_no:17F2",
@@ -1821,7 +1821,7 @@
   "label": "at4004",
   "box": "message",
   "jp": "いっぱいおはなしするの～。",
-  "en": ""
+  "en": "Let's talk lots[n]and lots, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1807",
@@ -1829,7 +1829,7 @@
   "label": "at4005",
   "box": "message",
   "jp": "とぶところを[n]みせてあげるの～。",
-  "en": ""
+  "en": "No~ will show you[n]some flying, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1818",
@@ -1837,7 +1837,7 @@
   "label": "at4005",
   "box": "message",
   "jp": "てのうごかしかたが[n]ポイントなの～。",
-  "en": ""
+  "en": "How you move your arms[n]is the key point, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1832",
@@ -1845,7 +1845,7 @@
   "label": "at4006",
   "box": "message",
   "jp": "でんせつのメロンパンを[n]つくるためには…",
-  "en": ""
+  "en": "To make Legendary[n]Melon Bread..."
  },
  {
   "id": "GAVA_aitu_no:1847",
@@ -1853,7 +1853,7 @@
   "label": "at4006",
   "box": "message",
   "jp": "でんせつのほうちょうと[n]でんせつのまないたが[n]ひつようなの。",
-  "en": ""
+  "en": "You need the Legendary[n]Knife and the Legendary[n]Cutting Board, nano."
  },
  {
   "id": "GAVA_aitu_no:1866",
@@ -1861,7 +1861,7 @@
   "label": "at4006",
   "box": "message",
   "jp": "…というのは[n]じょうだんなの。",
-  "en": ""
+  "en": "...Just kidding, nano."
  },
  {
   "id": "GAVA_aitu_no:187D",
@@ -1869,7 +1869,7 @@
   "label": "at4007",
   "box": "message",
   "jp": "の～はたいやきが[n]だいすきなの～。",
-  "en": ""
+  "en": "No~ just loves[n]taiyaki, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1896",
@@ -1877,7 +1877,7 @@
   "label": "at4008",
   "box": "message",
   "jp": "たいやきはどうして[n]あんなにおいしいの？",
-  "en": ""
+  "en": "Why is taiyaki[n]so yummy, nano?"
  },
  {
   "id": "GAVA_aitu_no:18B2",
@@ -1885,7 +1885,7 @@
   "label": "at4009",
   "box": "message",
   "jp": "たいやきのえらびかたを[n]おしえてあげるの。",
-  "en": ""
+  "en": "No~ will teach you how[n]to pick a taiyaki, nano."
  },
  {
   "id": "GAVA_aitu_no:18C8",
@@ -1893,7 +1893,7 @@
   "label": "at4009",
   "box": "message",
   "jp": "ずーんとおもくて、しっぽまで[n]あんこがつまってるのを[n]えらぶといいの。",
-  "en": ""
+  "en": "Pick a really heavy[n]one, packed with bean[n]paste right down to[n]the tail, nano."
  },
  {
   "id": "GAVA_aitu_no:18F3",
@@ -1901,7 +1901,7 @@
   "label": "at4010",
   "box": "message",
   "jp": "ダスのことは[n]ちょっとこわいの…。",
-  "en": ""
+  "en": "No~ is a little scared[n]of Dasu, nano..."
  },
  {
   "id": "GAVA_aitu_no:190C",
@@ -1909,7 +1909,7 @@
   "label": "at4011",
   "box": "message",
   "jp": "おんがくは、[n]ヒットチャートＴＯＰ１００が[n]すきなの。",
-  "en": ""
+  "en": "For music, No~ likes the[n]TOP 100 hit chart, nano."
  },
  {
   "id": "GAVA_aitu_no:192F",
@@ -1917,7 +1917,7 @@
   "label": "at4012",
   "box": "message",
   "jp": "かもは、な～との～に[n]なまえをつけてくれたの。",
-  "en": ""
+  "en": "Kamo gave Na~ and[n]No~ their names, nano."
  },
  {
   "id": "GAVA_aitu_no:194E",
@@ -1925,7 +1925,7 @@
   "label": "at4013",
   "box": "message",
   "jp": "な～は[n]なきむしなの。",
-  "en": ""
+  "en": "Na~ is a crybaby, nano."
  },
  {
   "id": "GAVA_aitu_no:1961",
@@ -1933,7 +1933,7 @@
   "label": "at4014",
   "box": "message",
   "jp": "かなはちいさくて[n]かわいいの。",
-  "en": ""
+  "en": "Kana is small[n]and cute, nano."
  },
  {
   "id": "GAVA_aitu_no:1978",
@@ -1941,7 +1941,7 @@
   "label": "at4015",
   "box": "message",
   "jp": "かものことが[n]だいすきなの～。",
-  "en": ""
+  "en": "No~ just loves[n]Kamo, nano~!"
  },
  {
   "id": "GAVA_aitu_no:198F",
@@ -1949,7 +1949,7 @@
   "label": "at4016",
   "box": "message",
   "jp": "かもが[n]かものはしかどうかは[n]わからないの。",
-  "en": ""
+  "en": "No~ doesn't know if Kamo[n]is a platypus or not, nano."
  },
  {
   "id": "GAVA_aitu_no:19AD",
@@ -1957,7 +1957,7 @@
   "label": "at4017",
   "box": "message",
   "jp": "たいやきは[n]しっぽからたべると[n]おいしいの。",
-  "en": ""
+  "en": "Taiyaki tastes good if you[n]start from the tail, nano."
  },
  {
   "id": "GAVA_aitu_no:19CB",
@@ -1965,7 +1965,7 @@
   "label": "at4018",
   "box": "message",
   "jp": "ネクタイをつけると[n]キリリってきぶんに[n]なるの。",
-  "en": ""
+  "en": "Wearing a necktie[n]makes No~ feel all[n]sharp and smart, nano."
  },
  {
   "id": "GAVA_aitu_no:19EB",
@@ -1973,7 +1973,7 @@
   "label": "at4019",
   "box": "message",
   "jp": "パソコンのつかいかたは[n]よくわからないの。",
-  "en": ""
+  "en": "No~ doesn't really get how[n]to use a computer, nano."
  },
  {
   "id": "GAVA_aitu_no:1A08",
@@ -1981,7 +1981,7 @@
   "label": "at4020",
   "box": "message",
   "jp": "かもにパソコンのつかいかたを[n]おしえてもらったけど[n]よくわからないの。",
-  "en": ""
+  "en": "Kamo taught No~ how to[n]use a computer, but No~[n]doesn't really get it, nano."
  },
  {
   "id": "GAVA_aitu_no:1A33",
@@ -1989,7 +1989,7 @@
   "label": "at4021",
   "box": "message",
   "jp": "よつばのクローバーは[n]しあわせのしるしなの。",
-  "en": ""
+  "en": "A four-leaf clover is a[n]sign of happiness, nano."
  },
  {
   "id": "GAVA_aitu_no:1A4A",
@@ -1997,7 +1997,7 @@
   "label": "at4021",
   "box": "message",
   "jp": "でもなかなかみつからないの。",
-  "en": ""
+  "en": "But they're really[n]hard to find, nano."
  },
  {
   "id": "GAVA_aitu_no:1A60",
@@ -2005,7 +2005,7 @@
   "label": "at4022",
   "box": "message",
   "jp": "……………。",
-  "en": ""
+  "en": "..............."
  },
  {
   "id": "GAVA_aitu_no:1A67",
@@ -2013,7 +2013,7 @@
   "label": "at4022",
   "box": "message",
   "jp": "いま、たいやきの[n]おいしいたべかたについて[n]かんがえてたの～。",
-  "en": ""
+  "en": "No~ was just thinking[n]about the yummiest way[n]to eat taiyaki, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1A8E",
@@ -2021,7 +2021,7 @@
   "label": "at4023",
   "box": "message",
   "jp": "メロンパンダンスは[n]たのしいの。",
-  "en": ""
+  "en": "The melon bread[n]dance is fun, nano."
  },
  {
   "id": "GAVA_aitu_no:1AA6",
@@ -2029,7 +2029,7 @@
   "label": "at4024",
   "box": "message",
   "jp": "このまえ、かもがあたまに[n]ネクタイをしめてて、[n]すっごくにあってたの。",
-  "en": ""
+  "en": "The other day, Kamo wore[n]a necktie around the head,[n]and it looked so good, nano."
  },
  {
   "id": "GAVA_aitu_no:1AD1",
@@ -2037,7 +2037,7 @@
   "label": "at4025",
   "box": "message",
   "jp": "な～と[n]おいかけっこをすると[n]たのしいの。",
-  "en": ""
+  "en": "Playing tag with[n]Na~ is fun, nano."
  },
  {
   "id": "GAVA_aitu_no:1AF5",
@@ -2045,7 +2045,7 @@
   "label": "at4027",
   "box": "message",
   "jp": "たいやきは、かわがあんこで[n]しっとりしているところが[n]おいしいの。",
-  "en": ""
+  "en": "Taiyaki is yummy where[n]the skin gets all moist from[n]the bean paste, nano."
  },
  {
   "id": "GAVA_aitu_no:1B1E",
@@ -2053,7 +2053,7 @@
   "label": "at4028",
   "box": "message",
   "jp": "の～と[n]たからさがしごっこで[n]あそんでなの。",
-  "en": ""
+  "en": "Play treasure hunt[n]with No~, nano."
  },
  {
   "id": "GAVA_aitu_no:1B35",
@@ -2061,7 +2061,7 @@
   "label": "at4028",
   "box": "choice",
   "jp": "あそぶ",
-  "en": ""
+  "en": "Sure!"
  },
  {
   "id": "GAVA_aitu_no:1B39",
@@ -2069,7 +2069,7 @@
   "label": "at4028",
   "box": "choice",
   "jp": "あそばない",
-  "en": ""
+  "en": "No thanks"
  },
  {
   "id": "GAVA_aitu_no:1B4A",
@@ -2077,7 +2077,7 @@
   "label": "sele_asobu",
   "box": "message",
   "jp": "ありがとなの～。",
-  "en": ""
+  "en": "Thank you, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1B53",
@@ -2085,7 +2085,7 @@
   "label": "sele_asobu",
   "box": "message",
   "jp": "たからさがしごっこの[n]ルールをせつめいするの。",
-  "en": ""
+  "en": "No~ will explain the rules of[n]the treasure hunt, nano."
  },
  {
   "id": "GAVA_aitu_no:1B6B",
@@ -2093,7 +2093,7 @@
   "label": "sele_asobu",
   "box": "message",
   "jp": "の～がこのへやにいるだれかに[n]たからをわたすから、[n]だれにわたしたかあててなの。",
-  "en": ""
+  "en": "No~ will give a treasure[n]to someone in this room,[n]so guess who has it, nano."
  },
  {
   "id": "GAVA_aitu_no:1B94",
@@ -2101,7 +2101,7 @@
   "label": "sele_asobu",
   "box": "message",
   "jp": "いま、たからをだれかに[n]わたしたの。",
-  "en": ""
+  "en": "No~ just gave the[n]treasure to someone, nano."
  },
  {
   "id": "GAVA_aitu_no:1BA7",
@@ -2109,7 +2109,7 @@
   "label": "sele_asobu",
   "box": "message",
   "jp": "たからをもっていると[n]おもうあいてに[n]はなしかけてあててほしいの。",
-  "en": ""
+  "en": "Talk to the one you[n]think has the treasure[n]and guess, nano."
  },
  {
   "id": "GAVA_aitu_no:1BC9",
@@ -2117,7 +2117,7 @@
   "label": "sele_asobu",
   "box": "message",
   "jp": "チャンスは１かいなの。[n]あてたら、いっぱいポイントを[n]あげるの～。",
-  "en": ""
+  "en": "You get one chance,[n]nano. If you're right,[n]No~ will give you lots[n]of points, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1BF3",
@@ -2125,7 +2125,7 @@
   "label": "asobu_b",
   "box": "message",
   "jp": "だれかにたからをわたしたから[n]はなしかけて、あててなの。[n]チャンスは１かいなの～。",
-  "en": ""
+  "en": "Someone has No~'s[n]treasure, so talk to them[n]and guess, nano. You get[n]one chance, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1C2B",
@@ -2133,7 +2133,7 @@
   "label": "sele_asobanai",
   "box": "message",
   "jp": "じゃあ、またこんど[n]あそんでなの。",
-  "en": ""
+  "en": "Then play with No~[n]another time, nano."
  },
  {
   "id": "GAVA_aitu_no:1C57",
@@ -2141,7 +2141,7 @@
   "label": "treasure_W",
   "box": "message",
   "jp": "アタリなの～。[n]じつはたからを、だれにも[n]わたさないでもってたの～。",
-  "en": ""
+  "en": "You win, nano~! Actually,[n]No~ kept the treasure and[n]gave it to nobody, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1C7A",
@@ -2149,7 +2149,7 @@
   "label": "treasure_W",
   "box": "message",
   "jp": "とくべつに、このたからを[n]ちょっとだけみせてあげるの。",
-  "en": ""
+  "en": "As a special treat, No~[n]will show you a little bit[n]of the treasure, nano."
  },
  {
   "id": "GAVA_aitu_no:1C96",
@@ -2157,7 +2157,7 @@
   "label": "treasure_W",
   "box": "message",
   "jp": "の～のたからの[n]「たいやきにっき」を[n]みせてもらった！",
-  "en": ""
+  "en": "You got to see[n]No~'s treasure, the[n]\"Taiyaki Diary\"!"
  },
  {
   "id": "GAVA_aitu_no:1CBB",
@@ -2165,7 +2165,7 @@
   "label": "T_diary1",
   "box": "message",
   "jp": "∧がつ×にち[n]ピザあじのたいやきを[n]たべたの。",
-  "en": ""
+  "en": "∧ Month × Day[n]No~ ate pizza-flavored[n]taiyaki, nano."
  },
  {
   "id": "GAVA_aitu_no:1CD3",
@@ -2173,7 +2173,7 @@
   "label": "T_diary1",
   "box": "message",
   "jp": "チーズとたいやきのかわが[n]こんなにあうなんて[n]しらなかったの。",
-  "en": ""
+  "en": "No~ never knew that[n]cheese and taiyaki skin[n]go so well together, nano."
  },
  {
   "id": "GAVA_aitu_no:1CF3",
@@ -2181,7 +2181,7 @@
   "label": "T_diary1",
   "box": "message",
   "jp": "きょうは[n]なみだがでそうになったの。[n]★おしまい★",
-  "en": ""
+  "en": "Today, No~[n]almost cried, nano.[n]★The End★"
  },
  {
   "id": "GAVA_aitu_no:1D16",
@@ -2189,7 +2189,7 @@
   "label": "T_diary2",
   "box": "message",
   "jp": "△がつ□にち[n]きょうはたいやきについて[n]かんがえたの。",
-  "en": ""
+  "en": "△ Month □ Day[n]Today, No~ thought[n]about taiyaki, nano."
  },
  {
   "id": "GAVA_aitu_no:1D32",
@@ -2197,7 +2197,7 @@
   "label": "T_diary2",
   "box": "message",
   "jp": "たいやきのなかで[n]いちばんびじんなのは[n]いちごたいやきだとおもうの。",
-  "en": ""
+  "en": "No~ thinks the prettiest[n]taiyaki of all is the[n]strawberry taiyaki, nano."
  },
  {
   "id": "GAVA_aitu_no:1D55",
@@ -2205,7 +2205,7 @@
   "label": "T_diary2",
   "box": "message",
   "jp": "ピンクいろでかわいいの～。[n]★おしまい★",
-  "en": ""
+  "en": "It's pink and cute, nano~![n]★The End★"
  },
  {
   "id": "GAVA_aitu_no:1D73",
@@ -2213,7 +2213,7 @@
   "label": "T_diary3",
   "box": "message",
   "jp": "◇がつ〇にち[n]チョコレートのうみでおよぐ[n]たいやきのゆめをみたの。",
-  "en": ""
+  "en": "◇ Month 〇 Day[n]No~ dreamed of a[n]taiyaki swimming in a[n]sea of chocolate, nano."
  },
  {
   "id": "GAVA_aitu_no:1D95",
@@ -2221,7 +2221,7 @@
   "label": "T_diary3",
   "box": "message",
   "jp": "ゆめがほんとうのことに[n]なったらうれしいの～。[n]★おしまい★",
-  "en": ""
+  "en": "It would be so nice if the[n]dream came true, nano~![n]★The End★"
  },
  {
   "id": "GAVA_aitu_no:1DBD",
@@ -2229,7 +2229,7 @@
   "label": "T_diary4",
   "box": "message",
   "jp": "△がつ×にち[n]たいっていうさかなは[n]おめでたいさかならしいの。",
-  "en": ""
+  "en": "△ Month × Day[n]They say \"tai,\" the sea[n]bream, is a lucky fish, nano."
  },
  {
   "id": "GAVA_aitu_no:1DDD",
@@ -2237,7 +2237,7 @@
   "label": "T_diary4",
   "box": "message",
   "jp": "だからたいやきも[n]おめでたいおやつだと[n]おもうの。",
-  "en": ""
+  "en": "So No~ thinks taiyaki is[n]a lucky snack, too, nano."
  },
  {
   "id": "GAVA_aitu_no:1DF7",
@@ -2245,7 +2245,7 @@
   "label": "T_diary4",
   "box": "message",
   "jp": "おたんじょうびや、[n]おめでたいひにたべると[n]いいとおもうの～。",
-  "en": ""
+  "en": "No~ thinks it's good to[n]eat on birthdays and[n]other happy days, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1E17",
@@ -2253,7 +2253,7 @@
   "label": "T_diary4",
   "box": "message",
   "jp": "★おしまい★",
-  "en": ""
+  "en": "★The End★"
  },
  {
   "id": "GAVA_aitu_no:1E28",
@@ -2261,7 +2261,7 @@
   "label": "diary_end",
   "box": "message",
   "jp": "それから、[n]しょうひんのポイントを[n]あげるの～。",
-  "en": ""
+  "en": "And here are your[n]prize points, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1E41",
@@ -2269,7 +2269,7 @@
   "label": "diary_end",
   "box": "message",
   "jp": "$001はポイントを[n]いっぱいもらった！",
-  "en": ""
+  "en": "$001 got[n]lots of points!"
  },
  {
   "id": "GAVA_aitu_no:1E61",
@@ -2277,7 +2277,7 @@
   "label": "treasure_L",
   "box": "message",
   "jp": "ざんねんなの。[n]ハズレなの～。",
-  "en": ""
+  "en": "Too bad, nano.[n]That's wrong, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1E71",
@@ -2285,7 +2285,7 @@
   "label": "treasure_L",
   "box": "message",
   "jp": "たからさがしごっこは[n]おしまいなの。[n]あそんでくれてありがとなの。",
-  "en": ""
+  "en": "The treasure hunt is[n]over, nano. Thank you[n]for playing, nano."
  },
  {
   "id": "GAVA_aitu_no:1EA2",
@@ -2293,7 +2293,7 @@
   "label": "treasure_W_end",
   "box": "message",
   "jp": "$001はすごいの。[n]たからをみつけたの～。",
-  "en": ""
+  "en": "$001 is amazing,[n]nano. You found the[n]treasure, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1EB9",
@@ -2301,7 +2301,7 @@
   "label": "treasure_W_end",
   "box": "message",
   "jp": "しょうひんのポイントを[n]あげるの。",
-  "en": ""
+  "en": "Here are your[n]prize points, nano."
  },
  {
   "id": "GAVA_aitu_no:1ED9",
@@ -2309,7 +2309,7 @@
   "label": "atf3_000",
   "box": "message",
   "jp": "あたまがおもいの～。",
-  "en": ""
+  "en": "No~'s head feels[n]heavy, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1EE4",
@@ -2317,7 +2317,7 @@
   "label": "atf3_000",
   "box": "message",
   "jp": "これって[n]トレーニングなの？",
-  "en": ""
+  "en": "Is this training, nano?"
  },
  {
   "id": "GAVA_aitu_no:1EF3",
@@ -2325,7 +2325,7 @@
   "label": "atf3_000",
   "box": "message",
   "jp": "たぶん[n]そうなの～。",
-  "en": ""
+  "en": "It probably is, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1F07",
@@ -2333,7 +2333,7 @@
   "label": "atf3_001",
   "box": "message",
   "jp": "うえとしたを[n]かわってほしいの～。",
-  "en": ""
+  "en": "No~ wants to swap top[n]and bottom, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1F19",
@@ -2341,7 +2341,7 @@
   "label": "atf3_001",
   "box": "message",
   "jp": "もうすこし[n]あとでかわるの～。",
-  "en": ""
+  "en": "We'll swap a little[n]later, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1F37",
@@ -2349,7 +2349,7 @@
   "label": "atf4_000",
   "box": "message",
   "jp": "うんしょ、うんしょ。",
-  "en": ""
+  "en": "Heave-ho, heave-ho."
  },
  {
   "id": "GAVA_aitu_no:1F42",
@@ -2357,7 +2357,7 @@
   "label": "atf4_000",
   "box": "message",
   "jp": "トレーニングすれば[n]きっといっぱいとべるの～。",
-  "en": ""
+  "en": "If we train, we're sure[n]to fly lots, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1F5A",
@@ -2365,7 +2365,7 @@
   "label": "atf4_000",
   "box": "message",
   "jp": "がんばって[n]ほしいかな。",
-  "en": ""
+  "en": "Please do your[n]best, I wonder."
  },
  {
   "id": "GAVA_aitu_no:1F70",
@@ -2373,7 +2373,7 @@
   "label": "atf4_001",
   "box": "message",
   "jp": "おなかがすくと[n]かながうにせんべいに[n]みえるの…。",
-  "en": ""
+  "en": "When No~ gets hungry,[n]Kana looks like a sea[n]urchin rice cracker, nano..."
  },
  {
   "id": "GAVA_aitu_no:1F8A",
@@ -2381,7 +2381,7 @@
   "label": "atf4_001",
   "box": "message",
   "jp": "たべちゃだめかなー！",
-  "en": ""
+  "en": "Please don't eat[n]me, I wonder!"
  },
  {
   "id": "GAVA_aitu_no:1FA1",
@@ -2389,7 +2389,7 @@
   "label": "atf7_a",
   "box": "message",
   "jp": "でんしゃごっこなの。",
-  "en": ""
+  "en": "We're playing train, nano."
  },
  {
   "id": "GAVA_aitu_no:1FAC",
@@ -2397,7 +2397,7 @@
   "label": "atf7_a",
   "box": "message",
   "jp": "な～はうんてんしゅなの。",
-  "en": ""
+  "en": "Na~ is the driver, nano."
  },
  {
   "id": "GAVA_aitu_no:1FB9",
@@ -2405,7 +2405,7 @@
   "label": "atf7_a",
   "box": "message",
   "jp": "しゅっぱつしんこう[n]…かな？",
-  "en": ""
+  "en": "All aboard... I wonder?"
  },
  {
   "id": "GAVA_aitu_no:1FC8",
@@ -2413,7 +2413,7 @@
   "label": "atf7_a",
   "box": "message",
   "jp": "かなはえんとつのやくなの。[n]だからポッポーっていうの。",
-  "en": ""
+  "en": "Kana plays the[n]chimney, nano. So Kana[n]says choo-choo, nano."
  },
  {
   "id": "GAVA_aitu_no:1FE4",
@@ -2421,7 +2421,7 @@
   "label": "atf7_a",
   "box": "message",
   "jp": "えんとつのまねは[n]したことないかな。",
-  "en": ""
+  "en": "I've never pretended to[n]be a chimney, I wonder."
  },
  {
   "id": "GAVA_aitu_no:1FF7",
@@ -2429,7 +2429,7 @@
   "label": "atf7_a",
   "box": "message",
   "jp": "やってみれば[n]うまくいくの～。",
-  "en": ""
+  "en": "Just try it, and[n]it'll go fine, nano~!"
  },
  {
   "id": "GAVA_aitu_no:200E",
@@ -2437,7 +2437,7 @@
   "label": "atf7_b",
   "box": "message",
   "jp": "なのタワーなの。",
-  "en": ""
+  "en": "It's the Nano Tower, nano."
  },
  {
   "id": "GAVA_aitu_no:2017",
@@ -2445,7 +2445,7 @@
   "label": "atf7_b",
   "box": "message",
   "jp": "ぐらぐらするかな…",
-  "en": ""
+  "en": "It's all wobbly, I wonder..."
  },
  {
   "id": "GAVA_aitu_no:2021",
@@ -2453,7 +2453,7 @@
   "label": "atf7_b",
   "box": "message",
   "jp": "しっかりつかまってなの～。",
-  "en": ""
+  "en": "Hold on tight, nano~!"
  },
  {
   "id": "GAVA_aitu_no:203B",
@@ -2461,7 +2461,7 @@
   "label": "atf8_a",
   "box": "message",
   "jp": "がったいちゅうなの。",
-  "en": ""
+  "en": "We're combining, nano."
  },
  {
   "id": "GAVA_aitu_no:2046",
@@ -2469,7 +2469,7 @@
   "label": "atf8_a",
   "box": "message",
   "jp": "いつのまにか[n]はさまれていたかな…。",
-  "en": ""
+  "en": "Before I knew it,[n]I was stuck in the[n]middle, I wonder..."
  },
  {
   "id": "GAVA_aitu_no:2059",
@@ -2477,7 +2477,7 @@
   "label": "atf8_a",
   "box": "message",
   "jp": "よくつかまってなの。",
-  "en": ""
+  "en": "Hold on tight, nano."
  },
  {
   "id": "GAVA_aitu_no:2064",
@@ -2485,7 +2485,7 @@
   "label": "atf8_a",
   "box": "message",
   "jp": "わかったの。[n]でも、おなかのしたが[n]ちくちくするの～。",
-  "en": ""
+  "en": "Okay, nano. But it's[n]all prickly under Na~'s[n]tummy, nano~!"
  },
  {
   "id": "GAVA_aitu_no:2080",
@@ -2493,7 +2493,7 @@
   "label": "atf8_a",
   "box": "message",
   "jp": "あたまのうえは[n]ふわふわかな。",
-  "en": ""
+  "en": "It's all fluffy on top[n]of my head, I wonder."
  },
  {
   "id": "GAVA_aitu_no:2097",
@@ -2501,7 +2501,7 @@
   "label": "atf8_b",
   "box": "message",
   "jp": "の～は[n]ちからもちなの。",
-  "en": ""
+  "en": "No~ is super strong, nano."
  },
  {
   "id": "GAVA_aitu_no:20A4",
@@ -2509,7 +2509,7 @@
   "label": "atf8_b",
   "box": "message",
   "jp": "すごいの～[n]ふたりがのっても[n]だいじょうぶなの。",
-  "en": ""
+  "en": "Amazing, nano~! No~[n]is fine even with two[n]of us on top, nano."
  },
  {
   "id": "GAVA_aitu_no:20BD",
@@ -2517,7 +2517,7 @@
   "label": "atf8_b",
   "box": "message",
   "jp": "たしかに[n]すごいかな。",
-  "en": ""
+  "en": "That really is[n]amazing, I wonder."
  },
  {
   "id": "GAVA_aitu_no:20D0",
@@ -2525,7 +2525,7 @@
   "label": "atf8_c",
   "box": "message",
   "jp": "なのサンドなの～。",
-  "en": ""
+  "en": "It's a Nano[n]Sandwich, nano~!"
  },
  {
   "id": "GAVA_aitu_no:20DA",
@@ -2533,7 +2533,7 @@
   "label": "atf8_c",
   "box": "message",
   "jp": "なの～。",
-  "en": ""
+  "en": "Nano~!"
  },
  {
   "id": "GAVA_aitu_no:20E5",
@@ -2541,7 +2541,7 @@
   "label": "atf17",
   "box": "message",
   "jp": "な～とよく、[n]どっちがたかくとべるか[n]きょうそうしてるの。",
-  "en": ""
+  "en": "Na~ and No~ often[n]compete to see who[n]can fly higher, nano."
  },
  {
   "id": "GAVA_aitu_no:2103",
@@ -2549,7 +2549,7 @@
   "label": "atf17",
   "box": "message",
   "jp": "せ～の…",
-  "en": ""
+  "en": "Ready, set..."
  },
  {
   "id": "GAVA_aitu_no:2108",
@@ -2557,7 +2557,7 @@
   "label": "atf17",
   "box": "message",
   "jp": "どっち？[n]どっちがたかい？",
-  "en": ""
+  "en": "Which one? Who[n]went higher?"
  },
  {
   "id": "GAVA_aitu_no:2116",
@@ -2565,7 +2565,7 @@
   "label": "atf17",
   "box": "choice",
   "jp": "な～。",
-  "en": ""
+  "en": "Na~"
  },
  {
   "id": "GAVA_aitu_no:211A",
@@ -2573,7 +2573,7 @@
   "label": "atf17",
   "box": "choice",
   "jp": "の～。",
-  "en": ""
+  "en": "No~"
  },
  {
   "id": "GAVA_aitu_no:2124",
@@ -2581,7 +2581,7 @@
   "label": "fly_1",
   "box": "message",
   "jp": "しょうぶのみちは[n]きびしいの…。",
-  "en": ""
+  "en": "The path of the contest[n]is a hard one, nano..."
  },
  {
   "id": "GAVA_aitu_no:213B",
@@ -2589,7 +2589,7 @@
   "label": "fly_2",
   "box": "message",
   "jp": "な、なかないの…。",
-  "en": ""
+  "en": "N-No~ won't cry, nano..."
  },
  {
   "id": "GAVA_aitu_no:2145",
@@ -2597,7 +2597,7 @@
   "label": "fly_2",
   "box": "message",
   "jp": "[n]……うぐっ",
-  "en": ""
+  "en": "[n]...Sniff"
  },
  {
   "id": "GAVA_aitu_no:214C",
@@ -2605,7 +2605,7 @@
   "label": "fly_2",
   "box": "message",
   "jp": "びゃびゃ～ん！",
-  "en": ""
+  "en": "Waaah-waaah~!"
  },
  {
   "id": "GAVA_aitu_no:2154",
@@ -2613,7 +2613,7 @@
   "label": "fly_2",
   "box": "message",
   "jp": "つぎはもっととぶの～。",
-  "en": ""
+  "en": "Na~ will fly higher[n]next time, nano~!"
  },
  {
   "id": "GAVA_aitu_no:2166",
@@ -2621,6 +2621,6 @@
   "label": "hoken",
   "box": "message",
   "jp": "げんきなの？",
-  "en": ""
+  "en": "Are you doing well, nano?"
  }
 ]

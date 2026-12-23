@@ -41,7 +41,8 @@ class Fit:
 
     def px(self, group, line):
         names = len(re.findall(insert.PRINTF, line))  # only balloons have any left
-        return self.metrics.line(re.sub(insert.PRINTF, "", line)) + names * self.boxes["snack_name"].px
+        line = insert.condensed(group, re.sub(insert.PRINTF, "", line), self.metrics, self.boxes[group].px)
+        return self.metrics.line(line) + names * self.boxes["snack_name"].px
 
     def problems(self, entry, en):
         box, out = self.boxes[entry["box"]], []

@@ -1,0 +1,336 @@
+# Wooden crop signs: flat wood under the letters, a few grain streaks on the wide ones
+saien/sai004__sai004	clear	1,1,31,14	#ad9c52
+saien/sai004__sai004	text	0,1,32,14	label line=#4a1818 size=11 min=7 px=1.5	Melon
+saien/sai007__sai007	clear	1,1,31,14	#ad9c52
+saien/sai007__sai007	text	0,1,32,14	label line=#4a1818 size=11 min=7 px=1.5	Berry
+saien/sai008__sai008	clear	1,1,31,14	#ad9c52
+saien/sai008__sai008	text	0,1,32,14	label line=#4a1818 size=11 min=7 px=1.5	Azuki
+saien/sai009__sai009	clear	1,1,31,14	#ad9c52
+saien/sai009__sai009	text	0,1,32,14	label line=#4a1818 size=11 min=7 px=1.5	Apple
+saien/sai010__sai010	clear	1,1,31,14	#ad9c52
+saien/sai010__sai010	text	0,1,32,14	label line=#4a1818 size=11 min=7 px=1.5	Cacao
+saien/sai011__sai011	clear	1,1,31,14	#ad9c52
+saien/sai011__sai011	text	0,1,32,14	label line=#4a1818 size=11 min=7 px=1.5	Lemon
+saien/sai005__sai005	clear	4,5,54,22	#ad9c52
+saien/sai005__sai005	clear	4,9,6,1	#522121
+saien/sai005__sai005	clear	50,23,8,1	#522121
+saien/sai005__sai005	text	4,4,56,24	label line=#4a1818 size=12 gap=11	Legendary|Melon
+saien/sai006__sai006	clear	5,1,54,14	#ad9c52
+saien/sai006__sai006	clear	5,4,4,1	#522121
+saien/sai006__sai006	clear	53,11,6,1	#522121
+saien/sai006__sai006	text	4,1,56,14	label line=#4a1818 size=11 px=1.5	Chili Pepper
+saien/sai012__sai012	clear	3,1,58,14	#ad9c52
+saien/sai012__sai012	clear	3,3,3,1	#522121
+saien/sai012__sai012	clear	56,12,5,1	#522121
+saien/sai012__sai012	text	3,1,58,14	label line=#4a1818 size=12 px=1.5	Sprinkler
+saien/sai013__sai013	clear	3,5,57,23	#ad9c52
+saien/sai013__sai013	clear	40,7,12,1	#522121
+saien/sai013__sai013	text	3,5,57,23	label line=#4a1818 size=12 gap=11	Auto|Sprinkler
+# Blue seed cards: the dot pattern repeats every 4 px, so clean 4x4 blocks of the same card are copied back
+saien/sai017__sai017	clear	13,10,4,4	from 5,6
+saien/sai017__sai017	clear	17,10,4,4	from 5,6
+saien/sai017__sai017	clear	21,10,4,4	from 5,6
+saien/sai017__sai017	clear	25,10,4,4	from 5,6
+saien/sai017__sai017	clear	29,10,4,4	from 5,6
+saien/sai017__sai017	clear	33,10,4,4	from 5,6
+saien/sai017__sai017	clear	37,10,4,4	from 5,6
+saien/sai017__sai017	clear	41,10,4,4	from 5,6
+saien/sai017__sai017	clear	13,14,4,4	from 5,6
+saien/sai017__sai017	clear	17,14,4,4	from 5,6
+saien/sai017__sai017	clear	21,14,4,4	from 5,6
+saien/sai017__sai017	clear	25,14,4,4	from 5,6
+saien/sai017__sai017	clear	29,14,4,4	from 5,6
+saien/sai017__sai017	clear	33,14,4,4	from 5,6
+saien/sai017__sai017	clear	37,14,4,4	from 5,6
+saien/sai017__sai017	clear	41,14,4,4	from 5,6
+saien/sai017__sai017	clear	45,14,4,4	from 5,6
+saien/sai017__sai017	clear	13,18,4,4	from 5,6
+saien/sai017__sai017	clear	17,18,4,4	from 5,6
+saien/sai017__sai017	clear	21,18,4,4	from 5,6
+saien/sai017__sai017	clear	25,18,4,4	from 5,6
+saien/sai017__sai017	clear	29,18,4,4	from 5,6
+saien/sai017__sai017	clear	33,18,4,4	from 5,6
+saien/sai017__sai017	clear	37,18,4,4	from 5,6
+saien/sai017__sai017	clear	41,18,4,4	from 5,6
+saien/sai017__sai017	clear	45,18,4,4	from 5,6
+saien/sai017__sai017	text	5,4,54,24	label line=#4a1818 px=2 size=13 gap=10.5	Melon
+saien/sai018__sai018	clear	5,6,4,4	from 5,18
+saien/sai018__sai018	clear	9,6,4,4	from 5,18
+saien/sai018__sai018	clear	13,6,4,4	from 5,18
+saien/sai018__sai018	clear	17,6,4,4	from 5,18
+saien/sai018__sai018	clear	21,6,4,4	from 5,18
+saien/sai018__sai018	clear	25,6,4,4	from 5,18
+saien/sai018__sai018	clear	29,6,4,4	from 5,18
+saien/sai018__sai018	clear	33,6,4,4	from 5,18
+saien/sai018__sai018	clear	37,6,4,4	from 5,18
+saien/sai018__sai018	clear	41,6,4,4	from 5,18
+saien/sai018__sai018	clear	45,6,4,4	from 5,18
+saien/sai018__sai018	clear	49,6,4,4	from 5,18
+saien/sai018__sai018	clear	53,6,4,4	from 5,18
+saien/sai018__sai018	clear	5,10,4,4	from 5,18
+saien/sai018__sai018	clear	9,10,4,4	from 5,18
+saien/sai018__sai018	clear	13,10,4,4	from 5,18
+saien/sai018__sai018	clear	17,10,4,4	from 5,18
+saien/sai018__sai018	clear	21,10,4,4	from 5,18
+saien/sai018__sai018	clear	25,10,4,4	from 5,18
+saien/sai018__sai018	clear	29,10,4,4	from 5,18
+saien/sai018__sai018	clear	33,10,4,4	from 5,18
+saien/sai018__sai018	clear	37,10,4,4	from 5,18
+saien/sai018__sai018	clear	41,10,4,4	from 5,18
+saien/sai018__sai018	clear	45,10,4,4	from 5,18
+saien/sai018__sai018	clear	49,10,4,4	from 5,18
+saien/sai018__sai018	clear	53,10,4,4	from 5,18
+saien/sai018__sai018	clear	5,14,4,4	from 5,18
+saien/sai018__sai018	clear	9,14,4,4	from 5,18
+saien/sai018__sai018	clear	13,14,4,4	from 5,18
+saien/sai018__sai018	clear	17,14,4,4	from 5,18
+saien/sai018__sai018	clear	21,14,4,4	from 5,18
+saien/sai018__sai018	clear	25,14,4,4	from 5,18
+saien/sai018__sai018	clear	29,14,4,4	from 5,18
+saien/sai018__sai018	clear	33,14,4,4	from 5,18
+saien/sai018__sai018	clear	37,14,4,4	from 5,18
+saien/sai018__sai018	clear	41,14,4,4	from 5,18
+saien/sai018__sai018	clear	45,14,4,4	from 5,18
+saien/sai018__sai018	clear	49,14,4,4	from 5,18
+saien/sai018__sai018	clear	53,14,4,4	from 5,18
+saien/sai018__sai018	clear	13,18,4,4	from 5,18
+saien/sai018__sai018	clear	17,18,4,4	from 5,18
+saien/sai018__sai018	clear	21,18,4,4	from 5,18
+saien/sai018__sai018	clear	25,18,4,4	from 5,18
+saien/sai018__sai018	clear	29,18,4,4	from 5,18
+saien/sai018__sai018	clear	33,18,4,4	from 5,18
+saien/sai018__sai018	clear	37,18,4,4	from 5,18
+saien/sai018__sai018	clear	41,18,4,4	from 5,18
+saien/sai018__sai018	clear	45,18,4,4	from 5,18
+saien/sai018__sai018	clear	13,22,4,4	from 5,18
+saien/sai018__sai018	clear	17,22,4,4	from 5,18
+saien/sai018__sai018	clear	21,22,4,4	from 5,18
+saien/sai018__sai018	clear	25,22,4,4	from 5,18
+saien/sai018__sai018	clear	29,22,4,4	from 5,18
+saien/sai018__sai018	clear	33,22,4,4	from 5,18
+saien/sai018__sai018	clear	37,22,4,4	from 5,18
+saien/sai018__sai018	clear	41,22,4,4	from 5,18
+saien/sai018__sai018	clear	45,22,4,4	from 5,18
+saien/sai018__sai018	text	5,4,54,24	label line=#4a1818 px=2 size=13 gap=10.5	Legendary|Melon
+saien/sai019__sai019	clear	9,10,4,4	from 5,6
+saien/sai019__sai019	clear	13,10,4,4	from 5,6
+saien/sai019__sai019	clear	17,10,4,4	from 5,6
+saien/sai019__sai019	clear	21,10,4,4	from 5,6
+saien/sai019__sai019	clear	25,10,4,4	from 5,6
+saien/sai019__sai019	clear	29,10,4,4	from 5,6
+saien/sai019__sai019	clear	33,10,4,4	from 5,6
+saien/sai019__sai019	clear	37,10,4,4	from 5,6
+saien/sai019__sai019	clear	41,10,4,4	from 5,6
+saien/sai019__sai019	clear	45,10,4,4	from 5,6
+saien/sai019__sai019	clear	49,10,4,4	from 5,6
+saien/sai019__sai019	clear	9,14,4,4	from 5,6
+saien/sai019__sai019	clear	13,14,4,4	from 5,6
+saien/sai019__sai019	clear	17,14,4,4	from 5,6
+saien/sai019__sai019	clear	21,14,4,4	from 5,6
+saien/sai019__sai019	clear	25,14,4,4	from 5,6
+saien/sai019__sai019	clear	29,14,4,4	from 5,6
+saien/sai019__sai019	clear	33,14,4,4	from 5,6
+saien/sai019__sai019	clear	37,14,4,4	from 5,6
+saien/sai019__sai019	clear	41,14,4,4	from 5,6
+saien/sai019__sai019	clear	45,14,4,4	from 5,6
+saien/sai019__sai019	clear	49,14,4,4	from 5,6
+saien/sai019__sai019	clear	53,14,4,4	from 5,6
+saien/sai019__sai019	clear	9,18,4,4	from 5,6
+saien/sai019__sai019	clear	13,18,4,4	from 5,6
+saien/sai019__sai019	clear	17,18,4,4	from 5,6
+saien/sai019__sai019	clear	21,18,4,4	from 5,6
+saien/sai019__sai019	clear	25,18,4,4	from 5,6
+saien/sai019__sai019	clear	29,18,4,4	from 5,6
+saien/sai019__sai019	clear	33,18,4,4	from 5,6
+saien/sai019__sai019	clear	37,18,4,4	from 5,6
+saien/sai019__sai019	clear	41,18,4,4	from 5,6
+saien/sai019__sai019	clear	45,18,4,4	from 5,6
+saien/sai019__sai019	clear	49,18,4,4	from 5,6
+saien/sai019__sai019	clear	53,18,4,4	from 5,6
+saien/sai019__sai019	clear	9,22,4,4	from 5,6
+saien/sai019__sai019	clear	13,22,4,4	from 5,6
+saien/sai019__sai019	clear	17,22,4,4	from 5,6
+saien/sai019__sai019	clear	21,22,4,4	from 5,6
+saien/sai019__sai019	clear	25,22,4,4	from 5,6
+saien/sai019__sai019	clear	29,22,4,4	from 5,6
+saien/sai019__sai019	clear	33,22,4,4	from 5,6
+saien/sai019__sai019	clear	37,22,4,4	from 5,6
+saien/sai019__sai019	clear	41,22,4,4	from 5,6
+saien/sai019__sai019	clear	45,22,4,4	from 5,6
+saien/sai019__sai019	clear	49,22,4,4	from 5,6
+saien/sai019__sai019	text	5,4,54,24	label line=#4a1818 px=2 size=13 gap=10.5	Chili Pepper
+saien/sai020__sai020	clear	29,6,4,4	from 5,6
+saien/sai020__sai020	clear	33,6,4,4	from 5,6
+saien/sai020__sai020	clear	41,6,4,4	from 5,6
+saien/sai020__sai020	clear	13,10,4,4	from 5,6
+saien/sai020__sai020	clear	17,10,4,4	from 5,6
+saien/sai020__sai020	clear	21,10,4,4	from 5,6
+saien/sai020__sai020	clear	25,10,4,4	from 5,6
+saien/sai020__sai020	clear	29,10,4,4	from 5,6
+saien/sai020__sai020	clear	33,10,4,4	from 5,6
+saien/sai020__sai020	clear	37,10,4,4	from 5,6
+saien/sai020__sai020	clear	41,10,4,4	from 5,6
+saien/sai020__sai020	clear	45,10,4,4	from 5,6
+saien/sai020__sai020	clear	13,14,4,4	from 5,6
+saien/sai020__sai020	clear	17,14,4,4	from 5,6
+saien/sai020__sai020	clear	21,14,4,4	from 5,6
+saien/sai020__sai020	clear	25,14,4,4	from 5,6
+saien/sai020__sai020	clear	29,14,4,4	from 5,6
+saien/sai020__sai020	clear	33,14,4,4	from 5,6
+saien/sai020__sai020	clear	37,14,4,4	from 5,6
+saien/sai020__sai020	clear	41,14,4,4	from 5,6
+saien/sai020__sai020	clear	13,18,4,4	from 5,6
+saien/sai020__sai020	clear	17,18,4,4	from 5,6
+saien/sai020__sai020	clear	21,18,4,4	from 5,6
+saien/sai020__sai020	clear	25,18,4,4	from 5,6
+saien/sai020__sai020	clear	29,18,4,4	from 5,6
+saien/sai020__sai020	clear	33,18,4,4	from 5,6
+saien/sai020__sai020	clear	37,18,4,4	from 5,6
+saien/sai020__sai020	clear	41,18,4,4	from 5,6
+saien/sai020__sai020	clear	29,22,4,4	from 5,6
+saien/sai020__sai020	clear	33,22,4,4	from 5,6
+saien/sai020__sai020	text	5,4,54,24	label line=#4a1818 px=2 size=13 gap=10.5	Strawberry
+saien/sai021__sai021	clear	29,6,4,4	from 5,6
+saien/sai021__sai021	clear	33,6,4,4	from 5,6
+saien/sai021__sai021	clear	37,6,4,4	from 5,6
+saien/sai021__sai021	clear	13,10,4,4	from 5,6
+saien/sai021__sai021	clear	17,10,4,4	from 5,6
+saien/sai021__sai021	clear	21,10,4,4	from 5,6
+saien/sai021__sai021	clear	25,10,4,4	from 5,6
+saien/sai021__sai021	clear	29,10,4,4	from 5,6
+saien/sai021__sai021	clear	33,10,4,4	from 5,6
+saien/sai021__sai021	clear	37,10,4,4	from 5,6
+saien/sai021__sai021	clear	41,10,4,4	from 5,6
+saien/sai021__sai021	clear	45,10,4,4	from 5,6
+saien/sai021__sai021	clear	13,14,4,4	from 5,6
+saien/sai021__sai021	clear	17,14,4,4	from 5,6
+saien/sai021__sai021	clear	21,14,4,4	from 5,6
+saien/sai021__sai021	clear	25,14,4,4	from 5,6
+saien/sai021__sai021	clear	29,14,4,4	from 5,6
+saien/sai021__sai021	clear	33,14,4,4	from 5,6
+saien/sai021__sai021	clear	37,14,4,4	from 5,6
+saien/sai021__sai021	clear	41,14,4,4	from 5,6
+saien/sai021__sai021	clear	45,14,4,4	from 5,6
+saien/sai021__sai021	clear	13,18,4,4	from 5,6
+saien/sai021__sai021	clear	17,18,4,4	from 5,6
+saien/sai021__sai021	clear	21,18,4,4	from 5,6
+saien/sai021__sai021	clear	25,18,4,4	from 5,6
+saien/sai021__sai021	clear	29,18,4,4	from 5,6
+saien/sai021__sai021	clear	33,18,4,4	from 5,6
+saien/sai021__sai021	clear	37,18,4,4	from 5,6
+saien/sai021__sai021	clear	41,18,4,4	from 5,6
+saien/sai021__sai021	clear	45,18,4,4	from 5,6
+saien/sai021__sai021	clear	17,22,4,4	from 5,6
+saien/sai021__sai021	clear	21,22,4,4	from 5,6
+saien/sai021__sai021	clear	29,22,4,4	from 5,6
+saien/sai021__sai021	clear	33,22,4,4	from 5,6
+saien/sai021__sai021	clear	37,22,4,4	from 5,6
+saien/sai021__sai021	clear	41,22,4,4	from 5,6
+saien/sai021__sai021	text	5,4,54,24	label line=#4a1818 px=2 size=13 gap=10.5	Azuki Bean
+saien/sai022__sai022	clear	41,6,4,4	from 5,6
+saien/sai022__sai022	clear	17,10,4,4	from 5,6
+saien/sai022__sai022	clear	21,10,4,4	from 5,6
+saien/sai022__sai022	clear	25,10,4,4	from 5,6
+saien/sai022__sai022	clear	29,10,4,4	from 5,6
+saien/sai022__sai022	clear	33,10,4,4	from 5,6
+saien/sai022__sai022	clear	37,10,4,4	from 5,6
+saien/sai022__sai022	clear	41,10,4,4	from 5,6
+saien/sai022__sai022	clear	45,10,4,4	from 5,6
+saien/sai022__sai022	clear	17,14,4,4	from 5,6
+saien/sai022__sai022	clear	21,14,4,4	from 5,6
+saien/sai022__sai022	clear	25,14,4,4	from 5,6
+saien/sai022__sai022	clear	29,14,4,4	from 5,6
+saien/sai022__sai022	clear	33,14,4,4	from 5,6
+saien/sai022__sai022	clear	37,14,4,4	from 5,6
+saien/sai022__sai022	clear	41,14,4,4	from 5,6
+saien/sai022__sai022	clear	17,18,4,4	from 5,6
+saien/sai022__sai022	clear	21,18,4,4	from 5,6
+saien/sai022__sai022	clear	25,18,4,4	from 5,6
+saien/sai022__sai022	clear	29,18,4,4	from 5,6
+saien/sai022__sai022	clear	33,18,4,4	from 5,6
+saien/sai022__sai022	clear	37,18,4,4	from 5,6
+saien/sai022__sai022	clear	41,18,4,4	from 5,6
+saien/sai022__sai022	text	5,4,54,24	label line=#4a1818 px=2 size=13 gap=10.5	Apple
+saien/sai023__sai023	clear	17,10,4,4	from 5,6
+saien/sai023__sai023	clear	21,10,4,4	from 5,6
+saien/sai023__sai023	clear	25,10,4,4	from 5,6
+saien/sai023__sai023	clear	29,10,4,4	from 5,6
+saien/sai023__sai023	clear	33,10,4,4	from 5,6
+saien/sai023__sai023	clear	37,10,4,4	from 5,6
+saien/sai023__sai023	clear	41,10,4,4	from 5,6
+saien/sai023__sai023	clear	45,10,4,4	from 5,6
+saien/sai023__sai023	clear	13,14,4,4	from 5,6
+saien/sai023__sai023	clear	17,14,4,4	from 5,6
+saien/sai023__sai023	clear	21,14,4,4	from 5,6
+saien/sai023__sai023	clear	25,14,4,4	from 5,6
+saien/sai023__sai023	clear	29,14,4,4	from 5,6
+saien/sai023__sai023	clear	33,14,4,4	from 5,6
+saien/sai023__sai023	clear	37,14,4,4	from 5,6
+saien/sai023__sai023	clear	41,14,4,4	from 5,6
+saien/sai023__sai023	clear	45,14,4,4	from 5,6
+saien/sai023__sai023	clear	13,18,4,4	from 5,6
+saien/sai023__sai023	clear	17,18,4,4	from 5,6
+saien/sai023__sai023	clear	21,18,4,4	from 5,6
+saien/sai023__sai023	clear	25,18,4,4	from 5,6
+saien/sai023__sai023	clear	29,18,4,4	from 5,6
+saien/sai023__sai023	clear	33,18,4,4	from 5,6
+saien/sai023__sai023	clear	37,18,4,4	from 5,6
+saien/sai023__sai023	clear	41,18,4,4	from 5,6
+saien/sai023__sai023	text	5,4,54,24	label line=#4a1818 px=2 size=13 gap=10.5	Cacao
+saien/sai024__sai024	clear	17,10,4,4	from 5,6
+saien/sai024__sai024	clear	21,10,4,4	from 5,6
+saien/sai024__sai024	clear	25,10,4,4	from 5,6
+saien/sai024__sai024	clear	29,10,4,4	from 5,6
+saien/sai024__sai024	clear	33,10,4,4	from 5,6
+saien/sai024__sai024	clear	37,10,4,4	from 5,6
+saien/sai024__sai024	clear	41,10,4,4	from 5,6
+saien/sai024__sai024	clear	17,14,4,4	from 5,6
+saien/sai024__sai024	clear	21,14,4,4	from 5,6
+saien/sai024__sai024	clear	25,14,4,4	from 5,6
+saien/sai024__sai024	clear	29,14,4,4	from 5,6
+saien/sai024__sai024	clear	33,14,4,4	from 5,6
+saien/sai024__sai024	clear	37,14,4,4	from 5,6
+saien/sai024__sai024	clear	41,14,4,4	from 5,6
+saien/sai024__sai024	clear	17,18,4,4	from 5,6
+saien/sai024__sai024	clear	21,18,4,4	from 5,6
+saien/sai024__sai024	clear	25,18,4,4	from 5,6
+saien/sai024__sai024	clear	29,18,4,4	from 5,6
+saien/sai024__sai024	clear	33,18,4,4	from 5,6
+saien/sai024__sai024	clear	37,18,4,4	from 5,6
+saien/sai024__sai024	clear	41,18,4,4	from 5,6
+saien/sai024__sai024	text	5,4,54,24	label line=#4a1818 px=2 size=13 gap=10.5	Lemon
+# Yes / No
+saien/sai015__sai015	clear	10,5,44,18	#ffb5d6
+saien/sai015__sai015	text	8,3,48,21	button fill=#523929 line=#ffffff px=1.5 size=16	Yes
+saien/sai016__sai016	clear	10,5,44,18	#ffb5d6
+saien/sai016__sai016	text	8,3,48,21	button fill=#523929 line=#ffffff px=1.5 size=16	No
+# Close: the dialog's checks repeat every 16 px
+saien/sai026__sai026	clear	208,23,33,21	from 160,23
+saien/sai026__sai026	text	206,28,35,15	label line=#945a42 size=12	Close
+# Seed tabs: bright = chosen, tan = not
+saien/sai027__sai027	clear	5,4,66,13	#ffe7ff
+saien/sai027__sai027	text	4,2,68,16	button fill=#632921 size=13	Plant Seeds
+saien/sai028__sai028	clear	5,4,66,13	#f7ce8c
+saien/sai028__sai028	text	4,2,68,16	button fill=#945a42 size=13	Plant Seeds
+saien/sai029__sai029	clear	5,4,66,13	#ffe7ff
+saien/sai029__sai029	text	4,2,68,16	button fill=#632921 size=13	Tree Seeds
+saien/sai030__sai030	clear	5,4,66,13	#f7ce8c
+saien/sai030__sai030	text	4,2,68,16	button fill=#945a42 size=13	Tree Seeds
+saien/sai031__sai031	clear	5,4,66,13	#ffe7ff
+saien/sai031__sai031	text	4,2,68,16	button fill=#632921 size=13	Other
+saien/sai032__sai032	clear	5,4,66,13	#f7ce8c
+saien/sai032__sai032	text	4,2,68,16	button fill=#945a42 size=13	Other
+# Icon labels
+saien/ami018__ami018	clear	0,29,44,15	none
+saien/ami018__ami018	text	0,27,36,15	label line=#5a3108	Travel
+saien/sai033__sai033	clear	0,29,44,14	none
+saien/sai033__sai033	text	0,27,44,15	label line=#845a39	Back
+saien/sai034__sai034	clear	12,23,24,14	none
+saien/sai034__sai034	text	10,21,30,15	label line=#845a39	Cut
+saien/sai035__sai035	clear	0,29,50,14	none
+saien/sai035__sai035	text	0,27,53,15	label line=#845a39	Tools
+saien/sai037__sai037	clear	0,29,44,15	none
+saien/sai037__sai037	text	0,27,44,15	label line=#6b5229	Plant
+# Close button on the green bar
+saien/sai036__sai036	clear	7,13,31,14	#ffffff
+saien/sai036__sai036	text	3,13,38,15	label fill=#ffd600 line=#633121 size=12	Close

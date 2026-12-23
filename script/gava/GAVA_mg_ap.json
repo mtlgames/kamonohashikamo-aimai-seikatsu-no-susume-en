@@ -5,7 +5,7 @@
   "label": "af_ap",
   "box": "message",
   "jp": "アップルパイが[n]うまくできたかな。",
-  "en": ""
+  "en": "The apple pie turned[n]out well, I wonder."
  },
  {
   "id": "GAVA_mg_ap:0018",
@@ -13,7 +13,7 @@
   "label": "af_ap",
   "box": "message",
   "jp": "だいせいこうダス。",
-  "en": ""
+  "en": "It's a big success, dasu."
  },
  {
   "id": "GAVA_mg_ap:0022",
@@ -21,7 +21,7 @@
   "label": "af_ap",
   "box": "message",
   "jp": "ありがとうかな。",
-  "en": ""
+  "en": "Thank you, I wonder."
  },
  {
   "id": "GAVA_mg_ap:002B",
@@ -29,7 +29,7 @@
   "label": "af_ap",
   "box": "message",
   "jp": "てづくりのりんごが[n]はいっているから、[n]きっとすごくおいしいかな。",
-  "en": ""
+  "en": "It has homegrown apples[n]in it, so I'm sure it's[n]really tasty, I wonder."
  },
  {
   "id": "GAVA_mg_ap:004D",
@@ -37,7 +37,7 @@
   "label": "af_ap",
   "box": "message",
   "jp": "たいようのひかりと[n]おみずをたっぷりすった[n]りんごダス。",
-  "en": ""
+  "en": "Those apples soaked[n]up plenty of sunshine[n]and water, dasu."
  },
  {
   "id": "GAVA_mg_ap:006A",
@@ -45,7 +45,7 @@
   "label": "af_ap",
   "box": "message",
   "jp": "たのしみダスね。",
-  "en": ""
+  "en": "I can't wait to[n]try it, dasu."
  },
  {
   "id": "GAVA_mg_ap:0073",
@@ -53,7 +53,7 @@
   "label": "af_ap",
   "box": "message",
   "jp": "みんなにたべさせて[n]あげたいから、[n]もっとつくりたいかな。",
-  "en": ""
+  "en": "I want everyone to[n]have some, so I'd like to[n]make more, I wonder."
  },
  {
   "id": "GAVA_mg_ap:0091",
@@ -61,7 +61,7 @@
   "label": "af_ap",
   "box": "message",
   "jp": "いいダスよ。",
-  "en": ""
+  "en": "Sounds good, dasu."
  },
  {
   "id": "GAVA_mg_ap:0098",
@@ -69,7 +69,7 @@
   "label": "af_ap",
   "box": "message",
   "jp": "[n]りんごをきれいにならべて[n]おいしいパイをつくるダス。",
-  "en": ""
+  "en": "[n]Let's line up the apples[n]neatly and make a[n]tasty pie, dasu."
  },
  {
   "id": "GAVA_mg_ap:00B4",
@@ -77,7 +77,7 @@
   "label": "af_ap",
   "box": "message",
   "jp": "がんばるかな。",
-  "en": ""
+  "en": "I'll do my best, I wonder."
  },
  {
   "id": "GAVA_mg_ap:00BC",
@@ -85,7 +85,7 @@
   "label": "af_ap",
   "box": "message",
   "jp": "ゲームの[n]「アップルパイパズル」が[n]あそべるようになったよ。",
-  "en": ""
+  "en": "You can now play the[n]game \"Apple Pie Puzzle\"!"
  },
  {
   "id": "GAVA_mg_ap:00DB",
@@ -93,6 +93,6 @@
   "label": "af_ap",
   "box": "message",
   "jp": "メニューの「ゲーム」から[n]「アップルパイパズル」を[n]えらんであそんでね。",
-  "en": ""
+  "en": "Choose \"Games\" from[n]the menu, then \"Apple[n]Pie Puzzle\" to play."
  }
 ]

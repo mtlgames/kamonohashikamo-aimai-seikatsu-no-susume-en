@@ -5,7 +5,7 @@
   "label": "an1000",
   "box": "message",
   "jp": "くすぐったいダス。",
-  "en": ""
+  "en": "That tickles, dasu."
  },
  {
   "id": "GAVA_aina_das:0018",
@@ -13,7 +13,7 @@
   "label": "an1001",
   "box": "message",
   "jp": "てれるダス。",
-  "en": ""
+  "en": "You're making[n]me blush, dasu."
  },
  {
   "id": "GAVA_aina_das:0026",
@@ -21,7 +21,7 @@
   "label": "an1002",
   "box": "message",
   "jp": "いいきぶんダス。",
-  "en": ""
+  "en": "That feels nice, dasu."
  },
  {
   "id": "GAVA_aina_das:0036",
@@ -29,7 +29,7 @@
   "label": "an1003",
   "box": "message",
   "jp": "きょうは[n]いいひダス。",
-  "en": ""
+  "en": "Today is a good day, dasu."
  },
  {
   "id": "GAVA_aina_das:0049",
@@ -37,7 +37,7 @@
   "label": "an1004",
   "box": "message",
   "jp": "ハッピーダス。",
-  "en": ""
+  "en": "I'm happy, dasu."
  },
  {
   "id": "GAVA_aina_das:0058",
@@ -45,7 +45,7 @@
   "label": "an1005",
   "box": "message",
   "jp": "$001は[n]なでるめいじんダスね。",
-  "en": ""
+  "en": "$001, you're a[n]master of petting, dasu."
  },
  {
   "id": "GAVA_aina_das:0071",
@@ -53,7 +53,7 @@
   "label": "an1006",
   "box": "message",
   "jp": "てが、あったかいダス。",
-  "en": ""
+  "en": "Your hand is warm, dasu."
  },
  {
   "id": "GAVA_aina_das:0084",
@@ -61,7 +61,7 @@
   "label": "an1007",
   "box": "message",
   "jp": "おわりダスか？",
-  "en": ""
+  "en": "Is it over, dasu?"
  },
  {
   "id": "GAVA_aina_das:0093",
@@ -69,7 +69,7 @@
   "label": "an1008",
   "box": "message",
   "jp": "ありがとうダス。",
-  "en": ""
+  "en": "Thank you, dasu."
  },
  {
   "id": "GAVA_aina_das:00A3",
@@ -77,7 +77,7 @@
   "label": "an1009",
   "box": "message",
   "jp": "うれしいダス。",
-  "en": ""
+  "en": "I'm so glad, dasu."
  },
  {
   "id": "GAVA_aina_das:00B2",
@@ -85,7 +85,7 @@
   "label": "an1010",
   "box": "message",
   "jp": "みんな、なでられるのが[n]すきダス。",
-  "en": ""
+  "en": "Everyone likes[n]being petted, dasu."
  },
  {
   "id": "GAVA_aina_das:00CB",
@@ -93,6 +93,6 @@
   "label": "an1011",
   "box": "message",
   "jp": "おかえしに[n]$001をなでるダス。",
-  "en": ""
+  "en": "In return, I'll pet[n]$001, dasu."
  }
 ]

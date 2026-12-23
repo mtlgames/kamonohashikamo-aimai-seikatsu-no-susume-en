@@ -5,7 +5,7 @@
   "label": "af_om",
   "box": "message",
   "jp": "…いいにおいがするかも。",
-  "en": ""
+  "en": "...Something smells[n]good, maybe."
  },
  {
   "id": "GAVA_mg_om:0013",
@@ -13,7 +13,7 @@
   "label": "af_om",
   "box": "message",
   "jp": "びっくりしたダス。",
-  "en": ""
+  "en": "That surprised me, dasu."
  },
  {
   "id": "GAVA_mg_om:001D",
@@ -21,7 +21,7 @@
   "label": "af_om",
   "box": "message",
   "jp": "おむすびのにおいかも。[n]たべたいかも。",
-  "en": ""
+  "en": "It smells like rice[n]balls, maybe. I want[n]to eat one, maybe."
  },
  {
   "id": "GAVA_mg_om:0031",
@@ -29,7 +29,7 @@
   "label": "af_om",
   "box": "message",
   "jp": "いいダスよ。",
-  "en": ""
+  "en": "Sounds good, dasu."
  },
  {
   "id": "GAVA_mg_om:0038",
@@ -37,7 +37,7 @@
   "label": "af_om",
   "box": "message",
   "jp": "じゃあ、いまからつくる[n]おむすびのなかに、なにが[n]はいっているかをあてたら…",
-  "en": ""
+  "en": "All right, if you can guess[n]what's inside the rice ball[n]I'm about to make..."
  },
  {
   "id": "GAVA_mg_om:005F",
@@ -45,7 +45,7 @@
   "label": "af_om",
   "box": "message",
   "jp": "そのおむすびを[n]あげるダス。",
-  "en": ""
+  "en": "Then that rice[n]ball is yours, dasu."
  },
  {
   "id": "GAVA_mg_om:006E",
@@ -53,7 +53,7 @@
   "label": "af_om",
   "box": "message",
   "jp": "ゲームの[n]「おむすびそろえ」が[n]あそべるようになったよ。",
-  "en": ""
+  "en": "You can now play the[n]game \"Rice Ball Match\"!"
  },
  {
   "id": "GAVA_mg_om:008B",
@@ -61,6 +61,6 @@
   "label": "af_om",
   "box": "message",
   "jp": "メニューの「ゲーム」から[n]「おむすびそろえ」を[n]えらんであそんでね。",
-  "en": ""
+  "en": "Choose \"Games\" from[n]the menu, then \"Rice[n]Ball Match\" to play."
  }
 ]

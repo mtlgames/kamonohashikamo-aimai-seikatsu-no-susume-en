@@ -1,4 +1,4 @@
-"""Build build/kamonohashikamo_en.nds from the checked dump and the English in script/.
+"""Build build/kamonohashikamo_en.nds from the checked dump, the English in script/ and the redrawn textures in gfx/out/.
 
     python -X utf8 build.py                   the build: text without English stays Japanese
     python -X utf8 build.py --marker          build/marker.nds: every text is its id plus filler as wide as its box
@@ -27,6 +27,7 @@ import ndsrom  # noqa: E402
 import nftr  # noqa: E402
 import patches  # noqa: E402
 import tex  # noqa: E402
+import texin  # noqa: E402
 
 ROM = ROOT / "rom" / "Kamonohashikamo. - Aimai Seikatsu no Susume (Japan).nds"
 OUT = ROOT / "build" / "kamonohashikamo_en.nds"
@@ -62,14 +63,16 @@ def repack_code(rom, recompress, texts):
         rom.arm9 = arm9.save(compress=True)
 
 
-def build(recompress=False, texts=None):
-    """texts: id -> text (tools/insert.py), with the Latin font and the engine patches; None: no edits at all."""
+def build(recompress=False, texts=None, pictures=False):
+    """texts: id -> text (tools/insert.py), with the Latin font and the engine patches; None: no edits at all.
+    pictures: with the redrawn textures of gfx/out."""
     orig = ROM.read_bytes()
     rom = ndspy.rom.NintendoDSRom(orig)
+    drawn = {f"{rel}.bin": files for rel, (files, _) in texin.encode_all(texin.redrawn()).items()} if pictures else {}
     for fid, data in enumerate(rom.files):
         path = rom.filenames.filenameOf(fid)
         if path:  # None: an overlay
-            data = repack_file(path, data)
+            data = tex.pack(drawn.pop(path)) if path in drawn else repack_file(path, data)
             if texts is not None and path.endswith(".GAVA"):
                 data = insert.script(Path(path).stem, data, texts)
             if texts is not None and path == "kamo.NFTR":
@@ -77,21 +80,27 @@ def build(recompress=False, texts=None):
             if texts is not None and path == "chara/hai011.bin":
                 data = patches.choice_frame(data)
             rom.files[fid] = data
+    if drawn:
+        sys.exit(f"FAILED: redrawn textures of no file in the ROM: {sorted(drawn)}")
     repack_code(rom, recompress, texts)
     if texts and "banner:title" in texts:
         rom.iconBanner = insert.banner(rom.iconBanner, texts["banner:title"])
     return ndsrom.save(rom, orig)
 
 
+def latin_metrics():
+    return insert.Metrics(insert.latin(ndspy.rom.NintendoDSRom(ROM.read_bytes()).getFileByName("kamo.NFTR")))
+
+
 def markers(qa):
     """Marker text for every entry, but for those the file `qa` gives."""
-    font = ndspy.rom.NintendoDSRom(ROM.read_bytes()).getFileByName("kamo.NFTR")
-    metrics, boxes = insert.Metrics(insert.latin(font)), insert.boxes()
+    metrics, boxes = latin_metrics(), insert.boxes()
+    group = {e["id"]: e["box"] for e in insert.entries()}
     out = {e["id"]: insert.marker(e, metrics, boxes[e["box"]].px) for e in insert.entries()}
     rows = [ln.split("\t") for ln in Path(qa).read_text(encoding="utf-8").splitlines() if ln] if qa else []
     if unknown := {i for i, _ in rows} - out.keys():
         sys.exit(f"FAILED: no such ids: {sorted(unknown)}")
-    return out | dict(rows)
+    return out | {i: insert.condensed(group[i], text, metrics, boxes[group[i]].px) for i, text in rows}
 
 
 def main(argv):
@@ -104,9 +113,9 @@ def main(argv):
     elif argv:
         sys.exit(__doc__)
     else:
-        texts = insert.english()
+        texts = insert.english(latin_metrics())
     out.parent.mkdir(exist_ok=True)
-    data = build(recompress=argv == ["--recompress"], texts=texts)
+    data = build(recompress=argv == ["--recompress"], texts=texts, pictures=not argv)
     if not out.is_file() or out.read_bytes() != data:  # same bytes keep their date: scene_states.py --resume goes by it
         out.write_bytes(data)
     print(f"built {out.relative_to(ROOT)}")

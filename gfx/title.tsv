@@ -1,0 +1,67 @@
+# Title screen, file select and title menu
+menu/tyi006__tyi006	clear	20,0,94,26	none
+menu/tyi006__tyi006	text	18,2,98,16	label line=#5a8cf7 size=14	Touch to Start
+menu/tyi008__tyi008	clear	40,0,177,32	none
+menu/tyi008__tyi008	text	41,7,176,19	prompt	Choose a Save File
+menu/tyi010__tyi010	clear	40,0,177,32	none
+menu/tyi010__tyi010	text	41,7,176,19	prompt	Copy to Which Slot?
+menu/tyi012__tyi012	clear	7,6,49,16	#ffd6ff
+menu/tyi012__tyi012	text	6,3,52,20	button size=15 fill=#634a00 line=#ffffff px=1.5	Yes
+menu/tyi013__tyi013	clear	7,6,49,16	#ffd6ff
+menu/tyi013__tyi013	text	6,3,52,20	button size=15 fill=#634a00 line=#ffffff px=1.5	No
+menu/tyi014__tyi014	clear	8,44,32,13	none
+menu/tyi014__tyi014	clear	10,42,29,2	#ffffff
+menu/tyi014__tyi014	text	0,40,49,17	label size=15	Play
+menu/tyi015__tyi015	clear	7,44,34,13	none
+menu/tyi015__tyi015	clear	32,32,9,4	col
+menu/tyi015__tyi015	clear	37,36,4,8	col
+menu/tyi015__tyi015	clear	12,32,20,12	#a59c9c
+menu/tyi015__tyi015	clear	32,36,5,8	#a59c9c
+menu/tyi015__tyi015	clear	8,32,4,7	#ffffff
+menu/tyi015__tyi015	clear	7,39,5,5	none
+menu/tyi015__tyi015	clear	14,44,26,1	#291818
+menu/tyi015__tyi015	clear	14,45,27,2	#ffffff
+menu/tyi015__tyi015	text	1,29,49,28	label gap=12 size=14	Copy|File
+menu/tyi016__tyi016	clear	10,42,22,15	none
+menu/tyi016__tyi016	clear	12,42,19,2	#ffffff
+menu/tyi016__tyi016	text	0,39,44,17	label size=14	Delete
+menu/tyi017__tyi017	clear	7,42,35,15	none
+menu/tyi017__tyi017	text	0,41,46,16	label	Back
+menu/tyi018__tyi018	clear	30,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	38,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	46,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	54,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	62,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	70,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	78,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	86,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	94,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	102,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	110,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	118,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	126,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	134,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	142,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	150,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	158,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	166,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	174,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	182,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	190,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	198,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	206,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	214,8,8,35	from 22,8
+menu/tyi018__tyi018	clear	222,8,4,35	from 22,8
+menu/tyi018__tyi018	text	26,6,204,39	title size=27 line=#6b2921 px=1.5 line2=#ffffff px2=4 fills=#ef73a5,#c6d600,#7bcef7	Title Menu
+menu/tyi019__tyi019	clear	7,66,46,23	none
+menu/tyi019__tyi019	clear	12,63,36,4	#ffffff
+menu/tyi019__tyi019	text	0,62,59,27	label gap=12	Vague|Life
+menu/tyi020__tyi020	clear	8,49,40,15	none
+menu/tyi020__tyi020	text	0,48,59,16	label	Games
+menu/tyi021__tyi021	clear	10,59,11,8	mix
+menu/tyi021__tyi021	clear	21,59,29,8	#423931
+menu/tyi021__tyi021	clear	50,59,12,8	none
+menu/tyi021__tyi021	clear	6,67,58,18	none
+menu/tyi021__tyi021	text	2,57,60,28	label gap=12	Secret|Password
+menu/tyi023__tyi023	clear	7,49,45,15	none
+menu/tyi023__tyi023	text	0,48,55,16	label	Deco Memo

@@ -5,7 +5,7 @@
   "label": "stut_na1",
   "box": "message",
   "jp": "はたけのまんなかにある[n]スプリンクラーは[n]みずをまくきかいなの。",
-  "en": ""
+  "en": "The sprinkler in the middle[n]of the field is a machine[n]that sprays water, nano."
  },
  {
   "id": "GAVA_satu_na:0033",
@@ -13,7 +13,7 @@
   "label": "stut_na2",
   "box": "message",
   "jp": "まいにちおみずを[n]あげることが[n]たいせつなの。",
-  "en": ""
+  "en": "It's important to water[n]the plants every day, nano."
  },
  {
   "id": "GAVA_satu_na:0054",
@@ -21,7 +21,7 @@
   "label": "stut_na3",
   "box": "message",
   "jp": "しょくぶつに[n]おみずをあげないと、[n]そのうちかれちゃうの。",
-  "en": ""
+  "en": "If you don't water the[n]plants, they'll wither[n]after a while, nano."
  },
  {
   "id": "GAVA_satu_na:0072",
@@ -29,7 +29,7 @@
   "label": "stut_na3",
   "box": "message",
   "jp": "でも、かれても[n]おみずをあげれば[n]またげんきになるの～。",
-  "en": ""
+  "en": "But even if they wither,[n]they'll get better again if[n]you water them, nano~!"
  },
  {
   "id": "GAVA_satu_na:0098",
@@ -37,7 +37,7 @@
   "label": "stut_na4",
   "box": "message",
   "jp": "かれたしょくぶつを[n]そのままにしておくと[n]なくなっちゃうの。",
-  "en": ""
+  "en": "If you leave withered[n]plants alone, they'll[n]disappear, nano."
  },
  {
   "id": "GAVA_satu_na:00B7",
@@ -45,7 +45,7 @@
   "label": "stut_na4",
   "box": "message",
   "jp": "かれないように、[n]きをつけてほしいの～。",
-  "en": ""
+  "en": "Please be careful not to[n]let them wither, nano~!"
  },
  {
   "id": "GAVA_satu_na:00DF",
@@ -53,7 +53,7 @@
   "label": "st3000",
   "box": "message",
   "jp": "しょくぶつは[n]おみずがだいすきなの。",
-  "en": ""
+  "en": "Plants love water, nano."
  },
  {
   "id": "GAVA_satu_na:00F9",
@@ -61,7 +61,7 @@
   "label": "st3001",
   "box": "message",
   "jp": "いろいろそだてるの～。",
-  "en": ""
+  "en": "We grow all sorts[n]of things, nano~!"
  },
  {
   "id": "GAVA_satu_na:010C",
@@ -69,7 +69,7 @@
   "label": "st3002",
   "box": "message",
   "jp": "てづくりのくだものは[n]すごくおいしいの。",
-  "en": ""
+  "en": "Homegrown fruit is[n]super yummy, nano."
  },
  {
   "id": "GAVA_satu_na:0131",
@@ -77,7 +77,7 @@
   "label": "atf18_000",
   "box": "message",
   "jp": "たいやきをそだてたいの。",
-  "en": ""
+  "en": "Na~ wants to[n]grow taiyaki, nano."
  },
  {
   "id": "GAVA_satu_na:013E",
@@ -85,7 +85,7 @@
   "label": "atf18_000",
   "box": "message",
   "jp": "いいアイデアなの～。",
-  "en": ""
+  "en": "That's a good idea, nano~!"
  },
  {
   "id": "GAVA_satu_na:0153",
@@ -93,7 +93,7 @@
   "label": "atf18_001",
   "box": "message",
   "jp": "たいやきのたねをまくの。",
-  "en": ""
+  "en": "Na~ will plant[n]taiyaki seeds, nano."
  },
  {
   "id": "GAVA_satu_na:0160",
@@ -101,7 +101,7 @@
   "label": "atf18_001",
   "box": "message",
   "jp": "たいやきのたねって[n]どこにはいってるの？",
-  "en": ""
+  "en": "Where are the seeds[n]in a taiyaki, nano?"
  },
  {
   "id": "GAVA_satu_na:0175",
@@ -109,7 +109,7 @@
   "label": "atf18_001",
   "box": "message",
   "jp": "そういえば[n]たいやきには[n]はいってないの。",
-  "en": ""
+  "en": "Come to think of it,[n]there aren't any in[n]taiyaki, nano."
  },
  {
   "id": "GAVA_satu_na:0195",
@@ -117,7 +117,7 @@
   "label": "atf18_002",
   "box": "message",
   "jp": "な～もしゅうかくを[n]したいの。",
-  "en": ""
+  "en": "Na~ wants to pick the[n]harvest, too, nano."
  },
  {
   "id": "GAVA_satu_na:01A5",
@@ -125,7 +125,7 @@
   "label": "atf18_002",
   "box": "message",
   "jp": "の～もしたいの。[n]でも、てがとどかないの。",
-  "en": ""
+  "en": "No~ wants to, too, nano.[n]But No~ can't reach, nano."
  },
  {
   "id": "GAVA_satu_na:01BB",
@@ -133,7 +133,7 @@
   "label": "atf18_002",
   "box": "message",
   "jp": "とべばとどくの～！",
-  "en": ""
+  "en": "We can reach if[n]we fly, nano~!"
  },
  {
   "id": "GAVA_satu_na:01C5",
@@ -141,7 +141,7 @@
   "label": "atf18_002",
   "box": "message",
   "jp": "いいアイデアなの。[n]とんでみるの～",
-  "en": ""
+  "en": "That's a good idea, nano.[n]Let's try flying, nano~!"
  },
  {
   "id": "GAVA_satu_na:01D7",
@@ -149,7 +149,7 @@
   "label": "atf18_002",
   "box": "message",
   "jp": "…………",
-  "en": ""
+  "en": "............"
  },
  {
   "id": "GAVA_satu_na:01DC",
@@ -157,6 +157,6 @@
   "label": "atf18_002",
   "box": "message",
   "jp": "またこんどにするの～",
-  "en": ""
+  "en": "Let's do it another[n]time, nano~!"
  }
 ]

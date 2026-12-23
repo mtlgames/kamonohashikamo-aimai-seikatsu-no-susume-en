@@ -5,7 +5,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "…ただならない[n]においがするかも！",
-  "en": ""
+  "en": "...I smell something[n]extraordinary, maybe!"
  },
  {
   "id": "GAVA_mg_me:0018",
@@ -13,7 +13,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "わかるダスか？",
-  "en": ""
+  "en": "You can tell, dasu?"
  },
  {
   "id": "GAVA_mg_me:0020",
@@ -21,7 +21,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "ついに[n]でんせつのメロンパンが[n]かんせいしたダス！",
-  "en": ""
+  "en": "The Legendary Melon[n]Bread is finished at[n]last, dasu!"
  },
  {
   "id": "GAVA_mg_me:003A",
@@ -29,7 +29,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "もももっ！？",
-  "en": ""
+  "en": "Momomo!?"
  },
  {
   "id": "GAVA_mg_me:0041",
@@ -37,7 +37,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "か…かたまっちゃったダス。",
-  "en": ""
+  "en": "K-Kamo froze up, dasu."
  },
  {
   "id": "GAVA_mg_me:004F",
@@ -45,7 +45,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "さんぷんまつかな。",
-  "en": ""
+  "en": "Let's wait three[n]minutes, I wonder."
  },
  {
   "id": "GAVA_mg_me:0059",
@@ -53,7 +53,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "ふっかつしたダス。",
-  "en": ""
+  "en": "Kamo is back, dasu."
  },
  {
   "id": "GAVA_mg_me:0063",
@@ -61,7 +61,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "かな。",
-  "en": ""
+  "en": "Looks like it, I wonder."
  },
  {
   "id": "GAVA_mg_me:0067",
@@ -69,7 +69,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "すごいかも。[n]でんせつのメロンパンかも。",
-  "en": ""
+  "en": "Amazing, maybe. It's[n]Legendary Melon[n]Bread, maybe."
  },
  {
   "id": "GAVA_mg_me:007C",
@@ -77,7 +77,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "ざっしやテレビの[n]しゅざいがくるかも！",
-  "en": ""
+  "en": "Magazines and TV[n]shows will come to do[n]a story on it, maybe!"
  },
  {
   "id": "GAVA_mg_me:0090",
@@ -85,7 +85,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "まさか。",
-  "en": ""
+  "en": "No way."
  },
  {
   "id": "GAVA_mg_me:0095",
@@ -93,7 +93,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "[n]さすがにそれはないダスよ。",
-  "en": ""
+  "en": "[n]Oh, surely it won't[n]go that far, dasu."
  },
  {
   "id": "GAVA_mg_me:00A4",
@@ -101,7 +101,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "きっとくるとおもうかも！",
-  "en": ""
+  "en": "I'm sure they'll[n]come, maybe!"
  },
  {
   "id": "GAVA_mg_me:00B1",
@@ -109,7 +109,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "サインのれんしゅうが[n]ひつようかな。",
-  "en": ""
+  "en": "Do we need to practice[n]our autographs, I wonder?"
  },
  {
   "id": "GAVA_mg_me:00C4",
@@ -117,7 +117,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "すうじつご…。",
-  "en": ""
+  "en": "A few days later..."
  },
  {
   "id": "GAVA_mg_me:00CC",
@@ -125,7 +125,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "ほんじつは、みなさまに[n]おあつまりいただき[n]まことにありがとかも。",
-  "en": ""
+  "en": "Ladies and gentlemen,[n]thank you most kindly[n]for gathering here[n]today, maybe."
  },
  {
   "id": "GAVA_mg_me:00EE",
@@ -133,7 +133,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "ほ…ほんとうに[n]しゅざいがきたダス…。",
-  "en": ""
+  "en": "Th-They really came[n]to do a story, dasu..."
  },
  {
   "id": "GAVA_mg_me:0102",
@@ -141,7 +141,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "でんせつのメロンパンは[n]じつざいしたかも！",
-  "en": ""
+  "en": "Legendary Melon Bread[n]was real, maybe!"
  },
  {
   "id": "GAVA_mg_me:0118",
@@ -149,7 +149,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "すみません、[n]ＫＡＭＯテレビの[n]ものですが…！",
-  "en": ""
+  "en": "Excuse me, we're[n]from KAMO TV...!"
  },
  {
   "id": "GAVA_mg_me:0130",
@@ -157,7 +157,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "このすばらしい[n]はっけんのきねんばんぐみを[n]つくらせてください！",
-  "en": ""
+  "en": "Please let us make a[n]special show to celebrate[n]this wonderful discovery!"
  },
  {
   "id": "GAVA_mg_me:0151",
@@ -165,7 +165,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "どんなばんぐみかも？",
-  "en": ""
+  "en": "What kind of show, maybe?"
  },
  {
   "id": "GAVA_mg_me:015C",
@@ -173,7 +173,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "はい。",
-  "en": ""
+  "en": "Well..."
  },
  {
   "id": "GAVA_mg_me:0160",
@@ -181,7 +181,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "ばんぐみでたくさんの[n]メロンパンをよういさせて[n]いただき…",
-  "en": ""
+  "en": "For the show, we[n]would prepare a whole[n]lot of melon bread..."
  },
  {
   "id": "GAVA_mg_me:017E",
@@ -189,7 +189,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "かものはしかも。さんに…",
-  "en": ""
+  "en": "And we'd ask that[n]Kamonohashikamo-san..."
  },
  {
   "id": "GAVA_mg_me:018B",
@@ -197,7 +197,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "はなやかなステージで[n]おどりぐいをしていただくと[n]いうきかくです！",
-  "en": ""
+  "en": "dance on a dazzling[n]stage while gobbling it[n]all up! That's our plan!"
  },
  {
   "id": "GAVA_mg_me:01AD",
@@ -205,7 +205,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "やってみるかも。",
-  "en": ""
+  "en": "I'll give it a try, maybe."
  },
  {
   "id": "GAVA_mg_me:01B6",
@@ -213,7 +213,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "すごいきかくダスね。",
-  "en": ""
+  "en": "That's quite a plan, dasu."
  },
  {
   "id": "GAVA_mg_me:01C1",
@@ -221,7 +221,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "でも、いいきねんに[n]なるかもしれないダス。",
-  "en": ""
+  "en": "But it might make a[n]nice memory, dasu."
  },
  {
   "id": "GAVA_mg_me:01D7",
@@ -229,7 +229,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "がんばるかも。",
-  "en": ""
+  "en": "I'll do my best, maybe."
  },
  {
   "id": "GAVA_mg_me:01DF",
@@ -237,7 +237,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "ゲームの[n]「メロンパンステージ」が[n]あそべるようになったよ。",
-  "en": ""
+  "en": "You can now play the game[n]\"Melon Bread Stage\"!"
  },
  {
   "id": "GAVA_mg_me:01FE",
@@ -245,7 +245,7 @@
   "label": "af_me",
   "box": "message",
   "jp": "メニューの「ゲーム」から[n]「メロンパンステージ」を[n]えらんであそんでね。",
-  "en": ""
+  "en": "Choose \"Games\" from[n]the menu, then \"Melon[n]Bread Stage\" to play."
  },
  {
   "id": "GAVA_mg_me:022F",
@@ -253,7 +253,7 @@
   "label": "good_friend",
   "box": "message",
   "jp": "こんかい、[n]でんせつのメロンパンを[n]つくることができたのは…",
-  "en": ""
+  "en": "The reason we were[n]able to make Legendary[n]Melon Bread..."
  },
  {
   "id": "GAVA_mg_me:024E",
@@ -261,7 +261,7 @@
   "label": "good_friend",
   "box": "message",
   "jp": "たいせつなともだちの[n]きょうりょくが[n]あったからかも。",
-  "en": ""
+  "en": "...is that a dear friend[n]helped us, maybe."
  },
  {
   "id": "GAVA_mg_me:026A",
@@ -269,7 +269,7 @@
   "label": "good_friend",
   "box": "message",
   "jp": "そのひとは、[n]みちにまよっていたところを[n]たすけてくれ…",
-  "en": ""
+  "en": "That friend came to my[n]rescue when I was lost..."
  },
  {
   "id": "GAVA_mg_me:0287",
@@ -277,7 +277,7 @@
   "label": "good_friend",
   "box": "message",
   "jp": "でんせつのメロンの[n]たねをみつけるために[n]きょうりょくしてくれたかも。",
-  "en": ""
+  "en": "And helped us find the[n]seed of the Legendary[n]Melon, maybe."
  },
  {
   "id": "GAVA_mg_me:02AB",
@@ -285,7 +285,7 @@
   "label": "good_friend",
   "box": "message",
   "jp": "そのひとがすきなことばを[n]しょうかいするかも。",
-  "en": ""
+  "en": "Let me share that[n]friend's favorite words[n]with you, maybe."
  },
  {
   "id": "GAVA_mg_me:02C3",
@@ -293,7 +293,7 @@
   "label": "good_friend",
   "box": "message",
   "jp": "$103…！",
-  "en": ""
+  "en": "$103...!"
  },
  {
   "id": "GAVA_mg_me:02CA",
@@ -301,6 +301,6 @@
   "label": "good_friend",
   "box": "message",
   "jp": "とてもあたたかい[n]ことばかも。",
-  "en": ""
+  "en": "Such heartwarming[n]words, maybe."
  }
 ]

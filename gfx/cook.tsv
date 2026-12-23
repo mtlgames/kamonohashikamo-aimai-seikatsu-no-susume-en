@@ -1,0 +1,41 @@
+# Cooking: title, icons, prompts, buttons, notices
+cook/coi000__coi000	clear	113,17,74,26	#ffff18
+cook/coi000__coi000	text	104,15,96,28	title	Cooking
+cook/coi001__coi001	clear	18,46,92,3	col
+cook/coi001__coi001	clear	18,49,92,15	none
+cook/coi001__coi001	text	10,46,108,18	label px=2 size=14	Start Cooking
+cook/coi002__coi002	clear	18,44,100,20	none
+cook/coi002__coi002	text	10,45,108,18	label px=2 size=14	Use a Recipe
+cook/coi003__coi003_02	clear	5,5,54,11	#188c18
+cook/coi003__coi003_02	text	1,3,62,15	label px=2 size=12 line=#188c18	Ingredient 1
+cook/coi003__coi003_04	clear	5,5,54,11	#5252bd
+cook/coi003__coi003_04	text	1,3,62,15	label px=2 size=12 line=#5252bd	Ingredient 2
+cook/coi006__coi006	clear	19,44,27,12	mix
+cook/coi006__coi006	text	8,42,48,16	label px=2	Cancel
+cook/coi007__coi007	clear	13,43,37,12	mix
+cook/coi007__coi007	text	7,41,49,17	label px=2 line=#845a39	Confirm
+cook/coi008__coi008	clear	13,43,37,12	mix
+cook/coi008__coi008	text	7,41,49,17	label px=2 fill=#b5b5b5 line=#524229	Confirm
+cook/coi010__coi010	clear	32,0,192,29	none
+cook/coi010__coi010	text	36,2,186,24	prompt size=14	Choose what to make!
+cook/coi010b__coi011	clear	60,0,136,29	none
+cook/coi010b__coi011	text	64,2,130,24	prompt size=14	No recipes yet!
+cook/coi011__coi011	clear	38,162,26,94	#ffffe7
+cook/coi011__coi011	text	51,162,13,76	button size=12 rot=90 fill=#6b4242	You Have
+cook/coi011__coi011	text	39,162,12,76	button size=12 rot=90 fill=#6b4242	To Make
+cook/coi018__coi018	clear	19,5,35,16	#a58c94
+cook/coi018__coi018	text	18,4,36,18	button fill=#ffffff line=#736339 px=1.5	Make
+cook/coi019__coi019	clear	19,5,35,16	#ffb5f7
+cook/coi019__coi019	text	18,4,36,18	button fill=#5a5229 line=#ffffff px=1.5	Make
+cook/coi020__coi020	clear	19,5,35,16	#ffb5f7
+cook/coi020__coi020	text	18,4,36,18	button fill=#5a5229 line=#ffffff px=1.5	Cancel
+cook/coi021__coi021	strip	-	auto
+cook/coi021__coi021	clear	7,7,68,40	#e7f7ff
+cook/coi021__coi021	clear	75,7,9,17	#e7f7ff
+cook/coi021__coi021	text	7,9,76,40	title size=17 line=#6384ce px=2.5	Not enough|ingredients
+cook/coi021__coi021	end
+cook/coi022__coi022	strip	-	auto
+cook/coi022__coi022	clear	7,7,91,41	#e7f7ff
+cook/coi022__coi022	clear	98,29,9,18	#e7f7ff
+cook/coi022__coi022	text	7,9,100,40	title size=16 line=#6384ce px=2.5	You can't carry|more of this snack
+cook/coi022__coi022	end

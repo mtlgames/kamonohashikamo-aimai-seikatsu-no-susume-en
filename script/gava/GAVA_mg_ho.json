@@ -5,7 +5,7 @@
   "label": "af_ho",
   "box": "message",
   "jp": "ホットケーキ、[n]おいしそうかな。",
-  "en": ""
+  "en": "The pancakes look[n]tasty, I wonder."
  },
  {
   "id": "GAVA_mg_ho:0017",
@@ -13,7 +13,7 @@
   "label": "af_ho",
   "box": "message",
   "jp": "そうダスね。",
-  "en": ""
+  "en": "They do, dasu."
  },
  {
   "id": "GAVA_mg_ho:001E",
@@ -21,7 +21,7 @@
   "label": "af_ho",
   "box": "message",
   "jp": "ホットケーキは[n]おちゃのじかんに[n]ピッタリダスね。",
-  "en": ""
+  "en": "Pancakes are just perfect[n]for teatime, dasu."
  },
  {
   "id": "GAVA_mg_ho:0038",
@@ -29,7 +29,7 @@
   "label": "af_ho",
   "box": "message",
   "jp": "こんど、[n]おちゃかいをしたいかな。",
-  "en": ""
+  "en": "I'd like to have a tea[n]party sometime, I wonder."
  },
  {
   "id": "GAVA_mg_ho:004A",
@@ -37,7 +37,7 @@
   "label": "af_ho",
   "box": "message",
   "jp": "いいダスね。[n]ガーデンパーティは[n]どうダス？",
-  "en": ""
+  "en": "Good idea, dasu.[n]How about a garden[n]party, dasu?"
  },
  {
   "id": "GAVA_mg_ho:0061",
@@ -45,7 +45,7 @@
   "label": "af_ho",
   "box": "message",
   "jp": "ガーデンようのコンロが[n]あるから…",
-  "en": ""
+  "en": "I have a stove for[n]the garden, so..."
  },
  {
   "id": "GAVA_mg_ho:0073",
@@ -53,7 +53,7 @@
   "label": "af_ho",
   "box": "message",
   "jp": "そとでホットケーキが[n]やけるダス。",
-  "en": ""
+  "en": "We can cook pancakes[n]outside, dasu."
  },
  {
   "id": "GAVA_mg_ho:0085",
@@ -61,7 +61,7 @@
   "label": "af_ho",
   "box": "message",
   "jp": "ガーデンパーティ[n]したいかな。[n]たのしみかな！",
-  "en": ""
+  "en": "I want to have a[n]garden party, I wonder.[n]I can't wait, I wonder!"
  },
  {
   "id": "GAVA_mg_ho:009D",
@@ -69,7 +69,7 @@
   "label": "af_ho",
   "box": "message",
   "jp": "ゲームの[n]「ホットケーキづくり」が[n]あそべるようになったよ。",
-  "en": ""
+  "en": "You can now play the[n]game \"Pancake Making\"!"
  },
  {
   "id": "GAVA_mg_ho:00BC",
@@ -77,6 +77,6 @@
   "label": "af_ho",
   "box": "message",
   "jp": "メニューの「ゲーム」から[n]「ホットケーキづくり」を[n]えらんであそんでね。",
-  "en": ""
+  "en": "Choose \"Games\" from[n]the menu, then \"Pancake[n]Making\" to play."
  }
 ]

@@ -5,7 +5,7 @@
   "label": "af_oy",
   "box": "message",
   "jp": "いちごロール[n]できたの？",
-  "en": ""
+  "en": "Is the Strawberry[n]Roll ready, nano?"
  },
  {
   "id": "GAVA_mg_oy:0013",
@@ -13,7 +13,7 @@
   "label": "af_oy",
   "box": "message",
   "jp": "で…できたダス。[n]たべるダスか？",
-  "en": ""
+  "en": "I-It's ready, dasu. Want[n]to eat some, dasu?"
  },
  {
   "id": "GAVA_mg_oy:0024",
@@ -21,7 +21,7 @@
   "label": "af_oy",
   "box": "message",
   "jp": "たべたいかも。",
-  "en": ""
+  "en": "I want to eat[n]some, maybe."
  },
  {
   "id": "GAVA_mg_oy:002C",
@@ -29,7 +29,7 @@
   "label": "af_oy",
   "box": "message",
   "jp": "じゃあ、なのと[n]クイズするの～。",
-  "en": ""
+  "en": "Then let's play a quiz[n]together, nano~!"
  },
  {
   "id": "GAVA_mg_oy:003D",
@@ -37,7 +37,7 @@
   "label": "af_oy",
   "box": "message",
   "jp": "クイズをあてたら、[n]おやつをあげるの～。",
-  "en": ""
+  "en": "If you get the quiz[n]right, we'll give you[n]a snack, nano~!"
  },
  {
   "id": "GAVA_mg_oy:0052",
@@ -45,7 +45,7 @@
   "label": "af_oy",
   "box": "message",
   "jp": "ゲームの[n]「おやつさがし」が[n]あそべるようになったよ。",
-  "en": ""
+  "en": "You can now play the[n]game \"Snack Search\"!"
  },
  {
   "id": "GAVA_mg_oy:006E",
@@ -53,6 +53,6 @@
   "label": "af_oy",
   "box": "message",
   "jp": "メニューの「ゲーム」から[n]「おやつさがし」を[n]えらんであそんでね。",
-  "en": ""
+  "en": "Choose \"Games\" from[n]the menu, then \"Snack[n]Search\" to play."
  }
 ]

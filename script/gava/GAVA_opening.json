@@ -5,7 +5,7 @@
   "label": "LB_TEST_EVENT0",
   "box": "message",
   "jp": "こんにちはかも。[n]ちょっとみちをおしえて[n]ほしいかも。",
-  "en": ""
+  "en": "Hello, maybe. I'd like to ask[n]you for directions, maybe."
  },
  {
   "id": "GAVA_opening:002B",
@@ -13,7 +13,7 @@
   "label": "LB_TEST_EVENT0",
   "box": "message",
   "jp": "きょうひっこして[n]きたばかりで、みちがよく[n]わからないかも。",
-  "en": ""
+  "en": "I only just moved here[n]today, so I don't really[n]know the way, maybe."
  },
  {
   "id": "GAVA_opening:004A",
@@ -21,7 +21,7 @@
   "label": "LB_TEST_EVENT0",
   "box": "message",
   "jp": "だからうちまで[n]いっしょにきてほしいかも。",
-  "en": ""
+  "en": "So I'd like you to come[n]home with me, maybe."
  },
  {
   "id": "GAVA_opening:0060",
@@ -29,7 +29,7 @@
   "label": "LB_TEST_EVENT0",
   "box": "message",
   "jp": "おきゃくさんダスか？",
-  "en": ""
+  "en": "Do we have a[n]visitor, dasu?"
  },
  {
   "id": "GAVA_opening:006B",
@@ -37,7 +37,7 @@
   "label": "LB_TEST_EVENT0",
   "box": "message",
   "jp": "みちがわからなくて[n]あんないを[n]してもらったかも。",
-  "en": ""
+  "en": "I didn't know the way,[n]so I got some help[n]getting home, maybe."
  },
  {
   "id": "GAVA_opening:0085",
@@ -45,7 +45,7 @@
   "label": "LB_TEST_EVENT0",
   "box": "message",
   "jp": "ありがとかも。",
-  "en": ""
+  "en": "Thank you, maybe."
  },
  {
   "id": "GAVA_opening:008D",
@@ -53,7 +53,7 @@
   "label": "LB_TEST_EVENT0",
   "box": "message",
   "jp": "ぜひ、なまえをおしえて[n]ほしいかも。",
-  "en": ""
+  "en": "Please, I'd love to know[n]your name, maybe."
  },
  {
   "id": "GAVA_opening:00A7",
@@ -61,7 +61,7 @@
   "label": "name_q",
   "box": "message",
   "jp": "$001…。[n]すてきななまえかも。",
-  "en": ""
+  "en": "$001... That's[n]a lovely name, maybe."
  },
  {
   "id": "GAVA_opening:00B9",
@@ -69,7 +69,7 @@
   "label": "name_q",
   "box": "message",
   "jp": "じぶんは…",
-  "en": ""
+  "en": "And I am..."
  },
  {
   "id": "GAVA_opening:00BF",
@@ -77,7 +77,7 @@
   "label": "name_q",
   "box": "message",
   "jp": "かものはし…かも？",
-  "en": ""
+  "en": "A platypus... maybe?"
  },
  {
   "id": "GAVA_opening:00C9",
@@ -85,7 +85,7 @@
   "label": "name_q",
   "box": "message",
   "jp": "[n]ももももも？",
-  "en": ""
+  "en": "[n]Momomomomo?"
  },
  {
   "id": "GAVA_opening:00D1",
@@ -93,7 +93,7 @@
   "label": "name_q",
   "box": "message",
   "jp": "か…かもは、[n]かものはしかも。という[n]なまえダス。",
-  "en": ""
+  "en": "K-Kamo's full name is[n]Kamonohashikamo.[n]It means \"platypus,[n]maybe,\" dasu."
  },
  {
   "id": "GAVA_opening:00EB",
@@ -101,7 +101,7 @@
   "label": "name_q",
   "box": "message",
   "jp": "かんがえすぎると[n]フリーズするダスが、[n]さんぷんでもとにもどるダス。",
-  "en": ""
+  "en": "Kamo freezes up from[n]thinking too hard, but[n]it wears off in three[n]minutes, dasu."
  },
  {
   "id": "GAVA_opening:010E",
@@ -109,7 +109,7 @@
   "label": "name_q",
   "box": "message",
   "jp": "だからしんぱいないかな。",
-  "en": ""
+  "en": "So there's no need[n]to worry, I wonder."
  },
  {
   "id": "GAVA_opening:011B",
@@ -117,7 +117,7 @@
   "label": "name_q",
   "box": "message",
   "jp": "そして[n]はりねずみかな。と…",
-  "en": ""
+  "en": "And this is[n]Harinezumikana, or[n]\"hedgehog, I wonder,\" and..."
  },
  {
   "id": "GAVA_opening:012A",
@@ -125,7 +125,7 @@
   "label": "name_q",
   "box": "message",
   "jp": "かものはしダス。と[n]もうすダス。",
-  "en": ""
+  "en": "My name is[n]Kamonohashidasu.[n]It means \"I'm a[n]platypus, dasu.\""
  },
  {
   "id": "GAVA_opening:013B",
@@ -133,7 +133,7 @@
   "label": "name_q",
   "box": "message",
   "jp": "よろしくダス。",
-  "en": ""
+  "en": "Pleased to meet you, dasu."
  },
  {
   "id": "GAVA_opening:0143",
@@ -141,7 +141,7 @@
   "label": "name_q",
   "box": "message",
   "jp": "このこたちは…[n]な～。との～。ダス。",
-  "en": ""
+  "en": "And these little ones are...[n]Na~ and No~, dasu."
  },
  {
   "id": "GAVA_opening:0156",
@@ -149,7 +149,7 @@
   "label": "name_q",
   "box": "message",
   "jp": "な～たちは[n]ふたごのあひるなの。",
-  "en": ""
+  "en": "We're Na~ and No~,[n]the twin ducklings, nano."
  },
  {
   "id": "GAVA_opening:0167",
@@ -157,7 +157,7 @@
   "label": "name_q",
   "box": "message",
   "jp": "みんなで[n]いっしょにすんでるの。",
-  "en": ""
+  "en": "We all live together, nano."
  },
  {
   "id": "GAVA_opening:0178",
@@ -165,7 +165,7 @@
   "label": "name_q",
   "box": "message",
   "jp": "よろしくなの～。",
-  "en": ""
+  "en": "Nice to meet you, nano~!"
  },
  {
   "id": "GAVA_opening:0181",
@@ -173,7 +173,7 @@
   "label": "name_q",
   "box": "message",
   "jp": "$001はおんなのこ？[n]おとこのこ？",
-  "en": ""
+  "en": "$001, are you[n]a girl? Or a boy?"
  },
  {
   "id": "GAVA_opening:0194",
@@ -181,7 +181,7 @@
   "label": "name_q",
   "box": "choice",
   "jp": "おんな",
-  "en": ""
+  "en": "Girl"
  },
  {
   "id": "GAVA_opening:0198",
@@ -189,7 +189,7 @@
   "label": "name_q",
   "box": "choice",
   "jp": "おとこ",
-  "en": ""
+  "en": "Boy"
  },
  {
   "id": "GAVA_opening:01A5",
@@ -197,7 +197,7 @@
   "label": "op_women",
   "box": "message",
   "jp": "かわいいの～。",
-  "en": ""
+  "en": "So cute, nano~!"
  },
  {
   "id": "GAVA_opening:01B9",
@@ -205,7 +205,7 @@
   "label": "op_sei_next",
   "box": "message",
   "jp": "じつは、ここにひっこして[n]きたのは、ふかいわけが[n]あるダス。",
-  "en": ""
+  "en": "The truth is, there is[n]a deep reason why[n]we moved here, dasu."
  },
  {
   "id": "GAVA_opening:01D8",
@@ -213,7 +213,7 @@
   "label": "op_sei_next",
   "box": "message",
   "jp": "でんせつのメロンを[n]もとめて、ここにやって[n]きたダス。",
-  "en": ""
+  "en": "We came here in search of[n]the Legendary Melon, dasu."
  },
  {
   "id": "GAVA_opening:01F4",
@@ -221,7 +221,7 @@
   "label": "op_sei_next",
   "box": "message",
   "jp": "でんせつのメロンについて[n]きいたことがあるかも？",
-  "en": ""
+  "en": "Have you ever heard[n]of the Legendary[n]Melon, maybe?"
  },
  {
   "id": "GAVA_opening:020D",
@@ -229,7 +229,7 @@
   "label": "op_sei_next",
   "box": "choice",
   "jp": "はい",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "GAVA_opening:0210",
@@ -237,7 +237,7 @@
   "label": "op_sei_next",
   "box": "choice",
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "GAVA_opening:021B",
@@ -245,7 +245,7 @@
   "label": "me_yes",
   "box": "message",
   "jp": "やっぱり、このあたりの[n]でんせつになっているかも！",
-  "en": ""
+  "en": "I knew it! It's a legend[n]around here, maybe!"
  },
  {
   "id": "GAVA_opening:0235",
@@ -253,7 +253,7 @@
   "label": "me_yes",
   "box": "message",
   "jp": "そう、きゅうきょくの[n]おいしさをもつという[n]でんせつのメロン…",
-  "en": ""
+  "en": "Yes, the Legendary[n]Melon, said to have[n]the ultimate flavor..."
  },
  {
   "id": "GAVA_opening:0255",
@@ -261,7 +261,7 @@
   "label": "me_yes",
   "box": "message",
   "jp": "それをさがしに[n]やってきたかも。",
-  "en": ""
+  "en": "We came here to[n]look for it, maybe."
  },
  {
   "id": "GAVA_opening:0266",
@@ -269,7 +269,7 @@
   "label": "me_yes",
   "box": "message",
   "jp": "そのメロンでつくった[n]メロンパンは…",
-  "en": ""
+  "en": "And melon bread made[n]with that melon..."
  },
  {
   "id": "GAVA_opening:0279",
@@ -277,7 +277,7 @@
   "label": "me_yes",
   "box": "message",
   "jp": "このよのものとはおもえない[n]おいしさといううわさかも！",
-  "en": ""
+  "en": "Rumor has it that[n]it tastes out of[n]this world, maybe!"
  },
  {
   "id": "GAVA_opening:029D",
@@ -285,7 +285,7 @@
   "label": "me_next",
   "box": "message",
   "jp": "かもはメロンパンが[n]だいすきなの。",
-  "en": ""
+  "en": "Kamo just loves[n]melon bread, nano."
  },
  {
   "id": "GAVA_opening:02AF",
@@ -293,7 +293,7 @@
   "label": "me_next",
   "box": "message",
   "jp": "でんせつのメロンパンを[n]たべたいかも。",
-  "en": ""
+  "en": "I want to eat Legendary[n]Melon Bread, maybe."
  },
  {
   "id": "GAVA_opening:02C3",
@@ -301,7 +301,7 @@
   "label": "me_next",
   "box": "message",
   "jp": "だから、でんせつのメロンに[n]ついてなにかきいたら、[n]おしえてほしいかも。",
-  "en": ""
+  "en": "So if you hear[n]anything about the[n]Legendary Melon,[n]please tell me, maybe."
  },
  {
   "id": "GAVA_opening:02E8",
@@ -309,7 +309,7 @@
   "label": "me_next",
   "box": "message",
   "jp": "いつでもあそびにきて[n]ほしいかな。",
-  "en": ""
+  "en": "Please come and visit[n]us anytime, I wonder."
  },
  {
   "id": "GAVA_opening:02FA",
@@ -317,7 +317,7 @@
   "label": "me_next",
   "box": "message",
   "jp": "そうダスね。",
-  "en": ""
+  "en": "Yes, please do, dasu."
  },
  {
   "id": "GAVA_opening:0301",
@@ -325,7 +325,7 @@
   "label": "me_next",
   "box": "message",
   "jp": "いまは、こしてきたばかりで[n]まだなにもないへやダスが…",
-  "en": ""
+  "en": "We only just moved[n]in, so the room is still[n]empty, dasu, but..."
  },
  {
   "id": "GAVA_opening:031D",
@@ -333,7 +333,7 @@
   "label": "me_next",
   "box": "message",
   "jp": "ゆっくりしていって[n]ほしいダス。",
-  "en": ""
+  "en": "Please make yourself[n]at home, dasu."
  },
  {
   "id": "GAVA_opening:032E",
@@ -341,7 +341,7 @@
   "label": "me_next",
   "box": "message",
   "jp": "かものはしかも。たちとの[n]あいまいせいかつが[n]はじまるよ。",
-  "en": ""
+  "en": "Your Vague Life with[n]Kamonohashikamo and[n]friends is about to begin!"
  },
  {
   "id": "GAVA_opening:034C",
@@ -349,7 +349,7 @@
   "label": "me_next",
   "box": "message",
   "jp": "キャラクターにタッチして、[n]ちかよってみよう。",
-  "en": ""
+  "en": "Touch a character[n]to move closer."
  },
  {
   "id": "GAVA_opening:0364",
@@ -357,7 +357,7 @@
   "label": "me_next",
   "box": "message",
   "jp": "ちかよったキャラクターに[n]タッチすると、[n]おはなしができるよ。",
-  "en": ""
+  "en": "Once you're close,[n]touch the character[n]again to have a talk."
  },
  {
   "id": "GAVA_opening:038A",
@@ -365,7 +365,7 @@
   "label": "me_no",
   "box": "message",
   "jp": "でんせつのメロンは[n]きゅうきょくのおいしさを[n]もつメロンかも。",
-  "en": ""
+  "en": "The Legendary Melon is[n]a melon with the[n]ultimate flavor, maybe."
  },
  {
   "id": "GAVA_opening:03B1",
@@ -373,7 +373,7 @@
   "label": "op_men",
   "box": "message",
   "jp": "かっこいいの～。",
-  "en": ""
+  "en": "So cool, nano~!"
  },
  {
   "id": "GAVA_opening:03BF",
@@ -381,6 +381,6 @@
   "label": "name",
   "box": "message",
   "jp": "そんなこといわないで[n]おしえてほしいかも。",
-  "en": ""
+  "en": "Don't say that.[n]Please tell me, maybe."
  }
 ]

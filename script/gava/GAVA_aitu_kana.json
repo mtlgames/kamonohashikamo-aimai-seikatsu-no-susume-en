@@ -5,7 +5,7 @@
   "label": "tut_kana1",
   "box": "message",
   "jp": "いえのまえで[n]まきものを[n]みつけたかな。",
-  "en": ""
+  "en": "I found a scroll in front[n]of the house, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:001F",
@@ -13,7 +13,7 @@
   "label": "tut_kana1",
   "box": "message",
   "jp": "まきものには[n]こうかかれていたかな。",
-  "en": ""
+  "en": "This is what was written[n]on the scroll, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0032",
@@ -21,7 +21,7 @@
   "label": "tut_kana1",
   "box": "message",
   "jp": "メニューをひらかずに[n]じゅうじボタンの[n]みぎかひだりをおすと…",
-  "en": ""
+  "en": "Press Left or Right[n]on the +Control Pad[n]with the menu closed..."
  },
  {
   "id": "GAVA_aitu_kana:0052",
@@ -29,7 +29,7 @@
   "label": "tut_kana1",
   "box": "message",
   "jp": "「カーソル」がでて、[n]ちかよりたいあいてを[n]さししめすだろう。",
-  "en": ""
+  "en": "...and a \"cursor\" shall[n]appear, pointing to the[n]one you wish to approach."
  },
  {
   "id": "GAVA_aitu_kana:0072",
@@ -37,7 +37,7 @@
   "label": "tut_kana1",
   "box": "message",
   "jp": "そのとき、うえがめんに[n]ちかよりたいあいての[n]えがでて…",
-  "en": ""
+  "en": "Then the one you wish to[n]approach shall be pictured[n]on the upper screen..."
  },
  {
   "id": "GAVA_aitu_kana:008F",
@@ -45,7 +45,7 @@
   "label": "tut_kana1",
   "box": "message",
   "jp": "Ａボタンをおすことで[n]そのあいてに[n]ちかよれるだろう。",
-  "en": ""
+  "en": "...and by pressing the[n]A Button, you shall[n]draw near to them."
  },
  {
   "id": "GAVA_aitu_kana:00AB",
@@ -53,7 +53,7 @@
   "label": "tut_kana1",
   "box": "message",
   "jp": "ちかよったあいてと[n]かいわするには[n]Ａボタンをつかうべし。",
-  "en": ""
+  "en": "To converse with the one[n]you have approached, you[n]must use the A Button."
  },
  {
   "id": "GAVA_aitu_kana:00C9",
@@ -61,7 +61,7 @@
   "label": "tut_kana1",
   "box": "message",
   "jp": "…まきもののことばは[n]むずかしくて[n]よくわからないかな。",
-  "en": ""
+  "en": "...The words on the scroll[n]are difficult, so I don't[n]really understand them,[n]I wonder."
  },
  {
   "id": "GAVA_aitu_kana:00E6",
@@ -69,7 +69,7 @@
   "label": "tut_kana1",
   "box": "message",
   "jp": "ほかのみんなのはなしも[n]きいてほしいかな。",
-  "en": ""
+  "en": "Please listen to what[n]the others have to[n]say, too, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:00FC",
@@ -77,7 +77,7 @@
   "label": "tut_kana1",
   "box": "message",
   "jp": "みぎうえの「ズーム」を[n]タッチして、へやぜんたいを[n]みると…",
-  "en": ""
+  "en": "If you touch \"Zoom\" at[n]the top right and look[n]at the whole room..."
  },
  {
   "id": "GAVA_aitu_kana:011B",
@@ -85,7 +85,7 @@
   "label": "tut_kana1",
   "box": "message",
   "jp": "みんなをさがしやすいかな。",
-  "en": ""
+  "en": "...it's easier to find[n]everyone, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0133",
@@ -93,7 +93,7 @@
   "label": "tut_kana2",
   "box": "message",
   "jp": "まきものにかいてあったことを[n]またききたいかな？",
-  "en": ""
+  "en": "Do you want to hear[n]what was written on the[n]scroll again, I wonder?"
  },
  {
   "id": "GAVA_aitu_kana:014C",
@@ -101,7 +101,7 @@
   "label": "tut_kana2",
   "box": "choice",
   "jp": "はい",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "GAVA_aitu_kana:014F",
@@ -109,7 +109,7 @@
   "label": "tut_kana2",
   "box": "choice",
   "jp": "いいえ",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "GAVA_aitu_kana:0161",
@@ -117,7 +117,7 @@
   "label": "tut_kana2_yes",
   "box": "message",
   "jp": "かいどく[n]できるかな？",
-  "en": ""
+  "en": "Can you decipher[n]it, I wonder?"
  },
  {
   "id": "GAVA_aitu_kana:017A",
@@ -125,7 +125,7 @@
   "label": "tut_kana2_no",
   "box": "message",
   "jp": "まきもののだいめいは[n]「べんりなボタンそうさ」[n]だったかな。",
-  "en": ""
+  "en": "The title of the scroll[n]was \"Handy Button[n]Controls\", I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0199",
@@ -133,7 +133,7 @@
   "label": "tut_kana2_no",
   "box": "message",
   "jp": "でんせつのメロンパンと[n]かんけいがあるかは、[n]よくわからないかな。",
-  "en": ""
+  "en": "I'm not really sure if[n]it has anything to do[n]with Legendary Melon[n]Bread, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:01C5",
@@ -141,7 +141,7 @@
   "label": "tut_kana3",
   "box": "message",
   "jp": "さっき、かもがおなかを[n]ならしていたかな。",
-  "en": ""
+  "en": "Kamo's tummy was rumbling[n]a little while ago, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:01E5",
@@ -149,7 +149,7 @@
   "label": "tut_kana4",
   "box": "message",
   "jp": "さっき、かもに[n]かじられたかな。",
-  "en": ""
+  "en": "Kamo bit me a little[n]while ago, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:01F6",
@@ -157,7 +157,7 @@
   "label": "tut_kana4",
   "box": "message",
   "jp": "かながおむすびに[n]みえたらしいかな。",
-  "en": ""
+  "en": "It seems I looked like[n]a rice ball, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0213",
@@ -165,7 +165,7 @@
   "label": "tut_kana5",
   "box": "message",
   "jp": "かもはねぼけたり[n]おなかがすくと[n]かなにかじりつくかな。",
-  "en": ""
+  "en": "When Kamo is half[n]asleep or hungry, I[n]get bitten, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0230",
@@ -173,7 +173,7 @@
   "label": "tut_kana5",
   "box": "message",
   "jp": "でも、いまなら[n]だいじょうぶかな？",
-  "en": ""
+  "en": "But it should be safe[n]right now, I wonder?"
  },
  {
   "id": "GAVA_aitu_kana:0265",
@@ -181,7 +181,7 @@
   "label": "ap_kana_hint1",
   "box": "message",
   "jp": "はたけのおせわは[n]うまくいってるかな？",
-  "en": ""
+  "en": "Is your field coming[n]along well, I wonder?"
  },
  {
   "id": "GAVA_aitu_kana:0279",
@@ -189,7 +189,7 @@
   "label": "ap_kana_hint1",
   "box": "message",
   "jp": "かなは、りんごを[n]そだてたいかな。",
-  "en": ""
+  "en": "I'd like to grow[n]apples, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:028B",
@@ -197,7 +197,7 @@
   "label": "ap_kana_hint1",
   "box": "message",
   "jp": "てづくりのりんごで[n]アップルパイをつくったら[n]すごくおいしいとおもうかな。",
-  "en": ""
+  "en": "An apple pie made with[n]homegrown apples would be[n]really yummy, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:02CA",
@@ -205,7 +205,7 @@
   "label": "word_20",
   "box": "message",
   "jp": "$103って[n]いちどきいたら[n]わすれられないことばかな。",
-  "en": ""
+  "en": "\"$103\" is something[n]you never forget once[n]you've heard it, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:02EF",
@@ -213,7 +213,7 @@
   "label": "word_21",
   "box": "message",
   "jp": "$503～！",
-  "en": ""
+  "en": "$503~!"
  },
  {
   "id": "GAVA_aitu_kana:02F6",
@@ -221,7 +221,7 @@
   "label": "word_21",
   "box": "message",
   "jp": "…はっ。",
-  "en": ""
+  "en": "...Gasp!"
  },
  {
   "id": "GAVA_aitu_kana:02FB",
@@ -229,7 +229,7 @@
   "label": "word_21",
   "box": "message",
   "jp": "み、みたかな？[n]いまのは[n]なんでもないかな。",
-  "en": ""
+  "en": "D-Did you see that, I[n]wonder? That was[n]nothing at all, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0312",
@@ -237,7 +237,7 @@
   "label": "word_21",
   "box": "message",
   "jp": "…ちょっとやってみたく[n]なっただけかな。",
-  "en": ""
+  "en": "...I just felt like trying[n]it out a little, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:032F",
@@ -245,7 +245,7 @@
   "label": "word_17",
   "box": "message",
   "jp": "$001は[n]$105が[n]すきなのかな。",
-  "en": ""
+  "en": "Does $001 like[n]$105, I wonder?"
  },
  {
   "id": "GAVA_aitu_kana:034B",
@@ -253,7 +253,7 @@
   "label": "word_18",
   "box": "message",
   "jp": "かなはダスとひとばんならんで[n]$105をかおうとした[n]けど、うりきれちゃったかな。",
-  "en": ""
+  "en": "Dasu and I lined up all[n]night to buy $105,[n]but it sold out, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:037D",
@@ -261,7 +261,7 @@
   "label": "word_19",
   "box": "message",
   "jp": "$105は[n]めずらしいアイデアの[n]しょうひんかな。",
-  "en": ""
+  "en": "$105 is a product[n]with a really unusual[n]idea behind it, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:03A0",
@@ -269,7 +269,7 @@
   "label": "word_q03",
   "box": "message",
   "jp": "$001は[n]こわいものってあるかな？",
-  "en": ""
+  "en": "Is there anything[n]$001 is[n]scared of, I wonder?"
  },
  {
   "id": "GAVA_aitu_kana:03B3",
@@ -277,7 +277,7 @@
   "label": "word_q03",
   "box": "message",
   "jp": "それはかなも[n]こわいとおもうかな。",
-  "en": ""
+  "en": "I think that's scary,[n]too, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:03CE",
@@ -285,7 +285,7 @@
   "label": "kowai_no",
   "box": "message",
   "jp": "ざんねんかな。",
-  "en": ""
+  "en": "That's too bad, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:03DE",
@@ -293,7 +293,7 @@
   "label": "word_14",
   "box": "message",
   "jp": "$303は[n]どうしてこんなに[n]こわいのかな。",
-  "en": ""
+  "en": "Why is $303 so[n]very scary, I wonder?"
  },
  {
   "id": "GAVA_aitu_kana:03FD",
@@ -301,7 +301,7 @@
   "label": "word_15",
   "box": "message",
   "jp": "$303がまどから[n]はいりこんでくる[n]ゆめをみたかな。",
-  "en": ""
+  "en": "I had a dream[n]where $303[n]came in through the[n]window, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0421",
@@ -309,7 +309,7 @@
   "label": "word_16",
   "box": "message",
   "jp": "$102と[n]$303は[n]どっちがつよいかな。",
-  "en": ""
+  "en": "Which is stronger,[n]$102 or[n]$303, I wonder?"
  },
  {
   "id": "GAVA_aitu_kana:0441",
@@ -317,7 +317,7 @@
   "label": "word_q01",
   "box": "message",
   "jp": "$001のすきないろを[n]おしえてほしいかな。",
-  "en": ""
+  "en": "Please tell me $001's[n]favorite color, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0458",
@@ -325,7 +325,7 @@
   "label": "word_q01",
   "box": "message",
   "jp": "$302…。[n]$001らしい[n]いろかな。",
-  "en": ""
+  "en": "$302... That[n]color is just like[n]$001, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0479",
@@ -333,7 +333,7 @@
   "label": "word_q01_no",
   "box": "message",
   "jp": "$001のことを[n]しりたいかな。[n]だからおしえてほしいかな。",
-  "en": ""
+  "en": "I want to know more about[n]$001, I wonder. So[n]please tell me, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:04A1",
@@ -341,7 +341,7 @@
   "label": "word_q02",
   "box": "message",
   "jp": "$001の[n]しゅみはなにかな？",
-  "en": ""
+  "en": "What is $001's[n]hobby, I wonder?"
  },
  {
   "id": "GAVA_aitu_kana:04B1",
@@ -349,7 +349,7 @@
   "label": "word_q02",
   "box": "message",
   "jp": "それはなにかな？",
-  "en": ""
+  "en": "What is that, I wonder?"
  },
  {
   "id": "GAVA_aitu_kana:04BA",
@@ -357,7 +357,7 @@
   "label": "word_q02",
   "box": "choice",
   "jp": "スポーツ",
-  "en": ""
+  "en": "A sport"
  },
  {
   "id": "GAVA_aitu_kana:04BF",
@@ -365,7 +365,7 @@
   "label": "word_q02",
   "box": "choice",
   "jp": "ものあつめ",
-  "en": ""
+  "en": "Collecting"
  },
  {
   "id": "GAVA_aitu_kana:04C5",
@@ -373,7 +373,7 @@
   "label": "word_q02",
   "box": "choice",
   "jp": "それいがい",
-  "en": ""
+  "en": "Something else"
  },
  {
   "id": "GAVA_aitu_kana:04D7",
@@ -381,7 +381,7 @@
   "label": "word_q02_no",
   "box": "message",
   "jp": "$001のことを[n]しりたいから[n]おしえてほしいかな。",
-  "en": ""
+  "en": "I want to know more[n]about $001, so[n]please tell me, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:04FD",
@@ -389,7 +389,7 @@
   "label": "word_q02_a",
   "box": "message",
   "jp": "けんこうてきかな。",
-  "en": ""
+  "en": "That's healthy, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0512",
@@ -397,7 +397,7 @@
   "label": "word_q02_b",
   "box": "message",
   "jp": "かなも[n]デコメモのシールを[n]あつめているかな。",
-  "en": ""
+  "en": "I'm a collector, too.[n]I collect Deco Memo[n]stickers, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0535",
@@ -405,7 +405,7 @@
   "label": "word_q02_c",
   "box": "message",
   "jp": "いろんなしゅみが[n]あるかな。",
-  "en": ""
+  "en": "There are all kinds[n]of hobbies, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:054C",
@@ -413,7 +413,7 @@
   "label": "word_09",
   "box": "message",
   "jp": "きょうはやることがなくて[n]たいくつかな。",
-  "en": ""
+  "en": "I have nothing to[n]do today, so I'm[n]bored, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0561",
@@ -421,7 +421,7 @@
   "label": "word_09",
   "box": "message",
   "jp": "$001の[n]$301のはなしを[n]きかせてほしいかな。",
-  "en": ""
+  "en": "I'd like to hear about[n]$001's hobby,[n]$301, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0589",
@@ -429,7 +429,7 @@
   "label": "syumi_sports",
   "box": "message",
   "jp": "$001といっしょに[n]$301をしたいかな。",
-  "en": ""
+  "en": "I'd like to do $301[n]together with[n]$001, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:05AC",
@@ -437,7 +437,7 @@
   "label": "syumi_atume",
   "box": "message",
   "jp": "$001の[n]$301コレクションを[n]みせてほしいかな。",
-  "en": ""
+  "en": "I'd like to see[n]$001's $301[n]collection, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:05D0",
@@ -445,7 +445,7 @@
   "label": "word_10",
   "box": "message",
   "jp": "$301は[n]いいしゅみかな。",
-  "en": ""
+  "en": "$301 is a[n]nice hobby, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:05E7",
@@ -453,7 +453,7 @@
   "label": "word_11",
   "box": "message",
   "jp": "いちにちじゅう[n]$301を[n]してみたいかな。",
-  "en": ""
+  "en": "I'd like to try doing[n]$301 all[n]day long, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0606",
@@ -461,7 +461,7 @@
   "label": "word_12",
   "box": "message",
   "jp": "かもから、$001の[n]とくいわざの[n]ことをきいたかな。",
-  "en": ""
+  "en": "Kamo told me about[n]$001's special[n]move, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0622",
@@ -469,7 +469,7 @@
   "label": "word_12",
   "box": "message",
   "jp": "きけんなめにあったときに[n]やってみたいから…。",
-  "en": ""
+  "en": "I'd like to try it when[n]I'm in danger, so..."
  },
  {
   "id": "GAVA_aitu_kana:063A",
@@ -477,7 +477,7 @@
   "label": "word_12",
   "box": "message",
   "jp": "その$104のコツを[n]おしえてほしいかな。",
-  "en": ""
+  "en": "...please teach me the trick[n]to $104, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0658",
@@ -485,7 +485,7 @@
   "label": "word_13",
   "box": "message",
   "jp": "ねぼけたかもに[n]かじられそうになったら[n]$104をしようかな。",
-  "en": ""
+  "en": "If Kamo is half asleep[n]and about to bite me, I'll[n]use $104, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0680",
@@ -493,7 +493,7 @@
   "label": "word_00",
   "box": "message",
   "jp": "ダスが、$203の[n]おいしいつくりかたを[n]けんきゅうしていたかな。",
-  "en": ""
+  "en": "Dasu was studying how[n]to make really yummy[n]$203, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:06AA",
@@ -501,7 +501,7 @@
   "label": "word_01",
   "box": "message",
   "jp": "かなはりんごがすきだから[n]いろいろないろの[n]りんごをたべてみたいかな。",
-  "en": ""
+  "en": "I love apples, so I'd like[n]to try apples in all sorts[n]of colors, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:06CE",
@@ -509,7 +509,7 @@
   "label": "word_01",
   "box": "message",
   "jp": "$302のりんごも[n]たべたいかな。",
-  "en": ""
+  "en": "I'd like to eat $302[n]apples, too, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:06E8",
@@ -517,7 +517,7 @@
   "label": "word_02",
   "box": "message",
   "jp": "かものとっておきの[n]ふくのいろは[n]$302かな。",
-  "en": ""
+  "en": "The color of Kamo's[n]very best outfit is[n]$302, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0709",
@@ -525,7 +525,7 @@
   "label": "word_03",
   "box": "message",
   "jp": "の～が、$001の[n]すきなひとは$502[n]だっていってたかな。",
-  "en": ""
+  "en": "No~ said that the[n]person $001 likes[n]is $502, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0729",
@@ -533,7 +533,7 @@
   "label": "word_03",
   "box": "message",
   "jp": "の～は、ひみつのはなしって[n]いってたかな。",
-  "en": ""
+  "en": "No~ said it was a[n]secret, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0747",
@@ -541,7 +541,7 @@
   "label": "word_04",
   "box": "message",
   "jp": "$502の[n]どんなところが[n]すきなのかな。",
-  "en": ""
+  "en": "What do you like about[n]$502, I wonder?"
  },
  {
   "id": "GAVA_aitu_kana:0765",
@@ -549,7 +549,7 @@
   "label": "word_05",
   "box": "message",
   "jp": "$502は[n]きっとすてきなひとかな。",
-  "en": ""
+  "en": "I'm sure $502 is a[n]lovely person, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:07B1",
@@ -557,7 +557,7 @@
   "label": "sealp_01",
   "box": "message",
   "jp": "$001が[n]すきそうなシールが[n]ここにあるかな。",
-  "en": ""
+  "en": "I have a sticker here[n]that $001[n]might like, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:07CA",
@@ -565,7 +565,7 @@
   "label": "sealp_01",
   "box": "message",
   "jp": "よかったら[n]あげるかな。",
-  "en": ""
+  "en": "You can have it if[n]you want, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:07D7",
@@ -573,7 +573,7 @@
   "label": "sealp_01",
   "box": "message",
   "jp": "はりねずみかな。から[n]まんぷくかなシールを[n]もらったよ。",
-  "en": ""
+  "en": "You got a Full Kana Sticker[n]from Harinezumikana!"
  },
  {
   "id": "GAVA_aitu_kana:07FD",
@@ -581,7 +581,7 @@
   "label": "sealp_02",
   "box": "message",
   "jp": "はりねずみかな。から[n]ダンスかなシールを[n]もらったよ。",
-  "en": ""
+  "en": "You got a Dancing[n]Kana Sticker from[n]Harinezumikana!"
  },
  {
   "id": "GAVA_aitu_kana:0822",
@@ -589,7 +589,7 @@
   "label": "sealp_03",
   "box": "message",
   "jp": "$001が[n]すきそうなシールを[n]みつけたかな。",
-  "en": ""
+  "en": "I found a sticker[n]that $001[n]might like, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:083A",
@@ -597,7 +597,7 @@
   "label": "sealp_03",
   "box": "message",
   "jp": "いつもあそんでくれる[n]おれいに[n]プレゼントしたいかな。",
-  "en": ""
+  "en": "I'd like to give it to you[n]as thanks for always[n]playing with me, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0856",
@@ -605,7 +605,7 @@
   "label": "sealp_03",
   "box": "message",
   "jp": "はりねずみかな。から[n]りんごかなシールを[n]もらったよ。",
-  "en": ""
+  "en": "You got an Apple[n]Kana Sticker from[n]Harinezumikana!"
  },
  {
   "id": "GAVA_aitu_kana:087B",
@@ -613,7 +613,7 @@
   "label": "sealp_04",
   "box": "message",
   "jp": "はりねずみかな。から[n]サンタかなシールを[n]もらったよ。",
-  "en": ""
+  "en": "You got a Santa[n]Kana Sticker from[n]Harinezumikana!"
  },
  {
   "id": "GAVA_aitu_kana:08A0",
@@ -621,7 +621,7 @@
   "label": "sealp_05",
   "box": "message",
   "jp": "$001のことが[n]だいすきかな。",
-  "en": ""
+  "en": "I really love[n]$001, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:08B1",
@@ -629,7 +629,7 @@
   "label": "sealp_05",
   "box": "message",
   "jp": "だからこの[n]たいせつなシールを[n]あげたいかな。",
-  "en": ""
+  "en": "So I'd like to give you this[n]precious sticker, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:08C9",
@@ -637,7 +637,7 @@
   "label": "sealp_05",
   "box": "message",
   "jp": "はりねずみかな。から[n]キラキラかなシールを[n]もらったよ。",
-  "en": ""
+  "en": "You got a Sparkly[n]Kana Sticker from[n]Harinezumikana!"
  },
  {
   "id": "GAVA_aitu_kana:08EE",
@@ -645,7 +645,7 @@
   "label": "seal_no",
   "box": "message",
   "jp": "だけどこのシールは[n]もうもっているから[n]うけとれなかったよ。",
-  "en": ""
+  "en": "But you already[n]have this sticker, so[n]you couldn't take it."
  },
  {
   "id": "GAVA_aitu_kana:0915",
@@ -653,7 +653,7 @@
   "label": "word_07",
   "box": "message",
   "jp": "ダスのりょうりレシピに[n]$101ってかいて[n]あったかな。",
-  "en": ""
+  "en": "It said \"$101\" in[n]Dasu's recipe book, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0932",
@@ -661,7 +661,7 @@
   "label": "word_07",
   "box": "message",
   "jp": "かもがねごとで[n]なんどもいってたから、きっと[n]あたらしいりょうりかな。",
-  "en": ""
+  "en": "Kamo kept saying it[n]while asleep, so it must[n]be a new dish, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0956",
@@ -669,7 +669,7 @@
   "label": "word_07",
   "box": "message",
   "jp": "でも、つくりかたが[n]わからなくて[n]ダスはなやんでいたかな。",
-  "en": ""
+  "en": "But Dasu didn't know[n]how to make it and[n]was at a loss, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:097C",
@@ -677,7 +677,7 @@
   "label": "word_08",
   "box": "message",
   "jp": "ダスがこっかいとしょかんで[n]$101について[n]しらべるっていってたかな。",
-  "en": ""
+  "en": "Dasu was going to look up[n]\"$101\" at the[n]National Library, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:09AD",
@@ -685,7 +685,7 @@
   "label": "day_suzeme4",
   "box": "message",
   "jp": "$403は[n]いっしょうけんめい[n]とぼうとしてたかな。",
-  "en": ""
+  "en": "$403 was trying[n]so hard to fly, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:09D4",
@@ -693,7 +693,7 @@
   "label": "day_suzeme6",
   "box": "message",
   "jp": "かなもこっそり[n]ようすをみにいってたかな。[n]よかったかな。",
-  "en": ""
+  "en": "I sneaked out to check[n]on things, too, I wonder.[n]I'm so glad, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0A14",
@@ -701,7 +701,7 @@
   "label": "birthday_00",
   "box": "message",
   "jp": "きょうはいいひかな。",
-  "en": ""
+  "en": "Today is a good[n]day, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0A2B",
@@ -709,7 +709,7 @@
   "label": "birthday_01",
   "box": "message",
   "jp": "たんじょうび[n]おめでとうかな～。",
-  "en": ""
+  "en": "Happy birthday, I wonder~"
  },
  {
   "id": "GAVA_aitu_kana:0A3C",
@@ -717,7 +717,7 @@
   "label": "birthday_01",
   "box": "message",
   "jp": "これからも[n]よろしくかな。",
-  "en": ""
+  "en": "I hope we'll stay good[n]friends, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0A56",
@@ -725,7 +725,7 @@
   "label": "birthday_02",
   "box": "message",
   "jp": "$502も[n]きっとおめでとうって[n]おもってるかな。",
-  "en": ""
+  "en": "I'm sure $502 is[n]thinking \"Happy[n]birthday\", too, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0A85",
@@ -733,7 +733,7 @@
   "label": "mother_00",
   "box": "message",
   "jp": "な～との～は[n]かものことを、[n]おかんだとおもっているかな。",
-  "en": ""
+  "en": "Na~ and No~ think[n]that Kamo is their[n]mama, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0AAD",
@@ -741,7 +741,7 @@
   "label": "mother_01",
   "box": "message",
   "jp": "おかんっていうのは[n]おかあさんって[n]いみかな。",
-  "en": ""
+  "en": "\"Mama\" means[n]\"mother\", I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0ADA",
@@ -749,7 +749,7 @@
   "label": "seijin_00",
   "box": "message",
   "jp": "おとなになるのは[n]いいことかな。",
-  "en": ""
+  "en": "Becoming a grown-up is[n]a good thing, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0AF5",
@@ -757,7 +757,7 @@
   "label": "seijin_01",
   "box": "message",
   "jp": "おめでたいひかな。",
-  "en": ""
+  "en": "It's a happy day, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0B0E",
@@ -765,7 +765,7 @@
   "label": "umi_00",
   "box": "message",
   "jp": "うみはなみのおとが[n]きもちいいかな。",
-  "en": ""
+  "en": "At the sea, the sound[n]of the waves feels so[n]nice, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0B28",
@@ -773,7 +773,7 @@
   "label": "umi_01",
   "box": "message",
   "jp": "うみでかいがらをさがすと[n]たのしいかな。",
-  "en": ""
+  "en": "It's fun to look for[n]seashells at the[n]seaside, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0B50",
@@ -781,7 +781,7 @@
   "label": "taiku_00",
   "box": "message",
   "jp": "ダスは、かなをあたまにのせて[n]あるいてくれるから、[n]きっとたいりょくがあるかな。",
-  "en": ""
+  "en": "Dasu walks around with[n]me riding on top of Dasu's[n]head, so Dasu must have[n]stamina, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0B82",
@@ -789,7 +789,7 @@
   "label": "taiku_01",
   "box": "message",
   "jp": "みんなでうんどうかいを[n]したら、はしるのは[n]だれがはやいかな？",
-  "en": ""
+  "en": "If we all held a sports[n]day, who would be the[n]fastest runner, I wonder?"
  },
  {
   "id": "GAVA_aitu_kana:0BB9",
@@ -797,7 +797,7 @@
   "label": "newyear_00",
   "box": "message",
   "jp": "あけまして[n]おめでとうかな。",
-  "en": ""
+  "en": "Happy New Year, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0BD3",
@@ -805,7 +805,7 @@
   "label": "newyear_01",
   "box": "message",
   "jp": "おしょうがつは[n]こたつかな。",
-  "en": ""
+  "en": "New Year's is kotatsu[n]time, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0BF9",
@@ -813,7 +813,7 @@
   "label": "setubun_00",
   "box": "message",
   "jp": "まめがゆかに[n]ちらばっているかな。",
-  "en": ""
+  "en": "There are beans scattered[n]all over the floor, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0C16",
@@ -821,7 +821,7 @@
   "label": "setubun_01",
   "box": "message",
   "jp": "ふくはうちかな。",
-  "en": ""
+  "en": "Luck in, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0C2C",
@@ -829,7 +829,7 @@
   "label": "setubun_susi",
   "box": "message",
   "jp": "いくらのおすしを[n]ありがとうかな～。",
-  "en": ""
+  "en": "Thank you for the salmon[n]roe sushi, I wonder~"
  },
  {
   "id": "GAVA_aitu_kana:0C3F",
@@ -837,7 +837,7 @@
   "label": "setubun_susi",
   "box": "message",
   "jp": "すごくぷちぷちして[n]おいしかったかな。",
-  "en": ""
+  "en": "It went pop-pop and was[n]really yummy, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0C6E",
@@ -845,7 +845,7 @@
   "label": "barentain_01",
   "box": "message",
   "jp": "バレンタインには[n]ダスがチョコを[n]つくってくれるかな。",
-  "en": ""
+  "en": "On Valentine's Day,[n]Dasu makes chocolate[n]for us, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0C99",
@@ -853,7 +853,7 @@
   "label": "barentain_orei",
   "box": "message",
   "jp": "チョコをありがとうかな。[n]ふわっととろけて[n]おいしかったかな。",
-  "en": ""
+  "en": "Thank you for the[n]chocolate, I wonder. It[n]was soft and melty[n]and yummy, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0CC2",
@@ -861,7 +861,7 @@
   "label": "day_hina",
   "box": "message",
   "jp": "ダスがてづくりの[n]ひなあられを[n]つくったかな。",
-  "en": ""
+  "en": "Dasu made homemade[n]Doll Festival rice[n]puffs, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0CE3",
@@ -869,7 +869,7 @@
   "label": "hina_boy",
   "box": "message",
   "jp": "きょうはおんなのこの[n]おいわいだから…",
-  "en": ""
+  "en": "Today is the[n]celebration for girls, so..."
  },
  {
   "id": "GAVA_aitu_kana:0CF7",
@@ -877,7 +877,7 @@
   "label": "hina_boy",
   "box": "message",
   "jp": "５がつ５かになったら[n]$001のおいわいを[n]するかな。",
-  "en": ""
+  "en": "...when May 5 comes,[n]we'll celebrate[n]$001, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0D26",
@@ -885,7 +885,7 @@
   "label": "white_00",
   "box": "message",
   "jp": "きょうはホワイトデーかな。",
-  "en": ""
+  "en": "Today is White[n]Day, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0D3D",
@@ -893,7 +893,7 @@
   "label": "white_01",
   "box": "message",
   "jp": "ホワイトデーは[n]バレンタインのおかえしに…",
-  "en": ""
+  "en": "White Day is when you[n]give sweets in return[n]for Valentine's Day..."
  },
  {
   "id": "GAVA_aitu_kana:0D53",
@@ -901,7 +901,7 @@
   "label": "white_01",
   "box": "message",
   "jp": "すきなひとに[n]おかしをあげるひかな。",
-  "en": ""
+  "en": "...to the people[n]you like, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0D71",
@@ -909,7 +909,7 @@
   "label": "white_orei",
   "box": "message",
   "jp": "かながだいすきな[n]おかしをプレゼントするかな。",
-  "en": ""
+  "en": "I'll give you my very[n]favorite sweet as[n]a present, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0D89",
@@ -917,7 +917,7 @@
   "label": "white_orei",
   "box": "message",
   "jp": "はりねずみかな。から[n]りんごメロンパンを[n]もらったよ。",
-  "en": ""
+  "en": "You got an Apple[n]Melon Bread from[n]Harinezumikana!"
  },
  {
   "id": "GAVA_aitu_kana:0DB3",
@@ -925,7 +925,7 @@
   "label": "white_orei_no",
   "box": "message",
   "jp": "はりねずみかな。が[n]りんごメロンパンをくれたけど[n]もうもてなかったよ。",
-  "en": ""
+  "en": "Harinezumikana[n]offered you an Apple[n]Melon Bread, but you[n]couldn't carry any more."
  },
  {
   "id": "GAVA_aitu_kana:0DD7",
@@ -933,7 +933,7 @@
   "label": "white_orei_no",
   "box": "message",
   "jp": "きもちだけを[n]もらっておこう。",
-  "en": ""
+  "en": "Let's just accept[n]the kind thought."
  },
  {
   "id": "GAVA_aitu_kana:0DFA",
@@ -941,7 +941,7 @@
   "label": "april_00",
   "box": "message",
   "jp": "かなはウソをつくと[n]あかくなって[n]すぐにバレちゃうかな。",
-  "en": ""
+  "en": "When I tell a lie, I turn[n]red and get found out[n]right away, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0E20",
@@ -949,7 +949,7 @@
   "label": "april_01",
   "box": "message",
   "jp": "きのう、かもが[n]ウソネタをひとばんじゅう[n]かんがえていたかな。",
-  "en": ""
+  "en": "Last night, Kamo stayed[n]up all night thinking of[n]fibs to tell, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0E55",
@@ -957,7 +957,7 @@
   "label": "kodomo_00",
   "box": "message",
   "jp": "ゴールデンウィークは[n]たくさんあそぶかな。",
-  "en": ""
+  "en": "I'm going to play lots during[n]Golden Week, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0E75",
@@ -965,7 +965,7 @@
   "label": "kodomo_01",
   "box": "message",
   "jp": "$001のおいわいを[n]するかな。[n]おめでとうかな。",
-  "en": ""
+  "en": "We're celebrating[n]$001, I wonder.[n]Congratulations, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0EB7",
@@ -973,7 +973,7 @@
   "label": "tanabata_00",
   "box": "message",
   "jp": "かなは、みんなとずっと[n]いっしょにいたいかな。",
-  "en": ""
+  "en": "I want to be together with[n]everyone forever, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0EDB",
@@ -981,7 +981,7 @@
   "label": "tanabata_01",
   "box": "message",
   "jp": "ねがいごとは[n]いくつかいてもいいのかな？",
-  "en": ""
+  "en": "Is it okay to write[n]as many wishes as[n]you like, I wonder?"
  },
  {
   "id": "GAVA_aitu_kana:0EFC",
@@ -989,7 +989,7 @@
   "label": "tanabata_02",
   "box": "message",
   "jp": "$303が[n]こないようにって[n]おねがいするといいかな。",
-  "en": ""
+  "en": "You should wish for[n]$303 not to[n]come, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0F35",
@@ -997,7 +997,7 @@
   "label": "natuyasumi_00",
   "box": "message",
   "jp": "ことしはいっぱい[n]プールにいったかな。",
-  "en": ""
+  "en": "I went to the pool lots of[n]times this year, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0F57",
@@ -1005,7 +1005,7 @@
   "label": "natuyasumi_01",
   "box": "message",
   "jp": "うみもビニールプールも[n]すきかな。",
-  "en": ""
+  "en": "I like both the sea and[n]the kiddie pool, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0F77",
@@ -1013,7 +1013,7 @@
   "label": "day_sitigosan",
   "box": "message",
   "jp": "しちごさんには[n]きものをきるかな。",
-  "en": ""
+  "en": "You wear a kimono for[n]Shichi-Go-San, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0F9D",
@@ -1021,7 +1021,7 @@
   "label": "xmas_sppre",
   "box": "message",
   "jp": "$105は[n]ちょっといびつだけど[n]うけとってほしいかな。",
-  "en": ""
+  "en": "$105 came out a[n]little lopsided, but I'd like[n]you to have it, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0FC2",
@@ -1029,7 +1029,7 @@
   "label": "xmas_00",
   "box": "message",
   "jp": "きょうはパーティかな。",
-  "en": ""
+  "en": "Today is party[n]day, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0FD6",
@@ -1037,7 +1037,7 @@
   "label": "xmas_01",
   "box": "message",
   "jp": "りんごケーキを[n]つくりたいかな。",
-  "en": ""
+  "en": "I'd like to make an[n]apple cake, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0FEF",
@@ -1045,7 +1045,7 @@
   "label": "xmas_02",
   "box": "message",
   "jp": "クリスマスは[n]まちじゅうが[n]キラキラしてるかな。",
-  "en": ""
+  "en": "At Christmas, the whole[n]town is sparkling, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1010",
@@ -1053,7 +1053,7 @@
   "label": "xmas_03",
   "box": "message",
   "jp": "クリスマスは[n]みんなごきげんかな。",
-  "en": ""
+  "en": "Everyone is in a good mood[n]at Christmas, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:103B",
@@ -1061,7 +1061,7 @@
   "label": "oomisoka_00",
   "box": "message",
   "jp": "ことしはいいとし[n]だったかな。",
-  "en": ""
+  "en": "This was a good[n]year, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1057",
@@ -1069,7 +1069,7 @@
   "label": "oomisoka_01",
   "box": "message",
   "jp": "いっしょにテレビを[n]みたいかな。",
-  "en": ""
+  "en": "I'd like to watch TV[n]together, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1074",
@@ -1077,7 +1077,7 @@
   "label": "fuyu_a",
   "box": "message",
   "jp": "うちのなかは[n]ポカポカかな。",
-  "en": ""
+  "en": "It's toasty warm inside[n]the house, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:108A",
@@ -1085,7 +1085,7 @@
   "label": "fuyu_b",
   "box": "message",
   "jp": "こたつのきせつかな。",
-  "en": ""
+  "en": "It's kotatsu[n]season, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:10A2",
@@ -1093,7 +1093,7 @@
   "label": "sakura_kafun",
   "box": "message",
   "jp": "あたたかいと[n]ねむくなるかな。",
-  "en": ""
+  "en": "Being warm makes[n]me sleepy, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:10BE",
@@ -1101,7 +1101,7 @@
   "label": "haru_a",
   "box": "message",
   "jp": "はるはポカポカして[n]すきかな。",
-  "en": ""
+  "en": "Spring is nice and warm,[n]so I like it, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:10D5",
@@ -1109,7 +1109,7 @@
   "label": "haru_b",
   "box": "message",
   "jp": "タンポポのわたげを[n]とばしたいかな。",
-  "en": ""
+  "en": "I want to blow dandelion[n]fluff, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:10F4",
@@ -1117,7 +1117,7 @@
   "label": "natu_a",
   "box": "message",
   "jp": "あつくても[n]おなかをだして[n]ねたらだめかな。",
-  "en": ""
+  "en": "Even when it's hot, you[n]mustn't sleep with your[n]tummy out, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1112",
@@ -1125,7 +1125,7 @@
   "label": "natu_b",
   "box": "message",
   "jp": "おまつりで[n]りんごあめをたべたいかな。",
-  "en": ""
+  "en": "I'd like to eat a[n]candy apple at the[n]festival, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:112D",
@@ -1133,7 +1133,7 @@
   "label": "natu_c",
   "box": "message",
   "jp": "そとで、[n]アリのぎょうれつをみたかな。",
-  "en": ""
+  "en": "I saw a line of ants[n]outside, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1141",
@@ -1141,7 +1141,7 @@
   "label": "natu_c",
   "box": "message",
   "jp": "どこにむかって[n]あるいてたのかな。",
-  "en": ""
+  "en": "Where were they all[n]walking to, I wonder?"
  },
  {
   "id": "GAVA_aitu_kana:115A",
@@ -1149,7 +1149,7 @@
   "label": "natu_d",
   "box": "message",
   "jp": "セミがなくと[n]なつらしいかな。",
-  "en": ""
+  "en": "It feels like summer when[n]the cicadas sing, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1171",
@@ -1157,7 +1157,7 @@
   "label": "natu_e",
   "box": "message",
   "jp": "なつのゆうぐれは[n]すずしくてきもちいいかな。",
-  "en": ""
+  "en": "Summer evenings are cool[n]and pleasant, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:118C",
@@ -1165,7 +1165,7 @@
   "label": "aki",
   "box": "message",
   "jp": "どくしょのあきかな。",
-  "en": ""
+  "en": "Autumn is the season[n]for reading, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1201",
@@ -1173,7 +1173,7 @@
   "label": "kh0000",
   "box": "message",
   "jp": "おなかがすいたかな。",
-  "en": ""
+  "en": "I'm hungry, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1213",
@@ -1181,7 +1181,7 @@
   "label": "kh0001",
   "box": "message",
   "jp": "おなかペコペコかな。",
-  "en": ""
+  "en": "I'm starving, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1225",
@@ -1189,7 +1189,7 @@
   "label": "kh0002",
   "box": "message",
   "jp": "おなかとせなかが[n]くっつきそうかな。",
-  "en": ""
+  "en": "My tummy is so empty[n]it's about to touch[n]my back, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:123F",
@@ -1197,7 +1197,7 @@
   "label": "kh0003",
   "box": "message",
   "jp": "おやつがほしいかな。",
-  "en": ""
+  "en": "I want a snack, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1251",
@@ -1205,7 +1205,7 @@
   "label": "kh0004",
   "box": "message",
   "jp": "…いま、[n]かなのおなかのおとが[n]きこえたかな？",
-  "en": ""
+  "en": "...Did you hear my tummy[n]rumble just now, I wonder?"
  },
  {
   "id": "GAVA_aitu_kana:1270",
@@ -1213,7 +1213,7 @@
   "label": "kh0005",
   "box": "message",
   "jp": "なにかたべたいかな。",
-  "en": ""
+  "en": "I want to eat[n]something, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1288",
@@ -1221,7 +1221,7 @@
   "label": "ks0000",
   "box": "message",
   "jp": "さっき[n]フリーズしそうになったかな。",
-  "en": ""
+  "en": "I almost froze up a[n]little while ago, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:12A2",
@@ -1229,7 +1229,7 @@
   "label": "ks0001",
   "box": "message",
   "jp": "ガガーンかな。",
-  "en": ""
+  "en": "Dun DUUUN, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:12B8",
@@ -1237,7 +1237,7 @@
   "label": "ks0003",
   "box": "message",
   "jp": "いま、じんせいについて[n]かんがえているかな。",
-  "en": ""
+  "en": "I'm thinking about life[n]right now, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:12D6",
@@ -1245,7 +1245,7 @@
   "label": "ks0004",
   "box": "message",
   "jp": "びっくりしたかな。",
-  "en": ""
+  "en": "That surprised[n]me, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:12F4",
@@ -1253,7 +1253,7 @@
   "label": "kg0000",
   "box": "message",
   "jp": "たのしいきぶんかな。",
-  "en": ""
+  "en": "I'm having fun, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:130D",
@@ -1261,7 +1261,7 @@
   "label": "kg0002",
   "box": "message",
   "jp": "ハッピーかな。",
-  "en": ""
+  "en": "I'm happy, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:131C",
@@ -1269,7 +1269,7 @@
   "label": "kg0003",
   "box": "message",
   "jp": "なんだか[n]わくわくするかな。",
-  "en": ""
+  "en": "I'm excited[n]somehow, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1332",
@@ -1277,7 +1277,7 @@
   "label": "kg0004",
   "box": "message",
   "jp": "$001とあえて[n]うれしいかな。",
-  "en": ""
+  "en": "I'm glad I got to see[n]$001, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1367",
@@ -1285,7 +1285,7 @@
   "label": "kl0000",
   "box": "message",
   "jp": "ねむいかな。",
-  "en": ""
+  "en": "I'm sleepy, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1375",
@@ -1293,7 +1293,7 @@
   "label": "kl0001",
   "box": "message",
   "jp": "ちょっとねむりたいかな。",
-  "en": ""
+  "en": "I'd like to sleep a[n]little, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1389",
@@ -1301,7 +1301,7 @@
   "label": "kl0002",
   "box": "message",
   "jp": "まくらがこいしいかな。",
-  "en": ""
+  "en": "I miss my pillow, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:139C",
@@ -1309,7 +1309,7 @@
   "label": "kl0003",
   "box": "message",
   "jp": "ねむくてへろへろかな。",
-  "en": ""
+  "en": "I'm so sleepy I'm all[n]wobbly, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:13AF",
@@ -1317,7 +1317,7 @@
   "label": "kl0004",
   "box": "message",
   "jp": "おやすみ[n]したいかな。",
-  "en": ""
+  "en": "I'd like to go to[n]bed, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:13DB",
@@ -1325,7 +1325,7 @@
   "label": "tma2000",
   "box": "message",
   "jp": "おはようかな？",
-  "en": ""
+  "en": "Good morning, I wonder?"
  },
  {
   "id": "GAVA_aitu_kana:13EB",
@@ -1333,7 +1333,7 @@
   "label": "tma2001",
   "box": "message",
   "jp": "いいめざめかな。",
-  "en": ""
+  "en": "What a nice way to[n]wake up, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:13FC",
@@ -1341,7 +1341,7 @@
   "label": "tma2002",
   "box": "message",
   "jp": "グッドモーニングかな。",
-  "en": ""
+  "en": "Rise and shine, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1412",
@@ -1349,7 +1349,7 @@
   "label": "morning_b",
   "box": "message",
   "jp": "おはようかな。",
-  "en": ""
+  "en": "Good morning, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1424",
@@ -1357,7 +1357,7 @@
   "label": "afternoon",
   "box": "message",
   "jp": "こんにちはかな。",
-  "en": ""
+  "en": "Hello, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1435",
@@ -1365,7 +1365,7 @@
   "label": "night_a",
   "box": "message",
   "jp": "こんばんはかな。",
-  "en": ""
+  "en": "Good evening, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1455",
@@ -1373,7 +1373,7 @@
   "label": "tna_g2000",
   "box": "message",
   "jp": "おかえりかな。",
-  "en": ""
+  "en": "Welcome back, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1467",
@@ -1381,7 +1381,7 @@
   "label": "tna_g2001",
   "box": "message",
   "jp": "おかえりかな。[n]きょうのはなしを[n]きかせてほしいかな。",
-  "en": ""
+  "en": "Welcome back, I wonder.[n]I'd like to hear about[n]your day, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:14A2",
@@ -1389,7 +1389,7 @@
   "label": "tnb_g2000",
   "box": "message",
   "jp": "おかえりかな。[n]からだをこわさない[n]ようにするかな。",
-  "en": ""
+  "en": "Welcome back, I wonder.[n]Take care not to make[n]yourself ill, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:14C7",
@@ -1397,7 +1397,7 @@
   "label": "tnb_g2001",
   "box": "message",
   "jp": "おかえりかな。[n]おつかれさまかな。",
-  "en": ""
+  "en": "Welcome back, I[n]wonder. You worked[n]hard today, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:14E3",
@@ -1405,7 +1405,7 @@
   "label": "tnb_g2002",
   "box": "message",
   "jp": "おかえりかな。[n]つかれてたら[n]すぐねるといいかな。",
-  "en": ""
+  "en": "Welcome back, I wonder. If[n]you're tired, it's best to[n]go right to bed, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1506",
@@ -1413,7 +1413,7 @@
   "label": "midnight",
   "box": "message",
   "jp": "ねむいかな…。",
-  "en": ""
+  "en": "I'm sleepy, I wonder..."
  },
  {
   "id": "GAVA_aitu_kana:151C",
@@ -1421,7 +1421,7 @@
   "label": "midnight_good",
   "box": "message",
   "jp": "おやすみのじかんかな。",
-  "en": ""
+  "en": "It's bedtime, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1528",
@@ -1429,7 +1429,7 @@
   "label": "midnight_good",
   "box": "message",
   "jp": "ふとんのなかで[n]いっしょにおはなしを[n]するかな。",
-  "en": ""
+  "en": "Let's talk together under[n]the covers, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1569",
@@ -1437,7 +1437,7 @@
   "label": "at2000",
   "box": "message",
   "jp": "りんごといっしょに[n]ねることがあるかな。",
-  "en": ""
+  "en": "Sometimes I sleep with an[n]apple beside me, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1585",
@@ -1445,7 +1445,7 @@
   "label": "at2001",
   "box": "message",
   "jp": "アップルパイを[n]たべたいかな。",
-  "en": ""
+  "en": "I'd like to eat some[n]apple pie, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:159C",
@@ -1453,7 +1453,7 @@
   "label": "at2002",
   "box": "message",
   "jp": "かもはよく、おなかをだして[n]ねているかな。",
-  "en": ""
+  "en": "Kamo often sleeps with[n]a bare tummy, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:15B9",
@@ -1461,7 +1461,7 @@
   "label": "at2003",
   "box": "message",
   "jp": "ダスとはよく[n]いっしょにりょうりするかな。",
-  "en": ""
+  "en": "Dasu and I often cook[n]together, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:15D6",
@@ -1469,7 +1469,7 @@
   "label": "at2004",
   "box": "message",
   "jp": "りんごはひやすと[n]あまくなるかな。",
-  "en": ""
+  "en": "Apples get sweeter when[n]you chill them, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:15EF",
@@ -1477,7 +1477,7 @@
   "label": "at2005",
   "box": "message",
   "jp": "わしょくだと[n]いくらのおすしがすきかな。",
-  "en": ""
+  "en": "When it comes to[n]Japanese food, I like[n]salmon roe sushi, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:160B",
@@ -1485,7 +1485,7 @@
   "label": "at2006",
   "box": "message",
   "jp": "いくらのおすしは、[n]ぷちぷちがたまらないかな。",
-  "en": ""
+  "en": "The way salmon roe[n]sushi goes pop-pop is[n]irresistible, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:162A",
@@ -1493,7 +1493,7 @@
   "label": "at2007",
   "box": "message",
   "jp": "あめのひは[n]かたつむりをさがすかな。",
-  "en": ""
+  "en": "On rainy days, I look[n]for snails, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1644",
@@ -1501,7 +1501,7 @@
   "label": "at2008",
   "box": "message",
   "jp": "ゆうやけぞらのいろは[n]えのぐみたいかな。",
-  "en": ""
+  "en": "The colors of the[n]sunset sky are just[n]like paints, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1660",
@@ -1509,7 +1509,7 @@
   "label": "at2009",
   "box": "message",
   "jp": "かもは、ときどきねぼけて[n]かなにかじりつくかな。",
-  "en": ""
+  "en": "Sometimes Kamo is[n]half asleep and bites[n]into me, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1679",
@@ -1517,7 +1517,7 @@
   "label": "at2009",
   "box": "message",
   "jp": "きのう、ねごとで[n]こんぺいとうっていいながら[n]かじってきたかな。",
-  "en": ""
+  "en": "Yesterday, Kamo[n]bit me while saying[n]\"konpeito candy\" in[n]a dream, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:16A1",
@@ -1525,7 +1525,7 @@
   "label": "at2010",
   "box": "message",
   "jp": "かたつむりのからには[n]なんではりがないのかな？",
-  "en": ""
+  "en": "Why don't snail shells have[n]any spines, I wonder?"
  },
  {
   "id": "GAVA_aitu_kana:16C0",
@@ -1533,7 +1533,7 @@
   "label": "at2011",
   "box": "message",
   "jp": "りんごは、[n]おしりがきいろいときが[n]たべごろかな",
-  "en": ""
+  "en": "Apples are ready to[n]eat when their bottoms[n]are yellow, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:16E0",
@@ -1541,7 +1541,7 @@
   "label": "at2012",
   "box": "message",
   "jp": "どっしりおもいりんごは[n]みつがいっぱいかな。",
-  "en": ""
+  "en": "Big, heavy apples are full[n]of sweet syrup, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:16FE",
@@ -1549,7 +1549,7 @@
   "label": "at2013",
   "box": "message",
   "jp": "ダスのあたまのうえは[n]あんていかんがあるかな。",
-  "en": ""
+  "en": "The top of Dasu's[n]head feels nice and[n]steady, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:171D",
@@ -1557,7 +1557,7 @@
   "label": "at2014",
   "box": "message",
   "jp": "たべものでは[n]りんごがすきかな。",
-  "en": ""
+  "en": "My favorite food[n]is apples, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1735",
@@ -1565,7 +1565,7 @@
   "label": "at2015",
   "box": "message",
   "jp": "りんごをつかったおかしが[n]だいすきかな。",
-  "en": ""
+  "en": "I love sweets made[n]with apples, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1751",
@@ -1573,7 +1573,7 @@
   "label": "at2016",
   "box": "message",
   "jp": "おんがくはすきかな。",
-  "en": ""
+  "en": "I like music, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:175C",
@@ -1581,7 +1581,7 @@
   "label": "at2016",
   "box": "message",
   "jp": "じつは…[n]ロックがすきかな。",
-  "en": ""
+  "en": "Actually... I like rock[n]music, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1772",
@@ -1589,7 +1589,7 @@
   "label": "at2017",
   "box": "message",
   "jp": "イタリアではトマトを[n]きんのりんごと[n]よんでいるかな。",
-  "en": ""
+  "en": "In Italy, they call[n]tomatoes \"golden[n]apples\", I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1795",
@@ -1597,7 +1597,7 @@
   "label": "at2018",
   "box": "message",
   "jp": "フランスではトマトを[n]あいのりんごと[n]よんでいるかな。",
-  "en": ""
+  "en": "In France, they call[n]tomatoes \"love[n]apples\", I wonder."
  },
  {
   "id": "GAVA_aitu_kana:17B8",
@@ -1605,7 +1605,7 @@
   "label": "at2019",
   "box": "message",
   "jp": "むかしのりんごは[n]３センチくらいで[n]ちいさかったみたいかな。",
-  "en": ""
+  "en": "It seems apples were[n]small long ago, only about[n]3 centimeters, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:17DE",
@@ -1613,7 +1613,7 @@
   "label": "at2020",
   "box": "message",
   "jp": "りんごはえどじだいに[n]おかしがわりに[n]たべられていたかな。",
-  "en": ""
+  "en": "In Japan's Edo period,[n]people ate apples as[n]sweets, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1803",
@@ -1621,7 +1621,7 @@
   "label": "at2021",
   "box": "message",
   "jp": "りんごはむかし[n]りむごとよばれてたかな。",
-  "en": ""
+  "en": "Long ago, the Japanese[n]word for apple, \"ringo\",[n]was \"rimugo\", I wonder."
  },
  {
   "id": "GAVA_aitu_kana:181F",
@@ -1629,7 +1629,7 @@
   "label": "at2022",
   "box": "message",
   "jp": "かもはよく、ゆめをみながら[n]じぶんのゆびを[n]もぐもぐするかな。",
-  "en": ""
+  "en": "Kamo often dreams[n]and goes munch-munch[n]on Kamo's own[n]fingers, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1846",
@@ -1637,7 +1637,7 @@
   "label": "at2023",
   "box": "message",
   "jp": "な～との～は[n]たまごからうまれたかな。",
-  "en": ""
+  "en": "Na~ and No~ hatched[n]from eggs, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:185A",
@@ -1645,7 +1645,7 @@
   "label": "at2023",
   "box": "message",
   "jp": "うまれたときに、ダスが[n]フライパンをもっていたから…",
-  "en": ""
+  "en": "When they hatched,[n]Dasu was holding a[n]frying pan, so..."
  },
  {
   "id": "GAVA_aitu_kana:1875",
@@ -1653,7 +1653,7 @@
   "label": "at2023",
   "box": "message",
   "jp": "たべられちゃうとおもって[n]こわがっていたかな。",
-  "en": ""
+  "en": "They were scared because[n]they thought they'd get[n]eaten, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:188D",
@@ -1661,7 +1661,7 @@
   "label": "at2023",
   "box": "message",
   "jp": "な～との～は[n]いまでもダスが[n]ちょっとこわいみたいかな。",
-  "en": ""
+  "en": "Na~ and No~ still seem[n]to be a little scared of[n]Dasu, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:18B1",
@@ -1669,7 +1669,7 @@
   "label": "at2024",
   "box": "message",
   "jp": "ダスはやさしいかな。",
-  "en": ""
+  "en": "Dasu is kind, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:18C3",
@@ -1677,7 +1677,7 @@
   "label": "at2025",
   "box": "message",
   "jp": "りんごのうさぎが[n]かわいくてすきかな。",
-  "en": ""
+  "en": "Apple slices cut like[n]bunnies are cute, so[n]I like them, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:18DE",
@@ -1685,7 +1685,7 @@
   "label": "at2026",
   "box": "message",
   "jp": "りんごジュースは[n]しろくてにごってるほうが[n]すきかな。",
-  "en": ""
+  "en": "I like apple juice[n]better when it's white[n]and cloudy, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1901",
@@ -1693,7 +1693,7 @@
   "label": "at2027",
   "box": "message",
   "jp": "りんごメロンパンは[n]ダスのだいはつめいかな。",
-  "en": ""
+  "en": "Apple Melon Bread is Dasu's[n]great invention, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:191F",
@@ -1701,7 +1701,7 @@
   "label": "at2028",
   "box": "message",
   "jp": "かものしっぽは[n]さいこうのだきまくらかな。",
-  "en": ""
+  "en": "Kamo's tail is the best[n]pillow to hug, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:193C",
@@ -1709,7 +1709,7 @@
   "label": "at2029",
   "box": "message",
   "jp": "うめぼしとわさびは[n]にがてかな。",
-  "en": ""
+  "en": "I'm not good with pickled[n]plums and wasabi, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1954",
@@ -1717,7 +1717,7 @@
   "label": "at2030",
   "box": "message",
   "jp": "りんごはなんで[n]あかくてかわいいのかな？",
-  "en": ""
+  "en": "Why are apples so red[n]and cute, I wonder?"
  },
  {
   "id": "GAVA_aitu_kana:1970",
@@ -1725,7 +1725,7 @@
   "label": "at2031",
   "box": "message",
   "jp": "りんごでたまのりするのが[n]とくぎかな。",
-  "en": ""
+  "en": "My special skill is balancing[n]on a rolling apple, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:198B",
@@ -1733,7 +1733,7 @@
   "label": "at2032",
   "box": "message",
   "jp": "アップルパイをたべると[n]なへ～、となるかな。",
-  "en": ""
+  "en": "When I eat apple pie, I go[n]all \"mmmelty~\", I wonder."
  },
  {
   "id": "GAVA_aitu_kana:19A9",
@@ -1741,7 +1741,7 @@
   "label": "at2033",
   "box": "message",
   "jp": "ほしはずっと[n]ひかっているけど[n]ひとやすみしないのかな。",
-  "en": ""
+  "en": "The stars are always[n]shining, but don't they ever[n]take a rest, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:19D4",
@@ -1749,7 +1749,7 @@
   "label": "at2035",
   "box": "message",
   "jp": "りんごはレモンじるにつけると[n]ちゃいろくならないかな。",
-  "en": ""
+  "en": "If you dip apples in[n]lemon juice, they don't[n]turn brown, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:19F7",
@@ -1757,7 +1757,7 @@
   "label": "at2036",
   "box": "message",
   "jp": "りんごのすっぱいせいぶんは[n]つかれをとってくれるかな。",
-  "en": ""
+  "en": "The sour stuff in apples[n]takes your tiredness[n]away, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1A1A",
@@ -1765,7 +1765,7 @@
   "label": "at2037",
   "box": "message",
   "jp": "うめぼしはにがてかな。",
-  "en": ""
+  "en": "I'm not good with[n]pickled plums, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1A40",
@@ -1773,7 +1773,7 @@
   "label": "treasure_W",
   "box": "message",
   "jp": "アタリかな。[n]の～のたからは[n]かながもってるかな。",
-  "en": ""
+  "en": "You got it, I wonder. I have[n]No~'s treasure, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1A5A",
@@ -1781,7 +1781,7 @@
   "label": "treasure_W",
   "box": "message",
   "jp": "このたからを[n]の～にわたしてほしいかな。",
-  "en": ""
+  "en": "I'd like you to give this[n]treasure to No~, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1A6F",
@@ -1789,7 +1789,7 @@
   "label": "treasure_W",
   "box": "message",
   "jp": "はりねずみかな。から[n]「たいやきにっき」を[n]あずかった！",
-  "en": ""
+  "en": "Harinezumikana gave[n]you the \"Taiyaki[n]Diary\" to look after!"
  },
  {
   "id": "GAVA_aitu_kana:1A97",
@@ -1797,7 +1797,7 @@
   "label": "treasure_L",
   "box": "message",
   "jp": "ざんねんだけど[n]ハズレかな。",
-  "en": ""
+  "en": "Too bad, but that's[n]wrong, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1AA6",
@@ -1805,7 +1805,7 @@
   "label": "treasure_L",
   "box": "message",
   "jp": "たからさがしごっこは[n]おしまいかな。またこんど[n]あそんでほしいかな。",
-  "en": ""
+  "en": "The treasure hunt is over,[n]I wonder. Play with me[n]again sometime, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1AD8",
@@ -1813,7 +1813,7 @@
   "label": "atf15_00",
   "box": "message",
   "jp": "よばれたかも？",
-  "en": ""
+  "en": "Did someone call[n]me, maybe?"
  },
  {
   "id": "GAVA_aitu_kana:1AE0",
@@ -1821,7 +1821,7 @@
   "label": "atf15_00",
   "box": "message",
   "jp": "なんでもないかな。",
-  "en": ""
+  "en": "It's nothing, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1AF3",
@@ -1829,7 +1829,7 @@
   "label": "atf15_01",
   "box": "message",
   "jp": "りんごを[n]おとりよせしたいかな。",
-  "en": ""
+  "en": "I'd like to mail-order[n]some apples, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1B04",
@@ -1837,7 +1837,7 @@
   "label": "atf15_01",
   "box": "message",
   "jp": "まかせるかも。[n]メロンを１０こたのんで[n]おくかも。",
-  "en": ""
+  "en": "Leave it to me, maybe. I'll[n]order ten melons, maybe."
  },
  {
   "id": "GAVA_aitu_kana:1B1E",
@@ -1845,7 +1845,7 @@
   "label": "atf15_01",
   "box": "message",
   "jp": "ちがうかなー！？",
-  "en": ""
+  "en": "That's not iiit, I wonder!?"
  },
  {
   "id": "GAVA_aitu_kana:1B30",
@@ -1853,7 +1853,7 @@
   "label": "atf15_02",
   "box": "message",
   "jp": "かもが、ねているかなに[n]ふとんをかけてくれたかな。",
-  "en": ""
+  "en": "Kamo put a blanket[n]over me while I was[n]asleep, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1B4A",
@@ -1861,7 +1861,7 @@
   "label": "atf15_02",
   "box": "message",
   "jp": "よんだかも？",
-  "en": ""
+  "en": "Did you call me, maybe?"
  },
  {
   "id": "GAVA_aitu_kana:1B51",
@@ -1869,7 +1869,7 @@
   "label": "atf15_02",
   "box": "message",
   "jp": "かもがやさしいって[n]はなしをしてたかな。",
-  "en": ""
+  "en": "We were talking about[n]how kind Kamo is, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1B66",
@@ -1877,7 +1877,7 @@
   "label": "atf15_02",
   "box": "message",
   "jp": "てれるかも。",
-  "en": ""
+  "en": "You're making[n]me blush, maybe."
  },
  {
   "id": "GAVA_aitu_kana:1B76",
@@ -1885,7 +1885,7 @@
   "label": "atf15_03",
   "box": "message",
   "jp": "かもはまんざいでいうと[n]ボケたんとうかな。",
-  "en": ""
+  "en": "If we were a comedy[n]duo, Kamo would be[n]the silly one, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1B8C",
@@ -1893,7 +1893,7 @@
   "label": "atf15_03",
   "box": "message",
   "jp": "そんなことないかも。",
-  "en": ""
+  "en": "That's not true, maybe."
  },
  {
   "id": "GAVA_aitu_kana:1B97",
@@ -1901,7 +1901,7 @@
   "label": "atf15_03",
   "box": "message",
   "jp": "さっそくボケたかな。",
-  "en": ""
+  "en": "Being silly[n]already, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1BB1",
@@ -1909,7 +1909,7 @@
   "label": "atf16_00",
   "box": "message",
   "jp": "りょうりは[n]おくがふかいかな。",
-  "en": ""
+  "en": "There's so much depth[n]to cooking, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1BC1",
@@ -1917,7 +1917,7 @@
   "label": "atf16_00",
   "box": "message",
   "jp": "そうダスね。[n]やさいのきりかたひとつで[n]あじがかわるダス。",
-  "en": ""
+  "en": "That's right, dasu.[n]Just the way you cut[n]the vegetables changes[n]the flavor, dasu."
  },
  {
   "id": "GAVA_aitu_kana:1BE8",
@@ -1925,7 +1925,7 @@
   "label": "atf16_01",
   "box": "message",
   "jp": "ダスのアップルパイは[n]げいじゅつてきかな。",
-  "en": ""
+  "en": "Dasu's apple pie is a[n]work of art, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1BFE",
@@ -1933,6 +1933,6 @@
   "label": "atf16_01",
   "box": "message",
   "jp": "てれるダス。",
-  "en": ""
+  "en": "You're making[n]me blush, dasu."
  }
 ]

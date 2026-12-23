@@ -5,7 +5,7 @@
   "label": "an4000",
   "box": "message",
   "jp": "くすぐったいの～。",
-  "en": ""
+  "en": "That tickles, nano~!"
  },
  {
   "id": "GAVA_sana_no:0018",
@@ -13,7 +13,7 @@
   "label": "an4001",
   "box": "message",
   "jp": "ほわほわなの。",
-  "en": ""
+  "en": "All warm and fuzzy, nano."
  },
  {
   "id": "GAVA_sana_no:0027",
@@ -21,7 +21,7 @@
   "label": "an4002",
   "box": "message",
   "jp": "もっと、もっとなの。",
-  "en": ""
+  "en": "More, more, nano."
  },
  {
   "id": "GAVA_sana_no:0039",
@@ -29,7 +29,7 @@
   "label": "an4003",
   "box": "message",
   "jp": "なでるのが[n]じょうずなの。",
-  "en": ""
+  "en": "You're good at[n]petting, nano."
  },
  {
   "id": "GAVA_sana_no:004E",
@@ -37,7 +37,7 @@
   "label": "an4004",
   "box": "message",
   "jp": "なでられたの～。",
-  "en": ""
+  "en": "No~ got petted, nano~!"
  },
  {
   "id": "GAVA_sana_no:005E",
@@ -45,7 +45,7 @@
   "label": "an4005",
   "box": "message",
   "jp": "きもちいいの。",
-  "en": ""
+  "en": "That feels good, nano."
  },
  {
   "id": "GAVA_sana_no:006D",
@@ -53,7 +53,7 @@
   "label": "an4006",
   "box": "message",
   "jp": "いっぱいなでるの。",
-  "en": ""
+  "en": "Lots and lots of[n]petting, nano."
  },
  {
   "id": "GAVA_sana_no:007E",
@@ -61,7 +61,7 @@
   "label": "an4007",
   "box": "message",
   "jp": "うれしいの～。",
-  "en": ""
+  "en": "No~ is so glad, nano~!"
  },
  {
   "id": "GAVA_sana_no:008D",
@@ -69,7 +69,7 @@
   "label": "an4008",
   "box": "message",
   "jp": "ハッピーなの～。",
-  "en": ""
+  "en": "No~ is happy, nano~!"
  },
  {
   "id": "GAVA_sana_no:009D",
@@ -77,6 +77,6 @@
   "label": "an4009",
   "box": "message",
   "jp": "ありがとなの～。",
-  "en": ""
+  "en": "Thank you, nano~!"
  }
 ]

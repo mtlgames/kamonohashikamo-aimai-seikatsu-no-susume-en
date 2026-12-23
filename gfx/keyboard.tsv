@@ -1,0 +1,29 @@
+# Name-entry keyboard: buttons, tabs, hints and the Delete/Space keys (kana keys stay)
+kbd/moi009__moi009_000	clear	30,9,68,14	#ffde21
+kbd/moi009__moi009_000	text	28,7,72,18	button size=14 fill=#ffffff line=#9c5242 px=1.5	Cancel
+kbd/moi010__moi010	clear	30,8,68,15	#ffde21
+kbd/moi010__moi010	text	28,7,72,18	button size=14 fill=#ffffff line=#9c5242 px=1.5	OK
+kbd/moi018__moi018	clear	6,3,36,12	#ffefff
+kbd/moi018__moi018	text	3,2,42,14	button size=11 min=8 fill=#632921	Hiragana
+kbd/moi019__moi019	clear	6,3,36,12	#f7ce8c
+kbd/moi019__moi019	text	3,2,42,14	button size=11 min=8 fill=#945a42	Hiragana
+kbd/moi020__moi020	clear	6,3,36,12	#ffefff
+kbd/moi020__moi020	text	3,2,42,14	button size=11 min=8 fill=#632921	Katakana
+kbd/moi021__moi021	clear	6,3,36,12	#f7ce8c
+kbd/moi021__moi021	text	3,2,42,14	button size=11 min=8 fill=#945a42	Katakana
+kbd/moi024__moi024	clear	6,3,52,12	#ffefff
+kbd/moi024__moi024	text	4,2,58,14	button size=11 min=8 fill=#632921	1/Symbols
+kbd/moi025__moi025	clear	6,3,52,12	#f7ce8c
+kbd/moi025__moi025	text	4,2,58,14	button size=11 min=8 fill=#945a42	1/Symbols
+kbd/moi030__moi030	clear	11,4,66,16	#ffde21
+kbd/moi030__moi030	text	8,5,72,17	button size=13 fill=#ffffff line=#9c5242 px=1.5	Don't Tell
+kbd/moi031__moi031	clear	21,0,63,22	none
+kbd/moi031__moi031	text	20,3,65,19	label size=15 line=#632921 px=2	Vertical
+kbd/moi032__dmi032	clear	62,0,135,16	none
+kbd/moi032__dmi032	text	61,0,136,16	label size=13 line=#632921 px=2	Letters appear above
+kbd/moi034__moi034	clear	10,0,32,16	none
+kbd/moi034__moi034	clear	47,0,40,16	none
+kbd/moi034__moi034	text	8,1,36,14	button size=12 fill=#634a08	Delete
+kbd/moi034__moi034	text	47,1,40,14	button size=12 fill=#634a08	Space
+kbd/moi036__moi036	clear	6,7,50,15	#c6ffb5
+kbd/moi036__moi036	text	4,6,54,17	button size=13 fill=#632921	Title
