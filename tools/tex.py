@@ -4,7 +4,7 @@
     python -X utf8 tools/tex.py export                    every texture as work/tex/<dir>/<file>__<texture>.png
     python -X utf8 tools/tex.py names                     archive member extensions and counts
 
-Format: docs/re/graphics-format.md. A texture is paired with the palette its material names (MDL0), else with
+Format: docs/re/graphics.md. A texture is paired with the palette its material names (MDL0), else with
 "<texture>_pl", else the palette of the same index.
 """
 import collections
@@ -32,6 +32,18 @@ def members(d):
         o, s = struct.unpack_from("<II", d, 8 + i * 32)
         out.append((d[16 + i * 32:40 + i * 32].split(b"\0")[0].decode("ascii"), o, s))
     return out
+
+
+def pack(files):
+    """Archive bytes from [(name, data)]; every member starts and ends on a 32-byte boundary."""
+    head, body = struct.pack("<IHH", len(files), 0x20, 0x20), b""
+    start = -(-(8 + 32 * len(files)) // 32) * 32
+    for name, data in files:
+        if len(name) > 23:
+            raise ValueError(f"member name too long: {name}")
+        head += struct.pack("<II24s", start + len(body), len(data), name.encode("ascii"))
+        body += data + bytes(-len(data) % 32)
+    return head.ljust(start, b"\0") + body
 
 
 def rdict(d, o):

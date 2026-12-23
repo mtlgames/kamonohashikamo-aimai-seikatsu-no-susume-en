@@ -42,9 +42,41 @@ class Nftr:
             else:
                 k = struct.unpack_from("<H", d, cm + 12)[0]
                 pairs = [struct.unpack_from("<HH", d, cm + 14 + i * 4) for i in range(k)]
-            self.cmaps.append((first, last, kind, len(pairs)))
+            self.cmaps.append((first, last, kind, pairs))
             self.map.update(pairs)
             cm = nxt
+
+    def save(self):
+        """Plain NFTR bytes from bits, widths and cmaps (self.map is only a lookup copy)."""
+        def chunk(tag, body):
+            body += bytes(-len(body) % 4)
+            return tag + struct.pack("<I", len(body) + 8) + body
+
+        glyphs = chunk(b"PLGC", struct.pack("<BBHbBBB", self.cw, self.ch, self.cell, self.baseline, self.maxw, self.bpp,
+                                            self.flags) + self.bits)
+        if sorted(self.widths) != list(range(len(self.widths))):
+            raise ValueError("widths must cover glyphs 0..n without holes")
+        widths = chunk(b"HDWC", struct.pack("<HHI", 0, len(self.widths) - 1, 0)
+                       + b"".join(struct.pack("<bBb", *self.widths[i]) for i in range(len(self.widths))))
+        cg = 0x10 + 0x1C + 8  # chunk pointers skip the 8-byte chunk header
+        cw = cg + len(glyphs)
+        at = cm = cw + len(widths)
+        maps = b""
+        for k, (first, last, kind, pairs) in enumerate(self.cmaps):
+            if kind == 0:
+                body = struct.pack("<H", pairs[0][1])
+            elif kind == 1:
+                by = dict(pairs)
+                body = struct.pack(f"<{last - first + 1}H", *(by.get(c, 0xFFFF) for c in range(first, last + 1)))
+            else:
+                body = struct.pack("<H", len(pairs)) + b"".join(struct.pack("<HH", *p) for p in pairs)
+            size = 8 + -(-(12 + len(body)) // 4) * 4
+            at += size
+            maps += chunk(b"PAMC", struct.pack("<HHII", first, last, kind, at if k + 1 < len(self.cmaps) else 0) + body)
+        finf = struct.pack("<4sIBBHbBBB3I", *self.finf[:2], self.type, self.linefeed, self.default, *self.defwidth,
+                           self.encoding, cg, cw, cm)
+        out = finf + glyphs + widths + maps
+        return struct.pack("<4sHHIHH", b"RTFN", 0xFEFF, 0x101, 0x10 + len(out), 0x10, 3 + len(self.cmaps)) + out
 
     def char(self, code):
         """encoding: 0 UTF-8, 1 UTF-16, 2 Shift-JIS, 3 CP1252"""
@@ -75,7 +107,7 @@ def main():
         print(f"{Path(f).name}: encoding {n.encoding}, cell {n.cw}x{n.ch} {n.bpp}bpp, line feed {n.linefeed}, baseline "
               f"{n.baseline}, {n.count} glyphs, {len(n.map)} codes, advances {adv}, default width {n.defwidth}, "
               f"default glyph {n.default}, flags {n.flags}")
-        print("  cmaps", [(hex(a), hex(b), k, c) for a, b, k, c in n.cmaps][:12])
+        print("  cmaps", [(hex(a), hex(b), k, len(p)) for a, b, k, p in n.cmaps][:12])
         chars = "".join(n.char(c) for c in sorted(n.map))
         print("  chars", chars[:400], "..." if len(chars) > 400 else "")
         if a.sheet:

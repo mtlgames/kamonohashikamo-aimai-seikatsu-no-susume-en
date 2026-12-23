@@ -32,3 +32,19 @@ No earlier patch, translation or format notes for this game turned up (web searc
 - Boot shows the ASCII Media Works and Cattle Call logos (Cattle Call: developer, from the logo only); title screen by
   frame 400. A tap there leads to a second title page with タッチでスタート.
 - Graphics text seen so far: title logo (かものはしかも。 あいまい生活のすすめ) on both screens, タッチでスタート.
+
+## Rebuild (verified: `tests/test_identity.py`)
+
+`build.py` parses and writes again all 42 scripts, 1,910 archives and `kamo.NFTR`, then saves the ROM with `ndsrom.py`:
+with no edits the result is the dump, byte for byte.
+
+| Part | Writer | Limits |
+|---|---|---|
+| scripts | `Gava.save()` | text section up to 65,535 units |
+| archives | `tex.pack()` | members on 32-byte boundaries, zero filled; names up to 23 characters |
+| `kamo.NFTR` | `Nftr.save()` (from `bits`, `widths`, `cmaps`) | the ruby font `smallfont.NFTR` (`PMOC` + LZ10) is copied, not rewritten |
+| ARM9, overlays | ndspy's code compressor, only for sections that were edited | an unedited section keeps the dump's bytes |
+
+Our compressor gives every code file its original size but not its exact bytes (52 bytes differ over the ROM: padding the
+original packer left unset, and a few equal-length choices at the start of ARM9 and four overlays).
+`build.py --recompress` packs all of them again without edits, to test that path in the emulator.

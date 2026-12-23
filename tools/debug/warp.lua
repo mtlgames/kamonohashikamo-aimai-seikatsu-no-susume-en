@@ -40,7 +40,7 @@ local function recipes() all_items(); for id = 0x125D, 0x1290 do flag(id, true) 
 
 -- id = scene the warp lands on; ev = event number (id = EVENT); setup = RAM writes before the scene loads;
 -- route = presses after it ("frames buttons;.."); to = scene id at the end when the route leaves id;
--- goal = address of a mini-game's goal, set to 0 so that it is won.
+-- poke = {address, u16 it holds once loaded, u16 to put there}: a mini-game's goal set to 0, so that any score wins.
 -- OK below = {{address, byte}, ..}, checked at the end besides the scene id: tells screens of one overlay apart;
 -- an address below 0x02000000 is an offset into the scene's object
 SCENES = {
@@ -138,16 +138,19 @@ for name, g in pairs({ omusubi = 4, pizza = 5, hotcake = 6, applepie = 7, dango 
   })[name] or "4500 -") }
 end
 for name, goal in pairs({ omusubi = 0x0214B42A, melonpan = 0x0214C854 }) do  -- the easy level's goal, 200 points
-  SCENES["game_" .. name .. "_win"] = { id = SCENES["game_" .. name].id, setup = games, goal = goal,
+  SCENES["game_" .. name .. "_win"] = { id = SCENES["game_" .. name].id, setup = games, poke = { goal, 200, 0 },
     route = SCENES["game_" .. name .. "_end"].route }
 end
+-- the clock shuffles the rice balls, so the same taps can also clear the board and win: one turn instead of 7 always loses
+SCENES.game_omusubi_end.poke = { 0x0214B428, 7, 1 }
 -- okfields.py's output, events left out (their number is checked). Alike but for their text, so only the tap tells them
 -- apart: memo_draw_pen/_title, memo_mine/_received, memo_wireless_send/_get, system_save/_title.
 local OK = {
   room = { { 0x208CAC0, 16 } }, room_menu = { { 0x208CBCC, 26 } }, room_zoom = { { 0x208CBCC, 29 } },
   dressup = { { 0x208CAC4, 31 } }, dressup_list = { { 0x208CAC4, 32 } }, dressup_item = { { 0x208CAC4, 33 } },
   game_omusubi = { { 0x208CAC4, 31 } }, game_omusubi_play = { { 0x208CAC4, 34 } },
-  game_omusubi_end = { { 0x208CC14, 37 } }, game_omusubi_win = { { 0x208CC14, 127 } },
+  -- 208CA41 = 2 is the result screen; the other byte is the turns or the goal (sprite bytes follow the random score)
+  game_omusubi_end = { { 0x208CA41, 2 }, { 0x214B428, 1 } }, game_omusubi_win = { { 0x208CA41, 2 }, { 0x214B42A, 0 } },
   game_pizza = { { 0x208CAC4, 30 } }, game_pizza_play = { { 0x208CAC4, 33 } }, game_pizza_end = { { 0x208CA41, 3 } },
   game_hotcake = { { 0x208CAC4, 30 } }, game_hotcake_play = { { 0x208E5A8, 8 } },
   game_hotcake_end = { { 0x208CA41, 2 } },
@@ -301,7 +304,8 @@ L.on_frame(function(n)
     return
   end
   since = since + 1
-  if sc.goal and current() == sc.id and r16(sc.goal) == 200 then w16(sc.goal, 0) end  -- any score wins
+  local p = sc.poke
+  if p and current() == sc.id and r16(p[1]) == p[2] then w16(p[1], p[3]) end
   step[phase]()
   if SCENE_FLAG then
     if SCENE_FLAG ~= MGR + 0x24 or SCENE_VAL ~= (sc.to or sc.id) then

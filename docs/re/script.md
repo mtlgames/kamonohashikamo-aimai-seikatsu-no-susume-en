@@ -33,9 +33,12 @@ Operands that are string offsets (all others are numbers or code offsets):
 |---|---|---|
 | 30 | string | message text (2,473 uses) |
 | 32 | string | text appended to the message on screen (13; most start with `\n`) |
-| 57 | n, {string, jump} x2-3 | choice (longest option in 57 and 58: 6 characters) |
-| 58 | n, {string, jump} x2-5 | multiple choice |
+| 57 | number 0-5, {string, jump} x2-3 | choice (longest option in 57 and 58: 6 characters) |
+| 58 | number 0-4, {string, jump} x2-5 | multiple choice |
 | 02 | string | run another script file (**not text**) |
+
+The number that opens a choice is **not** the option count (its meaning is unknown): count the pairs from the
+instruction length. `Gava.save()` lays the text out again after an edit and moves every operand above and every label name.
 
 Ops 31, 4B, 52, 5D, 72, 7C have operands that are always 0, which looks like a string offset but is a number.
 

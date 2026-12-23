@@ -46,6 +46,8 @@ end of the table, so the event scene ends at once and the wanted scene follows.
 
 **Mini-game goals** (easy level, in each game's overlay): 0214B42A rice balls, 0214B834 pizza, 0214C854 melon bread. Set
 to 0 while the game loads, any score wins; the apple pie's 0214C8C4 is read too early for that and still loses.
+The rice balls are shuffled by the clock, so the same taps give a different score each run, and clearing the board (360
+points) wins whatever the goal. 0214B428 is the number of turns (7): set to 1 the game is always lost.
 
 **Telling screens of one overlay apart** (the OK table in warp.lua, picked by okfields.py from two TOUR runs): 0208CAC4 is the
 most useful byte; it looks like the number of loaded sprites (guess), so random scenery moves it (a cloud in the field).

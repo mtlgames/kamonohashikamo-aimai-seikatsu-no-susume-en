@@ -43,6 +43,31 @@ class Gava:
             yield i, self.words[i] & 0xFF, self.words[i + 1:i + n]
             i += n
 
+    def string_args(self):
+        """Word indexes of every operand that is a string offset (docs/re/script.md, Code)."""
+        for i, op, a in self.ops():
+            if op in (0x02, 0x30, 0x32):
+                yield i + 1
+            elif op in (0x57, 0x58):  # a number, then pairs {string, jump} to the end of the instruction
+                yield from range(i + 2, i + 1 + len(a), 2)
+
+    def save(self):
+        """File bytes, with the text section laid out again from self.strings (keys stay the original offsets)."""
+        moved, text, at = {}, [], 0
+        for old, s in self.strings.items():
+            moved[old] = at
+            text.append(s.encode("utf-16le") + b"\0\0")
+            at += len(text[-1]) // 2
+        if max(moved.values(), default=0) > 0xFFFF:
+            raise ValueError(f"text section too long for 16-bit string offsets: {at:#x} units")
+        words = list(self.words)
+        for k in self.string_args():
+            words[k] = moved[words[k]]
+        labels = [x for s, c in self.labels for x in (moved[s], c)]
+        return (struct.pack("<4s3I", b"GAVA", self.labels_at, self.code_at, self.text_at)
+                + struct.pack(f"<{len(labels)}H", *labels) + struct.pack(f"<{len(words)}H", *words)
+                + b"".join(text) + struct.pack(f"<{len(self.tail)}H", *self.tail))
+
 
 def files():
     return sorted((FS / "script").glob("*.GAVA"))
