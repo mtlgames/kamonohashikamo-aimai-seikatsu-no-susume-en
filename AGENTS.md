@@ -14,6 +14,10 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kamonohashikamo_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='shop_deco_item'" --frames 2000 --sheet` (scene names: `tools/debug/scenes.tsv`; many in one run: header of `warp.lua`); never ask the user to play to a scene
 - States:   `python -X utf8 "$(python tools/skill.py)/scripts/scene_states.py" regen tools/debug/scenes.tsv --rom build/kamonohashikamo_en.nds --warp tools/debug/warp.lua --out work/states --jobs 6` (every scene from a cold boot, with state and shot)
 - Strings:  `python -X utf8 tools/debug/strview.py build/kamonohashikamo_en.nds --out work/qa/strview [--ids REGEX]` (any string id in the game's own box, one shot each)
+- Tour:     `python -X utf8 tools/debug/tour.py ROM --out DIR [--only REGEX] [--jobs 4]` (every scene, a few long runs; `--list` rewrites `scenes.tsv` after a change to `warp.lua`)
+- Stress:   `python -X utf8 tools/debug/stress.py ROM --out work/qa/stress` (widest names, biggest numbers, empty saves)
+- Coverage: `python -X utf8 tools/debug/gfxcover.py paint`, tour `build/painted.nds`, then `gfxcover.py map DIR..` (which redrawn texture shows in which scene)
+- QA gate:  `python -X utf8 tools/qa_sheets.py` (sheets from the shots), then `qa_gate.py` and `vqa.py` as in `docs/status.md`
 - Saves:    `python -X utf8 tools/debug/save.py IN.dsv [OUT.dsv --name .. --points .. --items ..]`; start from a save the game wrote
 - Release:  `python -X utf8 tools/release.py --version X.Y` (added in phase 9; patch + verify; never publish without the user)
 

@@ -37,6 +37,8 @@ class Fit:
         text = re.sub(r"\$\d{3}", WORD, re.sub(insert.CODES, "", text))
         if group in SAMPLE:
             text = re.sub(insert.PRINTF, SAMPLE[group], text)
+        if group in ("dialog", "save_slot") and text.startswith("  "):
+            text = WORD + text  # "  Cleared": the game appends it to the player's name
         return text.split("[n]")
 
     def px(self, group, line):

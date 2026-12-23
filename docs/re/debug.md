@@ -53,6 +53,16 @@ points) wins whatever the goal. 0214B428 is the number of turns (7): set to 1 th
 most useful byte; it looks like the number of loaded sprites (guess), so random scenery moves it (a cloud in the field).
 0208CBCC is 1Ah while the room or field menu is open. Four pairs of dialogs differ only in their text.
 
+**Best banner:** "Very Well Played!" needs an empty board (table 0214C318 in ov015); result banner table in ARM9 at
+020680F4: mhi015 lost, mhi013 won, mhi014 best. `game_omusubi_best` changes the 1 at 0214961C to 2.
+
+**Pictures a scene can't reach** (bonus, fever, seconds lost, notices of one point of the story, a second DS): put the name
+pointer of the hidden texture into the layout record (44 bytes, name pointer first) of one that does show, or change the
+digits of a file name written out in code (ov001). The game then draws it itself. See the scenes with such a `poke`.
+
+**Field signs:** tap a planted plot in the field; the top screen shows its sign. The planting scene returns to the scene it
+was opened from, so those scenes go in by the field's own menu.
+
 **Only with a save present:** the save's own dialog (play, copy, delete) and the title menu (play, games, memo,
 password). Boot a save with `emu.py --sav work/saves/edit_full.dsv --route-str`:
 - save dialog: `600 -;6 t128,60;120 -;6 t128,60;120 -;6 t128,60;120 -`

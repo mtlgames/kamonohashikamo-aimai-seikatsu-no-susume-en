@@ -14,9 +14,9 @@ mini/mhi019__mhi019	text	5,3,78,18	label size=14 min=9 line=#735229	Play Again
 mini/mhi020__mhi020	clear	7,4,74,16	#ffde21
 mini/mhi020__mhi020	text	5,3,78,18	label size=14 min=9 line=#735229	Finish
 mini/mhi016__mhi016	clear	4,8,120,16	#ffffbd
-mini/mhi016__mhi016	text	4,7,120,18	button size=12 min=9 fill=#000000	Well Done
+mini/mhi016__mhi016	text	4,7,120,18	button size=12 min=9 fill=#000000	Well Played
 mini/mhi017__mhi017	clear	4,8,120,16	#ffffbd
-mini/mhi017__mhi017	text	4,7,120,18	button size=12 min=9 fill=#000000	Very Well Done
+mini/mhi017__mhi017	text	4,7,120,18	button size=12 min=9 fill=#000000	Very Well Played
 mini/mhi018__mhi018	clear	55,22,146,20	#e7ffff
 mini/mhi018__mhi018	text	55,22,146,20	label size=13 line=#845221 fill=#ffffef px=2	Target Points
 mini/mhi018__mhi018	clear	55,63,146,20	#e7ffff
@@ -32,13 +32,12 @@ mini/mhi011__mhi011	text	1,1,36,37	title size=34 min=20 weight=700 fill=#ffffbd 
 mini/mhi011__mhi011	text	38,1,36,37	title size=34 min=20 weight=700 fill=#ffffbd line=#ef7b08 px=2.5 line2=#ffffff px2=4.5	n
 mini/mhi011__mhi011	text	74,1,32,37	title size=34 min=20 weight=700 fill=#ffffbd line=#ef7b08 px=2.5 line2=#ffffff px2=4.5	d
 mini/mhi015__mhi015_01	clear	0,0,256,64	none
-mini/mhi015__mhi015_01	text	1,13,43,50	title size=46 min=18 weight=700 valign=bottom fill=#4231a5 line=#e7f7ff px=2.5	T
-mini/mhi015__mhi015_01	text	44,27,36,36	title size=40 min=18 weight=700 valign=bottom fill=#4231a5 line=#e7f7ff px=2.5	o
-mini/mhi015__mhi015_01	text	80,19,45,43	title size=40 min=18 weight=700 valign=bottom fill=#4231a5 line=#e7f7ff px=2.5	o
-mini/mhi015__mhi015_01	text	125,29,34,33	title size=38 min=18 weight=700 valign=bottom fill=#e7f7ff line=#5a4ab5 px=2.5	B
-mini/mhi015__mhi015_01	text	159,32,35,32	title size=36 min=18 weight=700 valign=bottom fill=#e7f7ff line=#5a4ab5 px=2.5	a
-mini/mhi015__mhi015_01	text	194,32,27,30	title size=36 min=18 weight=700 valign=bottom fill=#e7f7ff line=#5a4ab5 px=2.5	d
-mini/mhi015__mhi015_01	text	221,30,31,31	title size=36 min=18 weight=700 valign=bottom fill=#e7f7ff line=#5a4ab5 px=2.5	!
+mini/mhi015__mhi015_01	text	1,13,43,50	title size=56 min=18 weight=700 valign=bottom fill=#4231a5 line=#e7f7ff px=2.5	T
+mini/mhi015__mhi015_01	text	44,27,36,36	title size=56 min=18 weight=700 valign=bottom fill=#4231a5 line=#e7f7ff px=2.5	O
+mini/mhi015__mhi015_01	text	80,19,45,43	title size=56 min=18 weight=700 valign=bottom align=left fill=#4231a5 line=#e7f7ff px=2.5	O
+mini/mhi015__mhi015_01	text	159,32,35,31	title size=38 min=18 weight=700 valign=bottom fill=#e7f7ff line=#5a4ab5 px=2.5	B
+mini/mhi015__mhi015_01	text	194,32,27,30	title size=46 min=18 weight=700 valign=bottom fill=#e7f7ff line=#5a4ab5 px=2.5	A
+mini/mhi015__mhi015_01	text	221,30,31,31	title size=38 min=18 weight=700 valign=bottom fill=#e7f7ff line=#5a4ab5 px=2.5	D
 mini/mhi013__mhi013_00	clear	0,0,128,64	none
 mini/mhi013__mhi013_00	text	1,1,79,48	title size=36 min=20 weight=700 fill=#ffffff line=#ff1010 px=3.5	Well
 mini/mhi013__mhi013_00	clear	57,11,1,1	#73c6c6
@@ -2148,9 +2147,9 @@ mini/mhi014__mhi014_00	clear	72,37,1,1	#de9cff
 mini/mhi014__mhi014_00	clear	73,37,1,1	#de9cff
 mini/mhi014__mhi014_00	clear	74,37,1,1	#de9cff
 mini/mhi013__mhi013_01	clear	0,0,128,32	none
-mini/mhi013__mhi013_01	text	1,1,127,31	title size=26 weight=700 fill=#ffff29 line=#ff5a00 px=3	Done!
+mini/mhi013__mhi013_01	text	8,0,118,32	title size=24 weight=700 fill=#ffff29 line=#ff5a00 px=2.5	Played!
 mini/mhi014__mhi013_01	clear	0,0,128,32	none
-mini/mhi014__mhi013_01	text	1,1,127,31	title size=26 weight=700 fill=#ffff29 line=#ff5a00 px=3	Done!
+mini/mhi014__mhi013_01	text	8,0,118,32	title size=24 weight=700 fill=#ffff29 line=#ff5a00 px=2.5	Played!
 mini/mhi014__mhi014_02	clear	0,0,128,32	none
 mini/mhi014__mhi014_02	text	1,1,103,31	title size=26 weight=700 fill=#f76b18 line=#ffff29 px=3	Very
 mini/mhi029__mhi029	letters	30,38,64,30	#5a63ad 40

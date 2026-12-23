@@ -85,9 +85,9 @@ chara/iti212__iti212	clear	4,5,31,13	#f7ce8c
 chara/iti212__iti212	clear	38,5,26,13	#f7ce8c
 chara/iti212__iti212	text	2,2,35,17	button size=12 fill=#945a42	Decor
 chara/iti213__iti213	clear	4,5,22,15	#ffe7ff
-chara/iti213__iti213	text	3,3,23,15	button size=9 min=8 gap=7	Furni-|ture
+chara/iti213__iti213	text	2,2,25,17	button size=11	Furn.
 chara/iti214__iti214	clear	4,5,22,13	#f7ce8c
-chara/iti214__iti214	text	3,3,23,15	button size=9 min=8 gap=7 fill=#945a42	Furni-|ture
+chara/iti214__iti214	text	2,2,25,17	button size=11 fill=#945a42	Furn.
 # Room-arranging icons
 # The five room buttons: the art ends behind the label; it and its white border are drawn down to the English
 chara/iti219__iti219	clear	0,31,44,12	none

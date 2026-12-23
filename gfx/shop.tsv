@@ -165,7 +165,8 @@ menu/idi100__idi100	pen	-	#849cce 1.8	88.5,180 90.3,186 92,193.5 76,199.5
 menu/idi100__idi100	pen	-	#849cce 1.8	94.5,176 98,188 100.5,197 95,200
 menu/idi100__idi100	pen	-	#849cce 1.8	120.5,177 122.5,180.5 140,181.5 157,181.5 165,180.5
 menu/idi100__idi100	pen	-	#849cce 1.6	157.5,182 157.5,201 163.5,201 163.5,182
-menu/idi100__idi100	text	26,174,158,29	title size=24 fill=#4a84c6 line=#ffffff px=3	Furniture Shop
+menu/idi100__idi100	clear	167,178,18,18	from 167,178
+menu/idi100__idi100	text	26,174,149,29	title size=24 fill=#4a84c6 line=#ffffff px=3	Furniture Shop
 menu/idi102__idi102	clear	32,145,166,7	#ffced6
 menu/idi102__idi102	clear	32,152,166,8	#ffeff7
 menu/idi102__idi102	clear	32,160,166,8	#ffced6
@@ -520,18 +521,18 @@ menu/idi119__idi119	clear	0,19,210,13	#ffffbd
 menu/idi119__idi119	clear	84,18,8,1	#ffffbd
 menu/idi119__idi119	clear	171,18,1,1	#ffffbd
 menu/idi119__idi119	clear	211,8,12,12	#ffffbd
-menu/idi119__idi119	text	15,19,80,13	button size=12 fill=#6b4239	You Have
+menu/idi119__idi119	text	6,19,80,13	button size=12 fill=#6b4239	You Have
 menu/idi119__idi119	text	97,19,112,13	button size=12 fill=#6b4239	Your Points
 menu/idi120__idi120	clear	0,0,106,16	#e7de9c
 menu/idi120__idi120	text	1,0,104,16	button fill=#6b4242 line=#ffffef px=1.5	Points Needed
 menu/idi121__idi121	clear	26,0,193,16	#e7de9c
-menu/idi121__idi121	text	32,0,72,16	button fill=#6b4242 line=#ffffef px=1.5	To Sell
+menu/idi121__idi121	text	19,0,72,16	button fill=#6b4242 line=#ffffef px=1.5	To Sell
 menu/idi121__idi121	text	118,0,96,16	button fill=#6b4242 line=#ffffef px=1.5	Points Earned
 menu/idi128__idi128	clear	28,5,26,16	#ffb5f7
 # From x 30 on: the model draws columns 9 to 28 of these three buttons a second time right of the label
-menu/idi128__idi128	text	31,4,24,18	button fill=#5a5229 line=#ffffff px=1.5	Buy
+menu/idi128__idi128	text	32,4,21,18	button fill=#5a5229 line=#ffffff px=1.5	Buy
 menu/idi129__idi129	clear	28,5,26,16	#ffb5f7
-menu/idi129__idi129	text	31,4,24,18	button fill=#5a5229 line=#ffffff px=1.5	Sell
+menu/idi129__idi129	text	32,4,21,18	button fill=#5a5229 line=#ffffff px=1.5	Sell
 menu/idi130__idi130	clear	18,5,36,16	#ffb5f7
 menu/idi130__idi130	text	18,4,36,18	button fill=#5a5229 line=#ffffff px=1.5	Cancel
 menu/idi135__idi135	clear	28,5,26,16	#a58c94

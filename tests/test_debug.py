@@ -12,13 +12,12 @@ import save  # noqa: E402
 def test_scene_lists_agree():
     lua = (ROOT / "tools/debug/warp.lua").read_text(encoding="utf-8")
     table = lua[lua.index("SCENES = {"):lua.index("if EXTRA then")]
-    names = set(re.findall(r"^  (\w+) = \{ id = ", table, re.M))
-    for games, body in re.findall(r"^for name, \w+ in pairs\(\{ (.*?) \}\) do(.*?)^end", table, re.M | re.S):
-        ends = re.findall(r'^  SCENES\["game_" \.\. name(?: \.\. "(\w+)")?\] = ', body, re.M)
-        names |= {f"game_{g}{end}" for g in re.findall(r"(\w+) = \w+", games) for end in ends}
+    # scenes named in full; those named in a loop are only in the list tour.py --list writes
+    names = set(re.findall(r"^  (\w+) = \{ id = ", table, re.M)) | set(re.findall(r'\badd\("(\w+)",', table))
     tsv = [ln.split("\t")[0] for ln in (ROOT / "tools/debug/scenes.tsv").read_text(encoding="utf-8").splitlines()
            if ln and ln[0] != "#"]
-    assert len(tsv) == len(set(tsv)) and set(tsv) == names and len(names) > 70
+    assert len(tsv) == len(set(tsv)) and names <= set(tsv) and len(names) > 100, "run tour.py --list"
+    assert set(re.findall(r"^  (\w+) = \{ \{", lua[lua.index("local OK = {"):], re.M)) <= set(tsv)
 
 
 def test_save_edit():

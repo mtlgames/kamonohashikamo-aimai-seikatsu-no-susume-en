@@ -2,10 +2,10 @@
 mini/pzi001__pzi001_00	strip	-	auto
 mini/pzi001__pzi001_00	letters	80,9,116,26	#a56b4a
 mini/pzi001__pzi001_00	clear	7,7,190,30	#ffc64a
-mini/pzi001__pzi001_00	text	76,10,48,23	title size=18 min=11 fill=#ffffbd line=#a56b4a px=2.5	Pizza
+mini/pzi001__pzi001_00	text	76,10,48,23	title size=18 min=11 align=right fill=#ffffbd line=#a56b4a px=2.5	Pizza
 mini/pzi001__pzi001_00	fill	-	#a56b4a	131,12.2 133.8,17.9 140,18.8 135.5,23.2 136.6,29.4 131,26.5 125.4,29.4 126.5,23.2 122,18.8 128.2,17.9
 mini/pzi001__pzi001_00	fill	-	#ffffbd	131,15.2 133,19.2 137.3,19.8 134.2,22.8 134.9,27.1 131,25 127.1,27.1 127.8,22.8 124.7,19.8 129,19.2
-mini/pzi001__pzi001_00	text	141,10,52,23	title size=18 min=11 fill=#ffffbd line=#a56b4a px=2.5	Darts
+mini/pzi001__pzi001_00	text	138,10,52,23	title size=18 min=11 align=left fill=#ffffbd line=#a56b4a px=2.5	Darts
 mini/pzi001__pzi001_00	end
 mini/pzi001__pzi001_01	clear	36,74,16,1	#ffefce
 mini/pzi001__pzi001_01	clear	56,74,8,1	#ffefce

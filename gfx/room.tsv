@@ -2,6 +2,10 @@
 chara/ami000__ami000_02	clear	40,9,27,17	#a5e7ff
 chara/ami000__ami000_02	clear	92,9,28,17	#a5e7ff
 chara/ami000__ami000_02	text	40,8,27,18	label size=18 line=#ffffff px=1.5 fill=#632921	/
+chara/ami000__ami000_02	clear	100,0,10,35	from 118,0
+chara/ami000__ami000_02	clear	110,0,18,36	none
+chara/ami000__ami000_02	fill	-	#a5e7ff	104,36 117,36 120,38 120,42 104,42
+chara/ami000__ami000_02	pen	-	#ffffff 2.6	104,34.8 117,34.8 120.6,36.2 122.2,40
 chara/ami012_000__ami012_000	clear	4,25,24,7	none
 chara/ami012_000__ami012_000	text	0,20,32,12	label size=11 min=8 px=1.5 line=#5a3108	Zoom
 chara/ami012_001__ami012_001	clear	4,25,24,7	none
@@ -15,7 +19,7 @@ chara/ami014__ami014	text	0,28,40,15	label size=12 min=8 line=#5a3108	System
 chara/ami015__ami015	clear	3,30,36,13	none
 chara/ami015__ami015	fill	-	#ffffff	4,30 5,31.5 8,33.5 34,33.5 36,31.5 36,30
 chara/ami015__ami015	pen	-	#312118 1	8.5,30.5 31.5,30.5
-chara/ami015__ami015	text	0,28,40,15	label size=12 min=8 line=#5a3108 px=1	Deco Memo
+chara/ami015__ami015	text	0,28,40,15	label size=12 min=8 line=#5a3108 px=1	Memo
 chara/ami016__ami016	clear	3,30,37,13	none
 chara/ami016__ami016	fill	-	#ffffff	5,30 7,33 11,36 30,36 34,33 36,30
 chara/ami016__ami016	fill	-	#cecece	9.5,30 11,32 14,34 27,34 29.5,32 31,30

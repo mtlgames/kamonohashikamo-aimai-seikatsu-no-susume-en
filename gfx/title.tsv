@@ -6,9 +6,9 @@ menu/tyi008__tyi008	text	41,7,176,19	prompt	Choose a Save File
 menu/tyi010__tyi010	clear	40,0,177,32	none
 menu/tyi010__tyi010	text	41,7,176,19	prompt	Copy to Which Slot?
 menu/tyi012__tyi012	clear	7,6,49,16	#ffd6ff
-menu/tyi012__tyi012	text	6,3,52,20	button size=15 fill=#634a00 line=#ffffff px=1.5	Yes
+menu/tyi012__tyi012	text	9,3,52,20	button size=15 fill=#634a00 line=#ffffff px=1.5	Yes
 menu/tyi013__tyi013	clear	7,6,49,16	#ffd6ff
-menu/tyi013__tyi013	text	6,3,52,20	button size=15 fill=#634a00 line=#ffffff px=1.5	No
+menu/tyi013__tyi013	text	9,3,52,20	button size=15 fill=#634a00 line=#ffffff px=1.5	No
 menu/tyi014__tyi014	letters	0,41,64,24	#7b4a21
 menu/tyi014__tyi014	fill	-	#ffffff	4,36 8,44 11,48 40,48 43,44 43,36
 menu/tyi014__tyi014	fill	-	#ffc600	9.5,36 11.5,44 38,44 38.5,36

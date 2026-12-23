@@ -86,7 +86,7 @@ def test_latin_font(dump):
     assert new.widths[new.map[0x3042]] == old.widths[old.map[0x3042]]
     changed = [g for g in range(old.count) if old.bits[g * old.cell:(g + 1) * old.cell] != new.bits[g * new.cell:(g + 1) * new.cell]]
     slim = set(insert.NARROW.values())
-    assert len(slim) == 95 and set(changed) - {new.map[c] for c in slim} == {new.map[ord(c)] for c in "'\"-"}
+    assert len(slim) == 95 and set(changed) - {new.map[c] for c in slim} == {new.map[ord(c)] for c in "'\"-,01，０１"}
 
 
 def test_only_a_name_over_its_box_is_condensed():

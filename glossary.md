@@ -37,7 +37,7 @@ Sticker names for the twins use "Nano" (ななめなのシール -> Slanted Nano
 ## Places
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| コンビニ | convenience store | | the shop for food and seeds; Convenience Store as a label | |
+| コンビニ | convenience store | | the shop for food and seeds; "Store" under its icon in the Travel menu (59 px wide), Convenience Store on its sign | |
 | はたけ | field | | the player's own garden plot, planted with seeds | farm |
 
 ## Items / skills / terms

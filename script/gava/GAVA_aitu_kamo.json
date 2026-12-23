@@ -301,7 +301,7 @@
   "label": "tut_kamo7",
   "box": "message",
   "jp": "かぐ・おしゃれアイテムを[n]かって、[n]メニューの「アイテム」から…",
-  "en": "You can also buy furniture[n]and fashion items, then go[n]to \"Items\" in the Menu..."
+  "en": "You can also buy furniture[n]and fashion items, then go[n]to \"Items\" in the \"Menu\"..."
  },
  {
   "id": "GAVA_aitu_kamo:041F",
@@ -3061,7 +3061,7 @@
   "label": "sakura_kafun_b",
   "box": "choice",
   "jp": "さくらみせる",
-  "en": "Show blossoms"
+  "en": "See blossoms"
  },
  {
   "id": "GAVA_aitu_kamo:2790",

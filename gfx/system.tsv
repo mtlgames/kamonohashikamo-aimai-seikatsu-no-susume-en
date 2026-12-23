@@ -15,6 +15,6 @@ menu/syi002__syi002	letters	0,79,128,24	#7b4a21
 menu/syi002__syi002	fill	-	#ffffff	55,74 57,80.6 82,80.6 84,74
 menu/syi002__syi002	text	1,78,105,18	label size=14	Back to Title
 menu/syi005__syi005	clear	7,6,49,16	#ffd6ff
-menu/syi005__syi005	text	6,3,52,20	button size=15 fill=#634a00 line=#ffffff px=1.5	Yes
+menu/syi005__syi005	text	9,3,52,20	button size=15 fill=#634a00 line=#ffffff px=1.5	Yes
 menu/syi006__syi006	clear	7,6,49,16	#ffd6ff
-menu/syi006__syi006	text	6,3,52,20	button size=15 fill=#634a00 line=#ffffff px=1.5	No
+menu/syi006__syi006	text	9,3,52,20	button size=15 fill=#634a00 line=#ffffff px=1.5	No

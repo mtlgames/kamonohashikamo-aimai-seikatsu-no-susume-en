@@ -4,7 +4,7 @@
     python -X utf8 tools/debug/save.py IN.dsv OUT.dsv [--slot 0] [--name WWWWWWW] [--points N] [--items N|ID=N,..]
                                        [--var ID=N,..] [--flag ID=0|1,..]
 
-Edits one slot (it must already hold a save) and writes both copies with fresh checksums. Variable and flag ids are hex
+Edits one slot (an empty one starts as a copy of slot 0, which must hold a save) and writes both copies with fresh checksums. Variable and flag ids are hex
 (variables 14-16F, flags 1000-13FF), item ids decimal (the item table's record number); --items N sets all of them.
 """
 import argparse
@@ -107,11 +107,12 @@ def main():
     d = bytearray(Path(a.src).read_bytes())
     if a.out:
         at = SLOTS[a.slot]
-        if slot_state(d, at) != "ok":
-            sys.exit(f"{a.src}: slot {a.slot} is {slot_state(d, at)}; start from a save the game wrote")
+        src = at if slot_state(d, at) != "empty" else SLOTS[0]
+        if slot_state(d, src) != "ok":
+            sys.exit(f"{a.src}: slot {a.slot} is {slot_state(d, src)}; start from a save the game wrote")
         items = a.items and ({i: int(a.items) for i in range(1, N_ITEMS)} if a.items.isdigit() else pairs(a.items, 10))
         try:
-            s = edit(d[at:at + SIZE], a.name, a.points, items, pairs(a.var, 16), pairs(a.flag, 16))
+            s = edit(d[src:src + SIZE], a.name, a.points, items, pairs(a.var, 16), pairs(a.flag, 16))
         except ValueError as e:
             sys.exit(f"save.py: {e}")
         d[at:at + SIZE] = d[at + MIRROR:at + MIRROR + SIZE] = s

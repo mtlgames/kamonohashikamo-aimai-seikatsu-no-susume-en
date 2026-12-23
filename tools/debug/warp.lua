@@ -164,6 +164,113 @@ for name, goal in pairs({ omusubi = 0x0214B42A, melonpan = 0x0214C854 }) do  -- 
   SCENES["game_" .. name .. "_win"] = { id = SCENES["game_" .. name].id, setup = games, poke = { goal, 200, 0 },
     route = SCENES["game_" .. name .. "_end"].route }
 end
+-- the best banner, for an empty board: the code that gives the plain one (ov015 0214961C: movls r0, #1) gives 2
+SCENES.game_omusubi_best = { id = 4, setup = games, poke = { 0x0214B42A, 200, 0, 0x0214961C, 1, 2 }, route = SCENES.game_omusubi_end.route }
+-- pictures only a good player sees (bonus, fever, seconds lost), in the place of the game's start banner: name pointers swapped
+for name, p in pairs({ melonpan_fever = { 11, 0x0214D5C4, 0xCA00, 0xC9F0 }, dango_minus = { 8, 0x0214C440, 0xB9B8, 0xB9E0 },
+                       hotcake_times = { 6, 0x0214C000, 0xB870, 0xB850 }, hotcake_bonus = { 6, 0x0214C000, 0xB870, 0xB840 } }) do
+  SCENES["game_" .. name] = { id = p[1], setup = games, poke = { p[2], p[3], p[4] }, route = "100 -;6 t64,180;" .. (p[1] == 6 and 145 or 180) .. " -" }
+end
+-- Scenes for the pictures the ones above don't show (tools/debug/gfxcover.py finds them).
+local function own(t, points)  -- these items only
+  return function()
+    shops()
+    for i = 1, 510 do w8(ITEMS + i, t[i] or 0) end
+    w32(POINTS, points or 9999999)
+  end
+end
+local function add(name, id, setup, route, more)
+  local s = { id = id, setup = setup, route = route }
+  for k, v in pairs(more or {}) do s[k] = v end
+  SCENES[name] = s
+end
+add("title_touch", TITLE, nil, "6 t128,96;150 -")
+add("room_zoom2", 2, nil, "60 -;6 t200,16;200 -;6 t200,16;200 -")
+add("room_items_furniture", 2, menus, ITEMS_MENU .. ";6 t128,102;250 -")
+for i, x in ipairs({ 123, 190 }) do
+  add("dressup_tab" .. i, 3, all_items, "60 -;6 t30,130;200 -;6 t" .. x .. ",44;100 -")
+end
+for i, x in ipairs({ 54, 88, 123, 158, 199 }) do
+  add("furniture_tab" .. i, 16, all_items, "60 -;6 t236,20;200 -;6 t" .. x .. ",20;100 -")
+end
+add("furniture_reset", 16, all_items, CHAIRS .. ";" .. drag(30, 50, 128, 130) .. ";150 -;6 t79,24;150 -")
+add("furniture_posters", 16, own({ [153] = 1, [154] = 1 }), "60 -;6 t236,20;200 -;6 t158,20;100 -;" .. drag(30, 50, 128, 90) .. ";150 -")
+add("furniture_poster2", 16, own({ [153] = 1 }), "60 -;6 t236,20;200 -;6 t158,20;100 -;" .. drag(30, 50, 128, 90) .. ";150 -")
+add("plant_trees", 14, all_items, "60 -;6 t236,20;200 -;6 t128,20;100 -")
+add("plant_other", 14, all_items, "60 -;6 t236,20;200 -;6 t200,20;100 -")
+-- one crop each: its sign in the planting scene, then the small one in the field
+for name, item in pairs({ lemon = 491, apple = 492, cacao = 493, chili = 494, azuki = 495, melon = 496, berry = 497,
+                          legend = 498, sprinkler = 510, auto = 501 }) do
+  local tab = (item > 498 and "6 t200,20;100 -;") or (item < 494 and "6 t128,20;100 -;") or ""
+  local route = "60 -;6 t236,20;200 -;" .. tab .. "6 t30,50;60 -;" .. drag(30, 50, 128, 130) .. ";150 -"
+  add("plant_" .. name, 14, own({ [item] = 9 }), route)
+  -- by the field's own menu: the planting scene goes back to the scene it was opened from
+  -- (planted left of the sprinkler that stands in the middle, then tapped)
+  add("field_" .. name, 13, own({ [item] = 9 }), "60 -;6 t236,16;200 -;6 t232,24;600 -;60 -;6 t236,20;200 -;" .. tab
+    .. "6 t30,50;60 -;" .. drag(30, 50, 60, 130) .. ";150 -;6 t30,20;700 -;6 t46,150;60 -")
+end
+local WRITE = "6 t30,110;250 -"
+add("memo_draw_take", 15, all_items, WRITE .. ";6 t96,112;200 -;6 t215,20;200 -")
+for i = 1, 5 do
+  add("memo_draw_take" .. i, 15, all_items, WRITE .. ";6 t96,112;200 -;6 t215,20;200 -;6 t" .. 30 + 38 * i .. ",20;100 -")
+end
+for i, x in ipairs({ 97, 140, 190 }) do
+  add("memo_draw_keys" .. i, 15, all_items, WRITE .. ";6 t160,112;200 -;6 t" .. x .. ",42;100 -")
+  add("memo_title_keys" .. i, 15, all_items, WRITE .. ";6 t220,112;200 -;6 t" .. x .. ",42;100 -")
+end
+local KEPT = WRITE .. ";6 t156,176;500 -"
+add("memo_mine_delete", 15, all_items, KEPT .. ";6 t160,110;250 -;6 t100,60;250 -;6 t128,130;200 -")
+add("memo_send_list", 15, all_items, KEPT .. ";6 t90,110;250 -;6 t60,110;250 -")
+add("memo_send_ask", 15, all_items, KEPT .. ";6 t90,110;250 -;6 t60,110;250 -;6 t100,60;250 -")
+add("memo_send_wait", 15, all_items, KEPT .. ";6 t90,110;250 -;6 t60,110;250 -;6 t100,60;250 -;6 t80,135;400 -")
+add("memo_get_wait", 15, all_items, "6 t90,110;250 -;6 t190,110;250 -;6 t80,135;400 -")
+-- shops: 481 is flour, 100 points
+local STORE = "60 -;6 t124,78;300 -"
+add("shop_buy_many", 18, own({}), STORE .. ";6 t50,105;200 -", { to = 19 })
+add("shop_buy_done", 18, own({}), STORE .. ";6 t50,105;200 -;6 t80,150;60 -", { to = 19 })
+add("shop_buy_poor", 18, own({}, 50), STORE .. ";6 t50,105;60 -", { to = 19 })
+add("shop_buy_last_point", 18, own({}, 100), STORE .. ";6 t50,105;200 -;6 t104,110;60 -", { to = 19 })
+add("shop_buy_full", 18, own({ [481] = 99 }), STORE .. ";6 t50,105;200 -;6 t80,150;60 -", { to = 19 })
+add("shop_buy_no_points", 18, own({}, 50), STORE .. ";6 t50,105;200 -;6 t80,150;60 -", { to = 19 })
+add("shop_buy_almost_full", 18, own({ [481] = 98 }), STORE .. ";6 t50,105;200 -;6 t104,110;60 -", { to = 19 })
+-- the notices inside a shop: a category with everything bought (all but a memo owned), or with nothing unlocked yet
+add("shop_deco_soldout", 18, function() shops(); all_items(); w8(ITEMS + 396, 0) end, "60 -;6 t200,138;300 -;6 t50,60;60 -", { to = 19 })
+add("shop_deco_on_way", 18, SCENES.shop_deco_soldout.setup, SCENES.shop_deco_soldout.route,  -- its notice in that one's place
+  { to = 19, poke = { 0x0214FE58, 0xEFC8, 0xF088, 0x0215003C, 0xF110, 0xF0F0 } })
+local SOLD = "6 t64,134;300 -;6 t90,50;150 -;6 t60,60;100 -;6 t80,150;60 -"
+add("shop_sell_sold", 18, all_items, SOLD, { to = 20 })
+-- "can't be sold while in the room", in the place of the sold notice; headings for received memos (a second DS), in the place
+-- of the one for made memos: the last digits of its file name
+add("shop_sell_placed", 18, all_items, SOLD, { to = 20, poke = { 0x0214DBE4, 0xCEC0, 0xCE58 } })
+for name, digits in pairs({ received_list = 0x3132, send = 0x3332, view = 0x3333 }) do
+  add("memo_head_" .. name, 15, all_items, SCENES.memo_mine_list.route, { poke = { 0x0215C1BA, 0x3032, digits } })
+end
+add("shop_sell_none", 18, own({}), "6 t64,134;60 -")
+add("shop_sell_none_in", 18, own({ [481] = 1 }), "6 t64,134;300 -;6 t90,50;60 -", { to = 20 })
+local MAKE = "100 -;6 t190,110;200 -;6 t100,60;200 -"
+local function recipes_only() own({})(); for id = 0x125D, 0x1290 do flag(id, true) end end
+add("cook_short", 21, recipes_only, MAKE)
+add("cook_short_ask", 21, recipes_only, MAKE .. ";6 t80,150;60 -")
+add("cook_full", 21, function() recipes(); w8(ITEMS + 427, 99) end, MAKE)
+add("cook_full_ask", 21, function() recipes(); w8(ITEMS + 427, 99) end, MAKE .. ";6 t80,150;60 -")
+-- the name keyboard of the opening, and the password cards for a used password and a full shelf
+add("ev_opening_name", EVENT, nil, ("6 a;34 -;"):rep(45) .. "200 -", { ev = 0 })
+add("password_full", 22, function() for i = 1, 510 do w8(ITEMS + i, r8(0x02087660 + 24 * i + 20)) end end,
+  "6 t16,58;40 -;6 t180,172;200 -", { poke = SCENES.password_ok.poke })
+add("password_used", 22, nil, "6 t16,58;40 -;6 t180,172;300 -;6 t128,90;200 -;6 t16,58;40 -;6 t180,172;200 -",
+  { poke = SCENES.password_ok.poke })
+-- the games' banners, and the levels before they are open
+for i, g in ipairs({ "omusubi", "hotcake", "oyatsu", "dango", "pizza", "applepie", "toast", "melonpan" }) do
+  add("game_menu_" .. g, 12, games, "6 t" .. 30 + 57 * ((i - 1) % 4) .. "," .. (i < 5 and 80 or 130) .. ";200 -")
+end
+add("game_menu_locked", 12, function() rich(); for id = 0x1245, 0x125C, 3 do flag(id, true) end end, "6 t30,130;200 -")
+for name, g in pairs({ omusubi = 4, pizza = 5, hotcake = 6, applepie = 7, dango = 8, toast = 9, oyatsu = 10, melonpan = 11 }) do
+  add("game_" .. name .. "_start", g, games, "100 -;6 t64,180;130 -")
+  add("game_" .. name .. "_pause", g, games, "100 -;6 t64,180;400 -;6 start;60 -")
+  if g > 6 and g ~= 10 then add("game_" .. name .. "_over", g, games, "100 -;6 t64,180;" .. (name == "toast" and 1515 or 2110) .. " -") end  -- time is up: "End"
+end
+add("game_pizza_points", 5, games, "100 -;6 t64,180;200 -;3 t128,70;1 t128,55;1 t128,40;1 t128,25;1 t128,10;135 -")  -- pop-up score
+add("game_oyatsu_pick", 10, games, "100 -;6 t64,180;200 -" .. (";6 t33,90;114 -"):rep(5) .. ";40 -")  -- "touch a container"
 -- the clock shuffles the rice balls, so the same taps can also clear the board and win: one turn instead of 7 always loses
 SCENES.game_omusubi_end.poke = { 0x0214B428, 7, 1 }
 -- okfields.py's output, events left out (their number is checked). Alike but for their text, so only the tap tells them
@@ -216,6 +323,14 @@ local OK = {
   title = { { 0x208CAC4, 4 } }, title_files = { { 0x208CAC4, 11 } },
 }
 if EXTRA then EXTRA(SCENES) end  -- experiments: a second --script, loaded first, that adds scenes
+if LIST_SCENES then  -- tour.py --list writes scenes.tsv from these lines
+  for k, s in pairs(SCENES) do
+    local n = 1400
+    for f in (s.route or ""):gmatch("(%d+) [^;]+") do n = n + f end
+    L.log(string.format("SCENE %s 0x%02X %d", k, s.to or s.id, n))
+  end
+  L.stop()
+end
 
 local sc, phase, since, last, patched
 
@@ -261,7 +376,7 @@ function step.arrived()
   end
 end
 function step.done() end
-function WARP_DONE() return phase == "done" and L.route_done() end  -- for strview.lua
+function WARP_DONE() return phase == "done" and since > 0 and L.route_done() end  -- for strview.lua
 
 local function reached(id)
   local o = object()
@@ -273,7 +388,8 @@ local function reached(id)
 end
 
 -- TOUR: every scene in one run from a state taken at the title. Writes <scene>.png and, for okfields.py, two dumps
--- (<scene>.a.ram, .b.ram: OBJ_DUMP bytes of the scene object, then static RAM). The proof stays scene_states.py's cold boots.
+-- (<scene>.a.ram, .b.ram: OBJ_DUMP bytes of the scene object, then static RAM; NODUMP=true: none, as tour.py wants).
+-- The proof stays scene_states.py's cold boots.
 local OBJ_DUMP = 0x800
 local tour, at, ready
 if TOUR then
@@ -286,6 +402,7 @@ if TOUR then
   end
   local first  -- frame of the scene's first dump; the second, 97 frames on, weeds out timers and animation
   local function dump(ext)
+    if NODUMP then return end
     local b = {}
     local function add(from, to)
       for a = from, to - 4, 4 do
@@ -302,7 +419,7 @@ if TOUR then
       if title_ready() then ready, at = true, 1; L.save_state("title.dst"); begin(tour[1]) end
       return
     end
-    if first and since == first + 97 then
+    if first and since == first + (NODUMP and 1 or 97) then
       dump(".b.ram")
       first, at = nil, at + 1
       if not tour[at] then L.stop(); return end
@@ -329,7 +446,7 @@ L.on_frame(function(n)
   since = since + 1
   local p = sc.poke or {}
   for k = 1, #p, 3 do
-    if current() == sc.id and r16(p[k]) == p[k + 1] then w16(p[k], p[k + 2]) end
+    if (current() == sc.id or current() == sc.to) and r16(p[k]) == p[k + 1] then w16(p[k], p[k + 2]) end
   end
   step[phase]()
   if SCENE_FLAG then

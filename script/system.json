@@ -375,37 +375,37 @@
   "id": "ov002:02150410",
   "box": "save_slot",
   "jp": "　ゲームクリア",
-  "en": "  Game Cleared"
+  "en": "  Cleared"
  },
  {
   "id": "ov002:021504C8",
   "box": "dialog",
   "jp": "　ゲームクリア",
-  "en": "  Game Cleared"
+  "en": "  Cleared"
  },
  {
   "id": "ov002:0215052C",
   "box": "dialog",
   "jp": "　ゲームクリア",
-  "en": "  Game Cleared"
+  "en": "  Cleared"
  },
  {
   "id": "ov002:02150578",
   "box": "dialog",
   "jp": "　ゲームクリア",
-  "en": "  Game Cleared"
+  "en": "  Cleared"
  },
  {
   "id": "ov002:021505DC",
   "box": "dialog",
   "jp": "　ゲームクリア",
-  "en": "  Game Cleared"
+  "en": "  Cleared"
  },
  {
   "id": "ov002:02150624",
   "box": "dialog",
   "jp": "　ゲームクリア",
-  "en": "  Game Cleared"
+  "en": "  Cleared"
  },
  {
   "id": "ov003:021491B0",
@@ -423,7 +423,7 @@
   "id": "ov004:02149E38",
   "box": "dialog",
   "jp": "[n]%02d/%02d/%02d　%02d:%02d[n]きろくをうわがきしていい？",
-  "en": "[n]%02d/%02d/%02d  %02d:%02d[n]Save your[n]progress over this?"
+  "en": "[n]%02d/%02d/%02d  %02d:%02d[n]Save over this file?"
  },
  {
   "id": "ov004:02149E70",
@@ -453,7 +453,7 @@
   "id": "ov004:02149E28",
   "box": "dialog",
   "jp": "　ゲームクリア",
-  "en": "  Game Cleared"
+  "en": "  Cleared"
  },
  {
   "id": "ov005:0214A06C",
@@ -495,7 +495,7 @@
   "id": "ov006:02150F08",
   "box": "count",
   "jp": "Ｘ%d",
-  "en": "×%d"
+  "en": "×%d "
  },
  {
   "id": "ov006:02150F3C",
@@ -507,7 +507,7 @@
   "id": "ov006:02150F5C",
   "box": "count",
   "jp": "Ｘ%d",
-  "en": "×%d"
+  "en": "×%d "
  },
  {
   "id": "ov006:02150F68",

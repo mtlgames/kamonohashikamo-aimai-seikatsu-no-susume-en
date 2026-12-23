@@ -61,6 +61,14 @@ def boxes():
 
 # ---- font ----
 
+# the dump's 100 reads as "loo" and its comma as a full stop: first row, rows
+REDRAWN = {
+    "0": (3, ("  ####+", " ######", " ##  ##", "##   ##", "##   ##", "##   ##", "##   ##", "##  ##+", "######", " ####")),
+    "1": (3, ("  #+", " ###", "#+##", "  ##", "  ##", "  ##", "  ##", "  ##", "  ##", "  ##")),
+    ",": (10, ("##", "##", " #", "#+")),
+}
+
+
 def latin(data):
     """kamo.NFTR with proportional Latin letters, ASCII and full-width (typed names hold those): each one's advance is
     its ink plus one pixel. ' and " are the comma raised to the capitals' height; the dump's are thin and too high. - is drawn
@@ -75,6 +83,12 @@ def latin(data):
         for k in range(marks):
             cells[code].paste(comma.crop((left, top, right, bottom)), (k * (right - left + 1), 2))
     cells[ord("-")] = ImageChops.lighter(dash, ImageChops.lighter(ImageChops.offset(dash, 1, 0), ImageChops.offset(dash, 2, 0)))
+    for char, (y0, rows) in REDRAWN.items():
+        cell = Image.new("L", comma.size)
+        for y, row in enumerate(rows, y0):
+            for x, p in enumerate(row):
+                cell.putpixel((x, y), " .+#".index(p) * 85)
+        cells[ord(char)] = cells[ord(char) + 0xFEE0] = cell
     for code in range(0x21, 0x7F):
         cell = cells.get(code) or f.glyph(f.map[code])
         slim = Image.new("L", cell.size)
