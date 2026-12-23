@@ -10,6 +10,7 @@ sys.path[:0] = [str(ROOT)]
 import build  # noqa: E402
 import extract  # noqa: E402
 import insert  # noqa: E402
+import patches  # noqa: E402
 import tex  # noqa: E402
 import texin  # noqa: E402
 
@@ -40,6 +41,55 @@ def test_only_text_font_and_redrawn_textures_changed(dump, english):
             if a != b:  # models, palettes' sizes and formats stay; only slots of this archive with a PNG may differ
                 keys = {f"{path[:-4]}__{s.name}" for (s, x), (_, y) in zip(tex.slots(a), tex.slots(b), strict=True) if (x != y).any()}
                 assert keys <= texin.redrawn().keys(), path
+
+
+def test_code_changed_only_in_strings_their_pointers_and_patches(dump, english):
+    """No write outside the allowed ranges of ARM9 and the overlays, and each moved pointer lands on the start of a string."""
+    def parts(rom):
+        arm9 = rom.loadArm9()
+        return arm9, {f"ov{i:03d}": (o.ramAddress, bytes(o.data)) for i, o in rom.loadArm9Overlays().items()}
+
+    (arm9, old), (arm9_en, new) = parts(dump), parts(english)
+    old["arm9"], new["arm9"] = [(a.sections[0].ramAddress, bytes(a.sections[0].data)) for a in (arm9, arm9_en)]
+    rest = [(s.ramAddress, bytes(s.data)) for s in arm9_en.sections[1:]]
+    block, = [s for s in rest if s[0] == insert.BLOCK]
+    assert [s for s in rest if s != block] == [(s.ramAddress, bytes(s.data)) for s in arm9.sections[1:]]
+    assert (dump.arm7, dump.arm7OverlayTable) == (english.arm7, english.arm7OverlayTable)
+
+    allowed = {name: bytearray(len(d)) for name, (_, d) in old.items()}
+
+    def allow(sec, addr, size):
+        o = addr - old[sec][0]
+        allowed[sec][o:o + size] = b"\1" * size
+
+    allow("arm9", insert.ARENA_LO, 4)
+    for field in (0, 4, 0x14):  # start-up code: autoload list start and end (one block more), end of the compressed ARM9
+        allow("arm9", arm9.ramAddress + arm9.codeSettingsOffs + field, 4)
+    for sec, addr, *_ in patches.CODE:
+        allow(sec, addr, 4)
+    moved = 0
+    for sec, addr, enc, raw, refs in extract.code_strings([(n, *old[n]) for n in sorted(old)]):
+        base, d = old[sec]
+        size = len(raw) + (1 if enc == "sjis" else 2)
+        while (addr + size) % 4 and not d[addr - base + size]:  # and the zeros that fill up its last word
+            size += 1
+        allow(sec, addr, size)
+        for ref in refs:
+            rsec, site = ref.split(":")
+            site = int(site, 16)
+            o = site - old[rsec][0]
+            target = int.from_bytes(new[rsec][1][o:o + 4], "little")
+            if target != addr:
+                at = target - insert.BLOCK
+                assert 0 <= at < len(block[1]) and at % 4 == 0 and not any(block[1][max(at - 1, 0):at]) and any(block[1][at:at + 2]), ref
+                allow(rsec, site, 4)
+                moved += 1
+    assert moved
+    assert old.keys() == new.keys()
+    for sec, (base, a) in old.items():
+        b = new[sec][1]
+        assert (base, len(a)) == (new[sec][0], len(b)), sec
+        assert not [f"{sec}:{base + i:08X}" for i, (x, y, ok) in enumerate(zip(a, b, allowed[sec])) if x != y and not ok][:10]
 
 
 def test_no_japanese_text_is_left(english):

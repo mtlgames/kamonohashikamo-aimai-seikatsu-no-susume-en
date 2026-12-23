@@ -24,3 +24,5 @@ One line each: the reference file it belongs in, then the fact.
 - graphics.md: view a banner that is stored in pieces joined as the model shows it, not as raw texture: half-erased faces passed a review because the raw pieces look like scraps anyway.
 - graphics.md: Japanese letters over a character hide art that is nowhere in the ROM. Set the English on the same lines and the same side, so its outline covers the same pixels, and redraw only the gaps (polygon and line operations).
 - translation.md: "same Japanese = same English" also hits short choices (あげる: give / use on a plant). List every choice whose Japanese appears in several scenes and check the question before each one.
+- graphics.md: art hidden behind letters: clear only the letter pixels grown by their halo (not a rectangle), then redraw the lines; a second texture with the same drawing at another scale shows the hidden part.
+- pipeline.md: NDS write check: diff the decompressed ARM9 and overlays against ranges recomputed from the dump (strings with padding, pointers, patch words); an added ARM9 section also changes the autoload list start/end and compressed end in the start-up code.

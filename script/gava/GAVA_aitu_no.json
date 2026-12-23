@@ -389,7 +389,7 @@
   "label": "select_wakaran",
   "box": "message",
   "jp": "おにごっこをすれば[n]かけっこがとくいかどうか[n]わかるの～。",
-  "en": "If we play tag, we'll[n]find out who's good at[n]running races, nano~!"
+  "en": "If we play tag, we'll[n]find out if they're good[n]at running, nano~!"
  },
  {
   "id": "GAVA_aitu_no:056C",
@@ -421,7 +421,7 @@
   "label": "word_17",
   "box": "message",
   "jp": "$303なんか…[n]…………。",
-  "en": "$303 is[n]nothing... ............"
+  "en": "Scared of $303?[n]No way... ............"
  },
  {
   "id": "GAVA_aitu_no:05CD",
@@ -1477,7 +1477,7 @@
   "label": "aki",
   "box": "message",
   "jp": "かもはいつも[n]しょくよくのあきなの。",
-  "en": "Kamo always has a big[n]autumn appetite, nano."
+  "en": "For Kamo, it's always[n]autumn, the season[n]for eating, nano."
  },
  {
   "id": "GAVA_aitu_no:13BE",
@@ -2021,7 +2021,7 @@
   "label": "at4023",
   "box": "message",
   "jp": "メロンパンダンスは[n]たのしいの。",
-  "en": "The melon bread[n]dance is fun, nano."
+  "en": "The Melon Bread[n]Dance is fun, nano."
  },
  {
   "id": "GAVA_aitu_no:1AA6",
@@ -2309,7 +2309,7 @@
   "label": "atf3_000",
   "box": "message",
   "jp": "あたまがおもいの～。",
-  "en": "No~'s head feels[n]heavy, nano~!"
+  "en": "No~'s head is so[n]heavy, nano~!"
  },
  {
   "id": "GAVA_aitu_no:1EE4",

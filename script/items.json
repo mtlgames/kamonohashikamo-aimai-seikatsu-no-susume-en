@@ -627,7 +627,7 @@
   "id": "item:0052.desc",
   "box": "item_desc",
   "jp": "えんかいや、けっこんしきの[n]しかいにさいこう",
-  "en": "Great for announcing[n]at a party or wedding"
+  "en": "Great for the MC at[n]a party or wedding"
  },
  {
   "id": "item:0053.name",
@@ -2127,7 +2127,7 @@
   "id": "item:0177.desc",
   "box": "item_desc",
   "jp": "からだをきたえるけんこうきぐ[n]ゴージャスにフィットネス",
-  "en": "Training gear for a[n]gorgeous kind of fit!"
+  "en": "Exercise gear. Get[n]fit in gorgeous style!"
  },
  {
   "id": "item:0178.name",
@@ -5643,7 +5643,7 @@
   "id": "item:0470.desc",
   "box": "item_desc",
   "jp": "とうがらし・わさびをはいごう[n]じっけんてきなおやつ",
-  "en": "A trial snack of chili[n]pepper and wasabi"
+  "en": "An experimental snack of[n]chili pepper and wasabi"
  },
  {
   "id": "item:0471.name",
