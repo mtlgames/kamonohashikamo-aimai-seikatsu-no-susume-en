@@ -1,0 +1,23 @@
+[
+ {
+  "id": "GAVA_testEvent1:000F",
+  "label": "LB_TEST_EVENT0",
+  "box": "message",
+  "jp": "@c10グラフィック@c1[n]山田太郎[n]鈴木太郎",
+  "en": ""
+ },
+ {
+  "id": "GAVA_testEvent1:0027",
+  "label": "LB_TEST_EVENT0",
+  "box": "message",
+  "jp": "@c10プログラマー@c1[n]田中太郎[n]佐藤太郎",
+  "en": ""
+ },
+ {
+  "id": "GAVA_testEvent1:003F",
+  "label": "LB_TEST_EVENT0",
+  "box": "message",
+  "jp": "@c10きかく@c1[n]吉田太郎[n]麻生太郎",
+  "en": ""
+ }
+]

@@ -16,4 +16,8 @@ One line each: the reference file it belongs in, then the fact.
 - platform-nds.md: ndspy's code compressor gave retail-size output for ARM9 and all 25 overlays, but other bytes: Nintendo's packer leaves garbage in the footer padding. Keep the dump's bytes for sections nobody edited, and prove the compressor by booting a ROM with everything recompressed.
 - pipeline.md: a pytest failure whose traceback holds an `NintendoDSRom` spends about 20 s printing 64 MB; use `--tb=short`.
 - emulator-qa.md: a DS game can seed its random numbers from the clock, and DeSmuME uses the host's: a warp that passed once may fail the next run. Repeat luck-based scenes about 6 times with staggered starts, pin the outcome (turn limit, goal), and leave score or rank bytes out of the proof.
+- pipeline.md: test the coverage scan's own sensitivity: run it with no known ranges and count how many extracted strings it finds. Ours found 1,102 of 1,133; the rest were 1-2 kana words and strings without kana, which need the pointer route.
+- pipeline.md: a kana filter in the string finder skips real strings that hold only kanji, `×` or full-width letters (夜, `×%d`, `Ｘ%d`: 20 here). List every pointed string it rejects and sort them by hand once.
+- pipeline.md: character speech endings (かも, ダス, かな) prove a guessed speaker opcode: count endings per speaker tag.
+- pipeline.md: one pytest process per test file, side by side, roughly halves the pre-commit check.
 - emulator-qa.md: a menu that ignores taps can be an empty shop. Look for the game's own "nothing in stock" check and set the unlock flags it names, not only money and items.

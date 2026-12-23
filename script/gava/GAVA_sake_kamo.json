@@ -1,0 +1,90 @@
+[
+ {
+  "id": "GAVA_sake_kamo:0007",
+  "speaker": "Kamo",
+  "label": "ak0000",
+  "box": "message",
+  "jp": "あたまになにかとまったかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sake_kamo:001D",
+  "speaker": "Kamo",
+  "label": "ak0001",
+  "box": "message",
+  "jp": "きょうは[n]けのちょうしが[n]いいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sake_kamo:0037",
+  "speaker": "Kamo",
+  "label": "ak0002",
+  "box": "message",
+  "jp": "なにかがのびたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sake_kamo:0049",
+  "speaker": "Kamo",
+  "label": "ak0003",
+  "box": "message",
+  "jp": "それをひっぱっても[n]たべられないかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sake_kamo:0064",
+  "speaker": "Kamo",
+  "label": "ak0004",
+  "box": "message",
+  "jp": "そこは[n]まいにちトリートメント[n]しているかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sake_kamo:0083",
+  "speaker": "Kamo",
+  "label": "ak0005",
+  "box": "message",
+  "jp": "あそんでいるかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sake_kamo:0094",
+  "speaker": "Kamo",
+  "label": "ak0006",
+  "box": "message",
+  "jp": "よんだかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sake_kamo:00A2",
+  "speaker": "Kamo",
+  "label": "ak0007",
+  "box": "message",
+  "jp": "スキンシップかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sake_kamo:00B3",
+  "speaker": "Kamo",
+  "label": "ak0008",
+  "box": "message",
+  "jp": "きょうの[n]ヘアスタイルは[n]まあまあかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sake_kamo:00CF",
+  "speaker": "Kamo",
+  "label": "ak0009",
+  "box": "message",
+  "jp": "ももっ？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sake_kamo:00DB",
+  "speaker": "Kamo",
+  "label": "ak0010",
+  "box": "message",
+  "jp": "きょうのヘアスタイルは[n]かんぺきかも。",
+  "en": ""
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "id": "GAVA_mg_ho:0006",
+  "speaker": "Kana",
+  "label": "af_ho",
+  "box": "message",
+  "jp": "ホットケーキ、[n]おいしそうかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_ho:0017",
+  "speaker": "Dasu",
+  "label": "af_ho",
+  "box": "message",
+  "jp": "そうダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_ho:001E",
+  "speaker": "Dasu",
+  "label": "af_ho",
+  "box": "message",
+  "jp": "ホットケーキは[n]おちゃのじかんに[n]ピッタリダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_ho:0038",
+  "speaker": "Kana",
+  "label": "af_ho",
+  "box": "message",
+  "jp": "こんど、[n]おちゃかいをしたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_ho:004A",
+  "speaker": "Dasu",
+  "label": "af_ho",
+  "box": "message",
+  "jp": "いいダスね。[n]ガーデンパーティは[n]どうダス？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_ho:0061",
+  "speaker": "Dasu",
+  "label": "af_ho",
+  "box": "message",
+  "jp": "ガーデンようのコンロが[n]あるから…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_ho:0073",
+  "speaker": "Dasu",
+  "label": "af_ho",
+  "box": "message",
+  "jp": "そとでホットケーキが[n]やけるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_ho:0085",
+  "speaker": "Kana",
+  "label": "af_ho",
+  "box": "message",
+  "jp": "ガーデンパーティ[n]したいかな。[n]たのしみかな！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_ho:009D",
+  "speaker": "narrator",
+  "label": "af_ho",
+  "box": "message",
+  "jp": "ゲームの[n]「ホットケーキづくり」が[n]あそべるようになったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_ho:00BC",
+  "speaker": "narrator",
+  "label": "af_ho",
+  "box": "message",
+  "jp": "メニューの「ゲーム」から[n]「ホットケーキづくり」を[n]えらんであそんでね。",
+  "en": ""
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "id": "GAVA_satu_no:0009",
+  "speaker": "No",
+  "label": "stut_no1",
+  "box": "message",
+  "jp": "「メニュー」から「うえる」を[n]えらぶと、たねをうえる[n]ことができるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_no:002D",
+  "speaker": "No",
+  "label": "stut_no1",
+  "box": "message",
+  "jp": "たねをうえるがめんで…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_no:0039",
+  "speaker": "No",
+  "label": "stut_no1",
+  "box": "message",
+  "jp": "うえたしょくぶつを、[n]はたけのべつのばしょに[n]うごかすこともできるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_no:0066",
+  "speaker": "No",
+  "label": "stut_no2",
+  "box": "message",
+  "jp": "きをおくにうえて、[n]くさをてまえにうえると[n]みやすいはたけになるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_no:009C",
+  "speaker": "No",
+  "label": "st4000",
+  "box": "message",
+  "jp": "げんきにそだってほしいの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_no:00B2",
+  "speaker": "No",
+  "label": "st4001",
+  "box": "message",
+  "jp": "ときどきこうして[n]ざっそうをとるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_no:00CC",
+  "speaker": "No",
+  "label": "st4002",
+  "box": "message",
+  "jp": "はたけのつちは[n]しっとりしているの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_no:00EF",
+  "speaker": "No",
+  "label": "atf17_000",
+  "box": "message",
+  "jp": "つちがいいにおいなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_no:00FB",
+  "speaker": "Na",
+  "label": "atf17_000",
+  "box": "message",
+  "jp": "なの～♪",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_no:010A",
+  "speaker": "No",
+  "label": "atf17_001",
+  "box": "message",
+  "jp": "かもとおでかけなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_no:0115",
+  "speaker": "Na",
+  "label": "atf17_001",
+  "box": "message",
+  "jp": "たのしいの～。",
+  "en": ""
+ }
+]

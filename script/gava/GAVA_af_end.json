@@ -1,0 +1,170 @@
+[
+ {
+  "id": "GAVA_af_end:0016",
+  "speaker": "narrator",
+  "label": "af_end01",
+  "box": "message",
+  "jp": "かものはしかも。[n]たちはいない…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_af_end:0028",
+  "speaker": "narrator",
+  "label": "af_end01",
+  "box": "message",
+  "jp": "けれど…[n]あっ！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_af_end:0031",
+  "speaker": "narrator",
+  "label": "af_end01",
+  "box": "message",
+  "jp": "へやのすみにメロンパンの[n]けいたいストラップが[n]おちていたよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_af_end:0051",
+  "speaker": "narrator",
+  "label": "af_end01",
+  "box": "message",
+  "jp": "かものはしかも。の[n]おとしものみたい。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_af_end:0065",
+  "speaker": "narrator",
+  "label": "af_end01",
+  "box": "message",
+  "jp": "…もしかしたら[n]おとしものにきづいて[n]とりにくるかも…？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_af_end:008B",
+  "speaker": "narrator",
+  "label": "af_end02",
+  "box": "message",
+  "jp": "おとしものに[n]まだきづいて[n]いないのかな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_af_end:00A1",
+  "speaker": "narrator",
+  "label": "af_end02",
+  "box": "message",
+  "jp": "だけどおきにいりの[n]ストラップだから[n]きっともどってくるはず…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_af_end:00CB",
+  "speaker": "Kamo",
+  "label": "af_end03",
+  "box": "message",
+  "jp": "もももっ？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_af_end:00D1",
+  "speaker": "Kamo",
+  "label": "af_end03",
+  "box": "message",
+  "jp": "よかった、[n]またあえたかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_af_end:00E0",
+  "speaker": "Kamo",
+  "label": "af_end03",
+  "box": "message",
+  "jp": "…メロンパンストラップ？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_af_end:00ED",
+  "speaker": "Kamo",
+  "label": "af_end03",
+  "box": "message",
+  "jp": "ひろってくれてありがとかも。[n]おとしてたなんて[n]きづかなかったかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_af_end:0110",
+  "speaker": "Kamo",
+  "label": "af_end03",
+  "box": "message",
+  "jp": "それより…[n]またあいたくて[n]もどってきたかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_af_end:0128",
+  "speaker": "Dasu",
+  "label": "af_end03",
+  "box": "message",
+  "jp": "このにもつダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_af_end:0132",
+  "speaker": "Dasu",
+  "label": "af_end03",
+  "box": "message",
+  "jp": "[n]…じつは、たびにでるのを[n]やめたんダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_af_end:0148",
+  "speaker": "Dasu",
+  "label": "af_end03",
+  "box": "message",
+  "jp": "とちゅうで、[n]みんながもどりたいと[n]いいはじめたダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_af_end:0165",
+  "speaker": "Na",
+  "label": "af_end03",
+  "box": "message",
+  "jp": "$001と、[n]もっといっしょにいたいの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_af_end:017B",
+  "speaker": "No",
+  "label": "af_end03",
+  "box": "message",
+  "jp": "そうなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_af_end:0182",
+  "speaker": "Kana",
+  "label": "af_end03",
+  "box": "message",
+  "jp": "かなも、ここにいたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_af_end:0190",
+  "speaker": "Kamo",
+  "label": "af_end03",
+  "box": "message",
+  "jp": "もっといっしょに[n]あそぶかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_af_end:01A0",
+  "speaker": "Dasu",
+  "label": "af_end03",
+  "box": "message",
+  "jp": "どうかんダス。[n]…というわけで…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_af_end:01B1",
+  "speaker": "Kamo",
+  "label": "af_end03",
+  "box": "message",
+  "jp": "これからも[n]よろしくかも。",
+  "en": ""
+ }
+]

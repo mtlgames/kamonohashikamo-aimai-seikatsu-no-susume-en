@@ -1,0 +1,210 @@
+[
+ {
+  "id": "GAVA_sana_kamo:0007",
+  "speaker": "Kamo",
+  "label": "an0000",
+  "box": "message",
+  "jp": "くすぐったいかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:0018",
+  "speaker": "Kamo",
+  "label": "an0001",
+  "box": "message",
+  "jp": "てれるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:0026",
+  "speaker": "Kamo",
+  "label": "an0002",
+  "box": "message",
+  "jp": "なでられたかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:0036",
+  "speaker": "Kamo",
+  "label": "an0003",
+  "box": "message",
+  "jp": "きもちいいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:0046",
+  "speaker": "Kamo",
+  "label": "an0004",
+  "box": "message",
+  "jp": "もうすこしみぎを[n]なでてほしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:0060",
+  "speaker": "Kamo",
+  "label": "an0005",
+  "box": "message",
+  "jp": "ずっとなでられて[n]いたいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:0077",
+  "speaker": "Kamo",
+  "label": "an0006",
+  "box": "message",
+  "jp": "しあわせかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:0086",
+  "speaker": "Kamo",
+  "label": "an0007",
+  "box": "message",
+  "jp": "なでかたに[n]キラリとひかるものを[n]かんじるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:00A6",
+  "speaker": "Kamo",
+  "label": "an0008",
+  "box": "message",
+  "jp": "ごきげんかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:00B5",
+  "speaker": "Kamo",
+  "label": "an0009",
+  "box": "message",
+  "jp": "なでるのは[n]いいことかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:00CA",
+  "speaker": "Kamo",
+  "label": "an0010",
+  "box": "message",
+  "jp": "もっとなでても[n]ＯＫかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:00DF",
+  "speaker": "Kamo",
+  "label": "an0011",
+  "box": "message",
+  "jp": "ありがとかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:00EE",
+  "speaker": "Kamo",
+  "label": "an0012",
+  "box": "message",
+  "jp": "うれしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:00FD",
+  "speaker": "Kamo",
+  "label": "an0013",
+  "box": "message",
+  "jp": "ほんじつの[n]なでうらないを[n]するかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:011A",
+  "speaker": "Kamo",
+  "label": "an0013_1",
+  "box": "message",
+  "jp": "じょうねつてきな[n]なでかたをする[n]$001には…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:0133",
+  "speaker": "Kamo",
+  "label": "an0013_1",
+  "box": "message",
+  "jp": "おもわぬこううんが[n]やってくるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:014F",
+  "speaker": "Kamo",
+  "label": "an0013_2",
+  "box": "message",
+  "jp": "やさしい[n]なでかたをする[n]$001は…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:0163",
+  "speaker": "Kamo",
+  "label": "an0013_2",
+  "box": "message",
+  "jp": "ともだちと[n]もっとなかよくなれるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:0180",
+  "speaker": "Kamo",
+  "label": "an0013_3",
+  "box": "message",
+  "jp": "こせいてきな[n]なでかたをする[n]$001は…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:0196",
+  "speaker": "Kamo",
+  "label": "an0013_3",
+  "box": "message",
+  "jp": "あたらしいことに[n]チャレンジすると[n]いいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:01B7",
+  "speaker": "Kamo",
+  "label": "an0013_4",
+  "box": "message",
+  "jp": "いいかんじの[n]なでかたをする[n]$001には…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:01CE",
+  "speaker": "Kamo",
+  "label": "an0013_4",
+  "box": "message",
+  "jp": "いっぱいポイントを[n]あげるかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:01E6",
+  "speaker": "Kamo",
+  "label": "an0014",
+  "box": "message",
+  "jp": "いまのなでかたは[n]さいこうかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:01FE",
+  "speaker": "Kamo",
+  "label": "an0015",
+  "box": "message",
+  "jp": "きゅうきょくの[n]なでかたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:0215",
+  "speaker": "Kamo",
+  "label": "an0016",
+  "box": "message",
+  "jp": "なでられるのは[n]すきかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_sana_kamo:022A",
+  "speaker": "Kamo",
+  "label": "an0017",
+  "box": "message",
+  "jp": "なでられると[n]しっぽがゆれるかも。",
+  "en": ""
+ }
+]

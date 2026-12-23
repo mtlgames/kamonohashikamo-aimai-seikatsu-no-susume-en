@@ -1,0 +1,82 @@
+[
+ {
+  "id": "GAVA_mg_to:0006",
+  "speaker": "Na",
+  "label": "af_to",
+  "box": "message",
+  "jp": "トーストのにおいが[n]するの～！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_to:0016",
+  "speaker": "No",
+  "label": "af_to",
+  "box": "message",
+  "jp": "ほんじつのおすすめの[n]じつりょくなの～！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_to:002B",
+  "speaker": "Na",
+  "label": "af_to",
+  "box": "message",
+  "jp": "ダスのじつりょくじゃ[n]ないの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_to:003B",
+  "speaker": "No",
+  "label": "af_to",
+  "box": "message",
+  "jp": "やっぱりダスの[n]じつりょくなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_to:004D",
+  "speaker": "Dasu",
+  "label": "af_to",
+  "box": "message",
+  "jp": "ほんじつのおすすめは[n]イーストだったダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_to:0063",
+  "speaker": "Dasu",
+  "label": "af_to",
+  "box": "message",
+  "jp": "だから、そとはカリッと、[n]なかはもっちりとした[n]トーストにしてみたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_to:0088",
+  "speaker": "Na",
+  "label": "af_to",
+  "box": "message",
+  "jp": "もっちりトースト[n]たくさんつくるの～！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_to:009C",
+  "speaker": "No",
+  "label": "af_to",
+  "box": "message",
+  "jp": "なのもてつだうの～！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_to:00A7",
+  "speaker": "narrator",
+  "label": "af_to",
+  "box": "message",
+  "jp": "「トーストゲーム」が[n]あそべるようになったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_to:00BF",
+  "speaker": "narrator",
+  "label": "af_to",
+  "box": "message",
+  "jp": "メニューの「ゲーム」から[n]「トーストゲーム」を[n]えらんであそんでね。",
+  "en": ""
+ }
+]

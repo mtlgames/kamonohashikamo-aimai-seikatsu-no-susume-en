@@ -1,0 +1,66 @@
+[
+ {
+  "id": "GAVA_mg_om:0006",
+  "speaker": "Kamo",
+  "label": "af_om",
+  "box": "message",
+  "jp": "…いいにおいがするかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_om:0013",
+  "speaker": "Dasu",
+  "label": "af_om",
+  "box": "message",
+  "jp": "びっくりしたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_om:001D",
+  "speaker": "Kamo",
+  "label": "af_om",
+  "box": "message",
+  "jp": "おむすびのにおいかも。[n]たべたいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_om:0031",
+  "speaker": "Dasu",
+  "label": "af_om",
+  "box": "message",
+  "jp": "いいダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_om:0038",
+  "speaker": "Dasu",
+  "label": "af_om",
+  "box": "message",
+  "jp": "じゃあ、いまからつくる[n]おむすびのなかに、なにが[n]はいっているかをあてたら…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_om:005F",
+  "speaker": "Dasu",
+  "label": "af_om",
+  "box": "message",
+  "jp": "そのおむすびを[n]あげるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_om:006E",
+  "speaker": "narrator",
+  "label": "af_om",
+  "box": "message",
+  "jp": "ゲームの[n]「おむすびそろえ」が[n]あそべるようになったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_om:008B",
+  "speaker": "narrator",
+  "label": "af_om",
+  "box": "message",
+  "jp": "メニューの「ゲーム」から[n]「おむすびそろえ」を[n]えらんであそんでね。",
+  "en": ""
+ }
+]

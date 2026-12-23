@@ -1,0 +1,1938 @@
+[
+ {
+  "id": "GAVA_aitu_kana:000A",
+  "speaker": "Kana",
+  "label": "tut_kana1",
+  "box": "message",
+  "jp": "いえのまえで[n]まきものを[n]みつけたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:001F",
+  "speaker": "Kana",
+  "label": "tut_kana1",
+  "box": "message",
+  "jp": "まきものには[n]こうかかれていたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0032",
+  "speaker": "Kana",
+  "label": "tut_kana1",
+  "box": "message",
+  "jp": "メニューをひらかずに[n]じゅうじボタンの[n]みぎかひだりをおすと…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0052",
+  "speaker": "Kana",
+  "label": "tut_kana1",
+  "box": "message",
+  "jp": "「カーソル」がでて、[n]ちかよりたいあいてを[n]さししめすだろう。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0072",
+  "speaker": "Kana",
+  "label": "tut_kana1",
+  "box": "message",
+  "jp": "そのとき、うえがめんに[n]ちかよりたいあいての[n]えがでて…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:008F",
+  "speaker": "Kana",
+  "label": "tut_kana1",
+  "box": "message",
+  "jp": "Ａボタンをおすことで[n]そのあいてに[n]ちかよれるだろう。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:00AB",
+  "speaker": "Kana",
+  "label": "tut_kana1",
+  "box": "message",
+  "jp": "ちかよったあいてと[n]かいわするには[n]Ａボタンをつかうべし。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:00C9",
+  "speaker": "Kana",
+  "label": "tut_kana1",
+  "box": "message",
+  "jp": "…まきもののことばは[n]むずかしくて[n]よくわからないかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:00E6",
+  "speaker": "Kana",
+  "label": "tut_kana1",
+  "box": "message",
+  "jp": "ほかのみんなのはなしも[n]きいてほしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:00FC",
+  "speaker": "Kana",
+  "label": "tut_kana1",
+  "box": "message",
+  "jp": "みぎうえの「ズーム」を[n]タッチして、へやぜんたいを[n]みると…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:011B",
+  "speaker": "Kana",
+  "label": "tut_kana1",
+  "box": "message",
+  "jp": "みんなをさがしやすいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0133",
+  "speaker": "Kana",
+  "label": "tut_kana2",
+  "box": "message",
+  "jp": "まきものにかいてあったことを[n]またききたいかな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:014C",
+  "speaker": "choice",
+  "label": "tut_kana2",
+  "box": "choice",
+  "jp": "はい",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:014F",
+  "speaker": "choice",
+  "label": "tut_kana2",
+  "box": "choice",
+  "jp": "いいえ",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0161",
+  "speaker": "Kana",
+  "label": "tut_kana2_yes",
+  "box": "message",
+  "jp": "かいどく[n]できるかな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:017A",
+  "speaker": "Kana",
+  "label": "tut_kana2_no",
+  "box": "message",
+  "jp": "まきもののだいめいは[n]「べんりなボタンそうさ」[n]だったかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0199",
+  "speaker": "Kana",
+  "label": "tut_kana2_no",
+  "box": "message",
+  "jp": "でんせつのメロンパンと[n]かんけいがあるかは、[n]よくわからないかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:01C5",
+  "speaker": "Kana",
+  "label": "tut_kana3",
+  "box": "message",
+  "jp": "さっき、かもがおなかを[n]ならしていたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:01E5",
+  "speaker": "Kana",
+  "label": "tut_kana4",
+  "box": "message",
+  "jp": "さっき、かもに[n]かじられたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:01F6",
+  "speaker": "Kana",
+  "label": "tut_kana4",
+  "box": "message",
+  "jp": "かながおむすびに[n]みえたらしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0213",
+  "speaker": "Kana",
+  "label": "tut_kana5",
+  "box": "message",
+  "jp": "かもはねぼけたり[n]おなかがすくと[n]かなにかじりつくかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0230",
+  "speaker": "Kana",
+  "label": "tut_kana5",
+  "box": "message",
+  "jp": "でも、いまなら[n]だいじょうぶかな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0265",
+  "speaker": "Kana",
+  "label": "ap_kana_hint1",
+  "box": "message",
+  "jp": "はたけのおせわは[n]うまくいってるかな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0279",
+  "speaker": "Kana",
+  "label": "ap_kana_hint1",
+  "box": "message",
+  "jp": "かなは、りんごを[n]そだてたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:028B",
+  "speaker": "Kana",
+  "label": "ap_kana_hint1",
+  "box": "message",
+  "jp": "てづくりのりんごで[n]アップルパイをつくったら[n]すごくおいしいとおもうかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:02CA",
+  "speaker": "Kana",
+  "label": "word_20",
+  "box": "message",
+  "jp": "$103って[n]いちどきいたら[n]わすれられないことばかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:02EF",
+  "speaker": "Kana",
+  "label": "word_21",
+  "box": "message",
+  "jp": "$503～！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:02F6",
+  "speaker": "Kana",
+  "label": "word_21",
+  "box": "message",
+  "jp": "…はっ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:02FB",
+  "speaker": "Kana",
+  "label": "word_21",
+  "box": "message",
+  "jp": "み、みたかな？[n]いまのは[n]なんでもないかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0312",
+  "speaker": "Kana",
+  "label": "word_21",
+  "box": "message",
+  "jp": "…ちょっとやってみたく[n]なっただけかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:032F",
+  "speaker": "Kana",
+  "label": "word_17",
+  "box": "message",
+  "jp": "$001は[n]$105が[n]すきなのかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:034B",
+  "speaker": "Kana",
+  "label": "word_18",
+  "box": "message",
+  "jp": "かなはダスとひとばんならんで[n]$105をかおうとした[n]けど、うりきれちゃったかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:037D",
+  "speaker": "Kana",
+  "label": "word_19",
+  "box": "message",
+  "jp": "$105は[n]めずらしいアイデアの[n]しょうひんかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:03A0",
+  "speaker": "Kana",
+  "label": "word_q03",
+  "box": "message",
+  "jp": "$001は[n]こわいものってあるかな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:03B3",
+  "speaker": "Kana",
+  "label": "word_q03",
+  "box": "message",
+  "jp": "それはかなも[n]こわいとおもうかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:03CE",
+  "speaker": "Kana",
+  "label": "kowai_no",
+  "box": "message",
+  "jp": "ざんねんかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:03DE",
+  "speaker": "Kana",
+  "label": "word_14",
+  "box": "message",
+  "jp": "$303は[n]どうしてこんなに[n]こわいのかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:03FD",
+  "speaker": "Kana",
+  "label": "word_15",
+  "box": "message",
+  "jp": "$303がまどから[n]はいりこんでくる[n]ゆめをみたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0421",
+  "speaker": "Kana",
+  "label": "word_16",
+  "box": "message",
+  "jp": "$102と[n]$303は[n]どっちがつよいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0441",
+  "speaker": "Kana",
+  "label": "word_q01",
+  "box": "message",
+  "jp": "$001のすきないろを[n]おしえてほしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0458",
+  "speaker": "Kana",
+  "label": "word_q01",
+  "box": "message",
+  "jp": "$302…。[n]$001らしい[n]いろかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0479",
+  "speaker": "Kana",
+  "label": "word_q01_no",
+  "box": "message",
+  "jp": "$001のことを[n]しりたいかな。[n]だからおしえてほしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:04A1",
+  "speaker": "Kana",
+  "label": "word_q02",
+  "box": "message",
+  "jp": "$001の[n]しゅみはなにかな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:04B1",
+  "speaker": "Kana",
+  "label": "word_q02",
+  "box": "message",
+  "jp": "それはなにかな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:04BA",
+  "speaker": "choice",
+  "label": "word_q02",
+  "box": "choice",
+  "jp": "スポーツ",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:04BF",
+  "speaker": "choice",
+  "label": "word_q02",
+  "box": "choice",
+  "jp": "ものあつめ",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:04C5",
+  "speaker": "choice",
+  "label": "word_q02",
+  "box": "choice",
+  "jp": "それいがい",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:04D7",
+  "speaker": "Kana",
+  "label": "word_q02_no",
+  "box": "message",
+  "jp": "$001のことを[n]しりたいから[n]おしえてほしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:04FD",
+  "speaker": "Kana",
+  "label": "word_q02_a",
+  "box": "message",
+  "jp": "けんこうてきかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0512",
+  "speaker": "Kana",
+  "label": "word_q02_b",
+  "box": "message",
+  "jp": "かなも[n]デコメモのシールを[n]あつめているかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0535",
+  "speaker": "Kana",
+  "label": "word_q02_c",
+  "box": "message",
+  "jp": "いろんなしゅみが[n]あるかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:054C",
+  "speaker": "Kana",
+  "label": "word_09",
+  "box": "message",
+  "jp": "きょうはやることがなくて[n]たいくつかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0561",
+  "speaker": "Kana",
+  "label": "word_09",
+  "box": "message",
+  "jp": "$001の[n]$301のはなしを[n]きかせてほしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0589",
+  "speaker": "Kana",
+  "label": "syumi_sports",
+  "box": "message",
+  "jp": "$001といっしょに[n]$301をしたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:05AC",
+  "speaker": "Kana",
+  "label": "syumi_atume",
+  "box": "message",
+  "jp": "$001の[n]$301コレクションを[n]みせてほしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:05D0",
+  "speaker": "Kana",
+  "label": "word_10",
+  "box": "message",
+  "jp": "$301は[n]いいしゅみかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:05E7",
+  "speaker": "Kana",
+  "label": "word_11",
+  "box": "message",
+  "jp": "いちにちじゅう[n]$301を[n]してみたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0606",
+  "speaker": "Kana",
+  "label": "word_12",
+  "box": "message",
+  "jp": "かもから、$001の[n]とくいわざの[n]ことをきいたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0622",
+  "speaker": "Kana",
+  "label": "word_12",
+  "box": "message",
+  "jp": "きけんなめにあったときに[n]やってみたいから…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:063A",
+  "speaker": "Kana",
+  "label": "word_12",
+  "box": "message",
+  "jp": "その$104のコツを[n]おしえてほしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0658",
+  "speaker": "Kana",
+  "label": "word_13",
+  "box": "message",
+  "jp": "ねぼけたかもに[n]かじられそうになったら[n]$104をしようかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0680",
+  "speaker": "Kana",
+  "label": "word_00",
+  "box": "message",
+  "jp": "ダスが、$203の[n]おいしいつくりかたを[n]けんきゅうしていたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:06AA",
+  "speaker": "Kana",
+  "label": "word_01",
+  "box": "message",
+  "jp": "かなはりんごがすきだから[n]いろいろないろの[n]りんごをたべてみたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:06CE",
+  "speaker": "Kana",
+  "label": "word_01",
+  "box": "message",
+  "jp": "$302のりんごも[n]たべたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:06E8",
+  "speaker": "Kana",
+  "label": "word_02",
+  "box": "message",
+  "jp": "かものとっておきの[n]ふくのいろは[n]$302かな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0709",
+  "speaker": "Kana",
+  "label": "word_03",
+  "box": "message",
+  "jp": "の～が、$001の[n]すきなひとは$502[n]だっていってたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0729",
+  "speaker": "Kana",
+  "label": "word_03",
+  "box": "message",
+  "jp": "の～は、ひみつのはなしって[n]いってたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0747",
+  "speaker": "Kana",
+  "label": "word_04",
+  "box": "message",
+  "jp": "$502の[n]どんなところが[n]すきなのかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0765",
+  "speaker": "Kana",
+  "label": "word_05",
+  "box": "message",
+  "jp": "$502は[n]きっとすてきなひとかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:07B1",
+  "speaker": "Kana",
+  "label": "sealp_01",
+  "box": "message",
+  "jp": "$001が[n]すきそうなシールが[n]ここにあるかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:07CA",
+  "speaker": "Kana",
+  "label": "sealp_01",
+  "box": "message",
+  "jp": "よかったら[n]あげるかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:07D7",
+  "speaker": "narrator",
+  "label": "sealp_01",
+  "box": "message",
+  "jp": "はりねずみかな。から[n]まんぷくかなシールを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:07FD",
+  "speaker": "narrator",
+  "label": "sealp_02",
+  "box": "message",
+  "jp": "はりねずみかな。から[n]ダンスかなシールを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0822",
+  "speaker": "Kana",
+  "label": "sealp_03",
+  "box": "message",
+  "jp": "$001が[n]すきそうなシールを[n]みつけたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:083A",
+  "speaker": "Kana",
+  "label": "sealp_03",
+  "box": "message",
+  "jp": "いつもあそんでくれる[n]おれいに[n]プレゼントしたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0856",
+  "speaker": "narrator",
+  "label": "sealp_03",
+  "box": "message",
+  "jp": "はりねずみかな。から[n]りんごかなシールを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:087B",
+  "speaker": "narrator",
+  "label": "sealp_04",
+  "box": "message",
+  "jp": "はりねずみかな。から[n]サンタかなシールを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:08A0",
+  "speaker": "Kana",
+  "label": "sealp_05",
+  "box": "message",
+  "jp": "$001のことが[n]だいすきかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:08B1",
+  "speaker": "Kana",
+  "label": "sealp_05",
+  "box": "message",
+  "jp": "だからこの[n]たいせつなシールを[n]あげたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:08C9",
+  "speaker": "narrator",
+  "label": "sealp_05",
+  "box": "message",
+  "jp": "はりねずみかな。から[n]キラキラかなシールを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:08EE",
+  "speaker": "narrator",
+  "label": "seal_no",
+  "box": "message",
+  "jp": "だけどこのシールは[n]もうもっているから[n]うけとれなかったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0915",
+  "speaker": "Kana",
+  "label": "word_07",
+  "box": "message",
+  "jp": "ダスのりょうりレシピに[n]$101ってかいて[n]あったかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0932",
+  "speaker": "Kana",
+  "label": "word_07",
+  "box": "message",
+  "jp": "かもがねごとで[n]なんどもいってたから、きっと[n]あたらしいりょうりかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0956",
+  "speaker": "Kana",
+  "label": "word_07",
+  "box": "message",
+  "jp": "でも、つくりかたが[n]わからなくて[n]ダスはなやんでいたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:097C",
+  "speaker": "Kana",
+  "label": "word_08",
+  "box": "message",
+  "jp": "ダスがこっかいとしょかんで[n]$101について[n]しらべるっていってたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:09AD",
+  "speaker": "Kana",
+  "label": "day_suzeme4",
+  "box": "message",
+  "jp": "$403は[n]いっしょうけんめい[n]とぼうとしてたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:09D4",
+  "speaker": "Kana",
+  "label": "day_suzeme6",
+  "box": "message",
+  "jp": "かなもこっそり[n]ようすをみにいってたかな。[n]よかったかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0A14",
+  "speaker": "Kana",
+  "label": "birthday_00",
+  "box": "message",
+  "jp": "きょうはいいひかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0A2B",
+  "speaker": "Kana",
+  "label": "birthday_01",
+  "box": "message",
+  "jp": "たんじょうび[n]おめでとうかな～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0A3C",
+  "speaker": "Kana",
+  "label": "birthday_01",
+  "box": "message",
+  "jp": "これからも[n]よろしくかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0A56",
+  "speaker": "Kana",
+  "label": "birthday_02",
+  "box": "message",
+  "jp": "$502も[n]きっとおめでとうって[n]おもってるかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0A85",
+  "speaker": "Kana",
+  "label": "mother_00",
+  "box": "message",
+  "jp": "な～との～は[n]かものことを、[n]おかんだとおもっているかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0AAD",
+  "speaker": "Kana",
+  "label": "mother_01",
+  "box": "message",
+  "jp": "おかんっていうのは[n]おかあさんって[n]いみかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0ADA",
+  "speaker": "Kana",
+  "label": "seijin_00",
+  "box": "message",
+  "jp": "おとなになるのは[n]いいことかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0AF5",
+  "speaker": "Kana",
+  "label": "seijin_01",
+  "box": "message",
+  "jp": "おめでたいひかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0B0E",
+  "speaker": "Kana",
+  "label": "umi_00",
+  "box": "message",
+  "jp": "うみはなみのおとが[n]きもちいいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0B28",
+  "speaker": "Kana",
+  "label": "umi_01",
+  "box": "message",
+  "jp": "うみでかいがらをさがすと[n]たのしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0B50",
+  "speaker": "Kana",
+  "label": "taiku_00",
+  "box": "message",
+  "jp": "ダスは、かなをあたまにのせて[n]あるいてくれるから、[n]きっとたいりょくがあるかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0B82",
+  "speaker": "Kana",
+  "label": "taiku_01",
+  "box": "message",
+  "jp": "みんなでうんどうかいを[n]したら、はしるのは[n]だれがはやいかな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0BB9",
+  "speaker": "Kana",
+  "label": "newyear_00",
+  "box": "message",
+  "jp": "あけまして[n]おめでとうかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0BD3",
+  "speaker": "Kana",
+  "label": "newyear_01",
+  "box": "message",
+  "jp": "おしょうがつは[n]こたつかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0BF9",
+  "speaker": "Kana",
+  "label": "setubun_00",
+  "box": "message",
+  "jp": "まめがゆかに[n]ちらばっているかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0C16",
+  "speaker": "Kana",
+  "label": "setubun_01",
+  "box": "message",
+  "jp": "ふくはうちかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0C2C",
+  "speaker": "Kana",
+  "label": "setubun_susi",
+  "box": "message",
+  "jp": "いくらのおすしを[n]ありがとうかな～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0C3F",
+  "speaker": "Kana",
+  "label": "setubun_susi",
+  "box": "message",
+  "jp": "すごくぷちぷちして[n]おいしかったかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0C6E",
+  "speaker": "Kana",
+  "label": "barentain_01",
+  "box": "message",
+  "jp": "バレンタインには[n]ダスがチョコを[n]つくってくれるかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0C99",
+  "speaker": "Kana",
+  "label": "barentain_orei",
+  "box": "message",
+  "jp": "チョコをありがとうかな。[n]ふわっととろけて[n]おいしかったかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0CC2",
+  "speaker": "Kana",
+  "label": "day_hina",
+  "box": "message",
+  "jp": "ダスがてづくりの[n]ひなあられを[n]つくったかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0CE3",
+  "speaker": "Kana",
+  "label": "hina_boy",
+  "box": "message",
+  "jp": "きょうはおんなのこの[n]おいわいだから…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0CF7",
+  "speaker": "Kana",
+  "label": "hina_boy",
+  "box": "message",
+  "jp": "５がつ５かになったら[n]$001のおいわいを[n]するかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0D26",
+  "speaker": "Kana",
+  "label": "white_00",
+  "box": "message",
+  "jp": "きょうはホワイトデーかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0D3D",
+  "speaker": "Kana",
+  "label": "white_01",
+  "box": "message",
+  "jp": "ホワイトデーは[n]バレンタインのおかえしに…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0D53",
+  "speaker": "Kana",
+  "label": "white_01",
+  "box": "message",
+  "jp": "すきなひとに[n]おかしをあげるひかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0D71",
+  "speaker": "Kana",
+  "label": "white_orei",
+  "box": "message",
+  "jp": "かながだいすきな[n]おかしをプレゼントするかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0D89",
+  "speaker": "narrator",
+  "label": "white_orei",
+  "box": "message",
+  "jp": "はりねずみかな。から[n]りんごメロンパンを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0DB3",
+  "speaker": "narrator",
+  "label": "white_orei_no",
+  "box": "message",
+  "jp": "はりねずみかな。が[n]りんごメロンパンをくれたけど[n]もうもてなかったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0DD7",
+  "speaker": "narrator",
+  "label": "white_orei_no",
+  "box": "message",
+  "jp": "きもちだけを[n]もらっておこう。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0DFA",
+  "speaker": "Kana",
+  "label": "april_00",
+  "box": "message",
+  "jp": "かなはウソをつくと[n]あかくなって[n]すぐにバレちゃうかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0E20",
+  "speaker": "Kana",
+  "label": "april_01",
+  "box": "message",
+  "jp": "きのう、かもが[n]ウソネタをひとばんじゅう[n]かんがえていたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0E55",
+  "speaker": "Kana",
+  "label": "kodomo_00",
+  "box": "message",
+  "jp": "ゴールデンウィークは[n]たくさんあそぶかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0E75",
+  "speaker": "Kana",
+  "label": "kodomo_01",
+  "box": "message",
+  "jp": "$001のおいわいを[n]するかな。[n]おめでとうかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0EB7",
+  "speaker": "Kana",
+  "label": "tanabata_00",
+  "box": "message",
+  "jp": "かなは、みんなとずっと[n]いっしょにいたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0EDB",
+  "speaker": "Kana",
+  "label": "tanabata_01",
+  "box": "message",
+  "jp": "ねがいごとは[n]いくつかいてもいいのかな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0EFC",
+  "speaker": "Kana",
+  "label": "tanabata_02",
+  "box": "message",
+  "jp": "$303が[n]こないようにって[n]おねがいするといいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0F35",
+  "speaker": "Kana",
+  "label": "natuyasumi_00",
+  "box": "message",
+  "jp": "ことしはいっぱい[n]プールにいったかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0F57",
+  "speaker": "Kana",
+  "label": "natuyasumi_01",
+  "box": "message",
+  "jp": "うみもビニールプールも[n]すきかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0F77",
+  "speaker": "Kana",
+  "label": "day_sitigosan",
+  "box": "message",
+  "jp": "しちごさんには[n]きものをきるかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0F9D",
+  "speaker": "Kana",
+  "label": "xmas_sppre",
+  "box": "message",
+  "jp": "$105は[n]ちょっといびつだけど[n]うけとってほしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0FC2",
+  "speaker": "Kana",
+  "label": "xmas_00",
+  "box": "message",
+  "jp": "きょうはパーティかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0FD6",
+  "speaker": "Kana",
+  "label": "xmas_01",
+  "box": "message",
+  "jp": "りんごケーキを[n]つくりたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:0FEF",
+  "speaker": "Kana",
+  "label": "xmas_02",
+  "box": "message",
+  "jp": "クリスマスは[n]まちじゅうが[n]キラキラしてるかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1010",
+  "speaker": "Kana",
+  "label": "xmas_03",
+  "box": "message",
+  "jp": "クリスマスは[n]みんなごきげんかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:103B",
+  "speaker": "Kana",
+  "label": "oomisoka_00",
+  "box": "message",
+  "jp": "ことしはいいとし[n]だったかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1057",
+  "speaker": "Kana",
+  "label": "oomisoka_01",
+  "box": "message",
+  "jp": "いっしょにテレビを[n]みたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1074",
+  "speaker": "Kana",
+  "label": "fuyu_a",
+  "box": "message",
+  "jp": "うちのなかは[n]ポカポカかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:108A",
+  "speaker": "Kana",
+  "label": "fuyu_b",
+  "box": "message",
+  "jp": "こたつのきせつかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:10A2",
+  "speaker": "Kana",
+  "label": "sakura_kafun",
+  "box": "message",
+  "jp": "あたたかいと[n]ねむくなるかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:10BE",
+  "speaker": "Kana",
+  "label": "haru_a",
+  "box": "message",
+  "jp": "はるはポカポカして[n]すきかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:10D5",
+  "speaker": "Kana",
+  "label": "haru_b",
+  "box": "message",
+  "jp": "タンポポのわたげを[n]とばしたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:10F4",
+  "speaker": "Kana",
+  "label": "natu_a",
+  "box": "message",
+  "jp": "あつくても[n]おなかをだして[n]ねたらだめかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1112",
+  "speaker": "Kana",
+  "label": "natu_b",
+  "box": "message",
+  "jp": "おまつりで[n]りんごあめをたべたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:112D",
+  "speaker": "Kana",
+  "label": "natu_c",
+  "box": "message",
+  "jp": "そとで、[n]アリのぎょうれつをみたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1141",
+  "speaker": "Kana",
+  "label": "natu_c",
+  "box": "message",
+  "jp": "どこにむかって[n]あるいてたのかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:115A",
+  "speaker": "Kana",
+  "label": "natu_d",
+  "box": "message",
+  "jp": "セミがなくと[n]なつらしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1171",
+  "speaker": "Kana",
+  "label": "natu_e",
+  "box": "message",
+  "jp": "なつのゆうぐれは[n]すずしくてきもちいいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:118C",
+  "speaker": "Kana",
+  "label": "aki",
+  "box": "message",
+  "jp": "どくしょのあきかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1201",
+  "speaker": "Kana",
+  "label": "kh0000",
+  "box": "message",
+  "jp": "おなかがすいたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1213",
+  "speaker": "Kana",
+  "label": "kh0001",
+  "box": "message",
+  "jp": "おなかペコペコかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1225",
+  "speaker": "Kana",
+  "label": "kh0002",
+  "box": "message",
+  "jp": "おなかとせなかが[n]くっつきそうかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:123F",
+  "speaker": "Kana",
+  "label": "kh0003",
+  "box": "message",
+  "jp": "おやつがほしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1251",
+  "speaker": "Kana",
+  "label": "kh0004",
+  "box": "message",
+  "jp": "…いま、[n]かなのおなかのおとが[n]きこえたかな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1270",
+  "speaker": "Kana",
+  "label": "kh0005",
+  "box": "message",
+  "jp": "なにかたべたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1288",
+  "speaker": "Kana",
+  "label": "ks0000",
+  "box": "message",
+  "jp": "さっき[n]フリーズしそうになったかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:12A2",
+  "speaker": "Kana",
+  "label": "ks0001",
+  "box": "message",
+  "jp": "ガガーンかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:12B8",
+  "speaker": "Kana",
+  "label": "ks0003",
+  "box": "message",
+  "jp": "いま、じんせいについて[n]かんがえているかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:12D6",
+  "speaker": "Kana",
+  "label": "ks0004",
+  "box": "message",
+  "jp": "びっくりしたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:12F4",
+  "speaker": "Kana",
+  "label": "kg0000",
+  "box": "message",
+  "jp": "たのしいきぶんかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:130D",
+  "speaker": "Kana",
+  "label": "kg0002",
+  "box": "message",
+  "jp": "ハッピーかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:131C",
+  "speaker": "Kana",
+  "label": "kg0003",
+  "box": "message",
+  "jp": "なんだか[n]わくわくするかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1332",
+  "speaker": "Kana",
+  "label": "kg0004",
+  "box": "message",
+  "jp": "$001とあえて[n]うれしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1367",
+  "speaker": "Kana",
+  "label": "kl0000",
+  "box": "message",
+  "jp": "ねむいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1375",
+  "speaker": "Kana",
+  "label": "kl0001",
+  "box": "message",
+  "jp": "ちょっとねむりたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1389",
+  "speaker": "Kana",
+  "label": "kl0002",
+  "box": "message",
+  "jp": "まくらがこいしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:139C",
+  "speaker": "Kana",
+  "label": "kl0003",
+  "box": "message",
+  "jp": "ねむくてへろへろかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:13AF",
+  "speaker": "Kana",
+  "label": "kl0004",
+  "box": "message",
+  "jp": "おやすみ[n]したいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:13DB",
+  "speaker": "Kana",
+  "label": "tma2000",
+  "box": "message",
+  "jp": "おはようかな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:13EB",
+  "speaker": "Kana",
+  "label": "tma2001",
+  "box": "message",
+  "jp": "いいめざめかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:13FC",
+  "speaker": "Kana",
+  "label": "tma2002",
+  "box": "message",
+  "jp": "グッドモーニングかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1412",
+  "speaker": "Kana",
+  "label": "morning_b",
+  "box": "message",
+  "jp": "おはようかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1424",
+  "speaker": "Kana",
+  "label": "afternoon",
+  "box": "message",
+  "jp": "こんにちはかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1435",
+  "speaker": "Kana",
+  "label": "night_a",
+  "box": "message",
+  "jp": "こんばんはかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1455",
+  "speaker": "Kana",
+  "label": "tna_g2000",
+  "box": "message",
+  "jp": "おかえりかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1467",
+  "speaker": "Kana",
+  "label": "tna_g2001",
+  "box": "message",
+  "jp": "おかえりかな。[n]きょうのはなしを[n]きかせてほしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:14A2",
+  "speaker": "Kana",
+  "label": "tnb_g2000",
+  "box": "message",
+  "jp": "おかえりかな。[n]からだをこわさない[n]ようにするかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:14C7",
+  "speaker": "Kana",
+  "label": "tnb_g2001",
+  "box": "message",
+  "jp": "おかえりかな。[n]おつかれさまかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:14E3",
+  "speaker": "Kana",
+  "label": "tnb_g2002",
+  "box": "message",
+  "jp": "おかえりかな。[n]つかれてたら[n]すぐねるといいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1506",
+  "speaker": "Kana",
+  "label": "midnight",
+  "box": "message",
+  "jp": "ねむいかな…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:151C",
+  "speaker": "Kana",
+  "label": "midnight_good",
+  "box": "message",
+  "jp": "おやすみのじかんかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1528",
+  "speaker": "Kana",
+  "label": "midnight_good",
+  "box": "message",
+  "jp": "ふとんのなかで[n]いっしょにおはなしを[n]するかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1569",
+  "speaker": "Kana",
+  "label": "at2000",
+  "box": "message",
+  "jp": "りんごといっしょに[n]ねることがあるかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1585",
+  "speaker": "Kana",
+  "label": "at2001",
+  "box": "message",
+  "jp": "アップルパイを[n]たべたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:159C",
+  "speaker": "Kana",
+  "label": "at2002",
+  "box": "message",
+  "jp": "かもはよく、おなかをだして[n]ねているかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:15B9",
+  "speaker": "Kana",
+  "label": "at2003",
+  "box": "message",
+  "jp": "ダスとはよく[n]いっしょにりょうりするかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:15D6",
+  "speaker": "Kana",
+  "label": "at2004",
+  "box": "message",
+  "jp": "りんごはひやすと[n]あまくなるかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:15EF",
+  "speaker": "Kana",
+  "label": "at2005",
+  "box": "message",
+  "jp": "わしょくだと[n]いくらのおすしがすきかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:160B",
+  "speaker": "Kana",
+  "label": "at2006",
+  "box": "message",
+  "jp": "いくらのおすしは、[n]ぷちぷちがたまらないかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:162A",
+  "speaker": "Kana",
+  "label": "at2007",
+  "box": "message",
+  "jp": "あめのひは[n]かたつむりをさがすかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1644",
+  "speaker": "Kana",
+  "label": "at2008",
+  "box": "message",
+  "jp": "ゆうやけぞらのいろは[n]えのぐみたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1660",
+  "speaker": "Kana",
+  "label": "at2009",
+  "box": "message",
+  "jp": "かもは、ときどきねぼけて[n]かなにかじりつくかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1679",
+  "speaker": "Kana",
+  "label": "at2009",
+  "box": "message",
+  "jp": "きのう、ねごとで[n]こんぺいとうっていいながら[n]かじってきたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:16A1",
+  "speaker": "Kana",
+  "label": "at2010",
+  "box": "message",
+  "jp": "かたつむりのからには[n]なんではりがないのかな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:16C0",
+  "speaker": "Kana",
+  "label": "at2011",
+  "box": "message",
+  "jp": "りんごは、[n]おしりがきいろいときが[n]たべごろかな",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:16E0",
+  "speaker": "Kana",
+  "label": "at2012",
+  "box": "message",
+  "jp": "どっしりおもいりんごは[n]みつがいっぱいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:16FE",
+  "speaker": "Kana",
+  "label": "at2013",
+  "box": "message",
+  "jp": "ダスのあたまのうえは[n]あんていかんがあるかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:171D",
+  "speaker": "Kana",
+  "label": "at2014",
+  "box": "message",
+  "jp": "たべものでは[n]りんごがすきかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1735",
+  "speaker": "Kana",
+  "label": "at2015",
+  "box": "message",
+  "jp": "りんごをつかったおかしが[n]だいすきかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1751",
+  "speaker": "Kana",
+  "label": "at2016",
+  "box": "message",
+  "jp": "おんがくはすきかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:175C",
+  "speaker": "Kana",
+  "label": "at2016",
+  "box": "message",
+  "jp": "じつは…[n]ロックがすきかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1772",
+  "speaker": "Kana",
+  "label": "at2017",
+  "box": "message",
+  "jp": "イタリアではトマトを[n]きんのりんごと[n]よんでいるかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1795",
+  "speaker": "Kana",
+  "label": "at2018",
+  "box": "message",
+  "jp": "フランスではトマトを[n]あいのりんごと[n]よんでいるかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:17B8",
+  "speaker": "Kana",
+  "label": "at2019",
+  "box": "message",
+  "jp": "むかしのりんごは[n]３センチくらいで[n]ちいさかったみたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:17DE",
+  "speaker": "Kana",
+  "label": "at2020",
+  "box": "message",
+  "jp": "りんごはえどじだいに[n]おかしがわりに[n]たべられていたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1803",
+  "speaker": "Kana",
+  "label": "at2021",
+  "box": "message",
+  "jp": "りんごはむかし[n]りむごとよばれてたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:181F",
+  "speaker": "Kana",
+  "label": "at2022",
+  "box": "message",
+  "jp": "かもはよく、ゆめをみながら[n]じぶんのゆびを[n]もぐもぐするかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1846",
+  "speaker": "Kana",
+  "label": "at2023",
+  "box": "message",
+  "jp": "な～との～は[n]たまごからうまれたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:185A",
+  "speaker": "Kana",
+  "label": "at2023",
+  "box": "message",
+  "jp": "うまれたときに、ダスが[n]フライパンをもっていたから…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1875",
+  "speaker": "Kana",
+  "label": "at2023",
+  "box": "message",
+  "jp": "たべられちゃうとおもって[n]こわがっていたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:188D",
+  "speaker": "Kana",
+  "label": "at2023",
+  "box": "message",
+  "jp": "な～との～は[n]いまでもダスが[n]ちょっとこわいみたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:18B1",
+  "speaker": "Kana",
+  "label": "at2024",
+  "box": "message",
+  "jp": "ダスはやさしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:18C3",
+  "speaker": "Kana",
+  "label": "at2025",
+  "box": "message",
+  "jp": "りんごのうさぎが[n]かわいくてすきかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:18DE",
+  "speaker": "Kana",
+  "label": "at2026",
+  "box": "message",
+  "jp": "りんごジュースは[n]しろくてにごってるほうが[n]すきかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1901",
+  "speaker": "Kana",
+  "label": "at2027",
+  "box": "message",
+  "jp": "りんごメロンパンは[n]ダスのだいはつめいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:191F",
+  "speaker": "Kana",
+  "label": "at2028",
+  "box": "message",
+  "jp": "かものしっぽは[n]さいこうのだきまくらかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:193C",
+  "speaker": "Kana",
+  "label": "at2029",
+  "box": "message",
+  "jp": "うめぼしとわさびは[n]にがてかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1954",
+  "speaker": "Kana",
+  "label": "at2030",
+  "box": "message",
+  "jp": "りんごはなんで[n]あかくてかわいいのかな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1970",
+  "speaker": "Kana",
+  "label": "at2031",
+  "box": "message",
+  "jp": "りんごでたまのりするのが[n]とくぎかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:198B",
+  "speaker": "Kana",
+  "label": "at2032",
+  "box": "message",
+  "jp": "アップルパイをたべると[n]なへ～、となるかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:19A9",
+  "speaker": "Kana",
+  "label": "at2033",
+  "box": "message",
+  "jp": "ほしはずっと[n]ひかっているけど[n]ひとやすみしないのかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:19D4",
+  "speaker": "Kana",
+  "label": "at2035",
+  "box": "message",
+  "jp": "りんごはレモンじるにつけると[n]ちゃいろくならないかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:19F7",
+  "speaker": "Kana",
+  "label": "at2036",
+  "box": "message",
+  "jp": "りんごのすっぱいせいぶんは[n]つかれをとってくれるかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1A1A",
+  "speaker": "Kana",
+  "label": "at2037",
+  "box": "message",
+  "jp": "うめぼしはにがてかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1A40",
+  "speaker": "Kana",
+  "label": "treasure_W",
+  "box": "message",
+  "jp": "アタリかな。[n]の～のたからは[n]かながもってるかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1A5A",
+  "speaker": "Kana",
+  "label": "treasure_W",
+  "box": "message",
+  "jp": "このたからを[n]の～にわたしてほしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1A6F",
+  "speaker": "narrator",
+  "label": "treasure_W",
+  "box": "message",
+  "jp": "はりねずみかな。から[n]「たいやきにっき」を[n]あずかった！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1A97",
+  "speaker": "Kana",
+  "label": "treasure_L",
+  "box": "message",
+  "jp": "ざんねんだけど[n]ハズレかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1AA6",
+  "speaker": "Kana",
+  "label": "treasure_L",
+  "box": "message",
+  "jp": "たからさがしごっこは[n]おしまいかな。またこんど[n]あそんでほしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1AD8",
+  "speaker": "Kamo",
+  "label": "atf15_00",
+  "box": "message",
+  "jp": "よばれたかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1AE0",
+  "speaker": "Kana",
+  "label": "atf15_00",
+  "box": "message",
+  "jp": "なんでもないかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1AF3",
+  "speaker": "Kana",
+  "label": "atf15_01",
+  "box": "message",
+  "jp": "りんごを[n]おとりよせしたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1B04",
+  "speaker": "Kamo",
+  "label": "atf15_01",
+  "box": "message",
+  "jp": "まかせるかも。[n]メロンを１０こたのんで[n]おくかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1B1E",
+  "speaker": "Kana",
+  "label": "atf15_01",
+  "box": "message",
+  "jp": "ちがうかなー！？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1B30",
+  "speaker": "Kana",
+  "label": "atf15_02",
+  "box": "message",
+  "jp": "かもが、ねているかなに[n]ふとんをかけてくれたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1B4A",
+  "speaker": "Kamo",
+  "label": "atf15_02",
+  "box": "message",
+  "jp": "よんだかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1B51",
+  "speaker": "Kana",
+  "label": "atf15_02",
+  "box": "message",
+  "jp": "かもがやさしいって[n]はなしをしてたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1B66",
+  "speaker": "Kamo",
+  "label": "atf15_02",
+  "box": "message",
+  "jp": "てれるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1B76",
+  "speaker": "Kana",
+  "label": "atf15_03",
+  "box": "message",
+  "jp": "かもはまんざいでいうと[n]ボケたんとうかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1B8C",
+  "speaker": "Kamo",
+  "label": "atf15_03",
+  "box": "message",
+  "jp": "そんなことないかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1B97",
+  "speaker": "Kana",
+  "label": "atf15_03",
+  "box": "message",
+  "jp": "さっそくボケたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1BB1",
+  "speaker": "Kana",
+  "label": "atf16_00",
+  "box": "message",
+  "jp": "りょうりは[n]おくがふかいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1BC1",
+  "speaker": "Dasu",
+  "label": "atf16_00",
+  "box": "message",
+  "jp": "そうダスね。[n]やさいのきりかたひとつで[n]あじがかわるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1BE8",
+  "speaker": "Kana",
+  "label": "atf16_01",
+  "box": "message",
+  "jp": "ダスのアップルパイは[n]げいじゅつてきかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kana:1BFE",
+  "speaker": "Dasu",
+  "label": "atf16_01",
+  "box": "message",
+  "jp": "てれるダス。",
+  "en": ""
+ }
+]

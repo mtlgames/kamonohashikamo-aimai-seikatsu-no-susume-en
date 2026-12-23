@@ -1,0 +1,146 @@
+[
+ {
+  "id": "GAVA_mg_pz:0006",
+  "speaker": "Kamo",
+  "label": "af_pz",
+  "box": "message",
+  "jp": "…いいにおいがするかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_pz:0013",
+  "speaker": "Dasu",
+  "label": "af_pz",
+  "box": "message",
+  "jp": "するどいダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_pz:001C",
+  "speaker": "Kana",
+  "label": "af_pz",
+  "box": "message",
+  "jp": "すごいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_pz:0023",
+  "speaker": "Kamo",
+  "label": "af_pz",
+  "box": "message",
+  "jp": "チーズのにおいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_pz:002E",
+  "speaker": "Kamo",
+  "label": "af_pz",
+  "box": "message",
+  "jp": "…ピザかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_pz:0035",
+  "speaker": "Kamo",
+  "label": "af_pz",
+  "box": "message",
+  "jp": "[n]たべたいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_pz:003E",
+  "speaker": "Dasu",
+  "label": "af_pz",
+  "box": "message",
+  "jp": "せいかいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_pz:0046",
+  "speaker": "Dasu",
+  "label": "af_pz",
+  "box": "message",
+  "jp": "[n]いまやいたのは、[n]ちいさいピザダスが…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_pz:005B",
+  "speaker": "Dasu",
+  "label": "af_pz",
+  "box": "message",
+  "jp": "じつは、おおきな[n]スペシャルピザも[n]よういしてあるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_pz:0078",
+  "speaker": "Dasu",
+  "label": "af_pz",
+  "box": "message",
+  "jp": "かもへの[n]プレゼントダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_pz:0087",
+  "speaker": "Kamo",
+  "label": "af_pz",
+  "box": "message",
+  "jp": "もももっ！？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_pz:008E",
+  "speaker": "Dasu",
+  "label": "af_pz",
+  "box": "message",
+  "jp": "かものゆめを[n]きいたんダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_pz:009D",
+  "speaker": "Dasu",
+  "label": "af_pz",
+  "box": "message",
+  "jp": "おおきなピザに[n]からだをうずめて[n]いっぱい、たべたいんダスね？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_pz:00BD",
+  "speaker": "Dasu",
+  "label": "af_pz",
+  "box": "message",
+  "jp": "ゆめはかなえるものダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_pz:00CA",
+  "speaker": "Kamo",
+  "label": "af_pz",
+  "box": "message",
+  "jp": "も…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_pz:00CE",
+  "speaker": "Kamo",
+  "label": "af_pz",
+  "box": "message",
+  "jp": "ありがとかも…！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_pz:00D7",
+  "speaker": "narrator",
+  "label": "af_pz",
+  "box": "message",
+  "jp": "ゲームの[n]「ピザ★ダーツ」が[n]あそべるようになったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_pz:00F3",
+  "speaker": "narrator",
+  "label": "af_pz",
+  "box": "message",
+  "jp": "メニューの「ゲーム」から[n]「ピザ★ダーツ」を[n]えらんであそんでね。",
+  "en": ""
+ }
+]

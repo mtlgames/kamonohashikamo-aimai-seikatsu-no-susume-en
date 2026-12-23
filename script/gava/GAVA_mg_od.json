@@ -1,0 +1,98 @@
+[
+ {
+  "id": "GAVA_mg_od:0006",
+  "speaker": "Kana",
+  "label": "af_od",
+  "box": "message",
+  "jp": "おだんごが[n]おいしくできたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_od:0017",
+  "speaker": "Dasu",
+  "label": "af_od",
+  "box": "message",
+  "jp": "われながら[n]うまくいったダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_od:0027",
+  "speaker": "Kana",
+  "label": "af_od",
+  "box": "message",
+  "jp": "ダスはどうして[n]こんなにりょうりが[n]じょうずなのかな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_od:0043",
+  "speaker": "Dasu",
+  "label": "af_od",
+  "box": "message",
+  "jp": "それほどでも[n]ないダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_od:0050",
+  "speaker": "Dasu",
+  "label": "af_od",
+  "box": "message",
+  "jp": "じつは…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_od:0055",
+  "speaker": "Dasu",
+  "label": "af_od",
+  "box": "message",
+  "jp": "[n]このごろ、おだんごのみせで[n]しゅぎょうをしているダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_od:0072",
+  "speaker": "Kana",
+  "label": "af_od",
+  "box": "message",
+  "jp": "すごいかな～",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_od:0079",
+  "speaker": "Dasu",
+  "label": "af_od",
+  "box": "message",
+  "jp": "よかったら、[n]こんどおみせに[n]きてほしいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_od:0091",
+  "speaker": "Dasu",
+  "label": "af_od",
+  "box": "message",
+  "jp": "いま、ひとでがたりなくて…[n]てつだってもらえると[n]うれしいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_od:00B2",
+  "speaker": "Kana",
+  "label": "af_od",
+  "box": "message",
+  "jp": "ぜひいくかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_od:00BA",
+  "speaker": "narrator",
+  "label": "af_od",
+  "box": "message",
+  "jp": "「おだんごゲーム」が[n]あそべるようになったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_od:00D2",
+  "speaker": "narrator",
+  "label": "af_od",
+  "box": "message",
+  "jp": "メニューの「ゲーム」から[n]「おだんごゲーム」を[n]えらんであそんでね。",
+  "en": ""
+ }
+]

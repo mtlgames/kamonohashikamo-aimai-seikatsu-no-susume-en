@@ -1,26 +1,27 @@
 """Recon: every Japanese string in ARM9 + overlays with the words that point at it.
 
 Writes work/codestr.tsv: section, ram, enc, slot bytes, pointer sites, text. A string without a pointer is listed with
-'-' (part of a fixed-stride array, or a false hit). Run tools/unpack.py first.
+'-' (part of a fixed-stride array, or a false hit). Strings with wide characters but no kana are only printed: most are
+code; the real ones are listed in tools/extract.py.
 """
 import collections
 import re
 import struct
 from pathlib import Path
 
+import ndspy.rom
+
 ROOT = Path(__file__).resolve().parent.parent
-U = ROOT / "work" / "unpacked"
-KANA_KANJI = re.compile("[\u3040-\u30ff\u4e00-\u9fff\uff01-\uff5e\u3000-\u3002\u300c-\u300f\u2026]")
+KANA_KANJI = re.compile("[\u3040-\u30ff\u4e00-\u9fff\uff01-\uff5e\u3000-\u3002\u300c-\u300f\u2026\u00d7]")
 # the JIS <-> Unicode conversion tables, not text (ram range in arm9)
 NOT_TEXT = (0x0206F000, 0x0207A800)
 
 
-def sections():
-    for line in (U / "map.tsv").read_text(encoding="utf-8").splitlines()[1:]:
-        name, ram = line.split("\t")[:2]
-        if name == "arm9" and ram != "02000000":
-            continue
-        yield name, int(ram, 16), (U / f"{name}.bin").read_bytes()
+def sections(rom):
+    """(name, RAM address, bytes) of ARM9 (whole, autoload blocks included) and every overlay, decompressed."""
+    yield "arm9", 0x02000000, rom.loadArm9().save(compress=False)
+    for i, ov in rom.loadArm9Overlays().items():
+        yield f"ov{i:03d}", ov.ramAddress, bytes(ov.data)
 
 
 def sjis_strings(d):
@@ -69,15 +70,13 @@ def utf16_strings(d):
         i = j + 2
 
 
-def main():
-    secs = list(sections())
+def scan(secs):
+    """(section, address, encoding, slot bytes, pointer sites, text, has enough kana to be text) per string found."""
     refs = collections.defaultdict(list)
     for name, ram, d in secs:
         for o, w in enumerate(struct.unpack_from(f"<{len(d) // 4}I", d)):
             if 0x02000000 <= w < 0x02170000:
                 refs[w].append((name, ram + o * 4))
-    rows = ["section\tram\tenc\tslot\trefs\ttext"]
-    stat = collections.Counter()
     for name, ram, d in secs:
         for enc, it in (("sjis", sjis_strings(d)), ("utf16", utf16_strings(d))):
             for o, slot, t in it:
@@ -87,12 +86,19 @@ def main():
                 if enc == "utf16" and not refs[a] and refs[a + 2]:
                     a, slot, t = a + 2, slot - 2, t[1:]  # the unit before it is the tail of a Shift-JIS string
                 r = [f"{n}:{x:08X}" for n, x in refs[a] if n in (name, "arm9")]
-                if len(re.findall("[\u3040-\u30ff]", t)) < (1 if r else 3):
-                    if r:  # pointed at but no kana: code that looks like kanji, printed so a real one is seen
-                        print("no kana, skipped:", name, f"{a:08X}", repr(t), r[:2])
-                    continue
-                stat[name, enc, "ptr" if r else "none"] += 1
-                rows.append(f"{name}\t{a:08X}\t{enc}\t{slot}\t{','.join(r) or '-'}\t{t!r}")
+                yield name, a, enc, slot, r, t, len(re.findall("[\u3040-\u30ff]", t)) >= (1 if r else 3)
+
+
+def main():
+    rows = ["section\tram\tenc\tslot\trefs\ttext"]
+    stat = collections.Counter()
+    rom = ndspy.rom.NintendoDSRom(next((ROOT / "rom").glob("*.nds")).read_bytes())
+    for name, a, enc, slot, r, t, kana in scan(list(sections(rom))):
+        if kana:
+            stat[name, enc, "ptr" if r else "none"] += 1
+            rows.append(f"{name}\t{a:08X}\t{enc}\t{slot}\t{','.join(r) or '-'}\t{t!r}")
+        elif r:  # pointed at but no kana: code that looks like kanji, printed so a real one is seen
+            print("no kana, skipped:", name, f"{a:08X}", repr(t), r[:2])
     (ROOT / "work" / "codestr.tsv").write_text("\n".join(rows) + "\n", encoding="utf-8")
     for k, v in sorted(stat.items()):
         print(*k, v)

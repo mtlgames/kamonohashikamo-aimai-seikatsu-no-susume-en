@@ -1,0 +1,42 @@
+[
+ {
+  "id": "GAVA_test0:0010",
+  "speaker": "Kamo",
+  "label": "LB_KAMO",
+  "box": "message",
+  "jp": "こんにちはかも",
+  "en": ""
+ },
+ {
+  "id": "GAVA_test0:0020",
+  "speaker": "Dasu",
+  "label": "LB_DASU",
+  "box": "message",
+  "jp": "おなかすいたダス",
+  "en": ""
+ },
+ {
+  "id": "GAVA_test0:0031",
+  "speaker": "Kana",
+  "label": "LB_KANA",
+  "box": "message",
+  "jp": "よんだかな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_test0:003E",
+  "speaker": "Na",
+  "label": "LB_NA",
+  "box": "message",
+  "jp": "おはようございますなの～",
+  "en": ""
+ },
+ {
+  "id": "GAVA_test0:0051",
+  "speaker": "No",
+  "label": "LB_NO",
+  "box": "message",
+  "jp": "こんにちはなの～",
+  "en": ""
+ }
+]

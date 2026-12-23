@@ -1,0 +1,306 @@
+[
+ {
+  "id": "GAVA_mg_me:0006",
+  "speaker": "Kamo",
+  "label": "af_me",
+  "box": "message",
+  "jp": "…ただならない[n]においがするかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:0018",
+  "speaker": "Dasu",
+  "label": "af_me",
+  "box": "message",
+  "jp": "わかるダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:0020",
+  "speaker": "Dasu",
+  "label": "af_me",
+  "box": "message",
+  "jp": "ついに[n]でんせつのメロンパンが[n]かんせいしたダス！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:003A",
+  "speaker": "Kamo",
+  "label": "af_me",
+  "box": "message",
+  "jp": "もももっ！？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:0041",
+  "speaker": "Dasu",
+  "label": "af_me",
+  "box": "message",
+  "jp": "か…かたまっちゃったダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:004F",
+  "speaker": "Kana",
+  "label": "af_me",
+  "box": "message",
+  "jp": "さんぷんまつかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:0059",
+  "speaker": "Dasu",
+  "label": "af_me",
+  "box": "message",
+  "jp": "ふっかつしたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:0063",
+  "speaker": "Kana",
+  "label": "af_me",
+  "box": "message",
+  "jp": "かな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:0067",
+  "speaker": "Kamo",
+  "label": "af_me",
+  "box": "message",
+  "jp": "すごいかも。[n]でんせつのメロンパンかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:007C",
+  "speaker": "Kamo",
+  "label": "af_me",
+  "box": "message",
+  "jp": "ざっしやテレビの[n]しゅざいがくるかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:0090",
+  "speaker": "Dasu",
+  "label": "af_me",
+  "box": "message",
+  "jp": "まさか。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:0095",
+  "speaker": "Dasu",
+  "label": "af_me",
+  "box": "message",
+  "jp": "[n]さすがにそれはないダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:00A4",
+  "speaker": "Kamo",
+  "label": "af_me",
+  "box": "message",
+  "jp": "きっとくるとおもうかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:00B1",
+  "speaker": "Kana",
+  "label": "af_me",
+  "box": "message",
+  "jp": "サインのれんしゅうが[n]ひつようかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:00C4",
+  "speaker": "narrator",
+  "label": "af_me",
+  "box": "message",
+  "jp": "すうじつご…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:00CC",
+  "speaker": "Kamo",
+  "label": "af_me",
+  "box": "message",
+  "jp": "ほんじつは、みなさまに[n]おあつまりいただき[n]まことにありがとかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:00EE",
+  "speaker": "Dasu",
+  "label": "af_me",
+  "box": "message",
+  "jp": "ほ…ほんとうに[n]しゅざいがきたダス…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:0102",
+  "speaker": "Kamo",
+  "label": "af_me",
+  "box": "message",
+  "jp": "でんせつのメロンパンは[n]じつざいしたかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:0118",
+  "speaker": "narrator",
+  "label": "af_me",
+  "box": "message",
+  "jp": "すみません、[n]ＫＡＭＯテレビの[n]ものですが…！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:0130",
+  "speaker": "narrator",
+  "label": "af_me",
+  "box": "message",
+  "jp": "このすばらしい[n]はっけんのきねんばんぐみを[n]つくらせてください！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:0151",
+  "speaker": "Kamo",
+  "label": "af_me",
+  "box": "message",
+  "jp": "どんなばんぐみかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:015C",
+  "speaker": "narrator",
+  "label": "af_me",
+  "box": "message",
+  "jp": "はい。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:0160",
+  "speaker": "narrator",
+  "label": "af_me",
+  "box": "message",
+  "jp": "ばんぐみでたくさんの[n]メロンパンをよういさせて[n]いただき…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:017E",
+  "speaker": "narrator",
+  "label": "af_me",
+  "box": "message",
+  "jp": "かものはしかも。さんに…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:018B",
+  "speaker": "narrator",
+  "label": "af_me",
+  "box": "message",
+  "jp": "はなやかなステージで[n]おどりぐいをしていただくと[n]いうきかくです！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:01AD",
+  "speaker": "Kamo",
+  "label": "af_me",
+  "box": "message",
+  "jp": "やってみるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:01B6",
+  "speaker": "Dasu",
+  "label": "af_me",
+  "box": "message",
+  "jp": "すごいきかくダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:01C1",
+  "speaker": "Dasu",
+  "label": "af_me",
+  "box": "message",
+  "jp": "でも、いいきねんに[n]なるかもしれないダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:01D7",
+  "speaker": "Kamo",
+  "label": "af_me",
+  "box": "message",
+  "jp": "がんばるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:01DF",
+  "speaker": "narrator",
+  "label": "af_me",
+  "box": "message",
+  "jp": "ゲームの[n]「メロンパンステージ」が[n]あそべるようになったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:01FE",
+  "speaker": "narrator",
+  "label": "af_me",
+  "box": "message",
+  "jp": "メニューの「ゲーム」から[n]「メロンパンステージ」を[n]えらんであそんでね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:022F",
+  "speaker": "Kamo",
+  "label": "good_friend",
+  "box": "message",
+  "jp": "こんかい、[n]でんせつのメロンパンを[n]つくることができたのは…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:024E",
+  "speaker": "Kamo",
+  "label": "good_friend",
+  "box": "message",
+  "jp": "たいせつなともだちの[n]きょうりょくが[n]あったからかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:026A",
+  "speaker": "Kamo",
+  "label": "good_friend",
+  "box": "message",
+  "jp": "そのひとは、[n]みちにまよっていたところを[n]たすけてくれ…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:0287",
+  "speaker": "Kamo",
+  "label": "good_friend",
+  "box": "message",
+  "jp": "でんせつのメロンの[n]たねをみつけるために[n]きょうりょくしてくれたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:02AB",
+  "speaker": "Kamo",
+  "label": "good_friend",
+  "box": "message",
+  "jp": "そのひとがすきなことばを[n]しょうかいするかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:02C3",
+  "speaker": "Kamo",
+  "label": "good_friend",
+  "box": "message",
+  "jp": "$103…！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_me:02CA",
+  "speaker": "Kamo",
+  "label": "good_friend",
+  "box": "message",
+  "jp": "とてもあたたかい[n]ことばかも。",
+  "en": ""
+ }
+]

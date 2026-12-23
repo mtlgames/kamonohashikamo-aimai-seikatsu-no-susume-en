@@ -18,7 +18,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `graphics.md`, `graphics.tsv` | archive and texture formats, the graphics-text survey | verified |
 | `debug.md` | what the debug tool uses: RAM addresses, flags, scene ids, how the warp works, save layout | verified |
 
-Tools: `unpack.py` (run first), `gava.py`, `codestr.py`, `nftr.py`, `tex.py`, `texsheet.py`, `gfx_survey.py`, `disall.py`.
+Tools: `unpack.py` (run first), `gava.py`, `codestr.py`, `extract.py` (text to `script/`, format in its header), `nftr.py`, `tex.py`, `texsheet.py`, `gfx_survey.py`, `disall.py`.
 `phase1_check.py` reruns the findings above.
 
 No earlier patch, translation or format notes for this game turned up (web search, 2026-12-23).

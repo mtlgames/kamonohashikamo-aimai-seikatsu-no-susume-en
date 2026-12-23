@@ -1,0 +1,3458 @@
+[
+ {
+  "id": "GAVA_aitu_das:0009",
+  "speaker": "Dasu",
+  "label": "tut_das1",
+  "box": "message",
+  "jp": "の～から、セーブについて[n]きくといいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:001F",
+  "speaker": "Dasu",
+  "label": "tut_das1",
+  "box": "message",
+  "jp": "ちゃんとせつめいできたら、[n]なでてあげてほしいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:003A",
+  "speaker": "Dasu",
+  "label": "tut_das1",
+  "box": "message",
+  "jp": "なでるには…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0041",
+  "speaker": "Dasu",
+  "label": "tut_das1",
+  "box": "message",
+  "jp": "の～をタッチして、そのまま[n]タッチペンをしたがめんから[n]はなさずにスライドするダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:006C",
+  "speaker": "Dasu",
+  "label": "tut_das1",
+  "box": "message",
+  "jp": "タッチがやさしすぎると[n]なでたかんじがしない[n]ことがあるから…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:008C",
+  "speaker": "Dasu",
+  "label": "tut_das1",
+  "box": "message",
+  "jp": "うまくできなかったら、[n]しっかりタッチすることが[n]コツダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:00AB",
+  "speaker": "Dasu",
+  "label": "tut_das1",
+  "box": "message",
+  "jp": "ちなみにだれでも、[n]このほうほうで[n]なでることができるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:00CA",
+  "speaker": "Dasu",
+  "label": "tut_das1",
+  "box": "message",
+  "jp": "あとは…みんなにはなしかけて[n]いろいろきいてみて[n]ほしいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:00EA",
+  "speaker": "Dasu",
+  "label": "tut_das1",
+  "box": "message",
+  "jp": "みぎうえの「ズーム」を[n]タッチして、へやぜんたいを[n]みわたすと…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:010B",
+  "speaker": "Dasu",
+  "label": "tut_das1",
+  "box": "message",
+  "jp": "みんなをさがしやすいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0122",
+  "speaker": "Dasu",
+  "label": "tut_das2",
+  "box": "message",
+  "jp": "なでるほうほうを[n]ききたいダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0134",
+  "speaker": "choice",
+  "label": "tut_das2",
+  "box": "choice",
+  "jp": "はい",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0137",
+  "speaker": "choice",
+  "label": "tut_das2",
+  "box": "choice",
+  "jp": "いいえ",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0146",
+  "speaker": "Dasu",
+  "label": "tu_da2_yes",
+  "box": "message",
+  "jp": "あいてにタッチして、そのまま[n]タッチペンをしたがめんから[n]はなさずにスライドするダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0172",
+  "speaker": "Dasu",
+  "label": "tu_da2_yes",
+  "box": "message",
+  "jp": "じっけんしたいなら、[n]なでてくれてもいいダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0195",
+  "speaker": "Dasu",
+  "label": "tu_da2_no",
+  "box": "message",
+  "jp": "わかったダス。[n]これからどうぞよろしくダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:01B5",
+  "speaker": "Dasu",
+  "label": "tut_das3",
+  "box": "message",
+  "jp": "ここは、なかなか[n]すみごこちがよさそうダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:01D5",
+  "speaker": "Dasu",
+  "label": "tut_das4",
+  "box": "message",
+  "jp": "かいものがしたいダスか？[n]それなら…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:01E8",
+  "speaker": "Dasu",
+  "label": "tut_das4",
+  "box": "message",
+  "jp": "「メニュー」→「いどう」の[n]じゅんばんにタッチすると[n]おみせにいけるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:020E",
+  "speaker": "Dasu",
+  "label": "tut_das4",
+  "box": "message",
+  "jp": "…そういえば、[n]さっき、かもがおなかを[n]ならしていたダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:022D",
+  "speaker": "Dasu",
+  "label": "tut_das4",
+  "box": "message",
+  "jp": "おこめとノリが[n]あれば、おむすびを[n]つくれるダスが…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0249",
+  "speaker": "narrator",
+  "label": "tut_das4",
+  "box": "message",
+  "jp": "メニューで、「いどう」と[n]「りょうり」がえらべる[n]ようになったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:026B",
+  "speaker": "narrator",
+  "label": "tut_das4",
+  "box": "message",
+  "jp": "コンビニで[n]おこめとノリをかって[n]「りょうり」をしてみよう。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0293",
+  "speaker": "Dasu",
+  "label": "tut_das5",
+  "box": "message",
+  "jp": "「メニュー」から、[n]「いどう」や「りょうり」が[n]えらべるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:02B3",
+  "speaker": "Dasu",
+  "label": "tut_das5",
+  "box": "message",
+  "jp": "「いどう」して、コンビニで[n]おこめとノリをかえば…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:02CD",
+  "speaker": "Dasu",
+  "label": "tut_das5",
+  "box": "message",
+  "jp": "「りょうり」で[n]おむすびをつくれるダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:02EC",
+  "speaker": "Dasu",
+  "label": "tut_das6",
+  "box": "message",
+  "jp": "かもにおむすびをあげて[n]はなしかけてみると[n]いいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0308",
+  "speaker": "Dasu",
+  "label": "tut_das6",
+  "box": "message",
+  "jp": "おむすびをあげても、[n]そのひのうちに[n]はなしかけないと…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0325",
+  "speaker": "Dasu",
+  "label": "tut_das6",
+  "box": "message",
+  "jp": "おむすびをもらったことを[n]わすれちゃうとおもうダスが…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0341",
+  "speaker": "Dasu",
+  "label": "tut_das6",
+  "box": "message",
+  "jp": "そうしたら、[n]またおむすびをあげて[n]はなしかければいいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0369",
+  "speaker": "Dasu",
+  "label": "tut_das7",
+  "box": "message",
+  "jp": "かもは、おむすびの[n]おれいをいいたい[n]みたいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0398",
+  "speaker": "Dasu",
+  "label": "hagemasu",
+  "box": "message",
+  "jp": "かもがおちこんで[n]いるダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:03A8",
+  "speaker": "Dasu",
+  "label": "hagemasu",
+  "box": "message",
+  "jp": "どうしたらいいダスか…[n]…………。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:03BA",
+  "speaker": "Dasu",
+  "label": "hagemasu",
+  "box": "message",
+  "jp": "そうダス！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:03C0",
+  "speaker": "Dasu",
+  "label": "hagemasu",
+  "box": "message",
+  "jp": "だいすきなメロンパンを[n]たべればげんきになるかも[n]しれないダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:03E1",
+  "speaker": "Dasu",
+  "label": "hagemasu",
+  "box": "message",
+  "jp": "たしかコンビニに、[n]メロンのたねが[n]うっていたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0408",
+  "speaker": "Dasu",
+  "label": "hagemasu_02",
+  "box": "message",
+  "jp": "かもは、だいすきな[n]メロンパンをたべればげんきに[n]なるかもしれないダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:043A",
+  "speaker": "Dasu",
+  "label": "hagemasu_end",
+  "box": "message",
+  "jp": "かもがげんきに[n]なったダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:044A",
+  "speaker": "Dasu",
+  "label": "hagemasu_end",
+  "box": "message",
+  "jp": "よかったダス。[n]$001のおかげダス、[n]ありがとダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0473",
+  "speaker": "Dasu",
+  "label": "ho_das_hint1",
+  "box": "message",
+  "jp": "$001はおとりよせを[n]したことがあるダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:048B",
+  "speaker": "Dasu",
+  "label": "ho_das_hint1",
+  "box": "message",
+  "jp": "おとりよせは、[n]いろいろなちほうのめいひんを[n]かえてべんりダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:04AC",
+  "speaker": "Dasu",
+  "label": "ho_das_hint1",
+  "box": "message",
+  "jp": "…じつは、しんせんなたまごを[n]おとりよせしたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:04C6",
+  "speaker": "narrator",
+  "label": "ho_das_hint1",
+  "box": "message",
+  "jp": "かものはしダス。から、[n]おとりよせのたまごを[n]もらった！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:04E3",
+  "speaker": "Dasu",
+  "label": "ho_das_hint1",
+  "box": "message",
+  "jp": "あとはこながあれば、[n]ホットケーキをつくれるん[n]ダスが…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:050B",
+  "speaker": "Dasu",
+  "label": "tamago_no",
+  "box": "message",
+  "jp": "たまごをあげようと[n]おもったダスが、[n]もうもてないみたいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0538",
+  "speaker": "Dasu",
+  "label": "ho_das_hint2",
+  "box": "message",
+  "jp": "たまごとこながあれば[n]ホットケーキをつくれるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:055F",
+  "speaker": "Dasu",
+  "label": "oy_das_hint1",
+  "box": "message",
+  "jp": "…………。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0565",
+  "speaker": "Dasu",
+  "label": "oy_das_hint1",
+  "box": "message",
+  "jp": "だまっていてすまないダス。[n]いま、ちょっとかんがえごとを[n]していたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:058A",
+  "speaker": "Dasu",
+  "label": "oy_das_hint1",
+  "box": "message",
+  "jp": "…コンビニにうっている[n]あのたねのくだものと[n]クリームがあれば…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:05B9",
+  "speaker": "Dasu",
+  "label": "od_das_hint1",
+  "box": "message",
+  "jp": "おやつづくりには[n]コツがあるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:05CB",
+  "speaker": "Dasu",
+  "label": "od_das_hint1",
+  "box": "message",
+  "jp": "あじをよくするのは[n]もちろんダスが…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:05DE",
+  "speaker": "Dasu",
+  "label": "od_das_hint1",
+  "box": "message",
+  "jp": "みためもおいしそうに[n]つくることがポイントダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:05F7",
+  "speaker": "Dasu",
+  "label": "od_das_hint1",
+  "box": "message",
+  "jp": "たとえば…[n]おだんごダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0606",
+  "speaker": "Dasu",
+  "label": "od_das_hint1",
+  "box": "message",
+  "jp": "ピンク・しろ・みどりの[n]かわいさが、[n]しょくよくをそそるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0626",
+  "speaker": "Dasu",
+  "label": "od_das_hint1",
+  "box": "message",
+  "jp": "こなと、おだんごいろの[n]なにかをまぜて、[n]つくってみるといいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0655",
+  "speaker": "Dasu",
+  "label": "od_das_hint2",
+  "box": "message",
+  "jp": "ピンク・しろ・みどりの[n]おだんごをつくるには…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:066D",
+  "speaker": "Dasu",
+  "label": "od_das_hint2",
+  "box": "message",
+  "jp": "こなと、おだんごいろの[n]なにかをまぜてみると[n]いいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0697",
+  "speaker": "Dasu",
+  "label": "pz_das_hint1",
+  "box": "message",
+  "jp": "かものゆめは[n]あるいみすごいダス…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:06C3",
+  "speaker": "Dasu",
+  "label": "word_19",
+  "box": "message",
+  "jp": "$503って[n]どういういみの[n]ことばダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:06E2",
+  "speaker": "Dasu",
+  "label": "word_20",
+  "box": "message",
+  "jp": "$103は[n]じんせいのおもみを[n]かんじることばダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0706",
+  "speaker": "Dasu",
+  "label": "word_18",
+  "box": "message",
+  "jp": "$103を[n]イメージしたりょうりを[n]つくってみたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:072C",
+  "speaker": "narrator",
+  "label": "word_18_a",
+  "box": "message",
+  "jp": "ダスは、はなのかたちの[n]やさいがはいったカレーを[n]みせてくれた！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0757",
+  "speaker": "narrator",
+  "label": "word_18_b",
+  "box": "message",
+  "jp": "ダスは、さかなを[n]ミルクとフルーツでにこんだ[n]りょうりをみせてくれた！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0785",
+  "speaker": "narrator",
+  "label": "word_18_c",
+  "box": "message",
+  "jp": "ダスは、まつたけとカニが[n]そえられたステーキを[n]みせてくれた！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:07AD",
+  "speaker": "Dasu",
+  "label": "word_15",
+  "box": "message",
+  "jp": "わらうと、よくひとに[n]こわがられてしまうダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:07C5",
+  "speaker": "Dasu",
+  "label": "word_15",
+  "box": "message",
+  "jp": "$303よりは[n]こわくないと[n]おもうんダスが…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:07E6",
+  "speaker": "Dasu",
+  "label": "word_16",
+  "box": "message",
+  "jp": "きょうのごはんは[n]なすの$303ふう[n]ダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:07FD",
+  "speaker": "Dasu",
+  "label": "word_16",
+  "box": "message",
+  "jp": "「こあくまふうケーキ」[n]みたいにかわったなまえの[n]りょうりもあるダスしね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:082B",
+  "speaker": "Dasu",
+  "label": "word_17",
+  "box": "message",
+  "jp": "おそくまでおきていると[n]$303がやってくると[n]いううわさがあるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0858",
+  "speaker": "Dasu",
+  "label": "word_q02",
+  "box": "message",
+  "jp": "$001の[n]たからものは[n]なんダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:086C",
+  "speaker": "Dasu",
+  "label": "word_q02",
+  "box": "message",
+  "jp": "たからものは[n]しまっておいても[n]いいダスが…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0883",
+  "speaker": "Dasu",
+  "label": "word_q02",
+  "box": "message",
+  "jp": "たくさんつかうのも[n]いいダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:089E",
+  "speaker": "Dasu",
+  "label": "takara_no",
+  "box": "message",
+  "jp": "ひみつのたからもの…[n]まいぞうきんがあるダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:08BF",
+  "speaker": "Dasu",
+  "label": "word_12",
+  "box": "message",
+  "jp": "じつは…[n]$301にはちょっと[n]うるさいダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:08D8",
+  "speaker": "Dasu",
+  "label": "word_12",
+  "box": "message",
+  "jp": "こんど、かたりあうダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:08ED",
+  "speaker": "Dasu",
+  "label": "word_13",
+  "box": "message",
+  "jp": "$301のはなしを[n]するダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0905",
+  "speaker": "Dasu",
+  "label": "word_14",
+  "box": "message",
+  "jp": "えきまえに[n]$301のみせが[n]あったダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0923",
+  "speaker": "Dasu",
+  "label": "word_11",
+  "box": "message",
+  "jp": "かもがなやみそうだんに[n]のっているダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0939",
+  "speaker": "Dasu",
+  "label": "word_11",
+  "box": "message",
+  "jp": "それはミラクルダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:094C",
+  "speaker": "Dasu",
+  "label": "word_08",
+  "box": "message",
+  "jp": "$105の[n]はなしをきいたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:095D",
+  "speaker": "Dasu",
+  "label": "word_08",
+  "box": "message",
+  "jp": "あれはなかなか[n]てにはいらないダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0979",
+  "speaker": "Dasu",
+  "label": "word_09",
+  "box": "message",
+  "jp": "$105が[n]ニュースにでてたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:098B",
+  "speaker": "Dasu",
+  "label": "word_09",
+  "box": "message",
+  "jp": "こどもからおとなまで[n]だいにんきのアイテムだって[n]いわれてたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:09B5",
+  "speaker": "Dasu",
+  "label": "word_10",
+  "box": "message",
+  "jp": "$105が[n]りょうりだったら、つくって[n]あげられるんダスが…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:09DE",
+  "speaker": "Dasu",
+  "label": "word_q01",
+  "box": "message",
+  "jp": "$001が[n]すきなりょうりは[n]なんダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:09F4",
+  "speaker": "Dasu",
+  "label": "word_q01",
+  "box": "message",
+  "jp": "わかったダス。[n]グルメダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0A0E",
+  "speaker": "Dasu",
+  "label": "ryouri_no",
+  "box": "message",
+  "jp": "なんでダス…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0A1E",
+  "speaker": "Dasu",
+  "label": "word_07",
+  "box": "message",
+  "jp": "$104は[n]どこでみにつけたんダス？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0A39",
+  "speaker": "Dasu",
+  "label": "word_00",
+  "box": "message",
+  "jp": "かもは、かみのけを[n]さいしんカラーで[n]そめたいみたいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0A57",
+  "speaker": "Dasu",
+  "label": "word_00",
+  "box": "message",
+  "jp": "だから$302を[n]すすめておいたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0A73",
+  "speaker": "Dasu",
+  "label": "word_01",
+  "box": "message",
+  "jp": "$302の[n]かくざとうをかったダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0A86",
+  "speaker": "Dasu",
+  "label": "word_01",
+  "box": "message",
+  "jp": "これをコーヒーに[n]うかべてのんだら、[n]きっとおいしいダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0AAD",
+  "speaker": "Dasu",
+  "label": "word_02",
+  "box": "message",
+  "jp": "の～から$001の[n]すきなひとの[n]ことをきいたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0AC8",
+  "speaker": "Dasu",
+  "label": "word_02",
+  "box": "message",
+  "jp": "の～は、[n]ひみつのはなしだって[n]いってたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0AE8",
+  "speaker": "Dasu",
+  "label": "word_03",
+  "box": "message",
+  "jp": "$502は[n]げんきダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0B25",
+  "speaker": "Dasu",
+  "label": "sealp_01",
+  "box": "message",
+  "jp": "このシール、[n]いくつかもっているから[n]あげるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0B3F",
+  "speaker": "narrator",
+  "label": "sealp_01",
+  "box": "message",
+  "jp": "かものはしダス。から[n]くしゃみダスシールを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0B65",
+  "speaker": "narrator",
+  "label": "sealp_02",
+  "box": "message",
+  "jp": "かものはしダス。から[n]つっこむダスシールを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0B8B",
+  "speaker": "Dasu",
+  "label": "sealp_03",
+  "box": "message",
+  "jp": "$001には[n]いつもおせわに[n]なっているダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0BA3",
+  "speaker": "Dasu",
+  "label": "sealp_03",
+  "box": "message",
+  "jp": "だから[n]いいものをあげるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0BB3",
+  "speaker": "narrator",
+  "label": "sealp_03",
+  "box": "message",
+  "jp": "かものはしダス。から[n]トナカイダスシールを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0BD9",
+  "speaker": "Dasu",
+  "label": "sealp_04",
+  "box": "message",
+  "jp": "きょうは$001に[n]おみやげがあるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0BEE",
+  "speaker": "Dasu",
+  "label": "sealp_04",
+  "box": "message",
+  "jp": "すごくいいシールを[n]みつけたから[n]つい、かってしまったダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0C0D",
+  "speaker": "narrator",
+  "label": "sealp_04",
+  "box": "message",
+  "jp": "かものはしダス。から[n]リーマンダスシールを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0C32",
+  "speaker": "narrator",
+  "label": "seal_no",
+  "box": "message",
+  "jp": "だけどこのシールは[n]もうもっているから[n]うけとれなかったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0C59",
+  "speaker": "Dasu",
+  "label": "word_05",
+  "box": "message",
+  "jp": "$101っていう[n]たべものをしっているダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0C71",
+  "speaker": "Dasu",
+  "label": "word_05",
+  "box": "message",
+  "jp": "もしかしたら[n]のみものかもしれないダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0C8E",
+  "speaker": "Dasu",
+  "label": "word_06",
+  "box": "message",
+  "jp": "かもから、$102を[n]つくらないでほしいと[n]おねがいされたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0CAF",
+  "speaker": "Dasu",
+  "label": "word_06",
+  "box": "message",
+  "jp": "$102って[n]たべものなんダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0CC1",
+  "speaker": "choice",
+  "label": "word_06",
+  "box": "choice",
+  "jp": "たべもの",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0CC6",
+  "speaker": "choice",
+  "label": "word_06",
+  "box": "choice",
+  "jp": "いきもの",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0CCB",
+  "speaker": "choice",
+  "label": "word_06",
+  "box": "choice",
+  "jp": "どうぐ",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0CCF",
+  "speaker": "choice",
+  "label": "word_06",
+  "box": "choice",
+  "jp": "すること",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0CDE",
+  "speaker": "Dasu",
+  "label": "word_06_a",
+  "box": "message",
+  "jp": "わかったダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0CE6",
+  "speaker": "Dasu",
+  "label": "word_06_a",
+  "box": "message",
+  "jp": "$102はごはんの[n]おかずにしないように[n]するダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0D01",
+  "speaker": "Dasu",
+  "label": "word_06_a",
+  "box": "message",
+  "jp": "てづくりのあおじるにも[n]いれないように[n]するダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0D26",
+  "speaker": "Dasu",
+  "label": "word_06_b",
+  "box": "message",
+  "jp": "テレビに$102が[n]でていたら、チャンネルを[n]かえるダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0D4F",
+  "speaker": "Dasu",
+  "label": "word_06_c",
+  "box": "message",
+  "jp": "どうぐなら[n]つかいなれれば[n]こわくないダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0D67",
+  "speaker": "Dasu",
+  "label": "word_06_c",
+  "box": "message",
+  "jp": "いっしょに[n]$102を[n]つかってみるダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0D88",
+  "speaker": "Dasu",
+  "label": "word_06_d",
+  "box": "message",
+  "jp": "$102はきっと[n]すごくむずかしい[n]ことなんダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0DA3",
+  "speaker": "Dasu",
+  "label": "word_06_d",
+  "box": "message",
+  "jp": "まいにちすこしずつ[n]ためしてみたら、とくいに[n]なるかもしれないダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0DD3",
+  "speaker": "Dasu",
+  "label": "day_suzeme2",
+  "box": "message",
+  "jp": "な～との～はまいにち[n]$403のようすを[n]みにいってるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0DFE",
+  "speaker": "Dasu",
+  "label": "day_suzeme6",
+  "box": "message",
+  "jp": "$403が[n]とべるようになって[n]よかったダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0E27",
+  "speaker": "Dasu",
+  "label": "tobenai_dasunano",
+  "box": "message",
+  "jp": "あしたもヒナを[n]みにいくダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0E38",
+  "speaker": "Dasu",
+  "label": "tobenai_dasunano",
+  "box": "message",
+  "jp": "じゃあ[n]おべんとうをつくって[n]あげるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0E4E",
+  "speaker": "Na",
+  "label": "tobenai_dasunano",
+  "box": "message",
+  "jp": "うるるる…。[n]ありがとなの！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0E5D",
+  "speaker": "No",
+  "label": "tobenai_dasunano",
+  "box": "message",
+  "jp": "なの～！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0E88",
+  "speaker": "Dasu",
+  "label": "seal_pre1",
+  "box": "message",
+  "jp": "あけまして[n]おめでとうダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0E97",
+  "speaker": "Dasu",
+  "label": "seal_pre1",
+  "box": "message",
+  "jp": "これはおとしだまダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0EA3",
+  "speaker": "narrator",
+  "label": "seal_pre1",
+  "box": "message",
+  "jp": "かものはしダス。から[n]ダンスダスシールを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0ED5",
+  "speaker": "Dasu",
+  "label": "newyear_01",
+  "box": "message",
+  "jp": "いっしょにのんびり[n]するダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0EF0",
+  "speaker": "Dasu",
+  "label": "newyear_02",
+  "box": "message",
+  "jp": "$203の[n]おせちを[n]つくってみたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0F05",
+  "speaker": "Dasu",
+  "label": "newyear_02",
+  "box": "message",
+  "jp": "おかわりは[n]いっぱいあるダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0F2D",
+  "speaker": "Dasu",
+  "label": "setubun_00",
+  "box": "message",
+  "jp": "きょうは[n]「せつぶん」ダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0F47",
+  "speaker": "Dasu",
+  "label": "setubun_01",
+  "box": "message",
+  "jp": "「せつぶん」はきせつの[n]わかれめといういみダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0F6C",
+  "speaker": "Dasu",
+  "label": "setubun_02",
+  "box": "message",
+  "jp": "まめをまくダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0F86",
+  "speaker": "Dasu",
+  "label": "setubun_dasukana",
+  "box": "message",
+  "jp": "せつぶんにまきずしを[n]たべるのは、しあわせを[n]まきこみたいからダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0FA9",
+  "speaker": "Kana",
+  "label": "setubun_dasukana",
+  "box": "message",
+  "jp": "いくらのまきずしを[n]たべたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0FBB",
+  "speaker": "Dasu",
+  "label": "setubun_dasukana",
+  "box": "message",
+  "jp": "きっと$001が[n]くれるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0FD8",
+  "speaker": "Dasu",
+  "label": "setubun_susi",
+  "box": "message",
+  "jp": "いくらのおすしを[n]ありがとうダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:0FEA",
+  "speaker": "Dasu",
+  "label": "setubun_susi",
+  "box": "message",
+  "jp": "$001も[n]いくらのおすしをたべて[n]しあわせになるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1018",
+  "speaker": "Dasu",
+  "label": "setubun_dasukamo",
+  "box": "message",
+  "jp": "きょうは、じぶんのとしより[n]ひとつおおくまめをたべると…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1035",
+  "speaker": "Dasu",
+  "label": "setubun_dasukamo",
+  "box": "message",
+  "jp": "からだがじょうぶになると[n]いわれているダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:104C",
+  "speaker": "Kamo",
+  "label": "setubun_dasukamo",
+  "box": "message",
+  "jp": "それなら[n]１００たべるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:105B",
+  "speaker": "Dasu",
+  "label": "setubun_dasukamo",
+  "box": "message",
+  "jp": "９９さいダスか！？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1065",
+  "speaker": "Kamo",
+  "label": "setubun_dasukamo",
+  "box": "message",
+  "jp": "ちがうかも？[n]あんがい２くらいかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1078",
+  "speaker": "Kamo",
+  "label": "setubun_dasukamo",
+  "box": "message",
+  "jp": "それとも[n]いひょうをついて[n]１０くらいかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:108F",
+  "speaker": "Kamo",
+  "label": "setubun_dasukamo",
+  "box": "message",
+  "jp": "ももももも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1096",
+  "speaker": "Dasu",
+  "label": "setubun_dasukamo",
+  "box": "message",
+  "jp": "…なぞダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:10C2",
+  "speaker": "Dasu",
+  "label": "setubun_dasunano_00",
+  "box": "message",
+  "jp": "オニはそとって[n]いうダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:10D1",
+  "speaker": "Na",
+  "label": "setubun_dasunano_00",
+  "box": "message",
+  "jp": "オニなの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:10D7",
+  "speaker": "No/Na",
+  "label": "setubun_dasunano_00",
+  "box": "message",
+  "jp": "た…たべるの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:10DF",
+  "speaker": "Na",
+  "label": "setubun_dasunano_00",
+  "box": "message",
+  "jp": "びゃ～ん！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:10E5",
+  "speaker": "No",
+  "label": "setubun_dasunano_00",
+  "box": "message",
+  "jp": "びゃびゃ～ん！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:10ED",
+  "speaker": "Dasu",
+  "label": "setubun_dasunano_00",
+  "box": "message",
+  "jp": "な…ないちゃったダス…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:110E",
+  "speaker": "Dasu",
+  "label": "setubun_dasunano_01",
+  "box": "message",
+  "jp": "あきたでは、おおみそかに[n]なまはげがでるところが[n]あるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:112D",
+  "speaker": "Dasu",
+  "label": "setubun_dasunano_01",
+  "box": "message",
+  "jp": "なまはげは、[n]わるいこをこらしめにくる[n]かみさまダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:114A",
+  "speaker": "Dasu",
+  "label": "setubun_dasunano_01",
+  "box": "message",
+  "jp": "なまけものはいねが～。[n]なぐこはいねが～って[n]いってくるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:116A",
+  "speaker": "Na",
+  "label": "setubun_dasunano_01",
+  "box": "message",
+  "jp": "こわいの～っ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1172",
+  "speaker": "Dasu",
+  "label": "setubun_dasunano_01",
+  "box": "message",
+  "jp": "ご…ごめんダス…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:117C",
+  "speaker": "Dasu",
+  "label": "setubun_dasunano_01",
+  "box": "message",
+  "jp": "なまはげはここには[n]こないから、[n]あんしんするダス…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:11BC",
+  "speaker": "Dasu",
+  "label": "bare_boy",
+  "box": "message",
+  "jp": "バレンタインは[n]すきなひとにチョコをあげたり[n]もらったるするひダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:11DF",
+  "speaker": "Dasu",
+  "label": "bare_boy",
+  "box": "message",
+  "jp": "だれかにチョコを[n]もらったダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:11FB",
+  "speaker": "Dasu",
+  "label": "bare_girl",
+  "box": "message",
+  "jp": "だれかにチョコを[n]あげたダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1219",
+  "speaker": "Dasu",
+  "label": "barentain_01",
+  "box": "message",
+  "jp": "みんなチョコをほしがるから[n]あさからチョコばかり[n]つくっているダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:124A",
+  "speaker": "Dasu",
+  "label": "barentain_asa",
+  "box": "message",
+  "jp": "みんなチョコが[n]ほしいみたいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:126B",
+  "speaker": "Dasu",
+  "label": "barentain_orei",
+  "box": "message",
+  "jp": "チョコをありがとうダス。[n]すごくおいしかったダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1296",
+  "speaker": "Dasu",
+  "label": "hina_00",
+  "box": "message",
+  "jp": "ひなまつりダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:12A8",
+  "speaker": "Dasu",
+  "label": "hina_01",
+  "box": "message",
+  "jp": "ひなあられをたべて[n]おいわいするダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:12CF",
+  "speaker": "Dasu",
+  "label": "white_00",
+  "box": "message",
+  "jp": "ホワイトデーダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:12E3",
+  "speaker": "Dasu",
+  "label": "white_01",
+  "box": "message",
+  "jp": "ホワイトデーは[n]バレンタインのおかえしに…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:12F9",
+  "speaker": "Dasu",
+  "label": "white_01",
+  "box": "message",
+  "jp": "すきなひとに[n]おかしをあげるひダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1317",
+  "speaker": "Dasu",
+  "label": "white_orei",
+  "box": "message",
+  "jp": "チョコをありがとうダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1324",
+  "speaker": "Dasu",
+  "label": "white_orei",
+  "box": "message",
+  "jp": "これは、[n]えらびぬいたざいりょうで[n]つくったダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:133E",
+  "speaker": "narrator",
+  "label": "white_orei",
+  "box": "message",
+  "jp": "かものはしダス。から[n]いちごタルトをもらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1365",
+  "speaker": "narrator",
+  "label": "white_orei_no",
+  "box": "message",
+  "jp": "かものはしダス。が[n]いちごタルトをくれたけど[n]もうもてなかったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1387",
+  "speaker": "narrator",
+  "label": "white_orei_no",
+  "box": "message",
+  "jp": "きもちだけを[n]もらっておこう。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:13AA",
+  "speaker": "Dasu",
+  "label": "april_00",
+  "box": "message",
+  "jp": "きょうは[n]エイプリルフールダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:13C4",
+  "speaker": "Dasu",
+  "label": "april_01",
+  "box": "message",
+  "jp": "エイプリルフールは[n]うそをついてもいいひダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:13DD",
+  "speaker": "Dasu",
+  "label": "april_01",
+  "box": "message",
+  "jp": "みんながへんなウソをついても[n]ゆるしてあげてほしいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1409",
+  "speaker": "Dasu",
+  "label": "april_dasunano",
+  "box": "message",
+  "jp": "エイプリルフールだから[n]みんながうそをついても[n]ゆるしてあげてほしいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:142F",
+  "speaker": "Na",
+  "label": "april_dasunano",
+  "box": "message",
+  "jp": "さっきダスが[n]おおきなおならをしたの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1443",
+  "speaker": "No",
+  "label": "april_dasunano",
+  "box": "message",
+  "jp": "そうなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:144A",
+  "speaker": "Dasu",
+  "label": "april_dasunano",
+  "box": "message",
+  "jp": "へんなウソは[n]やめるダスっ",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1463",
+  "speaker": "Dasu",
+  "label": "day_kodomo",
+  "box": "message",
+  "jp": "あちこちでこいのぼりが[n]あがっているダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:148E",
+  "speaker": "Dasu",
+  "label": "mother_00",
+  "box": "message",
+  "jp": "クリスマスにはケーキ、[n]バレンタインには[n]チョコレート…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:14AB",
+  "speaker": "Dasu",
+  "label": "mother_00",
+  "box": "message",
+  "jp": "でも、ははのひの[n]せんようりょうりが[n]ないのはナゾダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:14D2",
+  "speaker": "Dasu",
+  "label": "mother_01",
+  "box": "message",
+  "jp": "ははのひは[n]かんしゃのきもちが[n]だいじダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:14F4",
+  "speaker": "Dasu",
+  "label": "day_father",
+  "box": "message",
+  "jp": "ちちのひは、おとうさんに[n]バラをおくるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1524",
+  "speaker": "Dasu",
+  "label": "tanabata_00",
+  "box": "message",
+  "jp": "$001のねがいは[n]なんダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1541",
+  "speaker": "Dasu",
+  "label": "tanabata_01",
+  "box": "message",
+  "jp": "たなばたの[n]ねがいごとをかくかみは、[n]たんざくというダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:156B",
+  "speaker": "Dasu",
+  "label": "tanabata_02",
+  "box": "message",
+  "jp": "かふんしょうを[n]なおしたいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:158B",
+  "speaker": "Dasu",
+  "label": "day_natuyasumi",
+  "box": "message",
+  "jp": "もうすぐあきダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:15AB",
+  "speaker": "Dasu",
+  "label": "keirou_00",
+  "box": "message",
+  "jp": "きょうは[n]けいろうのひダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:15BA",
+  "speaker": "Dasu",
+  "label": "keirou_00",
+  "box": "message",
+  "jp": "おじいさん、おばあさんに[n]かんしゃするひダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:15DD",
+  "speaker": "Dasu",
+  "label": "keirou_01",
+  "box": "message",
+  "jp": "じぶんなりの[n]かんしゃをことばにすると[n]いいひになるとおもうダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1612",
+  "speaker": "Dasu",
+  "label": "taiku_00",
+  "box": "message",
+  "jp": "にほんには[n]いろんなきねんびが[n]あるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1631",
+  "speaker": "Dasu",
+  "label": "taiku_01",
+  "box": "message",
+  "jp": "うんどうはけんこうに[n]いいダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:164C",
+  "speaker": "Dasu",
+  "label": "taiku_02",
+  "box": "message",
+  "jp": "よくたべて[n]よくうんどうするダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:166D",
+  "speaker": "Dasu",
+  "label": "umi_00",
+  "box": "message",
+  "jp": "うみのひは、[n]うみのめぐみに[n]かんしゃするひダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1687",
+  "speaker": "Dasu",
+  "label": "umi_00",
+  "box": "message",
+  "jp": "おいしいさかなを[n]ありがとうダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:16A0",
+  "speaker": "Dasu",
+  "label": "umi_01",
+  "box": "message",
+  "jp": "うみのひは…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:16A7",
+  "speaker": "Dasu",
+  "label": "umi_01",
+  "box": "message",
+  "jp": "うみにかこまれた[n]にほんのはんえいを[n]ねがうひでもあるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:16DB",
+  "speaker": "Dasu",
+  "label": "seijin_00",
+  "box": "message",
+  "jp": "きょうは[n]せいじんのひダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:16F4",
+  "speaker": "Dasu",
+  "label": "seijin_01",
+  "box": "message",
+  "jp": "せいじんのひは[n]おとなになったひとを[n]いわうひダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:171D",
+  "speaker": "Dasu",
+  "label": "day_sitigosan",
+  "box": "message",
+  "jp": "ちとせあめが[n]ながいのは…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:172B",
+  "speaker": "Dasu",
+  "label": "day_sitigosan",
+  "box": "message",
+  "jp": "こどもがながいきをするように[n]というねがいがこめられて[n]いるからダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:176D",
+  "speaker": "Dasu",
+  "label": "xmas_00",
+  "box": "message",
+  "jp": "メリークリスマス！[n]ダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1783",
+  "speaker": "Dasu",
+  "label": "xmas_01",
+  "box": "message",
+  "jp": "きょうはぱ～っと[n]あそぶダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:179B",
+  "speaker": "Dasu",
+  "label": "xmas_02",
+  "box": "message",
+  "jp": "そとはさむいダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:17AE",
+  "speaker": "Dasu",
+  "label": "xmas_03",
+  "box": "message",
+  "jp": "あとで、しちめんちょうを[n]やくダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:17C9",
+  "speaker": "Dasu",
+  "label": "xmas_04",
+  "box": "message",
+  "jp": "チキンの$203あえを[n]こしらえたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:17DE",
+  "speaker": "Dasu",
+  "label": "xmas_04",
+  "box": "message",
+  "jp": "ひとばんねかせたソースを[n]つかっているダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:180F",
+  "speaker": "Dasu",
+  "label": "oomisoka_00",
+  "box": "message",
+  "jp": "おおみそかには、[n]ながくけんこうにくらせる[n]ことをねがって…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:182F",
+  "speaker": "Dasu",
+  "label": "oomisoka_00",
+  "box": "message",
+  "jp": "としこしそばを[n]たべるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:184A",
+  "speaker": "Dasu",
+  "label": "oomisoka_01",
+  "box": "message",
+  "jp": "としこしそばを[n]いっぱいゆでて[n]おいたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1880",
+  "speaker": "Dasu",
+  "label": "oomisoka_01_02a",
+  "box": "message",
+  "jp": "$203いりの[n]としこしそばを[n]つくってみたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:18AA",
+  "speaker": "Dasu",
+  "label": "oomisoka_01_02b",
+  "box": "message",
+  "jp": "$203そばは[n]…おいしいダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:18C8",
+  "speaker": "Dasu",
+  "label": "oomisoka_02",
+  "box": "message",
+  "jp": "おおそうじは[n]おわったダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:18E4",
+  "speaker": "Dasu",
+  "label": "oomisoka_03",
+  "box": "message",
+  "jp": "ことしはおせわに[n]なったダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:18F4",
+  "speaker": "Dasu",
+  "label": "oomisoka_03",
+  "box": "message",
+  "jp": "らいねんもよろしくダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:192B",
+  "speaker": "Dasu",
+  "label": "not_uru",
+  "box": "message",
+  "jp": "ことしは[n]いちにちはやく[n]おいわいするダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:194B",
+  "speaker": "Dasu",
+  "label": "birth_00",
+  "box": "message",
+  "jp": "たんじょうび[n]おめでとうダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:195B",
+  "speaker": "Dasu",
+  "label": "birth_00",
+  "box": "message",
+  "jp": "みんなで[n]おいわいするダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1973",
+  "speaker": "Dasu",
+  "label": "birth_01",
+  "box": "message",
+  "jp": "ゆっくりするダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1986",
+  "speaker": "Dasu",
+  "label": "birth_02",
+  "box": "message",
+  "jp": "よかったら[n]かたをもむダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:199E",
+  "speaker": "Dasu",
+  "label": "birth_03",
+  "box": "message",
+  "jp": "$203を[n]つかったケーキを[n]つくったダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:19B5",
+  "speaker": "Dasu",
+  "label": "birth_03",
+  "box": "message",
+  "jp": "いっぱいたべて[n]ほしいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:19CD",
+  "speaker": "Dasu",
+  "label": "birth_04",
+  "box": "message",
+  "jp": "そろそろ[n]$301を[n]はじめるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:19E0",
+  "speaker": "Dasu",
+  "label": "birth_04",
+  "box": "message",
+  "jp": "えんりょしなくて[n]いいダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:19FC",
+  "speaker": "Dasu",
+  "label": "syumi_sport",
+  "box": "message",
+  "jp": "さっそく[n]$301をして[n]おいわいするダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1A13",
+  "speaker": "Dasu",
+  "label": "syumi_sport",
+  "box": "message",
+  "jp": "まけないダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1A28",
+  "speaker": "Dasu",
+  "label": "syumi_atume",
+  "box": "message",
+  "jp": "きょうは[n]$301について[n]かたりあうダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1A3F",
+  "speaker": "Dasu",
+  "label": "syumi_atume",
+  "box": "message",
+  "jp": "とことん[n]つきあうダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1A64",
+  "speaker": "Dasu",
+  "label": "sakura_00",
+  "box": "message",
+  "jp": "ばっくしょい！[n]ばっくしょい！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1A74",
+  "speaker": "Dasu",
+  "label": "sakura_00",
+  "box": "message",
+  "jp": "…かふんしょうは[n]つらいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1A8E",
+  "speaker": "Dasu",
+  "label": "sakura_01",
+  "box": "message",
+  "jp": "かふんしょうのじきは[n]くしゃみがでるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1AAE",
+  "speaker": "Dasu",
+  "label": "sakura_02",
+  "box": "message",
+  "jp": "ヘブシッ！　ヘブシッ！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1AC4",
+  "speaker": "Dasu",
+  "label": "sakura_03",
+  "box": "message",
+  "jp": "ングッグ…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1ACB",
+  "speaker": "Dasu",
+  "label": "sakura_03",
+  "box": "message",
+  "jp": "いま、くしゃみを[n]こらえてみたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1AE8",
+  "speaker": "Dasu",
+  "label": "sakura_04",
+  "box": "message",
+  "jp": "さくらのきせつダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1B03",
+  "speaker": "Dasu",
+  "label": "sakura_dasunano",
+  "box": "message",
+  "jp": "ぶえっくしょい！[n]びゃっくしょい！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1B15",
+  "speaker": "Na",
+  "label": "sakura_dasunano",
+  "box": "message",
+  "jp": "おまつりの[n]かけごえみたいなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1B27",
+  "speaker": "No",
+  "label": "sakura_dasunano",
+  "box": "message",
+  "jp": "わっしょい[n]わっしょいなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1B36",
+  "speaker": "Dasu",
+  "label": "sakura_dasunano",
+  "box": "message",
+  "jp": "そんないいもんじゃ[n]ないダス…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1B57",
+  "speaker": "Dasu",
+  "label": "sakura_dasukamo",
+  "box": "message",
+  "jp": "ぶわーっくしょい！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1B61",
+  "speaker": "Kamo",
+  "label": "sakura_dasukamo",
+  "box": "message",
+  "jp": "ダスのくしゃみは[n]こうはかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1B72",
+  "speaker": "Dasu",
+  "label": "sakura_dasukamo",
+  "box": "message",
+  "jp": "くしゃみに[n]こうはってあるダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1B84",
+  "speaker": "Kamo",
+  "label": "sakura_dasukamo",
+  "box": "message",
+  "jp": "なんとなく[n]そうおもったかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1BA4",
+  "speaker": "Dasu",
+  "label": "sakura_dasukana",
+  "box": "message",
+  "jp": "ぶはーっくしゃい！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1BAE",
+  "speaker": "Kana",
+  "label": "sakura_dasukana",
+  "box": "message",
+  "jp": "だいじょうぶかな？[n]すこしやすむといいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1BC5",
+  "speaker": "Dasu",
+  "label": "sakura_dasukana",
+  "box": "message",
+  "jp": "ありがとダス…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1BD3",
+  "speaker": "Dasu",
+  "label": "haru",
+  "box": "message",
+  "jp": "あたたかく[n]なったダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1BEE",
+  "speaker": "Dasu",
+  "label": "natu_00",
+  "box": "message",
+  "jp": "ぬるめのおふろに[n]ゆっくりはいると[n]なつのつかれがとれるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1C16",
+  "speaker": "Dasu",
+  "label": "natu_01",
+  "box": "message",
+  "jp": "かとりせんこうを[n]よういするダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1C30",
+  "speaker": "Dasu",
+  "label": "natu_02",
+  "box": "message",
+  "jp": "なつは、ふとんをよく[n]ほしているダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1C4C",
+  "speaker": "Dasu",
+  "label": "natu_03",
+  "box": "message",
+  "jp": "なつバテにきく[n]しょくじを[n]けんきゅうしているダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1C6B",
+  "speaker": "Dasu",
+  "label": "aki",
+  "box": "message",
+  "jp": "あきはみんながいっぱい[n]たべるから、りょうりの[n]つくりがいがあるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1C9C",
+  "speaker": "Dasu",
+  "label": "fuyu_00",
+  "box": "message",
+  "jp": "きょうもさむいダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1CB0",
+  "speaker": "Dasu",
+  "label": "fuyu_01",
+  "box": "message",
+  "jp": "かぜをひかないように[n]きをつけるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1D2D",
+  "speaker": "Dasu",
+  "label": "kh0000",
+  "box": "message",
+  "jp": "おなかがすいたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1D3F",
+  "speaker": "Dasu",
+  "label": "kh0001",
+  "box": "message",
+  "jp": "なにか[n]たべたいダス…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1D53",
+  "speaker": "Dasu",
+  "label": "kh0002",
+  "box": "message",
+  "jp": "ハラどけいが[n]なってるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1D69",
+  "speaker": "Dasu",
+  "label": "kh0003",
+  "box": "message",
+  "jp": "おやつにしたいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1D7B",
+  "speaker": "Dasu",
+  "label": "kh0004",
+  "box": "message",
+  "jp": "おなかがすいて[n]ふらふらするダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1D94",
+  "speaker": "Dasu",
+  "label": "kh0005",
+  "box": "message",
+  "jp": "…おなかがなって[n]だいがっそう[n]しているダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1DB3",
+  "speaker": "Dasu",
+  "label": "kh0006",
+  "box": "message",
+  "jp": "おやつをつくって[n]たべたいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1DCB",
+  "speaker": "Dasu",
+  "label": "kh0007",
+  "box": "message",
+  "jp": "…$001は[n]おなかがへって[n]いないダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1DEF",
+  "speaker": "Dasu",
+  "label": "ks0000",
+  "box": "message",
+  "jp": "ズズーンダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1DFE",
+  "speaker": "Dasu",
+  "label": "ks0001",
+  "box": "message",
+  "jp": "あわわダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1E0C",
+  "speaker": "Dasu",
+  "label": "ks0002",
+  "box": "message",
+  "jp": "ガーン、ダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1E1B",
+  "speaker": "Dasu",
+  "label": "ks0003",
+  "box": "message",
+  "jp": "じんせいのきびしさを[n]かんじるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1E35",
+  "speaker": "Dasu",
+  "label": "ks0004",
+  "box": "message",
+  "jp": "びっくりしたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1E53",
+  "speaker": "Dasu",
+  "label": "kg0000",
+  "box": "message",
+  "jp": "いいきぶんダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1E63",
+  "speaker": "Dasu",
+  "label": "kg0001",
+  "box": "message",
+  "jp": "うれしいかんじダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1E75",
+  "speaker": "Dasu",
+  "label": "kg0002",
+  "box": "message",
+  "jp": "はなうたを[n]うたっちゃうダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1E8C",
+  "speaker": "Dasu",
+  "label": "kg0003",
+  "box": "message",
+  "jp": "しあわせダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1E9B",
+  "speaker": "Dasu",
+  "label": "kg0004",
+  "box": "message",
+  "jp": "よろこびを[n]かんじるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1EB0",
+  "speaker": "Dasu",
+  "label": "kg0005",
+  "box": "message",
+  "jp": "$001にはいつも[n]おせわになって[n]いるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1EEC",
+  "speaker": "Dasu",
+  "label": "kl0000",
+  "box": "message",
+  "jp": "ねむいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1EFA",
+  "speaker": "Dasu",
+  "label": "kl0001",
+  "box": "message",
+  "jp": "すいみんのじかんダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1F0D",
+  "speaker": "Dasu",
+  "label": "kl0002",
+  "box": "message",
+  "jp": "ねむいきがするダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1F1F",
+  "speaker": "Dasu",
+  "label": "kl0003",
+  "box": "message",
+  "jp": "ふしぎにねむいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1F31",
+  "speaker": "Dasu",
+  "label": "kl0004",
+  "box": "message",
+  "jp": "ねむくて[n]まぶたがおもいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1F48",
+  "speaker": "Dasu",
+  "label": "kl0005",
+  "box": "message",
+  "jp": "ねふて…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1F4E",
+  "speaker": "Dasu",
+  "label": "kl0005",
+  "box": "message",
+  "jp": "あきたべんで[n]ねむいといういみダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1F68",
+  "speaker": "Dasu",
+  "label": "kl0006",
+  "box": "message",
+  "jp": "きぎょうせんしには[n]きゅうそくが[n]ひつようダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1F88",
+  "speaker": "Dasu",
+  "label": "kl0007",
+  "box": "message",
+  "jp": "からだがねむりを[n]ほしがってるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1FBB",
+  "speaker": "Dasu",
+  "label": "tma1000",
+  "box": "message",
+  "jp": "おはようダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1FCB",
+  "speaker": "Dasu",
+  "label": "tma1001",
+  "box": "message",
+  "jp": "いいあさダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1FDC",
+  "speaker": "Dasu",
+  "label": "tma1002",
+  "box": "message",
+  "jp": "すがすがしい[n]あさダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:1FF1",
+  "speaker": "Dasu",
+  "label": "tma1003",
+  "box": "message",
+  "jp": "あさごはんは[n]たべたダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:200B",
+  "speaker": "Dasu",
+  "label": "tma1003_02",
+  "box": "message",
+  "jp": "きょうはあさから[n]うでをふるったダス。[n]$203ダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2030",
+  "speaker": "Dasu",
+  "label": "tma1004",
+  "box": "message",
+  "jp": "ゆっくりねむれたダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2047",
+  "speaker": "Dasu",
+  "label": "morning_b",
+  "box": "message",
+  "jp": "こんにちはダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2075",
+  "speaker": "Dasu",
+  "label": "afternoon_02a",
+  "box": "message",
+  "jp": "きょうのごはんは[n]$001がすきな[n]$203ダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:209D",
+  "speaker": "Dasu",
+  "label": "afternoon_02b",
+  "box": "message",
+  "jp": "おやつに[n]$203を[n]たべたいダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:20B9",
+  "speaker": "Dasu",
+  "label": "night_a",
+  "box": "message",
+  "jp": "ようこそダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:20C1",
+  "speaker": "Dasu",
+  "label": "night_a",
+  "box": "message",
+  "jp": "…すこしつかれて[n]いるようにみえるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:20D6",
+  "speaker": "choice",
+  "label": "night_a",
+  "box": "choice",
+  "jp": "つかれてる",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:20DC",
+  "speaker": "choice",
+  "label": "night_a",
+  "box": "choice",
+  "jp": "だいじょうぶ",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:20EE",
+  "speaker": "Dasu",
+  "label": "night_a_01",
+  "box": "message",
+  "jp": "$203をたべて[n]げんきになるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:210C",
+  "speaker": "Dasu",
+  "label": "night_a_02",
+  "box": "message",
+  "jp": "むりはきんもつダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:212F",
+  "speaker": "Dasu",
+  "label": "tna_g1000",
+  "box": "message",
+  "jp": "おかえりダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2144",
+  "speaker": "Dasu",
+  "label": "tna_g1000_02",
+  "box": "message",
+  "jp": "おつかれさまダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:214E",
+  "speaker": "Dasu",
+  "label": "tna_g1000_02",
+  "box": "message",
+  "jp": "$203が[n]できてるダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2167",
+  "speaker": "Dasu",
+  "label": "tna_g1001",
+  "box": "message",
+  "jp": "おかえりダス。[n]まってたダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2180",
+  "speaker": "Dasu",
+  "label": "night_b",
+  "box": "message",
+  "jp": "ねむれないダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:21A1",
+  "speaker": "Dasu",
+  "label": "tnb_g1000",
+  "box": "message",
+  "jp": "おかえりダス。[n]ゆっくりやすむダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:21BE",
+  "speaker": "Dasu",
+  "label": "tnb_g1001",
+  "box": "message",
+  "jp": "おかえりダス。[n]おつかれダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:21D9",
+  "speaker": "Dasu",
+  "label": "tnb_g1002",
+  "box": "message",
+  "jp": "おかえりダス。[n]むりはきんもつダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:21F6",
+  "speaker": "Dasu",
+  "label": "midnight",
+  "box": "message",
+  "jp": "よいこは[n]ねるじかんダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2212",
+  "speaker": "Dasu",
+  "label": "midnight_good",
+  "box": "message",
+  "jp": "ねむれないダスか？[n]それならホットミルクを[n]つくってあげるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:225B",
+  "speaker": "Dasu",
+  "label": "at1000",
+  "box": "message",
+  "jp": "げんきダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:226A",
+  "speaker": "Dasu",
+  "label": "at1001",
+  "box": "message",
+  "jp": "おこめはきちんと[n]たべるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2281",
+  "speaker": "Dasu",
+  "label": "at1002",
+  "box": "message",
+  "jp": "ネクタイは[n]きぎょうせんしの[n]せんとうふくダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:22A1",
+  "speaker": "Dasu",
+  "label": "at1003",
+  "box": "message",
+  "jp": "りょうりはアートダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:22AD",
+  "speaker": "Dasu",
+  "label": "at1003",
+  "box": "message",
+  "jp": "できあがりをそうぞうしながら[n]あじとみためをよくしていく[n]アートなんダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:22DA",
+  "speaker": "Dasu",
+  "label": "at1004",
+  "box": "message",
+  "jp": "かたこりには[n]おふろがきくダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:22F3",
+  "speaker": "Dasu",
+  "label": "at1005",
+  "box": "message",
+  "jp": "たまごずしは、あまいたまごと[n]あまずっぱいすしめしが[n]かなでるハーモニーダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2322",
+  "speaker": "Dasu",
+  "label": "at1006",
+  "box": "message",
+  "jp": "の～は[n]アイスクリームごっこが[n]すきらしいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:233B",
+  "speaker": "Dasu",
+  "label": "at1006",
+  "box": "message",
+  "jp": "アイスクリームをつくったら[n]いっしょにあそんで[n]くれるダスか…？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2363",
+  "speaker": "Dasu",
+  "label": "at1007",
+  "box": "message",
+  "jp": "しろくろはっきり[n]つけるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:237A",
+  "speaker": "Dasu",
+  "label": "at1008",
+  "box": "message",
+  "jp": "おこめは[n]よくかんでたべると[n]けんこうにいいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:239B",
+  "speaker": "Dasu",
+  "label": "at1009",
+  "box": "message",
+  "jp": "すきなたべものは[n]たまごずしダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:23B4",
+  "speaker": "Dasu",
+  "label": "at1010",
+  "box": "message",
+  "jp": "たまごずしの[n]けいたいストラップを[n]つかっているダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:23D7",
+  "speaker": "Dasu",
+  "label": "at1011",
+  "box": "message",
+  "jp": "そだったのは[n]あきたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:23EC",
+  "speaker": "Dasu",
+  "label": "at1012",
+  "box": "message",
+  "jp": "あきたのおこめは[n]さいこうダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2404",
+  "speaker": "Dasu",
+  "label": "at1013",
+  "box": "message",
+  "jp": "うめぼしを[n]てづくりしているダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:241D",
+  "speaker": "Dasu",
+  "label": "at1014",
+  "box": "message",
+  "jp": "みそをつくるのが[n]すきダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2433",
+  "speaker": "Dasu",
+  "label": "at1015",
+  "box": "message",
+  "jp": "おんがくは[n]あきたみんようが[n]おすすめダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2451",
+  "speaker": "Dasu",
+  "label": "at1016",
+  "box": "message",
+  "jp": "おもいやりが[n]たいせつダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2467",
+  "speaker": "Dasu",
+  "label": "at1017",
+  "box": "message",
+  "jp": "まいにち[n]あさごはんを[n]たべているダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:247D",
+  "speaker": "Dasu",
+  "label": "at1017",
+  "box": "message",
+  "jp": "あさごはんをたべると[n]あたまがスッキリするダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:249D",
+  "speaker": "Dasu",
+  "label": "at1018",
+  "box": "message",
+  "jp": "ごはんは３しょく[n]きちんとたべるのが[n]いいダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:24BE",
+  "speaker": "Dasu",
+  "label": "at1019",
+  "box": "message",
+  "jp": "あめのひは[n]かっぱをきるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:24CE",
+  "speaker": "Dasu",
+  "label": "at1019",
+  "box": "message",
+  "jp": "そのとき[n]しっぽがぬれないように[n]しばっているダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:24F0",
+  "speaker": "Dasu",
+  "label": "at1020",
+  "box": "message",
+  "jp": "かもはどんなにふかく[n]ねているときでも…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2505",
+  "speaker": "Dasu",
+  "label": "at1020",
+  "box": "message",
+  "jp": "メロンパンの[n]かおりをかがせると[n]おきるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2524",
+  "speaker": "Dasu",
+  "label": "at1021",
+  "box": "message",
+  "jp": "あきたそだちの[n]かものはしとして…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2536",
+  "speaker": "Dasu",
+  "label": "at1021",
+  "box": "message",
+  "jp": "ひとまえであくびは[n]しないダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:254E",
+  "speaker": "Dasu",
+  "label": "at1022",
+  "box": "message",
+  "jp": "けんこうのために[n]あおじるを[n]のんでいるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:256D",
+  "speaker": "Dasu",
+  "label": "at1023",
+  "box": "message",
+  "jp": "さいきんどうダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:257F",
+  "speaker": "Dasu",
+  "label": "at1024",
+  "box": "message",
+  "jp": "にくやさかなの[n]こげたぶぶんは[n]たべないほうがいいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:25A3",
+  "speaker": "Dasu",
+  "label": "at1025",
+  "box": "message",
+  "jp": "ときには[n]いきぬきもだいじダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:25BB",
+  "speaker": "Dasu",
+  "label": "at1026",
+  "box": "message",
+  "jp": "りょうりのレシピは[n]いつもノートに[n]かいているダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:25DD",
+  "speaker": "Dasu",
+  "label": "at1027",
+  "box": "message",
+  "jp": "あまいりょうりに[n]ちょっとしおをいれると[n]あまさがひきたつダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2605",
+  "speaker": "Dasu",
+  "label": "at1028",
+  "box": "message",
+  "jp": "カラオケはすきダス。[n]こんどいっしょに[n]うたうダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2627",
+  "speaker": "Dasu",
+  "label": "at1029",
+  "box": "message",
+  "jp": "りょうりもさいほうも[n]よくするダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2641",
+  "speaker": "Dasu",
+  "label": "at1030",
+  "box": "message",
+  "jp": "りょうりはてづくりが[n]いちばんダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:265B",
+  "speaker": "Dasu",
+  "label": "at1031",
+  "box": "message",
+  "jp": "たまごずしを[n]はつめいしたひとは[n]ひょうしょうしたいダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2681",
+  "speaker": "Dasu",
+  "label": "at1032",
+  "box": "message",
+  "jp": "コーヒーは[n]まめからいれるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2699",
+  "speaker": "Dasu",
+  "label": "at1033",
+  "box": "message",
+  "jp": "かものかみのけは[n]ひっぱるとのびるらしいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:26B1",
+  "speaker": "Dasu",
+  "label": "at1033",
+  "box": "message",
+  "jp": "どういうふうになっているのか[n]ふしぎダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:26CE",
+  "speaker": "Dasu",
+  "label": "at1034",
+  "box": "message",
+  "jp": "えがおがにあうひとは[n]すごいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:26E0",
+  "speaker": "Dasu",
+  "label": "at1034",
+  "box": "message",
+  "jp": "$001のえがおも[n]いいダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:26F8",
+  "speaker": "Dasu",
+  "label": "at1035",
+  "box": "message",
+  "jp": "りょうりをしっぱい[n]することもあるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:270D",
+  "speaker": "Dasu",
+  "label": "at1035",
+  "box": "message",
+  "jp": "そういうひも[n]あるんダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2722",
+  "speaker": "Dasu",
+  "label": "at1036",
+  "box": "message",
+  "jp": "りょうりはおくが[n]ふかいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2732",
+  "speaker": "Dasu",
+  "label": "at1036",
+  "box": "message",
+  "jp": "スパイスを[n]すこしかえただけでも[n]あじがかわるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2754",
+  "speaker": "Dasu",
+  "label": "at1037",
+  "box": "message",
+  "jp": "きじをこおらせてから[n]やいたクッキーを[n]アイスボックスというダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2776",
+  "speaker": "Dasu",
+  "label": "at1037",
+  "box": "message",
+  "jp": "こおらせてやくって[n]おもしろいダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2791",
+  "speaker": "Dasu",
+  "label": "at1038",
+  "box": "message",
+  "jp": "たいたおこめは[n]れいとうすると[n]ながもちするダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:27B2",
+  "speaker": "Dasu",
+  "label": "at1039",
+  "box": "message",
+  "jp": "さかなのすりみは[n]えいごでフィッシュケーキと[n]いうダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:27CF",
+  "speaker": "Dasu",
+  "label": "at1039",
+  "box": "message",
+  "jp": "おいしそうな[n]なまえダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:27E5",
+  "speaker": "Dasu",
+  "label": "at1040",
+  "box": "message",
+  "jp": "りょうりをつくるとき、[n]おいしくなれとねがうのが[n]コツダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:280B",
+  "speaker": "Dasu",
+  "label": "at1041",
+  "box": "message",
+  "jp": "おこめは[n]にほんのこころダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2822",
+  "speaker": "Dasu",
+  "label": "at1042",
+  "box": "message",
+  "jp": "かるいうんどうをすると[n]よくねむれるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:283F",
+  "speaker": "Dasu",
+  "label": "at1043",
+  "box": "message",
+  "jp": "みんなのけんこうのために[n]おいしいあおじるを[n]つくろうとおもうダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:287C",
+  "speaker": "Dasu",
+  "label": "treasure_W",
+  "box": "message",
+  "jp": "アタリダス！　やるダスね。[n]の～のたからを[n]たしかにあずかっているダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:28A1",
+  "speaker": "Dasu",
+  "label": "treasure_W",
+  "box": "message",
+  "jp": "このたからをの～に[n]わたしてあげてほしいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:28B9",
+  "speaker": "narrator",
+  "label": "treasure_W",
+  "box": "message",
+  "jp": "かものはしダス。から[n]「たいやきにっき」を[n]あずかった！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:28E1",
+  "speaker": "Dasu",
+  "label": "treasure_L",
+  "box": "message",
+  "jp": "ざんねん、ハズレダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:28ED",
+  "speaker": "Dasu",
+  "label": "treasure_L",
+  "box": "message",
+  "jp": "たからさがしごっこは[n]おわりダス。[n]またこんどあそぶダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:291A",
+  "speaker": "Dasu",
+  "label": "atf05_00",
+  "box": "message",
+  "jp": "かなは、[n]あたまからおちないように[n]きをつけるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2935",
+  "speaker": "Kana",
+  "label": "atf05_00",
+  "box": "message",
+  "jp": "ありがとうかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2947",
+  "speaker": "Dasu",
+  "label": "atf05_01",
+  "box": "message",
+  "jp": "かなはりょうりが[n]すきダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2957",
+  "speaker": "Kana",
+  "label": "atf05_01",
+  "box": "message",
+  "jp": "すきかな。[n]おかしをつくる[n]あまいにおいや…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:296F",
+  "speaker": "Kana",
+  "label": "atf05_01",
+  "box": "message",
+  "jp": "やさいをにるおとが[n]ワクワクするかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:298C",
+  "speaker": "Dasu",
+  "label": "atf05_02",
+  "box": "message",
+  "jp": "こんどあおじるに[n]りんごジュースを[n]いれてみようとおもうダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:29AC",
+  "speaker": "Kana",
+  "label": "atf05_02",
+  "box": "message",
+  "jp": "それはおいしいのかな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:29C1",
+  "speaker": "Dasu",
+  "label": "atf05_03",
+  "box": "message",
+  "jp": "あたらしいりょうりを[n]かんがえてみたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:29D7",
+  "speaker": "Dasu",
+  "label": "atf05_03",
+  "box": "message",
+  "jp": "うさぎがたにきったりんごを[n]パイのうえにならべる[n]アップルパイダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:29FA",
+  "speaker": "Kana",
+  "label": "atf05_03",
+  "box": "message",
+  "jp": "すごいかな～！[n]ぜひつくってほしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2A18",
+  "speaker": "Dasu",
+  "label": "atf05_04",
+  "box": "message",
+  "jp": "みはらしは[n]いいダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2A25",
+  "speaker": "Kana",
+  "label": "atf05_04",
+  "box": "message",
+  "jp": "さいこうかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2A4A",
+  "speaker": "Dasu",
+  "label": "atf12_00",
+  "box": "message",
+  "jp": "さいきん、えがおの[n]れんしゅうをしているダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2A62",
+  "speaker": "Dasu",
+  "label": "atf12_00",
+  "box": "message",
+  "jp": "にやりダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2A69",
+  "speaker": "Kamo",
+  "label": "atf12_00",
+  "box": "message",
+  "jp": "もももっ！？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2A70",
+  "speaker": "Kamo",
+  "label": "atf12_00",
+  "box": "message",
+  "jp": "ご…ごめんかも。[n]ゆるしてかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2A81",
+  "speaker": "Dasu",
+  "label": "atf12_00",
+  "box": "message",
+  "jp": "なんでダスっ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2A92",
+  "speaker": "Dasu",
+  "label": "atf12_01",
+  "box": "message",
+  "jp": "かもは、つまみぐいの[n]めいじんダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2AA5",
+  "speaker": "Kamo",
+  "label": "atf12_01",
+  "box": "message",
+  "jp": "ほめられたかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2AAE",
+  "speaker": "Dasu",
+  "label": "atf12_01",
+  "box": "message",
+  "jp": "どうつっこめば[n]いいダスか…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2AC7",
+  "speaker": "Dasu",
+  "label": "atf12_02",
+  "box": "message",
+  "jp": "$203を[n]かくしあじにしたメロンパンを[n]つくろうとおもうダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2AE8",
+  "speaker": "Kamo",
+  "label": "atf12_02",
+  "box": "message",
+  "jp": "すごいかも！[n]ダスはなんでも[n]できるかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2AFE",
+  "speaker": "Dasu",
+  "label": "atf12_02",
+  "box": "message",
+  "jp": "てれるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2B14",
+  "speaker": "Dasu",
+  "label": "atf13_00",
+  "box": "message",
+  "jp": "わらうとよく[n]こわがられるから…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2B26",
+  "speaker": "Dasu",
+  "label": "atf13_00",
+  "box": "message",
+  "jp": "えがおのれんしゅうを[n]しているダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2B39",
+  "speaker": "Dasu",
+  "label": "atf13_00",
+  "box": "message",
+  "jp": "どうダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2B40",
+  "speaker": "Kana",
+  "label": "atf13_00",
+  "box": "message",
+  "jp": "こ…。[n]こわくない………。[n]かな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2B52",
+  "speaker": "Dasu",
+  "label": "atf13_00",
+  "box": "message",
+  "jp": "れんしゅうのせいかが[n]あったダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2B6D",
+  "speaker": "Dasu",
+  "label": "atf13_01",
+  "box": "message",
+  "jp": "りんごはおかしにもできるし[n]りょうりのかくしあじにも[n]つかえる、いいくだものダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2B97",
+  "speaker": "Kana",
+  "label": "atf13_01",
+  "box": "message",
+  "jp": "りんごはさいこうかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2BAC",
+  "speaker": "Dasu",
+  "label": "atf13_02",
+  "box": "message",
+  "jp": "かなはおどろくと[n]けがちくちくひろがるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2BC3",
+  "speaker": "Kana",
+  "label": "atf13_02",
+  "box": "message",
+  "jp": "ぜんしんで[n]おどろきをひょうげん[n]しているかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2BEB",
+  "speaker": "Dasu",
+  "label": "atf14_00",
+  "box": "message",
+  "jp": "きょうは、ワンポイント[n]えいごレッスンを[n]するダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2C06",
+  "speaker": "Dasu",
+  "label": "atf14_00",
+  "box": "message",
+  "jp": "「りんご」はえいごで[n]｢アップル｣というダスが…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2C1F",
+  "speaker": "Dasu",
+  "label": "atf14_00",
+  "box": "message",
+  "jp": "アップルの「ア」は、[n]アとエのちゅうかんのような[n]おとをだすダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2C41",
+  "speaker": "Na",
+  "label": "atf14_00",
+  "box": "message",
+  "jp": "だすダスって[n]しゃれなの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2C4F",
+  "speaker": "No",
+  "label": "atf14_00",
+  "box": "message",
+  "jp": "たぶん、しゃれなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2C5A",
+  "speaker": "Dasu",
+  "label": "atf14_00",
+  "box": "message",
+  "jp": "しゃれじゃないダス…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2C6F",
+  "speaker": "Dasu",
+  "label": "atf14_01",
+  "box": "message",
+  "jp": "いっしょにあそぶダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2C7B",
+  "speaker": "No",
+  "label": "atf14_01",
+  "box": "message",
+  "jp": "うぐっ…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2C81",
+  "speaker": "Dasu",
+  "label": "atf14_01",
+  "box": "message",
+  "jp": "こわがられちゃったダス…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2C98",
+  "speaker": "Dasu",
+  "label": "atf14_02",
+  "box": "message",
+  "jp": "たまごりょうりは[n]ひかげんが[n]ポイントダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2CAF",
+  "speaker": "Na",
+  "label": "atf14_02",
+  "box": "message",
+  "jp": "………じ～。[n]たべるの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2CBC",
+  "speaker": "No",
+  "label": "atf14_02",
+  "box": "message",
+  "jp": "………じじ～。[n]たべちゃうの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2CCC",
+  "speaker": "Dasu",
+  "label": "atf14_02",
+  "box": "message",
+  "jp": "ふ、ふたりは[n]たべないから[n]あんしんするダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2CE4",
+  "speaker": "No",
+  "label": "atf14_02",
+  "box": "message",
+  "jp": "こわいの～！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2CEB",
+  "speaker": "Dasu",
+  "label": "atf14_02",
+  "box": "message",
+  "jp": "ほ…ほんとうに[n]たべないから[n]なきやむダス…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2D0C",
+  "speaker": "Dasu",
+  "label": "atf14_03",
+  "box": "message",
+  "jp": "たいやきには[n]ようしょくものと[n]てんねんものがあるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2D29",
+  "speaker": "Dasu",
+  "label": "atf14_03",
+  "box": "message",
+  "jp": "ようしょくものと[n]いうのは…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2D38",
+  "speaker": "Dasu",
+  "label": "atf14_03",
+  "box": "message",
+  "jp": "きかいをつかって、[n]いちどにたくさんつくった[n]たいやきのことダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2D5A",
+  "speaker": "Dasu",
+  "label": "atf14_03",
+  "box": "message",
+  "jp": "てんねんものは、[n]ひとつひとつやいた[n]ものをいうダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2D76",
+  "speaker": "Na",
+  "label": "atf14_03",
+  "box": "message",
+  "jp": "な？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2D79",
+  "speaker": "No",
+  "label": "atf14_03",
+  "box": "message",
+  "jp": "の？？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2D7D",
+  "speaker": "Dasu",
+  "label": "atf14_03",
+  "box": "message",
+  "jp": "てんねんものの[n]たいやきは[n]てがかかるダスが…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2D95",
+  "speaker": "Dasu",
+  "label": "atf14_03",
+  "box": "message",
+  "jp": "とってもおいしいダス。[n]こんどつくってあげるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2DAF",
+  "speaker": "Na",
+  "label": "atf14_03",
+  "box": "message",
+  "jp": "じ～んなの…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2DB7",
+  "speaker": "No",
+  "label": "atf14_03",
+  "box": "message",
+  "jp": "ありがとなの～！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_das:2DD7",
+  "speaker": "narrator",
+  "label": "motenai",
+  "box": "message",
+  "jp": "このアイテムは[n]もうもっているから[n]うけとれなかったよ。",
+  "en": ""
+ }
+]

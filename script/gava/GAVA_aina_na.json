@@ -1,0 +1,82 @@
+[
+ {
+  "id": "GAVA_aina_na:0007",
+  "speaker": "Na",
+  "label": "an3000",
+  "box": "message",
+  "jp": "くすぐったいの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_na:0018",
+  "speaker": "Na",
+  "label": "an3001",
+  "box": "message",
+  "jp": "ほわほわなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_na:0027",
+  "speaker": "Na",
+  "label": "an3002",
+  "box": "message",
+  "jp": "もっとなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_na:0036",
+  "speaker": "Na",
+  "label": "an3003",
+  "box": "message",
+  "jp": "なでるのが[n]じょうずなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_na:004B",
+  "speaker": "Na",
+  "label": "an3004",
+  "box": "message",
+  "jp": "なでられたの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_na:005B",
+  "speaker": "Na",
+  "label": "an3005",
+  "box": "message",
+  "jp": "きもちいいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_na:006A",
+  "speaker": "Na",
+  "label": "an3006",
+  "box": "message",
+  "jp": "いっぱい[n]なでてなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_na:007D",
+  "speaker": "Na",
+  "label": "an3007",
+  "box": "message",
+  "jp": "うれしいの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_na:008C",
+  "speaker": "Na",
+  "label": "an3008",
+  "box": "message",
+  "jp": "ハッピーなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_na:009C",
+  "speaker": "Na",
+  "label": "an3009",
+  "box": "message",
+  "jp": "ありがとなの～。",
+  "en": ""
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "id": "GAVA_mg_oy:0006",
+  "speaker": "Na",
+  "label": "af_oy",
+  "box": "message",
+  "jp": "いちごロール[n]できたの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_oy:0013",
+  "speaker": "Dasu",
+  "label": "af_oy",
+  "box": "message",
+  "jp": "で…できたダス。[n]たべるダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_oy:0024",
+  "speaker": "Kamo",
+  "label": "af_oy",
+  "box": "message",
+  "jp": "たべたいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_oy:002C",
+  "speaker": "Na",
+  "label": "af_oy",
+  "box": "message",
+  "jp": "じゃあ、なのと[n]クイズするの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_oy:003D",
+  "speaker": "No",
+  "label": "af_oy",
+  "box": "message",
+  "jp": "クイズをあてたら、[n]おやつをあげるの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_oy:0052",
+  "speaker": "narrator",
+  "label": "af_oy",
+  "box": "message",
+  "jp": "ゲームの[n]「おやつさがし」が[n]あそべるようになったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_oy:006E",
+  "speaker": "narrator",
+  "label": "af_oy",
+  "box": "message",
+  "jp": "メニューの「ゲーム」から[n]「おやつさがし」を[n]えらんであそんでね。",
+  "en": ""
+ }
+]

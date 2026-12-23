@@ -1,0 +1,251 @@
+[
+ {
+  "id": "GAVA_saien:0015",
+  "label": "LB_SAIEN_00",
+  "box": "message",
+  "jp": "かれてしまったよ。[n]スプリンクラーにタッチして[n]おみずをあげよう。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:0043",
+  "label": "LB_SAIEN_01",
+  "box": "message",
+  "jp": "スペシャルひりょうをあげると[n]はたけのすべてのしょくぶつに[n]みがなるよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:0068",
+  "label": "LB_SAIEN_01",
+  "box": "message",
+  "jp": "ふつうのひりょうなら、[n]このしょくぶつだけに[n]みがなるよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:0086",
+  "label": "LB_SAIEN_01",
+  "box": "message",
+  "jp": "ひりょうをあげるばあいは[n]「スペシャル」か「ふつう」を[n]えらんでね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:00B8",
+  "label": "LB_SAIEN_01_01",
+  "box": "message",
+  "jp": "「スペシャル」か「ふつう」の[n]ひりょうをあげる？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:00E0",
+  "speaker": "choice",
+  "label": "LB_SAIEN_01_02",
+  "box": "choice",
+  "jp": "スペシャル",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:00E6",
+  "speaker": "choice",
+  "label": "LB_SAIEN_01_02",
+  "box": "choice",
+  "jp": "ふつう",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:00EA",
+  "speaker": "choice",
+  "label": "LB_SAIEN_01_02",
+  "box": "choice",
+  "jp": "あげない",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:00FB",
+  "label": "LB_SAIEN_02",
+  "box": "message",
+  "jp": "はたけのすべての[n]しょくぶつにみがなる[n]スペシャルひりょうをあげる？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:011E",
+  "speaker": "choice",
+  "label": "LB_SAIEN_02",
+  "box": "choice",
+  "jp": "あげる",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:012E",
+  "label": "LB_SAIEN_03",
+  "box": "message",
+  "jp": "このしょくぶつだけにみがなる[n]ふつうのひりょうをあげる？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:0157",
+  "label": "LB_SAIEN_13",
+  "box": "message",
+  "jp": "メロンのふたばがでているよ。[n]はやくしゅうかく[n]できるといいね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:0184",
+  "label": "LB_SAIEN_14",
+  "box": "message",
+  "jp": "メロンのなえが[n]すこしおおきくなったよ。[n]まいにちおみずをあげようね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:01B4",
+  "label": "LB_SAIEN_15",
+  "box": "message",
+  "jp": "メロンのなえが[n]ずいぶんおおきくなったよ。[n]もうすぐ、みがなりそう。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:01E3",
+  "label": "LB_SAIEN_16",
+  "box": "message",
+  "jp": "でんせつのメロンは[n]ふたばにもどこか[n]こうきゅうかんがあるね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:020F",
+  "label": "LB_SAIEN_17",
+  "box": "message",
+  "jp": "でんせつのメロンのなえは[n]はっぱがふっくらして[n]とてもげんきにみえるよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:0240",
+  "label": "LB_SAIEN_18",
+  "box": "message",
+  "jp": "なえは、おおきくなったよ。[n]でんせつのメロンが[n]みのるひはちかい？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:026E",
+  "label": "LB_SAIEN_04",
+  "box": "message",
+  "jp": "ぴりりとからい[n]とうがらしのふたばだよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:028F",
+  "label": "LB_SAIEN_05",
+  "box": "message",
+  "jp": "とうがらしのなえが[n]すこしおおきくなったよ。[n]はっぱをたべたらからいかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:02C1",
+  "label": "LB_SAIEN_06",
+  "box": "message",
+  "jp": "とうがらしのなえが[n]ずいぶんおおきくなったよ。[n]もうすぐ、みがなりそう。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:02F2",
+  "label": "LB_SAIEN_10",
+  "box": "message",
+  "jp": "いちごのかわいいふたばが[n]でているよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:0312",
+  "label": "LB_SAIEN_11",
+  "box": "message",
+  "jp": "いちごのなえは[n]すこしおおきくなったよ。[n]せいちょうがたのしみだね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:0341",
+  "label": "LB_SAIEN_12",
+  "box": "message",
+  "jp": "いちごのなえは[n]ずいぶんおおきくなったよ。[n]もうすぐみがなりそう。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:036F",
+  "label": "LB_SAIEN_07",
+  "box": "message",
+  "jp": "あずきのふたばがでているよ。[n]はやくおおきくなるといいね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:0399",
+  "label": "LB_SAIEN_08",
+  "box": "message",
+  "jp": "あずきのなえが[n]すこしおおきくなったよ。[n]みどりのはが、つやつやだね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:03C9",
+  "label": "LB_SAIEN_09",
+  "box": "message",
+  "jp": "あずきのなえが[n]ずいぶんおおきくなったよ。[n]きっと、もうすぐみがなるよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:03FA",
+  "label": "LB_SAIEN_22",
+  "box": "message",
+  "jp": "りんごのふたばが[n]ちょこんとかおを[n]だしているよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:0420",
+  "label": "LB_SAIEN_23",
+  "box": "message",
+  "jp": "りんごのきが、[n]すこしおおきくなったみたい。[n]もっとおおきくなるのかな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:0451",
+  "label": "LB_SAIEN_24",
+  "box": "message",
+  "jp": "りんごのきが[n]おおきくなったよ。[n]いまにも、みがなりそう。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:047B",
+  "label": "LB_SAIEN_25",
+  "box": "message",
+  "jp": "カカオのふたばが[n]でているよ。[n]たいせつにそだてよう。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:04A3",
+  "label": "LB_SAIEN_26",
+  "box": "message",
+  "jp": "カカオのきが[n]すこしおおきくなったよ。[n]ごつごつしてたくましそう…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:04D1",
+  "label": "LB_SAIEN_27",
+  "box": "message",
+  "jp": "カカオのきが[n]とてもおおきくなったよ。[n]もうすぐ、みがなりそうだね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:0500",
+  "label": "LB_SAIEN_19",
+  "box": "message",
+  "jp": "レモンのふたばがでているよ。[n]ちいさいはっぱが[n]しっかりうえをむいているね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:0533",
+  "label": "LB_SAIEN_20",
+  "box": "message",
+  "jp": "レモンのきが[n]すこしおおきくなったよ。[n]すくすくそだっているみたい。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_saien:0562",
+  "label": "LB_SAIEN_21",
+  "box": "message",
+  "jp": "レモンのきが[n]とてもおおきくなったよ。[n]きっともうすぐ、みがなるよ。",
+  "en": ""
+ }
+]

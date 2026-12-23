@@ -1,0 +1,138 @@
+[
+ {
+  "id": "GAVA_tokutest:000F",
+  "speaker": "Kamo",
+  "label": "LB_TEST_EVENT0",
+  "box": "message",
+  "jp": "おはよーかも",
+  "en": ""
+ },
+ {
+  "id": "GAVA_tokutest:0016",
+  "speaker": "Kamo",
+  "label": "LB_TEST_EVENT0",
+  "box": "message",
+  "jp": "[n]でも、まだねむいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_tokutest:0023",
+  "speaker": "Kamo",
+  "label": "LB_TEST_EVENT0",
+  "box": "message",
+  "jp": "だからまたねたいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_tokutest:002F",
+  "speaker": "Kamo",
+  "label": "LB_TEST_EVENT0",
+  "box": "message",
+  "jp": "おなかすいたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_tokutest:0039",
+  "speaker": "choice",
+  "label": "LB_TEST_EVENT0",
+  "box": "choice",
+  "jp": "メロンパン",
+  "en": ""
+ },
+ {
+  "id": "GAVA_tokutest:003F",
+  "speaker": "choice",
+  "label": "LB_TEST_EVENT0",
+  "box": "choice",
+  "jp": "リンゴ",
+  "en": ""
+ },
+ {
+  "id": "GAVA_tokutest:0043",
+  "speaker": "choice",
+  "label": "LB_TEST_EVENT0",
+  "box": "choice",
+  "jp": "タマゴすし",
+  "en": ""
+ },
+ {
+  "id": "GAVA_tokutest:0049",
+  "speaker": "choice",
+  "label": "LB_TEST_EVENT0",
+  "box": "choice",
+  "jp": "イチゴケーキ",
+  "en": ""
+ },
+ {
+  "id": "GAVA_tokutest:0050",
+  "speaker": "choice",
+  "label": "LB_TEST_EVENT0",
+  "box": "choice",
+  "jp": "ホットケーキ",
+  "en": ""
+ },
+ {
+  "id": "GAVA_tokutest:0063",
+  "speaker": "Kamo",
+  "label": "LB_MERONPAN",
+  "box": "message",
+  "jp": "メロンパンすきかも",
+  "en": ""
+ },
+ {
+  "id": "GAVA_tokutest:0076",
+  "speaker": "Kamo",
+  "label": "LB_RINGO",
+  "box": "message",
+  "jp": "リンゴパイがいいかも",
+  "en": ""
+ },
+ {
+  "id": "GAVA_tokutest:0090",
+  "speaker": "Kamo",
+  "label": "LB_TAMAGOSUSHI",
+  "box": "message",
+  "jp": "タマゴすしはいらないかも",
+  "en": ""
+ },
+ {
+  "id": "GAVA_tokutest:00A7",
+  "speaker": "Kamo",
+  "label": "LB_ICHIGO",
+  "box": "message",
+  "jp": "イチゴケーキほしいかも",
+  "en": ""
+ },
+ {
+  "id": "GAVA_tokutest:00BE",
+  "speaker": "Kamo",
+  "label": "LB_HOTCAKE",
+  "box": "message",
+  "jp": "ホットケーキはあきたかも",
+  "en": ""
+ },
+ {
+  "id": "GAVA_tokutest:00DE",
+  "speaker": "Kamo",
+  "label": "LB_TEST_EVENT0_000",
+  "box": "message",
+  "jp": "すきなたべものは、なに？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_tokutest:00EB",
+  "speaker": "Kamo",
+  "label": "LB_TEST_EVENT0_000",
+  "box": "message",
+  "jp": "かもも、$100のこと[n]すきかも",
+  "en": ""
+ },
+ {
+  "id": "GAVA_tokutest:010F",
+  "speaker": "Kamo",
+  "label": "LB_TEST_EVENT0_001",
+  "box": "message",
+  "jp": "しょぼ～んかも",
+  "en": ""
+ }
+]

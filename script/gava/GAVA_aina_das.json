@@ -1,0 +1,98 @@
+[
+ {
+  "id": "GAVA_aina_das:0007",
+  "speaker": "Dasu",
+  "label": "an1000",
+  "box": "message",
+  "jp": "くすぐったいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_das:0018",
+  "speaker": "Dasu",
+  "label": "an1001",
+  "box": "message",
+  "jp": "てれるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_das:0026",
+  "speaker": "Dasu",
+  "label": "an1002",
+  "box": "message",
+  "jp": "いいきぶんダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_das:0036",
+  "speaker": "Dasu",
+  "label": "an1003",
+  "box": "message",
+  "jp": "きょうは[n]いいひダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_das:0049",
+  "speaker": "Dasu",
+  "label": "an1004",
+  "box": "message",
+  "jp": "ハッピーダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_das:0058",
+  "speaker": "Dasu",
+  "label": "an1005",
+  "box": "message",
+  "jp": "$001は[n]なでるめいじんダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_das:0071",
+  "speaker": "Dasu",
+  "label": "an1006",
+  "box": "message",
+  "jp": "てが、あったかいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_das:0084",
+  "speaker": "Dasu",
+  "label": "an1007",
+  "box": "message",
+  "jp": "おわりダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_das:0093",
+  "speaker": "Dasu",
+  "label": "an1008",
+  "box": "message",
+  "jp": "ありがとうダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_das:00A3",
+  "speaker": "Dasu",
+  "label": "an1009",
+  "box": "message",
+  "jp": "うれしいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_das:00B2",
+  "speaker": "Dasu",
+  "label": "an1010",
+  "box": "message",
+  "jp": "みんな、なでられるのが[n]すきダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_das:00CB",
+  "speaker": "Dasu",
+  "label": "an1011",
+  "box": "message",
+  "jp": "おかえしに[n]$001をなでるダス。",
+  "en": ""
+ }
+]

@@ -1,0 +1,234 @@
+[
+ {
+  "id": "GAVA_satu_kamo:000B",
+  "speaker": "Kamo",
+  "label": "stut_kamo1",
+  "box": "message",
+  "jp": "ここは、はたけかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:0021",
+  "speaker": "Kamo",
+  "label": "stut_kamo2",
+  "box": "message",
+  "jp": "しょくぶつのたねは、[n]コンビニでかうといいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:0045",
+  "speaker": "Kamo",
+  "label": "stut_kamo3",
+  "box": "message",
+  "jp": "はたけのそうさは、[n]あいまいせいかつと[n]にているかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:0061",
+  "speaker": "Kamo",
+  "label": "stut_kamo3",
+  "box": "message",
+  "jp": "スプリンクラーやしょくぶつに[n]ちかよってからタッチすると、[n]いろいろできるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:0095",
+  "speaker": "Kamo",
+  "label": "stut_kamo4",
+  "box": "message",
+  "jp": "しょくぶつは、だいたい[n]すうじつでみのるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:00AD",
+  "speaker": "Kamo",
+  "label": "stut_kamo4",
+  "box": "message",
+  "jp": "みのったしょくぶつに[n]ちかづいてタッチすれば[n]しゅうかくできるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:00DB",
+  "speaker": "Kamo",
+  "label": "stut_kamo5",
+  "box": "message",
+  "jp": "くさは、みをしゅうかくすると[n]なくなるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:00F2",
+  "speaker": "Kamo",
+  "label": "stut_kamo5",
+  "box": "message",
+  "jp": "きは、みをしゅうかくしても[n]のこるかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:011C",
+  "speaker": "Kamo",
+  "label": "st0000",
+  "box": "message",
+  "jp": "はたけのしょくぶつは[n]だいちのめぐみかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:0139",
+  "speaker": "Kamo",
+  "label": "st0001",
+  "box": "message",
+  "jp": "くだもののつまみぐいは、[n]たぶんしないかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:0157",
+  "speaker": "Kamo",
+  "label": "st0002",
+  "box": "message",
+  "jp": "はたけのオーナーとして[n]みまわりをするかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:0175",
+  "speaker": "Kamo",
+  "label": "st0003",
+  "box": "message",
+  "jp": "ねむいかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:017D",
+  "speaker": "Kamo",
+  "label": "st0003",
+  "box": "message",
+  "jp": "…………。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:0183",
+  "speaker": "Kamo",
+  "label": "st0003",
+  "box": "message",
+  "jp": "メニューをとじた[n]じょうたいで…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:0194",
+  "speaker": "Kamo",
+  "label": "st0003",
+  "box": "message",
+  "jp": "じゅうじボタンで[n]カーソルをうごかし、[n]Ａボタンでけっていすれば…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:01B6",
+  "speaker": "Kamo",
+  "label": "st0003",
+  "box": "message",
+  "jp": "しょくぶつやスプリンクラーを[n]えらびやすいだろう…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:01D1",
+  "speaker": "Kamo",
+  "label": "st0003",
+  "box": "message",
+  "jp": "…もももっ？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:01D8",
+  "speaker": "Kamo",
+  "label": "st0003",
+  "box": "message",
+  "jp": "いま、なにかのおつげをきく[n]ゆめをみていたかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:01F9",
+  "speaker": "Kamo",
+  "label": "st0004",
+  "box": "message",
+  "jp": "メロンをそだてたいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:0216",
+  "speaker": "Kamo",
+  "label": "atf11_000",
+  "box": "message",
+  "jp": "あぶないから[n]はしらないようにするかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:022B",
+  "speaker": "Na",
+  "label": "atf11_000",
+  "box": "message",
+  "jp": "わかったの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:0233",
+  "speaker": "No",
+  "label": "atf11_000",
+  "box": "message",
+  "jp": "まかせてなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:0246",
+  "speaker": "Kamo",
+  "label": "atf11_001",
+  "box": "message",
+  "jp": "しぜんとふれあうかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:0252",
+  "speaker": "Na",
+  "label": "atf11_001",
+  "box": "message",
+  "jp": "ふれあうってなんなの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:025E",
+  "speaker": "Kamo",
+  "label": "atf11_001",
+  "box": "message",
+  "jp": "ももっ？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:0263",
+  "speaker": "No",
+  "label": "atf11_001",
+  "box": "message",
+  "jp": "おしえてほしいの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:026E",
+  "speaker": "Kamo",
+  "label": "atf11_001",
+  "box": "message",
+  "jp": "も………。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:0274",
+  "speaker": "Kamo",
+  "label": "atf11_001",
+  "box": "message",
+  "jp": "と…ともだちになると[n]いういみかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_kamo:0287",
+  "speaker": "No",
+  "label": "atf11_001",
+  "box": "message",
+  "jp": "しぜんと[n]おともだちになるの～。",
+  "en": ""
+ }
+]

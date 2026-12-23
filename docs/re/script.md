@@ -42,6 +42,10 @@ instruction length. `Gava.save()` lays the text out again after an edit and move
 
 Ops 31, 4B, 52, 5D, 72, 7C have operands that are always 0, which looks like a string offset but is a number.
 
+**Speaker** (verified by how each one talks: 665 lines ending かも, 315 ダス and 270 かな carry the matching speaker, 7 don't):
+op 49 opens the message window, first operand 0 Kamo, 1 Dasu, 2 Kana, 3 Na, 4 No, 5 narrator. It holds for the messages
+after it in code order. `GAVA_saien` uses FFFF (garden notices, nobody speaks); `GAVA_staff` has no op 49.
+
 Other ops read so far: 01/0A jump; 0B random jump (guess: many targets); 08 call into code (guess); 88 set variable;
 8A jump if variable = value; 89 store -1 at start (guess); 8D wait frames (guess); 4A wait/close message (guess).
 

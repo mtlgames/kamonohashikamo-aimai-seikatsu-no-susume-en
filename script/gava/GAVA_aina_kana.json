@@ -1,0 +1,82 @@
+[
+ {
+  "id": "GAVA_aina_kana:0007",
+  "speaker": "Kana",
+  "label": "an2000",
+  "box": "message",
+  "jp": "くすぐったいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_kana:0018",
+  "speaker": "Kana",
+  "label": "an2001",
+  "box": "message",
+  "jp": "てれるかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_kana:0026",
+  "speaker": "Kana",
+  "label": "an2002",
+  "box": "message",
+  "jp": "あったかいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_kana:0036",
+  "speaker": "Kana",
+  "label": "an2003",
+  "box": "message",
+  "jp": "いいかんじかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_kana:0046",
+  "speaker": "Kana",
+  "label": "an2004",
+  "box": "message",
+  "jp": "このままなでられて[n]いたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_kana:005E",
+  "speaker": "Kana",
+  "label": "an2005",
+  "box": "message",
+  "jp": "しあわせかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_kana:006D",
+  "speaker": "Kana",
+  "label": "an2006",
+  "box": "message",
+  "jp": "なでるのが[n]じょうずかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_kana:0082",
+  "speaker": "Kana",
+  "label": "an2007",
+  "box": "message",
+  "jp": "もうすこし[n]なでてほしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_kana:0099",
+  "speaker": "Kana",
+  "label": "an2008",
+  "box": "message",
+  "jp": "ありがとうかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aina_kana:00A9",
+  "speaker": "Kana",
+  "label": "an2009",
+  "box": "message",
+  "jp": "うれしいかな。",
+  "en": ""
+ }
+]

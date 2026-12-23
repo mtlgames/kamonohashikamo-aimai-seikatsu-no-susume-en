@@ -1,0 +1,2626 @@
+[
+ {
+  "id": "GAVA_aitu_no:0008",
+  "speaker": "No",
+  "label": "tut_no1",
+  "box": "message",
+  "jp": "セーブのほうほうを[n]おしえてあげるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:001C",
+  "speaker": "No",
+  "label": "tut_no1",
+  "box": "message",
+  "jp": "みぎうえにある[n]「メニュー」をタッチしてから[n]「システム」をタッチするの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0042",
+  "speaker": "No",
+  "label": "tut_no1",
+  "box": "message",
+  "jp": "それから、[n]「セーブをする」をタッチ[n]すれば、セーブできるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0062",
+  "speaker": "No",
+  "label": "tut_no1",
+  "box": "message",
+  "jp": "あとね、[n]みんなにはなしかけて[n]ほしいの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0079",
+  "speaker": "No",
+  "label": "tut_no1",
+  "box": "message",
+  "jp": "みぎうえの「ズーム」を[n]タッチすると、[n]へやぜんたいをみれるから…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:009B",
+  "speaker": "No",
+  "label": "tut_no1",
+  "box": "message",
+  "jp": "みんなをさがしやすいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:00B0",
+  "speaker": "No",
+  "label": "tut_no2",
+  "box": "message",
+  "jp": "セーブのほうほうを[n]ききたいの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:00C1",
+  "speaker": "choice",
+  "label": "tut_no2",
+  "box": "choice",
+  "jp": "はい",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:00C4",
+  "speaker": "choice",
+  "label": "tut_no2",
+  "box": "choice",
+  "jp": "いいえ",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:00D4",
+  "speaker": "No",
+  "label": "tut_no2_yes",
+  "box": "message",
+  "jp": "それから、「セーブをする」を[n]タッチすればセーブできるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:00FD",
+  "speaker": "No",
+  "label": "tut_no2_no",
+  "box": "message",
+  "jp": "おひっこしは[n]どきどきなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:010C",
+  "speaker": "No",
+  "label": "tut_no2_no",
+  "box": "message",
+  "jp": "これからかぐをそろえて[n]しんせいかつがはじまるの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:012F",
+  "speaker": "No",
+  "label": "tut_no3",
+  "box": "message",
+  "jp": "かもが[n]おはなししたいって[n]いってたの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:014D",
+  "speaker": "No",
+  "label": "tut_no4",
+  "box": "message",
+  "jp": "おやつをわたすときの[n]ひみつをおしえてあげるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0166",
+  "speaker": "No",
+  "label": "tut_no4",
+  "box": "message",
+  "jp": "おやつをわたすときは、[n]したがめんのみぎしたに…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:017F",
+  "speaker": "No",
+  "label": "tut_no4",
+  "box": "message",
+  "jp": "ふたがついたおさらの[n]アイコンがでてくるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0196",
+  "speaker": "No",
+  "label": "tut_no4",
+  "box": "message",
+  "jp": "もし、ちがうあいてに[n]おやつをわたしちゃったら、[n]たべられるまえに…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:01B9",
+  "speaker": "No",
+  "label": "tut_no4",
+  "box": "message",
+  "jp": "このおさらアイコンを[n]タッチすると[n]おやつをしまえるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:01D6",
+  "speaker": "No",
+  "label": "tut_no4",
+  "box": "message",
+  "jp": "しまったおやつは、[n]おさらアイコンをタッチすると[n]また、だせるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:01F8",
+  "speaker": "No",
+  "label": "tut_no4",
+  "box": "message",
+  "jp": "でも、これをの～がされたら[n]ショックなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0216",
+  "speaker": "No",
+  "label": "tut_no5",
+  "box": "message",
+  "jp": "かもはおやつが[n]だいすきなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:023D",
+  "speaker": "No",
+  "label": "oy_no_hint1",
+  "box": "message",
+  "jp": "だいはっけんなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0248",
+  "speaker": "No",
+  "label": "oy_no_hint1",
+  "box": "message",
+  "jp": "コンビニにいったら、[n]「はたけのけんり」が[n]うってたの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0272",
+  "speaker": "No",
+  "label": "oy_no_hint2",
+  "box": "message",
+  "jp": "「はたけのけんり」をかえば、[n]じぶんだけのはたけが[n]つくれるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0293",
+  "speaker": "No",
+  "label": "oy_no_hint2",
+  "box": "message",
+  "jp": "はたけにたねをうえて、[n]くだものとかを[n]そだてられるの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:02BD",
+  "speaker": "No",
+  "label": "to_no_hint1",
+  "box": "message",
+  "jp": "ほんじつのおすすめって[n]しってる？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:02CF",
+  "speaker": "No",
+  "label": "to_no_hint1",
+  "box": "message",
+  "jp": "コンビニのてんちょうが[n]きまぐれではじめた[n]しょうひんなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:02EE",
+  "speaker": "No",
+  "label": "to_no_hint1",
+  "box": "message",
+  "jp": "リボンがついたふくろのなかに[n]ひみつのおやつのざいりょうが[n]はいってるの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0321",
+  "speaker": "No",
+  "label": "to_no_hint2",
+  "box": "message",
+  "jp": "ほんじつのおすすめの[n]なかみは、そのときによって[n]かわるらしいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:035D",
+  "speaker": "No",
+  "label": "word_q03",
+  "box": "message",
+  "jp": "え～と…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0363",
+  "speaker": "No",
+  "label": "word_q03",
+  "box": "message",
+  "jp": "いま、おみくじを[n]つくっているの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0375",
+  "speaker": "No",
+  "label": "word_q03",
+  "box": "message",
+  "jp": "$001に[n]きょうりょくして[n]ほしいの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:038B",
+  "speaker": "No",
+  "label": "word_q03",
+  "box": "message",
+  "jp": "すごくうんがわるいひとがひく[n]「だいきょう」っていうくじに[n]かく…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:03AE",
+  "speaker": "No",
+  "label": "word_q03",
+  "box": "message",
+  "jp": "さいこうのラッキーアイテムの[n]アイデアがほしいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:03D7",
+  "speaker": "No",
+  "label": "lucky_question",
+  "box": "message",
+  "jp": "ありがとうなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:03ED",
+  "speaker": "No",
+  "label": "word_q03_02",
+  "box": "message",
+  "jp": "ラッキーアイテムを[n]かんがえてくれるの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:040E",
+  "speaker": "No",
+  "label": "word_q03_no",
+  "box": "message",
+  "jp": "だめなの？[n]なにかおもいついたら[n]こえをかけてなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:043A",
+  "speaker": "No",
+  "label": "word_12b",
+  "box": "message",
+  "jp": "の～も$301を[n]たべてみたいの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0455",
+  "speaker": "No",
+  "label": "word_14",
+  "box": "message",
+  "jp": "な～から$001の[n]ともだちのなまえを[n]おしえてもらったの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0474",
+  "speaker": "No",
+  "label": "word_14",
+  "box": "message",
+  "jp": "きもちいいなまえだと[n]おもったの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:048F",
+  "speaker": "No",
+  "label": "word_15",
+  "box": "message",
+  "jp": "$402は[n]かけっこってとくいなの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:04A2",
+  "speaker": "choice",
+  "label": "word_15",
+  "box": "choice",
+  "jp": "とくい",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:04A6",
+  "speaker": "choice",
+  "label": "word_15",
+  "box": "choice",
+  "jp": "にがて",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:04AA",
+  "speaker": "choice",
+  "label": "word_15",
+  "box": "choice",
+  "jp": "わからない",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:04BD",
+  "speaker": "No",
+  "label": "select_tokui",
+  "box": "message",
+  "jp": "それならうんどうかいで[n]だいかつやくなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:04E1",
+  "speaker": "No",
+  "label": "select_nigate",
+  "box": "message",
+  "jp": "じゃあ、はやくはしるコツを[n]おしえてあげるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:04F9",
+  "speaker": "No",
+  "label": "select_nigate",
+  "box": "message",
+  "jp": "こうやって、[n]はねをバタバタさせて[n]はしるといいの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0524",
+  "speaker": "No",
+  "label": "select_wakaran",
+  "box": "message",
+  "jp": "そしたらこんど[n]$402も[n]いっしょにあそぶの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:053D",
+  "speaker": "No",
+  "label": "select_wakaran",
+  "box": "message",
+  "jp": "おにごっこをすれば[n]かけっこがとくいかどうか[n]わかるの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:056C",
+  "speaker": "No",
+  "label": "word_13b",
+  "box": "message",
+  "jp": "$301って[n]むずかしいの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0583",
+  "speaker": "No",
+  "label": "word_16",
+  "box": "message",
+  "jp": "$103って[n]$001がかんがえた[n]ことばなの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:05A4",
+  "speaker": "No",
+  "label": "word_17",
+  "box": "message",
+  "jp": "の～は[n]$303なんか[n]こわくない…こわくない…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:05BE",
+  "speaker": "No",
+  "label": "word_17",
+  "box": "message",
+  "jp": "$303なんか…[n]…………。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:05CD",
+  "speaker": "No/Na",
+  "label": "word_17",
+  "box": "message",
+  "jp": "びゃ～ん！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:05D3",
+  "speaker": "No",
+  "label": "word_17",
+  "box": "message",
+  "jp": "なまえをよんでたら[n]こわくなっちゃったの～！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:05F2",
+  "speaker": "No",
+  "label": "word_11",
+  "box": "message",
+  "jp": "$001は[n]たからものをもってるの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0605",
+  "speaker": "No",
+  "label": "word_11",
+  "box": "message",
+  "jp": "すごいの～。[n]うらやましいの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0616",
+  "speaker": "No",
+  "label": "word_11",
+  "box": "message",
+  "jp": "の～も[n]$201みたいな[n]たからものがほしいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0637",
+  "speaker": "No",
+  "label": "word_10",
+  "box": "message",
+  "jp": "$001は[n]$501が[n]すきなの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0649",
+  "speaker": "No",
+  "label": "word_10",
+  "box": "message",
+  "jp": "それとも[n]そんけいしているの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0659",
+  "speaker": "choice",
+  "label": "word_10",
+  "box": "choice",
+  "jp": "すき",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:065C",
+  "speaker": "choice",
+  "label": "word_10",
+  "box": "choice",
+  "jp": "そんけい",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0661",
+  "speaker": "choice",
+  "label": "word_10",
+  "box": "choice",
+  "jp": "ひみつ",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:066F",
+  "speaker": "No",
+  "label": "sele_suki",
+  "box": "message",
+  "jp": "$501は[n]もてもてなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:068A",
+  "speaker": "No",
+  "label": "sele_sonkei",
+  "box": "message",
+  "jp": "の～も[n]$501を[n]そんけいするの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:06A9",
+  "speaker": "No",
+  "label": "sele_himitu",
+  "box": "message",
+  "jp": "ひみつはいやなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:06BC",
+  "speaker": "No",
+  "label": "word_09",
+  "box": "message",
+  "jp": "$001は[n]$401のゆめを[n]みたりする？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:06D2",
+  "speaker": "No",
+  "label": "word_09",
+  "box": "message",
+  "jp": "$401のことは[n]な～からきいたの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:06EF",
+  "speaker": "No",
+  "label": "word_q01",
+  "box": "message",
+  "jp": "テレビで、すきなひとと[n]いっしょだとうれしいっていう[n]ドラマをみたの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0713",
+  "speaker": "No",
+  "label": "word_q01",
+  "box": "message",
+  "jp": "$001は[n]すきなひとっているの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0725",
+  "speaker": "choice",
+  "label": "word_q01",
+  "box": "choice",
+  "jp": "いる",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0728",
+  "speaker": "choice",
+  "label": "word_q01",
+  "box": "choice",
+  "jp": "いない",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0737",
+  "speaker": "No",
+  "label": "word_q01_a",
+  "box": "message",
+  "jp": "だれがすきなの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0740",
+  "speaker": "No",
+  "label": "word_q01_a",
+  "box": "message",
+  "jp": "このなまえは[n]みんなにひみつなの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0752",
+  "speaker": "No",
+  "label": "word_q01_a",
+  "box": "message",
+  "jp": "わかったの、[n]ひみつにするの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:076E",
+  "speaker": "No",
+  "label": "word_q01_b",
+  "box": "message",
+  "jp": "そうなの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0782",
+  "speaker": "No",
+  "label": "word_q01_a_no",
+  "box": "message",
+  "jp": "おしえてほしかったの…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0798",
+  "speaker": "No",
+  "label": "word_q02",
+  "box": "message",
+  "jp": "きのう、テレビで[n]おわらいをみたの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:07AB",
+  "speaker": "No",
+  "label": "word_q02",
+  "box": "message",
+  "jp": "おわらいのひとがポーズを[n]とって、「クエーッ」とか[n]さけんでたの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:07CD",
+  "speaker": "No",
+  "label": "word_q02",
+  "box": "message",
+  "jp": "の～もなにか[n]おわらいを[n]やってみたいの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:07E4",
+  "speaker": "No",
+  "label": "word_q02",
+  "box": "message",
+  "jp": "キメポーズをしてさけぶ[n]おわらいのことばを[n]おしえてほしいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:080E",
+  "speaker": "No",
+  "label": "owarai_qu",
+  "box": "message",
+  "jp": "ありがとなの。[n]さっそくやってみるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0822",
+  "speaker": "No",
+  "label": "owarai_qu",
+  "box": "message",
+  "jp": "$503～！！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0833",
+  "speaker": "No",
+  "label": "warai_no",
+  "box": "message",
+  "jp": "そんなこといわないで[n]いっしょに[n]あそんでなの…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0857",
+  "speaker": "No",
+  "label": "word_q02b",
+  "box": "message",
+  "jp": "おわらいネタを[n]おしえてくれるの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0871",
+  "speaker": "No",
+  "label": "word_04",
+  "box": "message",
+  "jp": "$503～！[n]$503～！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0887",
+  "speaker": "No",
+  "label": "word_05",
+  "box": "message",
+  "jp": "$101ってなに？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0891",
+  "speaker": "No",
+  "label": "word_05",
+  "box": "message",
+  "jp": "かもがねごとで[n]しゃべってたの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:08A2",
+  "speaker": "No",
+  "label": "word_05",
+  "box": "message",
+  "jp": "$101ってなんなの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:08B6",
+  "speaker": "No",
+  "label": "word_00",
+  "box": "message",
+  "jp": "きょうは、[n]$502と[n]おはなしできたの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:08D4",
+  "speaker": "No",
+  "label": "word_01",
+  "box": "message",
+  "jp": "$502の[n]ことは、みんなにひみつだって[n]いっておいたの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:08FB",
+  "speaker": "No",
+  "label": "word_02",
+  "box": "message",
+  "jp": "$502と[n]あってみたいの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0913",
+  "speaker": "No",
+  "label": "word_08",
+  "box": "message",
+  "jp": "$001は[n]$105を[n]さがしてるの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0927",
+  "speaker": "No",
+  "label": "word_08",
+  "box": "message",
+  "jp": "$105を[n]の～もさがしてみたけど[n]ぜんぜんみつからないの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0980",
+  "speaker": "No",
+  "label": "sealp_01",
+  "box": "message",
+  "jp": "$001はデコメモの[n]シールをあつめてる？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0996",
+  "speaker": "No",
+  "label": "sealp_01",
+  "box": "message",
+  "jp": "あつめてるなら、[n]これあげるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:09A7",
+  "speaker": "narrator",
+  "label": "sealp_01",
+  "box": "message",
+  "jp": "の～。から[n]ななめなのシールを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:09C7",
+  "speaker": "narrator",
+  "label": "sealp_02",
+  "box": "message",
+  "jp": "の～。から[n]メロンパンなのシールを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:09E9",
+  "speaker": "No",
+  "label": "sealp_03",
+  "box": "message",
+  "jp": "きょうはステキな[n]シールをみつけたの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:09FD",
+  "speaker": "No",
+  "label": "sealp_03",
+  "box": "message",
+  "jp": "だから、の～と[n]なかよしの$001に[n]あげちゃうの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0A19",
+  "speaker": "narrator",
+  "label": "sealp_03",
+  "box": "message",
+  "jp": "の～。から[n]くつしたなのシールを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0A3A",
+  "speaker": "No",
+  "label": "sealp_04",
+  "box": "message",
+  "jp": "の～は$001が[n]だいすきなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0A4C",
+  "speaker": "No",
+  "label": "sealp_04",
+  "box": "message",
+  "jp": "だから[n]これあげるの～！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0A59",
+  "speaker": "narrator",
+  "label": "sealp_04",
+  "box": "message",
+  "jp": "の～。から[n]リーマンなのシールを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0A7A",
+  "speaker": "narrator",
+  "label": "sealp_05",
+  "box": "message",
+  "jp": "の～。から[n]カッパなのシールを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0A99",
+  "speaker": "narrator",
+  "label": "seal_no",
+  "box": "message",
+  "jp": "だけどこのシールは[n]もうもっているから[n]うけとれなかったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0AC0",
+  "speaker": "No",
+  "label": "word_06",
+  "box": "message",
+  "jp": "かもからきいちゃったの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0ACD",
+  "speaker": "No",
+  "label": "word_06",
+  "box": "message",
+  "jp": "$001は[n]$104っていう[n]わざをもってるの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0AE6",
+  "speaker": "No",
+  "label": "word_06",
+  "box": "message",
+  "jp": "の～はこのことを[n]わすれないように…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0AF9",
+  "speaker": "No",
+  "label": "word_06",
+  "box": "message",
+  "jp": "にっきに１０ページぶん[n]$104って[n]かいておいたの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0B1E",
+  "speaker": "No",
+  "label": "word_07",
+  "box": "message",
+  "jp": "$104って[n]つよそうなひびきなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0B3D",
+  "speaker": "No",
+  "label": "day_suzeme2",
+  "box": "message",
+  "jp": "$403は[n]ちいさくてふわふわしてて[n]かわいいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0B63",
+  "speaker": "No",
+  "label": "day_suzeme4",
+  "box": "message",
+  "jp": "な～との～は[n]とびかたの[n]せんせいなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0B85",
+  "speaker": "No",
+  "label": "day_suzeme5",
+  "box": "message",
+  "jp": "すごいのすごいの[n]ニュースなの。[n]な～にきいてなの～！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0BAD",
+  "speaker": "No",
+  "label": "day_suzeme6",
+  "box": "message",
+  "jp": "すごいの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0BB4",
+  "speaker": "No",
+  "label": "day_suzeme6",
+  "box": "message",
+  "jp": "$403が[n]ちいさいのに、すごくたかく[n]とんでったの！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0BE5",
+  "speaker": "No",
+  "label": "mother_00",
+  "box": "message",
+  "jp": "な～との～が[n]たまごからうまれたとき[n]そばにかもがいたの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0C03",
+  "speaker": "No",
+  "label": "mother_00",
+  "box": "message",
+  "jp": "だから、かもは[n]な～との～の[n]おかんだとおもうの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0C27",
+  "speaker": "No",
+  "label": "mother_01",
+  "box": "message",
+  "jp": "かもにメロンパンを[n]プレゼントしようと[n]おもうの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0C57",
+  "speaker": "No",
+  "label": "seijin_00",
+  "box": "message",
+  "jp": "の～はもうおとななの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0C6D",
+  "speaker": "No",
+  "label": "seijin_01",
+  "box": "message",
+  "jp": "おとななら[n]おいわいなの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0C87",
+  "speaker": "No",
+  "label": "seijin_nona",
+  "box": "message",
+  "jp": "の～はもう[n]おとななの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0C94",
+  "speaker": "Na",
+  "label": "seijin_nona",
+  "box": "message",
+  "jp": "ほんとなの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0C9B",
+  "speaker": "No",
+  "label": "seijin_nona",
+  "box": "message",
+  "jp": "おとなのあじの[n]コーヒーをのんだから[n]おとななの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0CB5",
+  "speaker": "Na",
+  "label": "seijin_nona",
+  "box": "message",
+  "jp": "それって[n]すごいの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0CD0",
+  "speaker": "No",
+  "label": "umi_00",
+  "box": "message",
+  "jp": "うみにいきたいの。[n]かもにおよぎを[n]おしえてあげるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0CF3",
+  "speaker": "No",
+  "label": "umi_01",
+  "box": "message",
+  "jp": "$001は[n]うみってすき？[n]の～はだいすきなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0D20",
+  "speaker": "No",
+  "label": "taiku_00",
+  "box": "message",
+  "jp": "たいいくのひには[n]うんどうかいがあるの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0D3E",
+  "speaker": "No",
+  "label": "taiku_01",
+  "box": "message",
+  "jp": "$001といっしょに[n]うんどうかいにでてみたいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0D6F",
+  "speaker": "No",
+  "label": "newyear_00",
+  "box": "message",
+  "jp": "あけましておめでとうなの。[n]あけましておめでとうなの。[n]あけましておめでとうなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0D99",
+  "speaker": "No",
+  "label": "newyear_00",
+  "box": "message",
+  "jp": "…これってはやくち[n]ことばなの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0DB5",
+  "speaker": "No",
+  "label": "newyear_01",
+  "box": "message",
+  "jp": "おとしだまは[n]どこなの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0DCD",
+  "speaker": "No",
+  "label": "newyear_02",
+  "box": "message",
+  "jp": "おしょうがつを[n]たのしみにしていたの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0DF9",
+  "speaker": "No",
+  "label": "setubun_00",
+  "box": "message",
+  "jp": "ふくはうちなの～！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0E0E",
+  "speaker": "No",
+  "label": "setubun_01",
+  "box": "message",
+  "jp": "まめまきするの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0E33",
+  "speaker": "No",
+  "label": "barentain_00",
+  "box": "message",
+  "jp": "バレンタインは[n]チョコのひなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0E51",
+  "speaker": "No",
+  "label": "barentain_01",
+  "box": "message",
+  "jp": "の～は[n]チョコたいやきが[n]ほしいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0E73",
+  "speaker": "No",
+  "label": "barentain_orei",
+  "box": "message",
+  "jp": "チョコありがとなの。[n]あまくておいしいの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0E9B",
+  "speaker": "No",
+  "label": "baren_chtai_orei",
+  "box": "message",
+  "jp": "チョコたいやきを[n]ありがとなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0EAC",
+  "speaker": "No",
+  "label": "baren_chtai_orei",
+  "box": "message",
+  "jp": "すごくおいしくて[n]びっくりしたの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0EC8",
+  "speaker": "No",
+  "label": "day_hina",
+  "box": "message",
+  "jp": "の～がいわってあげるの。[n]おめでとうなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0EE8",
+  "speaker": "No",
+  "label": "bare_boy",
+  "box": "message",
+  "jp": "おめでとうなの～。[n]…あっ、まちがえたの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0EFE",
+  "speaker": "No",
+  "label": "bare_boy",
+  "box": "message",
+  "jp": "きょうはおんなのこの[n]おまつりだったの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0F27",
+  "speaker": "No",
+  "label": "white_00",
+  "box": "message",
+  "jp": "きょうはホワイトデーなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0F3E",
+  "speaker": "No",
+  "label": "white_01",
+  "box": "message",
+  "jp": "ホワイトデーは[n]バレンタインのおかえしに…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0F54",
+  "speaker": "No",
+  "label": "white_01",
+  "box": "message",
+  "jp": "すきなひとに[n]おかしをあげるひなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0F73",
+  "speaker": "No",
+  "label": "white_orei",
+  "box": "message",
+  "jp": "の～が[n]だいすきなおかしをあげるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0F86",
+  "speaker": "narrator",
+  "label": "white_orei",
+  "box": "message",
+  "jp": "の～。から[n]たいやきをもらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0FA6",
+  "speaker": "narrator",
+  "label": "white_orei_no",
+  "box": "message",
+  "jp": "の～。が[n]たいやきをくれたけど[n]もうもてなかったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0FC1",
+  "speaker": "narrator",
+  "label": "white_orei_no",
+  "box": "message",
+  "jp": "きもちだけを[n]もらっておこう。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:0FDB",
+  "speaker": "No",
+  "label": "day_april",
+  "box": "message",
+  "jp": "うらないのほんに[n]たいやきを１００こつくると[n]ラッキーってかいてあったの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1001",
+  "speaker": "No",
+  "label": "day_april",
+  "box": "message",
+  "jp": "だからつくってほしいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:100E",
+  "speaker": "No/Kana",
+  "label": "day_april",
+  "box": "message",
+  "jp": "…………。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1014",
+  "speaker": "No",
+  "label": "day_april",
+  "box": "message",
+  "jp": "[n]だまされないの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:102A",
+  "speaker": "No",
+  "label": "day_april_b",
+  "box": "message",
+  "jp": "かものおならのいろは[n]$302なの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1049",
+  "speaker": "No",
+  "label": "day_kodomo",
+  "box": "message",
+  "jp": "こどものひは[n]いいひなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1062",
+  "speaker": "No",
+  "label": "kodomo_boy",
+  "box": "message",
+  "jp": "おいわいなの。[n]いっしょにあそぶの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:108F",
+  "speaker": "No",
+  "label": "tanabata_00",
+  "box": "message",
+  "jp": "おほしさまが[n]おねがいをかなえて[n]くれるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:10A6",
+  "speaker": "No",
+  "label": "tanabata_00",
+  "box": "message",
+  "jp": "$001と[n]$502が…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:10B3",
+  "speaker": "No",
+  "label": "tanabata_00",
+  "box": "message",
+  "jp": "ずっとなかよしで[n]いますようにって[n]ねがいごとしたの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:10DC",
+  "speaker": "No",
+  "label": "tanabata_01",
+  "box": "message",
+  "jp": "$001はもう[n]おほしさまに[n]ねがいしたの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1101",
+  "speaker": "No",
+  "label": "tanabata_nano",
+  "box": "message",
+  "jp": "たいやきをくださいって[n]かみにかくの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1115",
+  "speaker": "Na",
+  "label": "tanabata_nano",
+  "box": "message",
+  "jp": "おねがいは[n]だれがかなえてくれるの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1128",
+  "speaker": "No",
+  "label": "tanabata_nano",
+  "box": "message",
+  "jp": "おほしさまなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1131",
+  "speaker": "Na",
+  "label": "tanabata_nano",
+  "box": "message",
+  "jp": "おほしさまが[n]たいやきをかいにいって[n]くれるの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:114A",
+  "speaker": "No",
+  "label": "tanabata_nano",
+  "box": "message",
+  "jp": "たぶんそうなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1171",
+  "speaker": "No",
+  "label": "natuyasumi_00",
+  "box": "message",
+  "jp": "もうすぐなつが[n]おわっちゃうの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1190",
+  "speaker": "No",
+  "label": "natuyasumi_01",
+  "box": "message",
+  "jp": "しゅくだいって[n]たいへんなの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:11BB",
+  "speaker": "No",
+  "label": "sitigosan_00",
+  "box": "message",
+  "jp": "の～は、なが～くつくった[n]ちとせたいやきがたべたいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:11E4",
+  "speaker": "No",
+  "label": "sitigosan_01",
+  "box": "message",
+  "jp": "ちとせたいやきは[n]ピンクのいちごあんと[n]しろあんでつくるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1203",
+  "speaker": "No",
+  "label": "sitigosan_01",
+  "box": "message",
+  "jp": "これってすごくいい[n]アイデアなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:121F",
+  "speaker": "No",
+  "label": "day_xmas",
+  "box": "message",
+  "jp": "くつしたをつるすと、[n]サンタさんがプレゼントを[n]いれてくれるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:124B",
+  "speaker": "No",
+  "label": "xmas_sppre",
+  "box": "message",
+  "jp": "の～は$105の[n]このぼこっとしたとこを[n]つくったの～！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1276",
+  "speaker": "No",
+  "label": "xmas_nanosand",
+  "box": "message",
+  "jp": "ツリーに[n]たいやきをかざるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1286",
+  "speaker": "Na",
+  "label": "xmas_nanosand",
+  "box": "message",
+  "jp": "な～がかざるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:128F",
+  "speaker": "No",
+  "label": "xmas_nanosand",
+  "box": "message",
+  "jp": "の～がかざるの！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1298",
+  "speaker": "Kana",
+  "label": "xmas_nanosand",
+  "box": "message",
+  "jp": "ふつう[n]たいやきはかざらない…かな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:12C4",
+  "speaker": "No",
+  "label": "oomisoka_00",
+  "box": "message",
+  "jp": "ことしはいいとしだったの。[n]らいねんもよろしくなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:12DF",
+  "speaker": "No",
+  "label": "oomisoka_00",
+  "box": "message",
+  "jp": "…このあいさつを[n]れんしゅうしたの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:12FF",
+  "speaker": "No",
+  "label": "oomisoka_01",
+  "box": "message",
+  "jp": "おしょうがつはまだなの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1319",
+  "speaker": "No",
+  "label": "fuyu_00",
+  "box": "message",
+  "jp": "ゆきがふったら[n]ゆきがっせんを[n]したいの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1338",
+  "speaker": "No",
+  "label": "fuyu_01",
+  "box": "message",
+  "jp": "ことしはゆきが[n]どのくらいふるの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:135C",
+  "speaker": "No",
+  "label": "haru",
+  "box": "message",
+  "jp": "さくらはおしばなにすると[n]きれいなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1376",
+  "speaker": "No",
+  "label": "natu",
+  "box": "message",
+  "jp": "の～はふうりんの[n]おとがすきなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:138C",
+  "speaker": "No",
+  "label": "aki",
+  "box": "message",
+  "jp": "かもはいつも[n]しょくよくのあきなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:13BE",
+  "speaker": "No",
+  "label": "birth_00",
+  "box": "message",
+  "jp": "うたをプレゼントするの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:13CB",
+  "speaker": "No",
+  "label": "birth_00",
+  "box": "message",
+  "jp": "おたんじょうび～♪[n]おめでとうなの～＃",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:13DF",
+  "speaker": "No",
+  "label": "birth_00",
+  "box": "message",
+  "jp": "うまくうたえたの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:13F3",
+  "speaker": "No",
+  "label": "birth_01",
+  "box": "message",
+  "jp": "おたんじょうび[n]おめでとうなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1404",
+  "speaker": "No",
+  "label": "birth_01",
+  "box": "message",
+  "jp": "いっぱい[n]おいわいするの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:141C",
+  "speaker": "No",
+  "label": "birth_02",
+  "box": "message",
+  "jp": "きょうはごちそうなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1491",
+  "speaker": "No",
+  "label": "kh0000",
+  "box": "message",
+  "jp": "おなかへったの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:14A2",
+  "speaker": "No",
+  "label": "kh0001",
+  "box": "message",
+  "jp": "おなかペコペコなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:14B4",
+  "speaker": "No",
+  "label": "kh0002",
+  "box": "message",
+  "jp": "おなかがいっぱい[n]なってるの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:14CC",
+  "speaker": "No",
+  "label": "kh0003",
+  "box": "message",
+  "jp": "おやつはまだなの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:14DD",
+  "speaker": "No",
+  "label": "kh0004",
+  "box": "message",
+  "jp": "なにかたべたいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:14F4",
+  "speaker": "No",
+  "label": "ks0000",
+  "box": "message",
+  "jp": "ガガガーンなの…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1505",
+  "speaker": "No",
+  "label": "ks0001",
+  "box": "message",
+  "jp": "びっくりしたの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1515",
+  "speaker": "No",
+  "label": "ks0002",
+  "box": "message",
+  "jp": "ボーゼンなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1525",
+  "speaker": "No",
+  "label": "ks0003",
+  "box": "message",
+  "jp": "はわわなの…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1534",
+  "speaker": "No",
+  "label": "ks0004",
+  "box": "message",
+  "jp": "びゃ～んなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1551",
+  "speaker": "No",
+  "label": "kg0000",
+  "box": "message",
+  "jp": "の～はげんきなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1562",
+  "speaker": "No",
+  "label": "kg0001",
+  "box": "message",
+  "jp": "きょうはいいひなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1575",
+  "speaker": "No",
+  "label": "kg0002",
+  "box": "message",
+  "jp": "うたいたいきぶんなの～♪",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1589",
+  "speaker": "No",
+  "label": "kg0003",
+  "box": "message",
+  "jp": "の～は[n]ごきげんなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:159C",
+  "speaker": "No",
+  "label": "kg0004",
+  "box": "message",
+  "jp": "$001は[n]いいこなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:15CE",
+  "speaker": "No",
+  "label": "kl0000",
+  "box": "message",
+  "jp": "ねむいの…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:15DC",
+  "speaker": "No",
+  "label": "kl0001",
+  "box": "message",
+  "jp": "ねむねむ…なの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:15EC",
+  "speaker": "No",
+  "label": "kl0002",
+  "box": "message",
+  "jp": "ねむくなっちゃったの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1600",
+  "speaker": "No",
+  "label": "kl0003",
+  "box": "message",
+  "jp": "ねむくて[n]トローンなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1614",
+  "speaker": "No",
+  "label": "kl0004",
+  "box": "message",
+  "jp": "おやすみのじかんなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1641",
+  "speaker": "No",
+  "label": "tma4000",
+  "box": "message",
+  "jp": "おはようなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1652",
+  "speaker": "No",
+  "label": "tma4001",
+  "box": "message",
+  "jp": "あさがきたの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1662",
+  "speaker": "No",
+  "label": "tma4002",
+  "box": "message",
+  "jp": "おはようのあさなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1677",
+  "speaker": "No",
+  "label": "morning_b",
+  "box": "message",
+  "jp": "おそようなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:168A",
+  "speaker": "No",
+  "label": "afternoon",
+  "box": "message",
+  "jp": "こんにちはなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:169C",
+  "speaker": "No",
+  "label": "night_a",
+  "box": "message",
+  "jp": "こんばんはなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:16BD",
+  "speaker": "No",
+  "label": "tna_g4000",
+  "box": "message",
+  "jp": "おかえりなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:16D0",
+  "speaker": "No",
+  "label": "tna_g4001",
+  "box": "message",
+  "jp": "おかえりなさいなの。[n]きょうはなにしてあそぶの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:16F1",
+  "speaker": "No",
+  "label": "night_b",
+  "box": "message",
+  "jp": "すっごくよるなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1709",
+  "speaker": "No",
+  "label": "night_b_good",
+  "box": "message",
+  "jp": "おかえりなさいなの。[n]おふろにはいって[n]ゆっくりやすむの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1731",
+  "speaker": "No",
+  "label": "midnight",
+  "box": "message",
+  "jp": "むにゃむにゃなの…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:174A",
+  "speaker": "No",
+  "label": "midnight_good",
+  "box": "message",
+  "jp": "もうおそいから[n]$001と[n]いっしょにねるの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:178B",
+  "speaker": "No",
+  "label": "at4000",
+  "box": "message",
+  "jp": "あつあつのたいやきは[n]ハフハフなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:17A5",
+  "speaker": "No",
+  "label": "at4001",
+  "box": "message",
+  "jp": "コーヒーは[n]おとなのあじなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:17BC",
+  "speaker": "No",
+  "label": "at4002",
+  "box": "message",
+  "jp": "わさびはどうして[n]あんなにツーンなの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:17D7",
+  "speaker": "No",
+  "label": "at4003",
+  "box": "message",
+  "jp": "な～とよく[n]おやつをはんぶんこするの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:17F2",
+  "speaker": "No",
+  "label": "at4004",
+  "box": "message",
+  "jp": "いっぱいおはなしするの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1807",
+  "speaker": "No",
+  "label": "at4005",
+  "box": "message",
+  "jp": "とぶところを[n]みせてあげるの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1818",
+  "speaker": "No",
+  "label": "at4005",
+  "box": "message",
+  "jp": "てのうごかしかたが[n]ポイントなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1832",
+  "speaker": "No",
+  "label": "at4006",
+  "box": "message",
+  "jp": "でんせつのメロンパンを[n]つくるためには…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1847",
+  "speaker": "No",
+  "label": "at4006",
+  "box": "message",
+  "jp": "でんせつのほうちょうと[n]でんせつのまないたが[n]ひつようなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1866",
+  "speaker": "No",
+  "label": "at4006",
+  "box": "message",
+  "jp": "…というのは[n]じょうだんなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:187D",
+  "speaker": "No",
+  "label": "at4007",
+  "box": "message",
+  "jp": "の～はたいやきが[n]だいすきなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1896",
+  "speaker": "No",
+  "label": "at4008",
+  "box": "message",
+  "jp": "たいやきはどうして[n]あんなにおいしいの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:18B2",
+  "speaker": "No",
+  "label": "at4009",
+  "box": "message",
+  "jp": "たいやきのえらびかたを[n]おしえてあげるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:18C8",
+  "speaker": "No",
+  "label": "at4009",
+  "box": "message",
+  "jp": "ずーんとおもくて、しっぽまで[n]あんこがつまってるのを[n]えらぶといいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:18F3",
+  "speaker": "No",
+  "label": "at4010",
+  "box": "message",
+  "jp": "ダスのことは[n]ちょっとこわいの…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:190C",
+  "speaker": "No",
+  "label": "at4011",
+  "box": "message",
+  "jp": "おんがくは、[n]ヒットチャートＴＯＰ１００が[n]すきなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:192F",
+  "speaker": "No",
+  "label": "at4012",
+  "box": "message",
+  "jp": "かもは、な～との～に[n]なまえをつけてくれたの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:194E",
+  "speaker": "No",
+  "label": "at4013",
+  "box": "message",
+  "jp": "な～は[n]なきむしなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1961",
+  "speaker": "No",
+  "label": "at4014",
+  "box": "message",
+  "jp": "かなはちいさくて[n]かわいいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1978",
+  "speaker": "No",
+  "label": "at4015",
+  "box": "message",
+  "jp": "かものことが[n]だいすきなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:198F",
+  "speaker": "No",
+  "label": "at4016",
+  "box": "message",
+  "jp": "かもが[n]かものはしかどうかは[n]わからないの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:19AD",
+  "speaker": "No",
+  "label": "at4017",
+  "box": "message",
+  "jp": "たいやきは[n]しっぽからたべると[n]おいしいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:19CB",
+  "speaker": "No",
+  "label": "at4018",
+  "box": "message",
+  "jp": "ネクタイをつけると[n]キリリってきぶんに[n]なるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:19EB",
+  "speaker": "No",
+  "label": "at4019",
+  "box": "message",
+  "jp": "パソコンのつかいかたは[n]よくわからないの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1A08",
+  "speaker": "No",
+  "label": "at4020",
+  "box": "message",
+  "jp": "かもにパソコンのつかいかたを[n]おしえてもらったけど[n]よくわからないの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1A33",
+  "speaker": "No",
+  "label": "at4021",
+  "box": "message",
+  "jp": "よつばのクローバーは[n]しあわせのしるしなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1A4A",
+  "speaker": "No",
+  "label": "at4021",
+  "box": "message",
+  "jp": "でもなかなかみつからないの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1A60",
+  "speaker": "No",
+  "label": "at4022",
+  "box": "message",
+  "jp": "……………。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1A67",
+  "speaker": "No",
+  "label": "at4022",
+  "box": "message",
+  "jp": "いま、たいやきの[n]おいしいたべかたについて[n]かんがえてたの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1A8E",
+  "speaker": "No",
+  "label": "at4023",
+  "box": "message",
+  "jp": "メロンパンダンスは[n]たのしいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1AA6",
+  "speaker": "No",
+  "label": "at4024",
+  "box": "message",
+  "jp": "このまえ、かもがあたまに[n]ネクタイをしめてて、[n]すっごくにあってたの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1AD1",
+  "speaker": "No",
+  "label": "at4025",
+  "box": "message",
+  "jp": "な～と[n]おいかけっこをすると[n]たのしいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1AF5",
+  "speaker": "No",
+  "label": "at4027",
+  "box": "message",
+  "jp": "たいやきは、かわがあんこで[n]しっとりしているところが[n]おいしいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1B1E",
+  "speaker": "No",
+  "label": "at4028",
+  "box": "message",
+  "jp": "の～と[n]たからさがしごっこで[n]あそんでなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1B35",
+  "speaker": "choice",
+  "label": "at4028",
+  "box": "choice",
+  "jp": "あそぶ",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1B39",
+  "speaker": "choice",
+  "label": "at4028",
+  "box": "choice",
+  "jp": "あそばない",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1B4A",
+  "speaker": "No",
+  "label": "sele_asobu",
+  "box": "message",
+  "jp": "ありがとなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1B53",
+  "speaker": "No",
+  "label": "sele_asobu",
+  "box": "message",
+  "jp": "たからさがしごっこの[n]ルールをせつめいするの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1B6B",
+  "speaker": "No",
+  "label": "sele_asobu",
+  "box": "message",
+  "jp": "の～がこのへやにいるだれかに[n]たからをわたすから、[n]だれにわたしたかあててなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1B94",
+  "speaker": "No",
+  "label": "sele_asobu",
+  "box": "message",
+  "jp": "いま、たからをだれかに[n]わたしたの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1BA7",
+  "speaker": "No",
+  "label": "sele_asobu",
+  "box": "message",
+  "jp": "たからをもっていると[n]おもうあいてに[n]はなしかけてあててほしいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1BC9",
+  "speaker": "No",
+  "label": "sele_asobu",
+  "box": "message",
+  "jp": "チャンスは１かいなの。[n]あてたら、いっぱいポイントを[n]あげるの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1BF3",
+  "speaker": "No",
+  "label": "asobu_b",
+  "box": "message",
+  "jp": "だれかにたからをわたしたから[n]はなしかけて、あててなの。[n]チャンスは１かいなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1C2B",
+  "speaker": "No",
+  "label": "sele_asobanai",
+  "box": "message",
+  "jp": "じゃあ、またこんど[n]あそんでなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1C57",
+  "speaker": "No",
+  "label": "treasure_W",
+  "box": "message",
+  "jp": "アタリなの～。[n]じつはたからを、だれにも[n]わたさないでもってたの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1C7A",
+  "speaker": "No",
+  "label": "treasure_W",
+  "box": "message",
+  "jp": "とくべつに、このたからを[n]ちょっとだけみせてあげるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1C96",
+  "speaker": "narrator",
+  "label": "treasure_W",
+  "box": "message",
+  "jp": "の～のたからの[n]「たいやきにっき」を[n]みせてもらった！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1CBB",
+  "speaker": "narrator",
+  "label": "T_diary1",
+  "box": "message",
+  "jp": "∧がつ×にち[n]ピザあじのたいやきを[n]たべたの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1CD3",
+  "speaker": "narrator",
+  "label": "T_diary1",
+  "box": "message",
+  "jp": "チーズとたいやきのかわが[n]こんなにあうなんて[n]しらなかったの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1CF3",
+  "speaker": "narrator",
+  "label": "T_diary1",
+  "box": "message",
+  "jp": "きょうは[n]なみだがでそうになったの。[n]★おしまい★",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1D16",
+  "speaker": "narrator",
+  "label": "T_diary2",
+  "box": "message",
+  "jp": "△がつ□にち[n]きょうはたいやきについて[n]かんがえたの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1D32",
+  "speaker": "narrator",
+  "label": "T_diary2",
+  "box": "message",
+  "jp": "たいやきのなかで[n]いちばんびじんなのは[n]いちごたいやきだとおもうの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1D55",
+  "speaker": "narrator",
+  "label": "T_diary2",
+  "box": "message",
+  "jp": "ピンクいろでかわいいの～。[n]★おしまい★",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1D73",
+  "speaker": "narrator",
+  "label": "T_diary3",
+  "box": "message",
+  "jp": "◇がつ〇にち[n]チョコレートのうみでおよぐ[n]たいやきのゆめをみたの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1D95",
+  "speaker": "narrator",
+  "label": "T_diary3",
+  "box": "message",
+  "jp": "ゆめがほんとうのことに[n]なったらうれしいの～。[n]★おしまい★",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1DBD",
+  "speaker": "narrator",
+  "label": "T_diary4",
+  "box": "message",
+  "jp": "△がつ×にち[n]たいっていうさかなは[n]おめでたいさかならしいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1DDD",
+  "speaker": "narrator",
+  "label": "T_diary4",
+  "box": "message",
+  "jp": "だからたいやきも[n]おめでたいおやつだと[n]おもうの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1DF7",
+  "speaker": "narrator",
+  "label": "T_diary4",
+  "box": "message",
+  "jp": "おたんじょうびや、[n]おめでたいひにたべると[n]いいとおもうの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1E17",
+  "speaker": "narrator",
+  "label": "T_diary4",
+  "box": "message",
+  "jp": "★おしまい★",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1E28",
+  "speaker": "No",
+  "label": "diary_end",
+  "box": "message",
+  "jp": "それから、[n]しょうひんのポイントを[n]あげるの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1E41",
+  "speaker": "narrator",
+  "label": "diary_end",
+  "box": "message",
+  "jp": "$001はポイントを[n]いっぱいもらった！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1E61",
+  "speaker": "No",
+  "label": "treasure_L",
+  "box": "message",
+  "jp": "ざんねんなの。[n]ハズレなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1E71",
+  "speaker": "No",
+  "label": "treasure_L",
+  "box": "message",
+  "jp": "たからさがしごっこは[n]おしまいなの。[n]あそんでくれてありがとなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1EA2",
+  "speaker": "No",
+  "label": "treasure_W_end",
+  "box": "message",
+  "jp": "$001はすごいの。[n]たからをみつけたの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1EB9",
+  "speaker": "No",
+  "label": "treasure_W_end",
+  "box": "message",
+  "jp": "しょうひんのポイントを[n]あげるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1ED9",
+  "speaker": "No",
+  "label": "atf3_000",
+  "box": "message",
+  "jp": "あたまがおもいの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1EE4",
+  "speaker": "No",
+  "label": "atf3_000",
+  "box": "message",
+  "jp": "これって[n]トレーニングなの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1EF3",
+  "speaker": "Na",
+  "label": "atf3_000",
+  "box": "message",
+  "jp": "たぶん[n]そうなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1F07",
+  "speaker": "No",
+  "label": "atf3_001",
+  "box": "message",
+  "jp": "うえとしたを[n]かわってほしいの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1F19",
+  "speaker": "Na",
+  "label": "atf3_001",
+  "box": "message",
+  "jp": "もうすこし[n]あとでかわるの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1F37",
+  "speaker": "No",
+  "label": "atf4_000",
+  "box": "message",
+  "jp": "うんしょ、うんしょ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1F42",
+  "speaker": "No",
+  "label": "atf4_000",
+  "box": "message",
+  "jp": "トレーニングすれば[n]きっといっぱいとべるの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1F5A",
+  "speaker": "Kana",
+  "label": "atf4_000",
+  "box": "message",
+  "jp": "がんばって[n]ほしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1F70",
+  "speaker": "No",
+  "label": "atf4_001",
+  "box": "message",
+  "jp": "おなかがすくと[n]かながうにせんべいに[n]みえるの…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1F8A",
+  "speaker": "Kana",
+  "label": "atf4_001",
+  "box": "message",
+  "jp": "たべちゃだめかなー！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1FA1",
+  "speaker": "No",
+  "label": "atf7_a",
+  "box": "message",
+  "jp": "でんしゃごっこなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1FAC",
+  "speaker": "Na",
+  "label": "atf7_a",
+  "box": "message",
+  "jp": "な～はうんてんしゅなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1FB9",
+  "speaker": "Kana",
+  "label": "atf7_a",
+  "box": "message",
+  "jp": "しゅっぱつしんこう[n]…かな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1FC8",
+  "speaker": "Na",
+  "label": "atf7_a",
+  "box": "message",
+  "jp": "かなはえんとつのやくなの。[n]だからポッポーっていうの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1FE4",
+  "speaker": "Kana",
+  "label": "atf7_a",
+  "box": "message",
+  "jp": "えんとつのまねは[n]したことないかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:1FF7",
+  "speaker": "No",
+  "label": "atf7_a",
+  "box": "message",
+  "jp": "やってみれば[n]うまくいくの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:200E",
+  "speaker": "No",
+  "label": "atf7_b",
+  "box": "message",
+  "jp": "なのタワーなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:2017",
+  "speaker": "Kana",
+  "label": "atf7_b",
+  "box": "message",
+  "jp": "ぐらぐらするかな…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:2021",
+  "speaker": "Na",
+  "label": "atf7_b",
+  "box": "message",
+  "jp": "しっかりつかまってなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:203B",
+  "speaker": "No",
+  "label": "atf8_a",
+  "box": "message",
+  "jp": "がったいちゅうなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:2046",
+  "speaker": "Kana",
+  "label": "atf8_a",
+  "box": "message",
+  "jp": "いつのまにか[n]はさまれていたかな…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:2059",
+  "speaker": "No",
+  "label": "atf8_a",
+  "box": "message",
+  "jp": "よくつかまってなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:2064",
+  "speaker": "Na",
+  "label": "atf8_a",
+  "box": "message",
+  "jp": "わかったの。[n]でも、おなかのしたが[n]ちくちくするの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:2080",
+  "speaker": "Kana",
+  "label": "atf8_a",
+  "box": "message",
+  "jp": "あたまのうえは[n]ふわふわかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:2097",
+  "speaker": "No",
+  "label": "atf8_b",
+  "box": "message",
+  "jp": "の～は[n]ちからもちなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:20A4",
+  "speaker": "Na",
+  "label": "atf8_b",
+  "box": "message",
+  "jp": "すごいの～[n]ふたりがのっても[n]だいじょうぶなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:20BD",
+  "speaker": "Kana",
+  "label": "atf8_b",
+  "box": "message",
+  "jp": "たしかに[n]すごいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:20D0",
+  "speaker": "No",
+  "label": "atf8_c",
+  "box": "message",
+  "jp": "なのサンドなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:20DA",
+  "speaker": "Na",
+  "label": "atf8_c",
+  "box": "message",
+  "jp": "なの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:20E5",
+  "speaker": "No",
+  "label": "atf17",
+  "box": "message",
+  "jp": "な～とよく、[n]どっちがたかくとべるか[n]きょうそうしてるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:2103",
+  "speaker": "Na",
+  "label": "atf17",
+  "box": "message",
+  "jp": "せ～の…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:2108",
+  "speaker": "No",
+  "label": "atf17",
+  "box": "message",
+  "jp": "どっち？[n]どっちがたかい？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:2116",
+  "speaker": "choice",
+  "label": "atf17",
+  "box": "choice",
+  "jp": "な～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:211A",
+  "speaker": "choice",
+  "label": "atf17",
+  "box": "choice",
+  "jp": "の～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:2124",
+  "speaker": "No",
+  "label": "fly_1",
+  "box": "message",
+  "jp": "しょうぶのみちは[n]きびしいの…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:213B",
+  "speaker": "No",
+  "label": "fly_2",
+  "box": "message",
+  "jp": "な、なかないの…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:2145",
+  "speaker": "No",
+  "label": "fly_2",
+  "box": "message",
+  "jp": "[n]……うぐっ",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:214C",
+  "speaker": "No",
+  "label": "fly_2",
+  "box": "message",
+  "jp": "びゃびゃ～ん！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:2154",
+  "speaker": "Na",
+  "label": "fly_2",
+  "box": "message",
+  "jp": "つぎはもっととぶの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_no:2166",
+  "speaker": "No",
+  "label": "hoken",
+  "box": "message",
+  "jp": "げんきなの？",
+  "en": ""
+ }
+]

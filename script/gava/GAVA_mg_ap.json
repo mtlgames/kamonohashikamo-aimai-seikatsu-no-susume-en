@@ -1,0 +1,98 @@
+[
+ {
+  "id": "GAVA_mg_ap:0006",
+  "speaker": "Kana",
+  "label": "af_ap",
+  "box": "message",
+  "jp": "アップルパイが[n]うまくできたかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_ap:0018",
+  "speaker": "Dasu",
+  "label": "af_ap",
+  "box": "message",
+  "jp": "だいせいこうダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_ap:0022",
+  "speaker": "Kana",
+  "label": "af_ap",
+  "box": "message",
+  "jp": "ありがとうかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_ap:002B",
+  "speaker": "Kana",
+  "label": "af_ap",
+  "box": "message",
+  "jp": "てづくりのりんごが[n]はいっているから、[n]きっとすごくおいしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_ap:004D",
+  "speaker": "Dasu",
+  "label": "af_ap",
+  "box": "message",
+  "jp": "たいようのひかりと[n]おみずをたっぷりすった[n]りんごダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_ap:006A",
+  "speaker": "Dasu",
+  "label": "af_ap",
+  "box": "message",
+  "jp": "たのしみダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_ap:0073",
+  "speaker": "Kana",
+  "label": "af_ap",
+  "box": "message",
+  "jp": "みんなにたべさせて[n]あげたいから、[n]もっとつくりたいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_ap:0091",
+  "speaker": "Dasu",
+  "label": "af_ap",
+  "box": "message",
+  "jp": "いいダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_ap:0098",
+  "speaker": "Dasu",
+  "label": "af_ap",
+  "box": "message",
+  "jp": "[n]りんごをきれいにならべて[n]おいしいパイをつくるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_ap:00B4",
+  "speaker": "Kana",
+  "label": "af_ap",
+  "box": "message",
+  "jp": "がんばるかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_ap:00BC",
+  "speaker": "narrator",
+  "label": "af_ap",
+  "box": "message",
+  "jp": "ゲームの[n]「アップルパイパズル」が[n]あそべるようになったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_mg_ap:00DB",
+  "speaker": "narrator",
+  "label": "af_ap",
+  "box": "message",
+  "jp": "メニューの「ゲーム」から[n]「アップルパイパズル」を[n]えらんであそんでね。",
+  "en": ""
+ }
+]

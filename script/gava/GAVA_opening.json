@@ -1,0 +1,386 @@
+[
+ {
+  "id": "GAVA_opening:000F",
+  "speaker": "Kamo",
+  "label": "LB_TEST_EVENT0",
+  "box": "message",
+  "jp": "こんにちはかも。[n]ちょっとみちをおしえて[n]ほしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:002B",
+  "speaker": "Kamo",
+  "label": "LB_TEST_EVENT0",
+  "box": "message",
+  "jp": "きょうひっこして[n]きたばかりで、みちがよく[n]わからないかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:004A",
+  "speaker": "Kamo",
+  "label": "LB_TEST_EVENT0",
+  "box": "message",
+  "jp": "だからうちまで[n]いっしょにきてほしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:0060",
+  "speaker": "Dasu",
+  "label": "LB_TEST_EVENT0",
+  "box": "message",
+  "jp": "おきゃくさんダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:006B",
+  "speaker": "Kamo",
+  "label": "LB_TEST_EVENT0",
+  "box": "message",
+  "jp": "みちがわからなくて[n]あんないを[n]してもらったかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:0085",
+  "speaker": "Kamo",
+  "label": "LB_TEST_EVENT0",
+  "box": "message",
+  "jp": "ありがとかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:008D",
+  "speaker": "Kamo",
+  "label": "LB_TEST_EVENT0",
+  "box": "message",
+  "jp": "ぜひ、なまえをおしえて[n]ほしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:00A7",
+  "speaker": "Kamo",
+  "label": "name_q",
+  "box": "message",
+  "jp": "$001…。[n]すてきななまえかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:00B9",
+  "speaker": "Kamo",
+  "label": "name_q",
+  "box": "message",
+  "jp": "じぶんは…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:00BF",
+  "speaker": "Kamo",
+  "label": "name_q",
+  "box": "message",
+  "jp": "かものはし…かも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:00C9",
+  "speaker": "Kamo",
+  "label": "name_q",
+  "box": "message",
+  "jp": "[n]ももももも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:00D1",
+  "speaker": "Dasu",
+  "label": "name_q",
+  "box": "message",
+  "jp": "か…かもは、[n]かものはしかも。という[n]なまえダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:00EB",
+  "speaker": "Dasu",
+  "label": "name_q",
+  "box": "message",
+  "jp": "かんがえすぎると[n]フリーズするダスが、[n]さんぷんでもとにもどるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:010E",
+  "speaker": "Kana",
+  "label": "name_q",
+  "box": "message",
+  "jp": "だからしんぱいないかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:011B",
+  "speaker": "Dasu",
+  "label": "name_q",
+  "box": "message",
+  "jp": "そして[n]はりねずみかな。と…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:012A",
+  "speaker": "Dasu",
+  "label": "name_q",
+  "box": "message",
+  "jp": "かものはしダス。と[n]もうすダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:013B",
+  "speaker": "Dasu",
+  "label": "name_q",
+  "box": "message",
+  "jp": "よろしくダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:0143",
+  "speaker": "Dasu",
+  "label": "name_q",
+  "box": "message",
+  "jp": "このこたちは…[n]な～。との～。ダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:0156",
+  "speaker": "Na",
+  "label": "name_q",
+  "box": "message",
+  "jp": "な～たちは[n]ふたごのあひるなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:0167",
+  "speaker": "No",
+  "label": "name_q",
+  "box": "message",
+  "jp": "みんなで[n]いっしょにすんでるの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:0178",
+  "speaker": "No",
+  "label": "name_q",
+  "box": "message",
+  "jp": "よろしくなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:0181",
+  "speaker": "Na",
+  "label": "name_q",
+  "box": "message",
+  "jp": "$001はおんなのこ？[n]おとこのこ？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:0194",
+  "speaker": "choice",
+  "label": "name_q",
+  "box": "choice",
+  "jp": "おんな",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:0198",
+  "speaker": "choice",
+  "label": "name_q",
+  "box": "choice",
+  "jp": "おとこ",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:01A5",
+  "speaker": "Na",
+  "label": "op_women",
+  "box": "message",
+  "jp": "かわいいの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:01B9",
+  "speaker": "Dasu",
+  "label": "op_sei_next",
+  "box": "message",
+  "jp": "じつは、ここにひっこして[n]きたのは、ふかいわけが[n]あるダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:01D8",
+  "speaker": "Dasu",
+  "label": "op_sei_next",
+  "box": "message",
+  "jp": "でんせつのメロンを[n]もとめて、ここにやって[n]きたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:01F4",
+  "speaker": "Kamo",
+  "label": "op_sei_next",
+  "box": "message",
+  "jp": "でんせつのメロンについて[n]きいたことがあるかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:020D",
+  "speaker": "choice",
+  "label": "op_sei_next",
+  "box": "choice",
+  "jp": "はい",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:0210",
+  "speaker": "choice",
+  "label": "op_sei_next",
+  "box": "choice",
+  "jp": "いいえ",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:021B",
+  "speaker": "Kamo",
+  "label": "me_yes",
+  "box": "message",
+  "jp": "やっぱり、このあたりの[n]でんせつになっているかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:0235",
+  "speaker": "Kamo",
+  "label": "me_yes",
+  "box": "message",
+  "jp": "そう、きゅうきょくの[n]おいしさをもつという[n]でんせつのメロン…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:0255",
+  "speaker": "Kamo",
+  "label": "me_yes",
+  "box": "message",
+  "jp": "それをさがしに[n]やってきたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:0266",
+  "speaker": "Kamo/narrator",
+  "label": "me_yes",
+  "box": "message",
+  "jp": "そのメロンでつくった[n]メロンパンは…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:0279",
+  "speaker": "Kamo/narrator",
+  "label": "me_yes",
+  "box": "message",
+  "jp": "このよのものとはおもえない[n]おいしさといううわさかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:029D",
+  "speaker": "No",
+  "label": "me_next",
+  "box": "message",
+  "jp": "かもはメロンパンが[n]だいすきなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:02AF",
+  "speaker": "Kamo",
+  "label": "me_next",
+  "box": "message",
+  "jp": "でんせつのメロンパンを[n]たべたいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:02C3",
+  "speaker": "Kamo",
+  "label": "me_next",
+  "box": "message",
+  "jp": "だから、でんせつのメロンに[n]ついてなにかきいたら、[n]おしえてほしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:02E8",
+  "speaker": "Kana",
+  "label": "me_next",
+  "box": "message",
+  "jp": "いつでもあそびにきて[n]ほしいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:02FA",
+  "speaker": "Dasu",
+  "label": "me_next",
+  "box": "message",
+  "jp": "そうダスね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:0301",
+  "speaker": "Dasu",
+  "label": "me_next",
+  "box": "message",
+  "jp": "いまは、こしてきたばかりで[n]まだなにもないへやダスが…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:031D",
+  "speaker": "Dasu",
+  "label": "me_next",
+  "box": "message",
+  "jp": "ゆっくりしていって[n]ほしいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:032E",
+  "speaker": "narrator",
+  "label": "me_next",
+  "box": "message",
+  "jp": "かものはしかも。たちとの[n]あいまいせいかつが[n]はじまるよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:034C",
+  "speaker": "narrator",
+  "label": "me_next",
+  "box": "message",
+  "jp": "キャラクターにタッチして、[n]ちかよってみよう。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:0364",
+  "speaker": "narrator",
+  "label": "me_next",
+  "box": "message",
+  "jp": "ちかよったキャラクターに[n]タッチすると、[n]おはなしができるよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:038A",
+  "speaker": "narrator",
+  "label": "me_no",
+  "box": "message",
+  "jp": "でんせつのメロンは[n]きゅうきょくのおいしさを[n]もつメロンかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:03B1",
+  "speaker": "narrator",
+  "label": "op_men",
+  "box": "message",
+  "jp": "かっこいいの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_opening:03BF",
+  "speaker": "narrator",
+  "label": "name",
+  "box": "message",
+  "jp": "そんなこといわないで[n]おしえてほしいかも。",
+  "en": ""
+ }
+]

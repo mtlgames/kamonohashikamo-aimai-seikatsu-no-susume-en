@@ -1,0 +1,162 @@
+[
+ {
+  "id": "GAVA_satu_na:0009",
+  "speaker": "Na",
+  "label": "stut_na1",
+  "box": "message",
+  "jp": "はたけのまんなかにある[n]スプリンクラーは[n]みずをまくきかいなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_na:0033",
+  "speaker": "Na",
+  "label": "stut_na2",
+  "box": "message",
+  "jp": "まいにちおみずを[n]あげることが[n]たいせつなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_na:0054",
+  "speaker": "Na",
+  "label": "stut_na3",
+  "box": "message",
+  "jp": "しょくぶつに[n]おみずをあげないと、[n]そのうちかれちゃうの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_na:0072",
+  "speaker": "Na",
+  "label": "stut_na3",
+  "box": "message",
+  "jp": "でも、かれても[n]おみずをあげれば[n]またげんきになるの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_na:0098",
+  "speaker": "Na",
+  "label": "stut_na4",
+  "box": "message",
+  "jp": "かれたしょくぶつを[n]そのままにしておくと[n]なくなっちゃうの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_na:00B7",
+  "speaker": "Na",
+  "label": "stut_na4",
+  "box": "message",
+  "jp": "かれないように、[n]きをつけてほしいの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_na:00DF",
+  "speaker": "Na",
+  "label": "st3000",
+  "box": "message",
+  "jp": "しょくぶつは[n]おみずがだいすきなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_na:00F9",
+  "speaker": "Na",
+  "label": "st3001",
+  "box": "message",
+  "jp": "いろいろそだてるの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_na:010C",
+  "speaker": "Na",
+  "label": "st3002",
+  "box": "message",
+  "jp": "てづくりのくだものは[n]すごくおいしいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_na:0131",
+  "speaker": "Na",
+  "label": "atf18_000",
+  "box": "message",
+  "jp": "たいやきをそだてたいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_na:013E",
+  "speaker": "No",
+  "label": "atf18_000",
+  "box": "message",
+  "jp": "いいアイデアなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_na:0153",
+  "speaker": "Na",
+  "label": "atf18_001",
+  "box": "message",
+  "jp": "たいやきのたねをまくの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_na:0160",
+  "speaker": "No",
+  "label": "atf18_001",
+  "box": "message",
+  "jp": "たいやきのたねって[n]どこにはいってるの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_na:0175",
+  "speaker": "Na",
+  "label": "atf18_001",
+  "box": "message",
+  "jp": "そういえば[n]たいやきには[n]はいってないの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_na:0195",
+  "speaker": "Na",
+  "label": "atf18_002",
+  "box": "message",
+  "jp": "な～もしゅうかくを[n]したいの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_na:01A5",
+  "speaker": "No",
+  "label": "atf18_002",
+  "box": "message",
+  "jp": "の～もしたいの。[n]でも、てがとどかないの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_na:01BB",
+  "speaker": "Na",
+  "label": "atf18_002",
+  "box": "message",
+  "jp": "とべばとどくの～！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_na:01C5",
+  "speaker": "No",
+  "label": "atf18_002",
+  "box": "message",
+  "jp": "いいアイデアなの。[n]とんでみるの～",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_na:01D7",
+  "speaker": "Na",
+  "label": "atf18_002",
+  "box": "message",
+  "jp": "…………",
+  "en": ""
+ },
+ {
+  "id": "GAVA_satu_na:01DC",
+  "speaker": "No",
+  "label": "atf18_002",
+  "box": "message",
+  "jp": "またこんどにするの～",
+  "en": ""
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "id": "GAVA_test2:0010",
+  "speaker": "Kamo",
+  "label": "LB_KAMO",
+  "box": "message",
+  "jp": "くすぐったいかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_test2:0022",
+  "speaker": "Dasu",
+  "label": "LB_DASU",
+  "box": "message",
+  "jp": "くすぐったいダス",
+  "en": ""
+ },
+ {
+  "id": "GAVA_test2:0033",
+  "speaker": "Kana",
+  "label": "LB_KANA",
+  "box": "message",
+  "jp": "くすぐったいかな",
+  "en": ""
+ },
+ {
+  "id": "GAVA_test2:0042",
+  "speaker": "Na/No",
+  "label": "LB_NA",
+  "box": "message",
+  "jp": "くすぐったいの～",
+  "en": ""
+ }
+]

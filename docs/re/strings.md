@@ -25,12 +25,18 @@ Script text (47,000 characters) is in `script.md`; text drawn as graphics in `gr
 
 - **Item table**: 0x02087660, 24-byte records `{icon name*, model name*, name*, price, description*, maximum}` to
   about 0x0208A690; code refers to 02087660, 02087664 and 02087674.
-- **Format strings without kana** also reach the screen: `Ｘ%d` (ov006 02150F08, 02150F5C; ov009 0214DDCC), `\n%dＰ` (ov008
-  021509D4, ov009 0214DDD4), the date line `\n%02d/%02d/%02d　%02d:%02d` (ov002 02150420). The date order is Y/M/D.
+- **Strings without kana**, not in the table above (`NO_KANA` in `tools/extract.py`, picked by hand from every pointed
+  string): `×%d` (ov000 seven times, ov005, ov013, ov024), `Ｘ%d` (ov006 twice, ov009), `\n%dＰ` (ov008, ov009), the date line
+  `\n%02d/%02d/%02d　%02d:%02d` (ov002 02150420, order Y/M/D), 夜 昼 夕 (0208AC3C-0208AC44, names of the three sky pictures
+  in the table at 0208AD00) and 和風窓 (0208B25C). Pointed ASCII strings are file names, labels, `%s` and C library text.
+- **Nothing else is Japanese text** (verified, `tools/extract.py check`): an unaligned scan of ARM9, overlays, ARM7 and all
+  files for Shift-JIS, UTF-16 and UTF-8 kana finds only the keyboard, the passwords, the character tables and unused
+  files. Every archive member is a G3D file, so its text can only be a picture. The scan sees words of 3 or more
+  different kana; no unpointed string of 2 or more kana exists in code either (one-off search).
 - Overlay 1 uses `%ls` (UTF-16 argument), the others `%s` (Shift-JIS).
 - `ゲームクリア` is UTF-16 in the same screens whose other text is Shift-JIS (overlays 2 and 4).
-- Window names at 0208AD4C (デフォルトの窓, 和風窓, オフィス窓, ごうかな窓, お菓子の窓) are the only strings with kanji besides credits:
-  probably never shown (guess). Translate them anyway.
+- Window names at 0208AD4C (デフォルトの窓, 和風窓, オフィス窓, ごうかな窓, お菓子の窓) and the sky names are the only strings with kanji
+  besides credits: probably never shown (guess). Translate them anyway.
 - `param.bin` holds 20 debug-style tables and UTF-8 text about Space Invaders. No code names the file: **unused**.
 - The **banner title** (ROM header banner, three lines, also shown by the DS menu) needs English too.
 

@@ -1,0 +1,5266 @@
+[
+ {
+  "id": "GAVA_aitu_kamo:000B",
+  "speaker": "Kamo",
+  "label": "tut_kamo1a",
+  "box": "message",
+  "jp": "したがめんのみぎうえにある[n]「ズーム」はべんりかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0026",
+  "speaker": "Kamo",
+  "label": "tut_kamo1a",
+  "box": "message",
+  "jp": "タッチするたびに、ちかよった[n]あいてからはなれたり、[n]またちかよったりできるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0050",
+  "speaker": "Kamo",
+  "label": "tut_kamo1a",
+  "box": "message",
+  "jp": "すごいよのなかに[n]なったかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0060",
+  "speaker": "Kamo",
+  "label": "tut_kamo1a",
+  "box": "message",
+  "jp": "…ほかのみんなにも[n]はなしかけてほしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0077",
+  "speaker": "Kamo",
+  "label": "tut_kamo1a",
+  "box": "message",
+  "jp": "みんなとはなしおわったら、[n]いいことをおしえて[n]あげるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:00B5",
+  "speaker": "Kamo",
+  "label": "tut_kamo3",
+  "box": "message",
+  "jp": "いいことをおしえるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:00C2",
+  "speaker": "Kamo",
+  "label": "tut_kamo3",
+  "box": "message",
+  "jp": "うえがめんのみぎしたに[n]かかれているすうじは、[n]ポイントかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:00E2",
+  "speaker": "Kamo",
+  "label": "tut_kamo3",
+  "box": "message",
+  "jp": "このポイントは、[n]みんなとはなしをすると[n]ふえていくかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0100",
+  "speaker": "Kamo",
+  "label": "tut_kamo3",
+  "box": "message",
+  "jp": "ふえないときもあるかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:010D",
+  "speaker": "Kamo",
+  "label": "tut_kamo3",
+  "box": "message",
+  "jp": "でもいいかんじにはなすと[n]ふえるかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0121",
+  "speaker": "Kamo",
+  "label": "tut_kamo3",
+  "box": "message",
+  "jp": "いいかんじになでても[n]ふえるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0133",
+  "speaker": "Kamo",
+  "label": "tut_kamo3",
+  "box": "message",
+  "jp": "…ポイントをためると、[n]かいものができるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:014B",
+  "speaker": "Kamo",
+  "label": "tut_kamo3",
+  "box": "message",
+  "jp": "かいもののことは[n]ダスがくわしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0169",
+  "speaker": "Kamo",
+  "label": "tut_kamo4",
+  "box": "message",
+  "jp": "おなかがすいたかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:017F",
+  "speaker": "Kamo",
+  "label": "tut_kamo5",
+  "box": "message",
+  "jp": "おむすびをつくってくれて[n]ありがとかも。[n]…たべたいかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:019E",
+  "speaker": "narrator",
+  "label": "tut_kamo5",
+  "box": "message",
+  "jp": "「メニュー」から[n]「アイテム」を[n]えらべるようになったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:01BC",
+  "speaker": "narrator",
+  "label": "tut_kamo5",
+  "box": "message",
+  "jp": "この「アイテム」から[n]「おやつ」をえらんで、[n]おむすびをあげてみよう。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:01E0",
+  "speaker": "narrator",
+  "label": "tut_kamo5",
+  "box": "message",
+  "jp": "えらんだおやつがへやのなかに[n]ひょうじされたら、わたしたい[n]あいてにちかづいてね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:020A",
+  "speaker": "narrator",
+  "label": "tut_kamo5",
+  "box": "message",
+  "jp": "それからおやつをタッチして[n]わたすあいてのところに[n]スライドしてからはなそう。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:023C",
+  "speaker": "Kamo",
+  "label": "tut_kamo6",
+  "box": "message",
+  "jp": "おむすびがほしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0248",
+  "speaker": "choice",
+  "label": "tut_kamo6",
+  "box": "choice",
+  "jp": "あげる",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:024C",
+  "speaker": "choice",
+  "label": "tut_kamo6",
+  "box": "choice",
+  "jp": "あげない",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:025F",
+  "speaker": "Kamo",
+  "label": "tut_kamo6_yes",
+  "box": "message",
+  "jp": "ありがとかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0267",
+  "speaker": "Kamo",
+  "label": "tut_kamo6_yes",
+  "box": "message",
+  "jp": "[n]おやつのわたしかたを[n]せつめいするかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:027D",
+  "speaker": "Kamo",
+  "label": "tut_kamo6_yes",
+  "box": "message",
+  "jp": "さいしょに、「メニュー」の[n]「アイテム」から「おやつ」を[n]えらんでほしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:02A5",
+  "speaker": "Kamo",
+  "label": "tut_kamo6_yes",
+  "box": "message",
+  "jp": "えらんだおやつが[n]へやのなかに[n]ひょうじされたら…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:02BF",
+  "speaker": "Kamo",
+  "label": "tut_kamo6_yes",
+  "box": "message",
+  "jp": "おやつをタッチして、[n]わたすあいてに[n]スライドしてからはなすかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:02EE",
+  "speaker": "Kamo",
+  "label": "tut_kamo6_no",
+  "box": "message",
+  "jp": "かなしいかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0301",
+  "speaker": "Kamo",
+  "label": "tut_kamo7",
+  "box": "message",
+  "jp": "ありがとかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0309",
+  "speaker": "Kamo",
+  "label": "tut_kamo7",
+  "box": "message",
+  "jp": "ごはんとノリのあまい[n]ハーモニーは、まったりとして[n]コクがあるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:032C",
+  "speaker": "narrator",
+  "label": "tut_kamo7",
+  "box": "message",
+  "jp": "おやつを[n]じょうずにあげることが[n]できたね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0343",
+  "speaker": "narrator",
+  "label": "tut_kamo7",
+  "box": "message",
+  "jp": "こんなふうに[n]みんなとはなしたり、[n]かいものをしたり…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0360",
+  "speaker": "narrator",
+  "label": "tut_kamo7",
+  "box": "message",
+  "jp": "おやつをつくったり、[n]それでオープンした[n]ミニゲームをプレイしたり…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0384",
+  "speaker": "narrator",
+  "label": "tut_kamo7",
+  "box": "message",
+  "jp": "そんなふうに[n]あそんでみてね。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0394",
+  "speaker": "narrator",
+  "label": "tut_kamo7",
+  "box": "message",
+  "jp": "おやつは、つくったときに[n]ゲームがオープンするものと[n]しないものがあるよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:03BA",
+  "speaker": "narrator",
+  "label": "tut_kamo7",
+  "box": "message",
+  "jp": "だから、いろいろな[n]くみあわせでおやつを[n]つくってみてね！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:03D8",
+  "speaker": "narrator",
+  "label": "tut_kamo7",
+  "box": "message",
+  "jp": "おみせのアイテムは[n]だんだんついかされていくから[n]ときどきのぞいてみよう。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:03FE",
+  "speaker": "narrator",
+  "label": "tut_kamo7",
+  "box": "message",
+  "jp": "かぐ・おしゃれアイテムを[n]かって、[n]メニューの「アイテム」から…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:041F",
+  "speaker": "narrator",
+  "label": "tut_kamo7",
+  "box": "message",
+  "jp": "かぐをかえたり、[n]おしゃれをコーディネート[n]するのもたのしいよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0440",
+  "speaker": "narrator",
+  "label": "tut_kamo7",
+  "box": "message",
+  "jp": "あとは、じゆうに…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:044A",
+  "speaker": "narrator",
+  "label": "tut_kamo7",
+  "box": "message",
+  "jp": "かものはしかも。たちとの[n]あいまいせいかつを[n]たのしんでね！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:048A",
+  "speaker": "Kamo",
+  "label": "keitai_miru",
+  "box": "message",
+  "jp": "さいきんけいたいの[n]ストラップをかえたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:04A1",
+  "speaker": "Kamo",
+  "label": "keitai_miru",
+  "box": "message",
+  "jp": "メロンパンのストラップかも。[n]おいしそうかも～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:04BA",
+  "speaker": "Kamo",
+  "label": "keitai_miru",
+  "box": "message",
+  "jp": "つやともようが[n]ほんものそっくりかも。[n]すごいかも～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:04DD",
+  "speaker": "Kamo",
+  "label": "fureai",
+  "box": "message",
+  "jp": "でんせつのメロンが[n]なかなかみつからない[n]かも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:04F7",
+  "speaker": "Kamo",
+  "label": "fureai",
+  "box": "message",
+  "jp": "もしかしたら[n]でんせつのメロンは[n]ほんとうはないのかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:051E",
+  "speaker": "Kamo",
+  "label": "fureai_02",
+  "box": "message",
+  "jp": "でんせつのメロンは[n]ほんとうはないのかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:053F",
+  "speaker": "Kamo",
+  "label": "fureai_03",
+  "box": "message",
+  "jp": "ありがとかも…。[n]やっぱりメロンパンは[n]おいしいかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:055B",
+  "speaker": "Kamo",
+  "label": "fureai_03",
+  "box": "message",
+  "jp": "やっぱり………。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0564",
+  "speaker": "Kamo",
+  "label": "fureai_03",
+  "box": "message",
+  "jp": "でんせつのメロンで[n]メロンパンをつくりたいかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:057D",
+  "speaker": "Kamo",
+  "label": "fureai_03",
+  "box": "message",
+  "jp": "でんせつのメロンを[n]ぜったいにみつけるかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0594",
+  "speaker": "Kamo",
+  "label": "fureai_03",
+  "box": "message",
+  "jp": "$001、[n]ありがとかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:05AD",
+  "speaker": "Kamo",
+  "label": "q_birthday",
+  "box": "message",
+  "jp": "あいしょううらないの[n]ほんがあるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:05C1",
+  "speaker": "Kamo",
+  "label": "q_birthday",
+  "box": "message",
+  "jp": "$001との[n]あいしょうをうらなうから…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:05D6",
+  "speaker": "Kamo",
+  "label": "q_birthday",
+  "box": "message",
+  "jp": "たんじょうびをおしえて[n]ほしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:05F6",
+  "speaker": "Kamo",
+  "label": "q_birthday_1",
+  "box": "message",
+  "jp": "$001との[n]あいしょうは……[n]さいこうかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:060E",
+  "speaker": "Kamo",
+  "label": "q_birthday_1",
+  "box": "message",
+  "jp": "やっぱりかも。[n]すごいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:061D",
+  "speaker": "Kamo",
+  "label": "q_birthday_1",
+  "box": "message",
+  "jp": "そんなきが[n]していたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0638",
+  "speaker": "Kamo",
+  "label": "q_birthday_2",
+  "box": "message",
+  "jp": "$001との[n]あいしょうは……[n]だめだめかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0650",
+  "speaker": "Kamo",
+  "label": "q_birthday_2",
+  "box": "message",
+  "jp": "も………[n]もももっ？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:065B",
+  "speaker": "Kamo",
+  "label": "q_birthday_2",
+  "box": "message",
+  "jp": "…ももっ？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0661",
+  "speaker": "Kamo",
+  "label": "q_birthday_2",
+  "box": "message",
+  "jp": "よくみたら[n]たんじょうびをいちにち[n]まちがえていたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:067E",
+  "speaker": "Kamo",
+  "label": "q_birthday_2",
+  "box": "message",
+  "jp": "あぶなかったかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0688",
+  "speaker": "Kamo",
+  "label": "q_birthday_2",
+  "box": "message",
+  "jp": "$001との[n]あいしょうは…[n]すごくいいかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:06A8",
+  "speaker": "Kamo",
+  "label": "seal_01",
+  "box": "message",
+  "jp": "これから[n]よろしくかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:06B5",
+  "speaker": "narrator",
+  "label": "seal_01",
+  "box": "message",
+  "jp": "かものはしかも。から[n]ごきげんかもシールを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:06D2",
+  "speaker": "narrator",
+  "label": "seal_01",
+  "box": "message",
+  "jp": "かものはしかも。たちと[n]なかよくなると…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:06E7",
+  "speaker": "narrator",
+  "label": "seal_01",
+  "box": "message",
+  "jp": "こんなふうに[n]デコメモのシールを[n]くれることがあるよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0703",
+  "speaker": "narrator",
+  "label": "seal_01",
+  "box": "message",
+  "jp": "おみせでかったシールや[n]もらったシールで、いろんな[n]デコメモをつくっちゃおう！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0739",
+  "speaker": "narrator",
+  "label": "item_ds001_no",
+  "box": "message",
+  "jp": "かものはしかも。が[n]ごきげんかもシールを[n]くれようとしたよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0758",
+  "speaker": "narrator",
+  "label": "item_ds001_no",
+  "box": "message",
+  "jp": "ごきげんかもシールは[n]すでにもっているから[n]うけとれないけど…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0778",
+  "speaker": "narrator",
+  "label": "item_ds001_no",
+  "box": "message",
+  "jp": "かものはしかも。たちと[n]なかよくなると、",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:079B",
+  "speaker": "Kamo",
+  "label": "pz_kamo_hint1",
+  "box": "message",
+  "jp": "まじめなしつもんをするかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:07AA",
+  "speaker": "Kamo",
+  "label": "pz_kamo_hint1",
+  "box": "message",
+  "jp": "$001には、[n]ゆめがあるかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:07BB",
+  "speaker": "choice",
+  "label": "pz_kamo_hint1",
+  "box": "choice",
+  "jp": "ある",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:07BE",
+  "speaker": "choice",
+  "label": "pz_kamo_hint1",
+  "box": "choice",
+  "jp": "…かもは？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:07D1",
+  "speaker": "Kamo",
+  "label": "pz_hint1_yes",
+  "box": "message",
+  "jp": "いっしょかも。[n]おおきなゆめがあるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:07E6",
+  "speaker": "Kamo",
+  "label": "pz_hint1_yes",
+  "box": "message",
+  "jp": "それは…[n]おおきな、おおきな…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:07F6",
+  "speaker": "Kamo",
+  "label": "pz_hint1_yes",
+  "box": "message",
+  "jp": "おおきなピザにからだを[n]うずめて、たっぷりたべたいと[n]いうゆめかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0819",
+  "speaker": "Kamo",
+  "label": "pz_hint1_yes",
+  "box": "message",
+  "jp": "いだいなゆめだと[n]おもうかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0835",
+  "speaker": "Kamo",
+  "label": "pz_hint1_no",
+  "box": "message",
+  "jp": "…おおきなゆめがあるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0843",
+  "speaker": "Kamo",
+  "label": "pz_hint1_no",
+  "box": "message",
+  "jp": "$001に[n]ゆめがないなら、いっしょに[n]このゆめをかなえるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0872",
+  "speaker": "Kamo",
+  "label": "pz_kamo_hint2",
+  "box": "message",
+  "jp": "おおきなピザに[n]からだをうずめて、[n]たっぷりたべたいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:089E",
+  "speaker": "Kamo",
+  "label": "oy_kamo_hint1",
+  "box": "message",
+  "jp": "はたけのオーナーに[n]なりたいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:08B0",
+  "speaker": "Kamo",
+  "label": "oy_kamo_hint1",
+  "box": "message",
+  "jp": "オーナーは、[n]もちぬしと[n]いういみかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:08D3",
+  "speaker": "Kamo",
+  "label": "me_kamo_hint1",
+  "box": "message",
+  "jp": "たいへんかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:08DB",
+  "speaker": "Kamo",
+  "label": "me_kamo_hint1",
+  "box": "message",
+  "jp": "ついに、でんせつの[n]メロンパンのひみつを[n]てにいれたかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0907",
+  "speaker": "Kamo",
+  "label": "me_kamo_hint2",
+  "box": "message",
+  "jp": "でんせつのメロンパンは[n]ふつうのメロンでは[n]つくれないかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0926",
+  "speaker": "Kamo",
+  "label": "me_kamo_hint2",
+  "box": "message",
+  "jp": "でんせつのたねで[n]でんせつのメロンを[n]そだててつくるかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0944",
+  "speaker": "narrator",
+  "label": "me_kamo_hint2",
+  "box": "message",
+  "jp": "かものはしかも。から[n]でんせつのたねをもらった！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:095D",
+  "speaker": "Kamo",
+  "label": "me_kamo_hint2",
+  "box": "message",
+  "jp": "きちょうなたねかも。[n]でんせつのメロンは[n]たいせつにそだてるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:098C",
+  "speaker": "Kamo",
+  "label": "kamo_tane_no",
+  "box": "message",
+  "jp": "しかし、[n]そのたねはもう[n]もてなかった！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:09AF",
+  "speaker": "Kamo",
+  "label": "me_kamo_hint3",
+  "box": "message",
+  "jp": "でんせつのメロンは[n]たいせつにそだてるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:09DF",
+  "speaker": "Kamo",
+  "label": "word_26",
+  "box": "message",
+  "jp": "ねむれないのかも？[n]それならいいあんがあるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:09F8",
+  "speaker": "Kamo",
+  "label": "word_26",
+  "box": "message",
+  "jp": "なにかすきなものを[n]かぞえてねむるといいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0A10",
+  "speaker": "Kamo",
+  "label": "word_26",
+  "box": "message",
+  "jp": "$001の[n]すきなものは…[n]な～からきいたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0A29",
+  "speaker": "Kamo",
+  "label": "word_26",
+  "box": "message",
+  "jp": "$401がひとつ、[n]$401がふたつと[n]かぞえるといいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0A50",
+  "speaker": "Kamo",
+  "label": "word_25",
+  "box": "message",
+  "jp": "うたを[n]つくってみたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0A5E",
+  "speaker": "Kamo",
+  "label": "word_25",
+  "box": "message",
+  "jp": "ああ～。[n]$103～。[n]$103～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0A71",
+  "speaker": "Kamo",
+  "label": "word_25",
+  "box": "message",
+  "jp": "$103は[n]らったった～。[n]かも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0A8B",
+  "speaker": "Kamo",
+  "label": "word_23",
+  "box": "message",
+  "jp": "よるに$303の[n]ことをかんがえると[n]ねむれなくなるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0AB1",
+  "speaker": "Kamo",
+  "label": "word_24",
+  "box": "message",
+  "jp": "$303を[n]かぞえてねると[n]うなされるかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0AD1",
+  "speaker": "Kamo",
+  "label": "word_22",
+  "box": "message",
+  "jp": "やさいうらないを[n]するかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0AE0",
+  "speaker": "choice",
+  "label": "word_22",
+  "box": "choice",
+  "jp": "する",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0AE3",
+  "speaker": "choice",
+  "label": "word_22",
+  "box": "choice",
+  "jp": "しない",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0AF1",
+  "speaker": "Kamo",
+  "label": "word_22_a",
+  "box": "message",
+  "jp": "やさいうらないは、[n]ひとびとをやさいのタイプに[n]みたてるうらないかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0B15",
+  "speaker": "Kamo",
+  "label": "word_22_a",
+  "box": "message",
+  "jp": "たとえば$001は…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0B28",
+  "speaker": "Kamo",
+  "label": "yasai_a",
+  "box": "message",
+  "jp": "かぼちゃタイプかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0B33",
+  "speaker": "Kamo",
+  "label": "yasai_a",
+  "box": "message",
+  "jp": "かぼちゃタイプの[n]$001は…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0B43",
+  "speaker": "Kamo",
+  "label": "yasai_a",
+  "box": "message",
+  "jp": "こいみどりいろで、[n]ずっしりおもいものを[n]えらぶといいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0B62",
+  "speaker": "Kamo",
+  "label": "yasai_a",
+  "box": "message",
+  "jp": "これはダスの[n]りょうりメモかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0B73",
+  "speaker": "Kamo",
+  "label": "yasai_a",
+  "box": "message",
+  "jp": "うらないのほんと[n]まちがえたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0B85",
+  "speaker": "Kamo",
+  "label": "yasai_a",
+  "box": "message",
+  "jp": "やさいうらないは、[n]またこんどかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0BA0",
+  "speaker": "Kamo",
+  "label": "yasai_b",
+  "box": "message",
+  "jp": "なすびタイプかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0BAA",
+  "speaker": "Kamo",
+  "label": "yasai_b",
+  "box": "message",
+  "jp": "なすびタイプの[n]$001は…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0BB9",
+  "speaker": "Kamo",
+  "label": "yasai_b",
+  "box": "message",
+  "jp": "とてもじょうひんかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0BC5",
+  "speaker": "Kamo",
+  "label": "yasai_b",
+  "box": "message",
+  "jp": "なすびは[n]おひたしにすると[n]じょうひんだからかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0BDF",
+  "speaker": "Kamo",
+  "label": "yasai_b",
+  "box": "message",
+  "jp": "じょうひんなのは[n]いいことかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0BF8",
+  "speaker": "Kamo",
+  "label": "yasai_c",
+  "box": "message",
+  "jp": "$501[n]タイプかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0C04",
+  "speaker": "Kamo",
+  "label": "yasai_c",
+  "box": "message",
+  "jp": "$501[n]タイプの$001は…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0C14",
+  "speaker": "Kamo",
+  "label": "yasai_c",
+  "box": "message",
+  "jp": "きいろいおさいふを[n]つかうといいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0C28",
+  "speaker": "Kamo",
+  "label": "yasai_c",
+  "box": "message",
+  "jp": "または[n]ちちんぷいぷいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0C37",
+  "speaker": "Kamo",
+  "label": "yasai_c",
+  "box": "message",
+  "jp": "でもうんせいは[n]だいきちかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0C47",
+  "speaker": "Kamo",
+  "label": "yasai_c",
+  "box": "message",
+  "jp": "…ももっ？[n]なにかまちがってるかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0C5A",
+  "speaker": "Kamo",
+  "label": "yasai_c",
+  "box": "message",
+  "jp": "このうらないは…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0C64",
+  "speaker": "Kamo",
+  "label": "yasai_c",
+  "box": "message",
+  "jp": "あちこちのうらないを[n]つないでつくったから[n]インチキくさいかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0C8E",
+  "speaker": "Kamo",
+  "label": "word_21",
+  "box": "message",
+  "jp": "$201は[n]どんなあじがするかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0CA0",
+  "speaker": "choice",
+  "label": "word_21",
+  "box": "choice",
+  "jp": "あまい",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0CA4",
+  "speaker": "choice",
+  "label": "word_21",
+  "box": "choice",
+  "jp": "からい",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0CA8",
+  "speaker": "choice",
+  "label": "word_21",
+  "box": "choice",
+  "jp": "たべない",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0CB7",
+  "speaker": "Kamo",
+  "label": "sele_amai",
+  "box": "message",
+  "jp": "おいしそうかも。[n]たべてみたいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0CD5",
+  "speaker": "Kamo",
+  "label": "sele_karai",
+  "box": "message",
+  "jp": "からいものなら[n]わさびがすきかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0CE7",
+  "speaker": "Kamo",
+  "label": "sele_karai",
+  "box": "message",
+  "jp": "$201のは[n]わさびのなかまかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0D06",
+  "speaker": "Kamo",
+  "label": "sele_tabenai",
+  "box": "message",
+  "jp": "たべたらきっと[n]すごいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0D1D",
+  "speaker": "Kamo",
+  "label": "word_20",
+  "box": "message",
+  "jp": "ふかいなやみがあるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0D2A",
+  "speaker": "Kamo",
+  "label": "word_20",
+  "box": "message",
+  "jp": "…あさごはんに[n]うめぼしと、[n]なっとうがでたら…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0D43",
+  "speaker": "Kamo",
+  "label": "word_20",
+  "box": "message",
+  "jp": "どっちをさきに[n]たべるべきかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0D54",
+  "speaker": "Kamo",
+  "label": "word_20",
+  "box": "message",
+  "jp": "……ももも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0D5B",
+  "speaker": "Kamo",
+  "label": "word_20",
+  "box": "message",
+  "jp": "このなやみは$001の[n]$100というなやみと[n]どっちがふかいかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0D7E",
+  "speaker": "choice",
+  "label": "word_20",
+  "box": "choice",
+  "jp": "かも",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0D81",
+  "speaker": "choice",
+  "label": "word_20",
+  "box": "choice",
+  "jp": "じぶん",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0D85",
+  "speaker": "choice",
+  "label": "word_20",
+  "box": "choice",
+  "jp": "わからない",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0D8B",
+  "speaker": "choice",
+  "label": "word_20",
+  "box": "choice",
+  "jp": "なやましい",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0D9B",
+  "speaker": "Kamo",
+  "label": "word_20_a",
+  "box": "message",
+  "jp": "このなやみは…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0DA3",
+  "speaker": "Kamo",
+  "label": "word_20_a",
+  "box": "message",
+  "jp": "このよにあさごはんが[n]あるかぎり、[n]えいえんにつづくかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0DCB",
+  "speaker": "Kamo",
+  "label": "word_20_b",
+  "box": "message",
+  "jp": "これよりふかい[n]なやみなのかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0DDC",
+  "speaker": "Kamo/Dasu",
+  "label": "word_20_b",
+  "box": "message",
+  "jp": "…………。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0DE2",
+  "speaker": "Kamo",
+  "label": "word_20_b",
+  "box": "message",
+  "jp": "げ…[n]げんきをだすかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0DFA",
+  "speaker": "Kamo",
+  "label": "word_20_c",
+  "box": "message",
+  "jp": "なぞが、なぞをよんだかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0E12",
+  "speaker": "Kamo",
+  "label": "word_20_d",
+  "box": "message",
+  "jp": "…ごめんかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0E1A",
+  "speaker": "Kamo",
+  "label": "word_20_d",
+  "box": "message",
+  "jp": "$001の[n]なやみをふやしたかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0E35",
+  "speaker": "Kamo",
+  "label": "word_19",
+  "box": "message",
+  "jp": "$100という[n]なやみはかいけつしたかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0E4B",
+  "speaker": "choice",
+  "label": "word_19",
+  "box": "choice",
+  "jp": "はい",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0E4E",
+  "speaker": "choice",
+  "label": "word_19",
+  "box": "choice",
+  "jp": "いいえ",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0E5D",
+  "speaker": "Kamo",
+  "label": "select_yes",
+  "box": "message",
+  "jp": "おめでとうかも！[n]ひょうしょうするかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0E72",
+  "speaker": "Kamo",
+  "label": "select_yes",
+  "box": "message",
+  "jp": "…コホンかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0E7A",
+  "speaker": "Kamo",
+  "label": "select_yes",
+  "box": "message",
+  "jp": "$001は、[n]$100という[n]なやみをかいけつし…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0E95",
+  "speaker": "Kamo",
+  "label": "select_yes",
+  "box": "message",
+  "jp": "おとなのかいだんを[n]ひとつのぼったことを[n]ここにしょうする。　…かも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0EC3",
+  "speaker": "Kamo",
+  "label": "select_no",
+  "box": "message",
+  "jp": "じんせいは[n]やまあり、たにありかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0EDF",
+  "speaker": "Kamo",
+  "label": "word_q06",
+  "box": "message",
+  "jp": "ももっ？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0EE4",
+  "speaker": "Kamo",
+  "label": "word_q06",
+  "box": "message",
+  "jp": "すこしげんきが[n]ないようにみえるかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0EF9",
+  "speaker": "Kamo",
+  "label": "word_q06",
+  "box": "message",
+  "jp": "なにかなやみがあるなら[n]きくかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0F17",
+  "speaker": "Kamo",
+  "label": "word_q06_00",
+  "box": "message",
+  "jp": "そのなやみは、[n]ときがかいけつして[n]くれるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0F3C",
+  "speaker": "Kamo",
+  "label": "word_q06_01",
+  "box": "message",
+  "jp": "なやみは、なやまないのが[n]いちばんかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0F5D",
+  "speaker": "Kamo",
+  "label": "word_q06_02",
+  "box": "message",
+  "jp": "かいけつさくは[n]きっとどこかに[n]おちてるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0F7F",
+  "speaker": "Kamo",
+  "label": "nayami_no",
+  "box": "message",
+  "jp": "なやんでいないかも？[n]それなら、[n]いっしょにあそぶかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0FA4",
+  "speaker": "Kamo",
+  "label": "word_18",
+  "box": "message",
+  "jp": "$105は[n]こわれてないかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0FBF",
+  "speaker": "Kamo",
+  "label": "word_18_02",
+  "box": "message",
+  "jp": "$502と[n]$105で[n]あそんでほしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0FDF",
+  "speaker": "Kamo",
+  "label": "word_q05",
+  "box": "message",
+  "jp": "さいきん、おとりよせに[n]はまっているかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:0FF5",
+  "speaker": "Kamo",
+  "label": "word_q05",
+  "box": "message",
+  "jp": "いろんなところのめいぶつを[n]とりよせてかえるから[n]べんりかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1015",
+  "speaker": "Kamo",
+  "label": "word_q05",
+  "box": "message",
+  "jp": "$001はさいきん[n]ほしいものってあるかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:102C",
+  "speaker": "Kamo",
+  "label": "word_q05",
+  "box": "message",
+  "jp": "なるほどかも。[n]しらべてみるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:103E",
+  "speaker": "Kamo",
+  "label": "word_q05",
+  "box": "message",
+  "jp": "$105は[n]うりきれていたかも。[n]ざんねんかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1064",
+  "speaker": "Kamo",
+  "label": "word_q05_no",
+  "box": "message",
+  "jp": "おしえてほしいかも。[n]そしたらおとりよせできるか[n]しらべてみるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1090",
+  "speaker": "Kamo",
+  "label": "word_q04",
+  "box": "message",
+  "jp": "ところで…[n]$001はどんなものが[n]にがてかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:10B2",
+  "speaker": "Kamo",
+  "label": "nigate_q",
+  "box": "message",
+  "jp": "それがにがてなんて[n]びっくりかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:10C4",
+  "speaker": "Kamo",
+  "label": "nigate_q",
+  "box": "message",
+  "jp": "でもわかったかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:10CE",
+  "speaker": "Kamo",
+  "label": "nigate_q",
+  "box": "message",
+  "jp": "ダスに、$102は[n]つくらないように[n]おねがいするかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:10F5",
+  "speaker": "Kamo",
+  "label": "nigate_no",
+  "box": "message",
+  "jp": "にがてなものをきいても[n]わるいことはしないかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:111A",
+  "speaker": "Kamo",
+  "label": "word_q04_02",
+  "box": "message",
+  "jp": "にがてなものを[n]おしえてくれるかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1136",
+  "speaker": "Kamo",
+  "label": "word_q03",
+  "box": "message",
+  "jp": "ある、えらいひとの[n]ことばがあるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:114A",
+  "speaker": "Kamo",
+  "label": "word_q03",
+  "box": "message",
+  "jp": "だれにでも[n]とくいわざがあると…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:115C",
+  "speaker": "Kamo",
+  "label": "word_q03",
+  "box": "message",
+  "jp": "だからじしんをもって[n]いきるべきだと…[n]そういうことばかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:117B",
+  "speaker": "Kamo",
+  "label": "word_q03",
+  "box": "message",
+  "jp": "$001の[n]とくいわざはなにかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1195",
+  "speaker": "Kamo",
+  "label": "tokui_q",
+  "box": "message",
+  "jp": "そのわざは[n]プロレスのわざかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:11A6",
+  "speaker": "Dasu",
+  "label": "tokui_q",
+  "box": "message",
+  "jp": "…………[n]えらいひとの[n]ことばは…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:11B9",
+  "speaker": "Dasu",
+  "label": "tokui_q",
+  "box": "message",
+  "jp": "「だれにでも[n]ちょうしょがある」[n]だとおもうダス…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:11DD",
+  "speaker": "Dasu",
+  "label": "tokui_no",
+  "box": "message",
+  "jp": "かくすことないと[n]おもうかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:11F9",
+  "speaker": "Kamo",
+  "label": "word_q03_02",
+  "box": "message",
+  "jp": "とくいわざを[n]おしえてくれるかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1214",
+  "speaker": "Kamo",
+  "label": "word_q01",
+  "box": "message",
+  "jp": "$001は[n]すきなことばって[n]あるかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1248",
+  "speaker": "Kamo",
+  "label": "word_q01_a",
+  "box": "message",
+  "jp": "いいことばかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:125D",
+  "speaker": "Kamo",
+  "label": "word_q01_b",
+  "box": "message",
+  "jp": "きれいなことばかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1274",
+  "speaker": "Kamo",
+  "label": "word_q01_c",
+  "box": "message",
+  "jp": "たいせつなことばかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:128D",
+  "speaker": "Kamo",
+  "label": "word_q01_no",
+  "box": "message",
+  "jp": "おしえてほしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:12A5",
+  "speaker": "Kamo",
+  "label": "word_q01_2nd",
+  "box": "message",
+  "jp": "$001の[n]すきなことばを[n]おしえてほしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:12C7",
+  "speaker": "Kamo",
+  "label": "word_q02",
+  "box": "message",
+  "jp": "たいせつな[n]はなしがあるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:12D7",
+  "speaker": "Kamo",
+  "label": "word_q02",
+  "box": "message",
+  "jp": "なかよしのともだちは[n]ひみつをうちあけあう[n]ものだときいたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:12F8",
+  "speaker": "Kamo",
+  "label": "word_q02",
+  "box": "message",
+  "jp": "だから$001と[n]ひみつをこうかん[n]したいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1311",
+  "speaker": "Kamo",
+  "label": "word_q02",
+  "box": "message",
+  "jp": "$001のひみつを[n]おしえてくれるかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1326",
+  "speaker": "Kamo",
+  "label": "word_q02",
+  "box": "message",
+  "jp": "ありがとうかも。[n]おかえしにひみつを[n]おしえてあげるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1344",
+  "speaker": "Kamo",
+  "label": "word_q02",
+  "box": "message",
+  "jp": "どのひみつを[n]ききたいかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1353",
+  "speaker": "choice",
+  "label": "word_q02",
+  "box": "choice",
+  "jp": "すごいひみつ",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:135A",
+  "speaker": "choice",
+  "label": "word_q02",
+  "box": "choice",
+  "jp": "レアひみつ",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1360",
+  "speaker": "choice",
+  "label": "word_q02",
+  "box": "choice",
+  "jp": "プチひみつ",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1372",
+  "speaker": "Kamo",
+  "label": "word_q02_no",
+  "box": "message",
+  "jp": "しょぼ～んかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1387",
+  "speaker": "Kamo",
+  "label": "word_q02_a",
+  "box": "message",
+  "jp": "すごいひみつを[n]おしえるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1397",
+  "speaker": "Kamo",
+  "label": "word_q02_a",
+  "box": "message",
+  "jp": "…このまえねながら[n]メロンパンをたべたら、[n]アリにおそわれたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:13B9",
+  "speaker": "Kamo",
+  "label": "word_q02_a",
+  "box": "message",
+  "jp": "ダスには[n]とくにひみつかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:13D3",
+  "speaker": "Kamo",
+  "label": "word_q02_b",
+  "box": "message",
+  "jp": "レアひみつをおしえるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:13E1",
+  "speaker": "Kamo",
+  "label": "word_q02_b",
+  "box": "message",
+  "jp": "このまえダスの[n]たまごずしに[n]わさびをいれてみたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:13FD",
+  "speaker": "Kamo",
+  "label": "word_q02_b",
+  "box": "message",
+  "jp": "でも、ダスは[n]においできづいて[n]たべなかったかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1422",
+  "speaker": "Kamo",
+  "label": "word_q02_c",
+  "box": "message",
+  "jp": "プチひみつがいいのかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:142F",
+  "speaker": "Kamo",
+  "label": "word_q02_c",
+  "box": "message",
+  "jp": "ダスのりょうりレシピは[n]ひみつのことが[n]かいてあるらしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:144F",
+  "speaker": "Kamo",
+  "label": "word_q02_c",
+  "box": "message",
+  "jp": "………これはじぶんの[n]ひみつじゃないかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1465",
+  "speaker": "Kamo",
+  "label": "word_q02_c",
+  "box": "message",
+  "jp": "でもまあいいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1477",
+  "speaker": "Kamo",
+  "label": "word_01",
+  "box": "message",
+  "jp": "$203は[n]おいしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1485",
+  "speaker": "Kamo",
+  "label": "word_01",
+  "box": "message",
+  "jp": "$001とは[n]このみがあうかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:149E",
+  "speaker": "Kamo",
+  "label": "word_02",
+  "box": "message",
+  "jp": "$001が[n]$302をすきって[n]きいたから…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:14B6",
+  "speaker": "Kamo",
+  "label": "word_02",
+  "box": "message",
+  "jp": "そのいろのふくを[n]さがしてかったかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:14D2",
+  "speaker": "Kamo",
+  "label": "word_03",
+  "box": "message",
+  "jp": "な～からきいたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:14DD",
+  "speaker": "Kamo",
+  "label": "word_03",
+  "box": "message",
+  "jp": "$001には[n]$402っていう[n]ともだちがいるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1503",
+  "speaker": "Kamo",
+  "label": "word_03_02",
+  "box": "message",
+  "jp": "$402と[n]リンボーダンスをして[n]あそんだりするかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:151F",
+  "speaker": "choice",
+  "label": "word_03_02",
+  "box": "choice",
+  "jp": "あそぶ",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1523",
+  "speaker": "choice",
+  "label": "word_03_02",
+  "box": "choice",
+  "jp": "それはしない",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1537",
+  "speaker": "Kamo",
+  "label": "word_03_02_a",
+  "box": "message",
+  "jp": "$402は[n]リンボーダンスずきかも。[n]いいしゅみかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1560",
+  "speaker": "Kamo",
+  "label": "word_03_02_b",
+  "box": "message",
+  "jp": "リンボーダンスを[n]おしえるから[n]やってみるといいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1584",
+  "speaker": "Kamo",
+  "label": "word_04",
+  "box": "message",
+  "jp": "の～から$001の[n]すきなひとのことを[n]きいたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:159F",
+  "speaker": "Kamo",
+  "label": "word_04",
+  "box": "message",
+  "jp": "$502って[n]いうんだけど、ひみつなのって[n]いってたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:15C5",
+  "speaker": "Kamo",
+  "label": "word_05",
+  "box": "message",
+  "jp": "$502に[n]メロンパンをあげると[n]よろこぶかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1617",
+  "speaker": "Kamo",
+  "label": "sealp_01",
+  "box": "message",
+  "jp": "おもいついたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1621",
+  "speaker": "Kamo",
+  "label": "sealp_01",
+  "box": "message",
+  "jp": "$001に[n]いいものをあげるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1633",
+  "speaker": "narrator",
+  "label": "sealp_01",
+  "box": "message",
+  "jp": "かものはしかも。から[n]こんらんかもシールを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1659",
+  "speaker": "Kamo",
+  "label": "sealp_03",
+  "box": "message",
+  "jp": "$001は[n]たいせつな[n]おともだちかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:166E",
+  "speaker": "Kamo",
+  "label": "sealp_03",
+  "box": "message",
+  "jp": "だから[n]いいものをあげるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:167E",
+  "speaker": "narrator",
+  "label": "sealp_03",
+  "box": "message",
+  "jp": "かものはしかも。から[n]たべてるかもシールを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:16A4",
+  "speaker": "narrator",
+  "label": "sealp_04",
+  "box": "message",
+  "jp": "かものはしかも。から[n]プールかもシールを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:16C9",
+  "speaker": "Kamo",
+  "label": "sealp_05",
+  "box": "message",
+  "jp": "$001のことが[n]だいすきかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:16DA",
+  "speaker": "Kamo",
+  "label": "sealp_05",
+  "box": "message",
+  "jp": "これはゆうじょうの[n]しるしかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:16EB",
+  "speaker": "narrator",
+  "label": "sealp_05",
+  "box": "message",
+  "jp": "かものはしかも。から[n]サンタかもシールを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1710",
+  "speaker": "narrator",
+  "label": "sealp_06",
+  "box": "message",
+  "jp": "かものはしかも。から[n]おみやげかもシールを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1735",
+  "speaker": "narrator",
+  "label": "seal_no",
+  "box": "message",
+  "jp": "だけどこのシールは[n]もうもっているから[n]うけとれなかったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:175C",
+  "speaker": "Kamo",
+  "label": "word_07",
+  "box": "message",
+  "jp": "$503～！[n]…かも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1770",
+  "speaker": "Kamo",
+  "label": "word_08",
+  "box": "message",
+  "jp": "$001が[n]$101ってことは[n]だれにもいっていないかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1796",
+  "speaker": "Kamo",
+  "label": "word_09",
+  "box": "message",
+  "jp": "ひみつはしっかり[n]まもっているかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:17B1",
+  "speaker": "Kamo",
+  "label": "word_10",
+  "box": "message",
+  "jp": "ひみつをわけあうと[n]ゆうじょうがふかまるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:17D1",
+  "speaker": "Kamo",
+  "label": "word_11",
+  "box": "message",
+  "jp": "$001は[n]$301がすきだと[n]かなからきいたかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:17F5",
+  "speaker": "Kamo",
+  "label": "word_12",
+  "box": "message",
+  "jp": "$301っていう[n]たべものは[n]きいたことがないかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1810",
+  "speaker": "Kamo",
+  "label": "word_12",
+  "box": "message",
+  "jp": "でも、$001が[n]すきな$301なら[n]おいしいにちがいないかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1839",
+  "speaker": "Kamo",
+  "label": "word_13",
+  "box": "message",
+  "jp": "$301を[n]たべてみたいかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1852",
+  "speaker": "Kamo",
+  "label": "word_14",
+  "box": "message",
+  "jp": "$301はきっと[n]おいしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:186B",
+  "speaker": "Kamo",
+  "label": "word_15",
+  "box": "message",
+  "jp": "$105は[n]だいにんきのしょうひんに[n]ちがいないかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:188F",
+  "speaker": "Kamo",
+  "label": "word_16",
+  "box": "message",
+  "jp": "$105がほしいなんて[n]$001は[n]りゅうこうにびんかんかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:18B7",
+  "speaker": "Kamo",
+  "label": "word_17",
+  "box": "message",
+  "jp": "$105が[n]すごくほしいかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:18EA",
+  "speaker": "Kamo",
+  "label": "secret_dasukamo_00",
+  "box": "message",
+  "jp": "$001の[n]$101にかんしては[n]ひみつにしているかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1907",
+  "speaker": "Dasu",
+  "label": "secret_dasukamo_00",
+  "box": "message",
+  "jp": "なにをはなして[n]いるダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1916",
+  "speaker": "Kamo",
+  "label": "secret_dasukamo_00",
+  "box": "message",
+  "jp": "なっ…[n]なんでもないかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1924",
+  "speaker": "Kamo",
+  "label": "secret_dasukamo_00",
+  "box": "message",
+  "jp": "…あぶなかったかも。[n]ひみつをまもるのは[n]たいへんかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1954",
+  "speaker": "Kamo",
+  "label": "secret_dasukamo_01",
+  "box": "message",
+  "jp": "$001も…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:195B",
+  "speaker": "Kamo",
+  "label": "secret_dasukamo_01",
+  "box": "message",
+  "jp": "ねながらメロンパンを[n]たべたことを、[n]ダスにいっていないかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:197B",
+  "speaker": "Kamo",
+  "label": "secret_dasukamo_01",
+  "box": "message",
+  "jp": "はっ…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1980",
+  "speaker": "Kamo",
+  "label": "secret_dasukamo_01",
+  "box": "message",
+  "jp": "ばっ…バレたかも[n]どうしようかも。[n]おこられるかも～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:19A8",
+  "speaker": "Kamo",
+  "label": "day_suzeme1",
+  "box": "message",
+  "jp": "すずめのヒナは[n]ちょっとヨロヨロしてたけど[n]だいじょうぶだとおもうかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:19D9",
+  "speaker": "Kamo",
+  "label": "day_suzeme2",
+  "box": "message",
+  "jp": "きょうはな～との～が[n]$403をかげから[n]はげましてたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1A04",
+  "speaker": "Kamo",
+  "label": "day_suzeme6",
+  "box": "message",
+  "jp": "$403が[n]げんきになったかも。[n]うれしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1A32",
+  "speaker": "Kamo",
+  "label": "mother_00",
+  "box": "message",
+  "jp": "きょうは[n]ははのひかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1A49",
+  "speaker": "Kamo",
+  "label": "mother_01",
+  "box": "message",
+  "jp": "おかあさんにかんしゃして[n]カーネーションを[n]おくるといいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1A69",
+  "speaker": "Kamo",
+  "label": "mother_01",
+  "box": "message",
+  "jp": "でも、ありがとうって[n]いうだけで[n]きっとよろこぶかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1A8F",
+  "speaker": "Kamo",
+  "label": "mother_02",
+  "box": "message",
+  "jp": "せかいじゅうのおかあさん、[n]まいにちありがとかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1AB9",
+  "speaker": "Kamo",
+  "label": "mother_kamonano",
+  "box": "message",
+  "jp": "きょうは、な～との～が[n]そわそわしてるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1AD0",
+  "speaker": "Na",
+  "label": "mother_kamonano",
+  "box": "message",
+  "jp": "かもにいつも[n]ありがとなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1AE0",
+  "speaker": "No",
+  "label": "mother_kamonano",
+  "box": "message",
+  "jp": "ありがとなの！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1AE8",
+  "speaker": "Kamo",
+  "label": "mother_kamonano",
+  "box": "message",
+  "jp": "な～との～にも[n]ありがとかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1B0D",
+  "speaker": "Kamo",
+  "label": "seijin_00",
+  "box": "message",
+  "jp": "せいじんのひかも。[n]おとなのみなさまに[n]おめでとうかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1B34",
+  "speaker": "Kamo",
+  "label": "seijin_01",
+  "box": "message",
+  "jp": "みんないつか[n]おとなになるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1B55",
+  "speaker": "Kamo",
+  "label": "seijin_kamodasu",
+  "box": "message",
+  "jp": "オニは～そとかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1B5F",
+  "speaker": "Dasu",
+  "label": "seijin_kamodasu",
+  "box": "message",
+  "jp": "せいじんのひに[n]それはしないダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1B86",
+  "speaker": "Kamo",
+  "label": "father_00",
+  "box": "message",
+  "jp": "きょうはちちのひかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1B9C",
+  "speaker": "Kamo",
+  "label": "father_01",
+  "box": "message",
+  "jp": "ちちのひはおとうさんに[n]かんしゃするひかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1BBD",
+  "speaker": "Kamo",
+  "label": "father_02",
+  "box": "message",
+  "jp": "せかいじゅうのおとうさん、[n]いつもありがとかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1BE5",
+  "speaker": "Kamo",
+  "label": "umi_00",
+  "box": "message",
+  "jp": "きょうは[n]うみのひかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1BF9",
+  "speaker": "Kamo",
+  "label": "umi_01",
+  "box": "message",
+  "jp": "およげないけど[n]うみはすきかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1C11",
+  "speaker": "Kamo",
+  "label": "umi_02",
+  "box": "message",
+  "jp": "うきわであそぶと[n]たのしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1C35",
+  "speaker": "Kamo",
+  "label": "taiku_00",
+  "box": "message",
+  "jp": "きょうは[n]たいいくのひかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1C4D",
+  "speaker": "Kamo",
+  "label": "taiku_01",
+  "box": "message",
+  "jp": "たいいくのひだから[n]うんどうするかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1C6A",
+  "speaker": "Kamo",
+  "label": "taiku_02",
+  "box": "message",
+  "jp": "$001は[n]うんどうがすきかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1C84",
+  "speaker": "Kamo",
+  "label": "taiku_03",
+  "box": "message",
+  "jp": "うんどうはたいせつかも。[n]$001も[n]いっしょにおどるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1CBA",
+  "speaker": "Kamo",
+  "label": "newyear_00",
+  "box": "message",
+  "jp": "あけまして[n]おめでとうかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1CD4",
+  "speaker": "Kamo",
+  "label": "newyear_01",
+  "box": "message",
+  "jp": "ことしもよろしくかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1CF7",
+  "speaker": "Kamo",
+  "label": "setubun_00",
+  "box": "message",
+  "jp": "オニかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1D14",
+  "speaker": "Kamo",
+  "label": "setubun_02",
+  "box": "message",
+  "jp": "まめはまくより[n]たべたいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1D35",
+  "speaker": "Kamo",
+  "label": "setubun_kamodasu",
+  "box": "message",
+  "jp": "ふくは～そと～。[n]オニは～うちかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1D48",
+  "speaker": "Dasu",
+  "label": "setubun_kamodasu",
+  "box": "message",
+  "jp": "ぎゃくダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1D6A",
+  "speaker": "Kamo",
+  "label": "barentain_00",
+  "box": "message",
+  "jp": "きょうは[n]バレンタインかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1D86",
+  "speaker": "Kamo",
+  "label": "barentain_01",
+  "box": "message",
+  "jp": "チョコがたべたいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1DAD",
+  "speaker": "Kamo",
+  "label": "bare_orei00",
+  "box": "message",
+  "jp": "ありがとうかも！[n]てづくりのチョコは[n]さいこうかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1DD4",
+  "speaker": "Kamo",
+  "label": "bare_orei01",
+  "box": "message",
+  "jp": "さっきのチョコは[n]こくはくかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1E01",
+  "speaker": "Kamo",
+  "label": "sp_orei00",
+  "box": "message",
+  "jp": "チョコあじの[n]メロンパンは[n]すごいはつめいかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1E1A",
+  "speaker": "Kamo",
+  "label": "sp_orei00",
+  "box": "message",
+  "jp": "おいしかったかも。[n]ありがとうかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1E37",
+  "speaker": "Kamo",
+  "label": "sp_orei01",
+  "box": "message",
+  "jp": "チョコメロンパンを[n]ありがとうかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1E4A",
+  "speaker": "Kamo",
+  "label": "sp_orei01",
+  "box": "message",
+  "jp": "ものすごい[n]おいしさだったかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1E5B",
+  "speaker": "Kamo",
+  "label": "sp_orei01",
+  "box": "message",
+  "jp": "おもいだすだけで[n]ふるえるかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1E80",
+  "speaker": "Kamo",
+  "label": "barentain_kamodasu",
+  "box": "message",
+  "jp": "バレンタインは[n]チョコでおいわい[n]するひかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1E98",
+  "speaker": "Dasu",
+  "label": "barentain_kamodasu",
+  "box": "message",
+  "jp": "ちょっと[n]ちがうダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1EB5",
+  "speaker": "Kamo",
+  "label": "hina_00",
+  "box": "message",
+  "jp": "きょうはひなまつりかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1EC2",
+  "speaker": "Kamo",
+  "label": "hina_00",
+  "box": "message",
+  "jp": "ひなまつりはおんなのこの[n]すこやかなせいちょうを[n]いのるおいわいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1EE6",
+  "speaker": "Kamo",
+  "label": "hina_00",
+  "box": "message",
+  "jp": "だから$001の[n]おいわいをするかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1F02",
+  "speaker": "Kamo",
+  "label": "hina_01",
+  "box": "message",
+  "jp": "おいしいものをたべて[n]おいわいするかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1F20",
+  "speaker": "Kamo",
+  "label": "hina_boy",
+  "box": "message",
+  "jp": "おとこのこのおまつりは[n]５がつ５かかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1F48",
+  "speaker": "Kamo",
+  "label": "white_00",
+  "box": "message",
+  "jp": "きょうは[n]ホワイトデーかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1F60",
+  "speaker": "Kamo",
+  "label": "white_01",
+  "box": "message",
+  "jp": "ホワイトデーは[n]バレンタインのおかえしに…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1F76",
+  "speaker": "Kamo",
+  "label": "white_01",
+  "box": "message",
+  "jp": "すきなひとに[n]おかしをあげるひかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1F94",
+  "speaker": "Kamo",
+  "label": "white_orei",
+  "box": "message",
+  "jp": "チョコをありがとうかも。[n]これをあげるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1FAB",
+  "speaker": "narrator",
+  "label": "white_orei",
+  "box": "message",
+  "jp": "かものはしかも。から[n]メロンパンをもらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1FD1",
+  "speaker": "narrator",
+  "label": "white_orei_no",
+  "box": "message",
+  "jp": "かものはしかも。が[n]メロンパンをくれたけど[n]もうもてなかったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:1FF2",
+  "speaker": "narrator",
+  "label": "white_orei_no",
+  "box": "message",
+  "jp": "きもちだけを[n]もらっておこう。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2023",
+  "speaker": "Kamo",
+  "label": "april_00",
+  "box": "message",
+  "jp": "たいへんかも！[n]きょだいメロンパンが[n]まちをおそってきたかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2043",
+  "speaker": "Kamo",
+  "label": "april_00",
+  "box": "message",
+  "jp": "……………[n]……………[n]…おどろかないのかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:205B",
+  "speaker": "Kamo",
+  "label": "april_00",
+  "box": "message",
+  "jp": "………よくかんがえると、[n]きょだいメロンパンは[n]おいしそうでこわくないかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2082",
+  "speaker": "Kamo",
+  "label": "april_00",
+  "box": "message",
+  "jp": "もっとすごいウソをつけば[n]よかったかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:20A0",
+  "speaker": "Kamo",
+  "label": "april_01",
+  "box": "message",
+  "jp": "だいじけんかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:20A9",
+  "speaker": "Kamo",
+  "label": "april_01",
+  "box": "message",
+  "jp": "せかいてきにメロンパンが[n]たりなくなる、メロンパン[n]ショックがおきたかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:20CF",
+  "speaker": "Kamo",
+  "label": "april_01",
+  "box": "message",
+  "jp": "だからはやく[n]メロンパンをかいしめた[n]ほうがいいかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:20EB",
+  "speaker": "Kamo",
+  "label": "april_01",
+  "box": "message",
+  "jp": "このさくせんは[n]しっぱいかも…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2104",
+  "speaker": "Kamo",
+  "label": "april_02",
+  "box": "message",
+  "jp": "かなしいかも！[n]このよから、$203が[n]なくなったかも！！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2122",
+  "speaker": "Kamo",
+  "label": "april_02",
+  "box": "message",
+  "jp": "ウソだとわかったかも？[n]$001は[n]するどいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2147",
+  "speaker": "Kamo",
+  "label": "day_kodomo",
+  "box": "message",
+  "jp": "きょうはこどものひかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2154",
+  "speaker": "Kamo",
+  "label": "day_kodomo",
+  "box": "message",
+  "jp": "こどものひはおとこのこの[n]すこやかなせいちょうを[n]いのるおいわいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2178",
+  "speaker": "Kamo",
+  "label": "day_kodomo",
+  "box": "message",
+  "jp": "$001のおいわいを[n]するかも。[n]おいわいのおどりかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:21A1",
+  "speaker": "Kamo",
+  "label": "kodomo_girl",
+  "box": "message",
+  "jp": "でも、おんなのこも[n]おいわいしても[n]いいとおもうかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:21D6",
+  "speaker": "Kamo",
+  "label": "tanabata_00",
+  "box": "message",
+  "jp": "きょうはたなばたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:21EE",
+  "speaker": "Kamo",
+  "label": "tanabata_01",
+  "box": "message",
+  "jp": "たなばたの[n]おはなしをするかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:21FF",
+  "speaker": "Kamo",
+  "label": "tanabata_01",
+  "box": "message",
+  "jp": "そらでくらすふうふの[n]おりひめとひこぼしが…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2216",
+  "speaker": "Kamo",
+  "label": "tanabata_01",
+  "box": "message",
+  "jp": "あそんでばかりだったから[n]かみさまがおこって、ふたりを[n]とおくにはなしたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:223E",
+  "speaker": "Kamo",
+  "label": "tanabata_01",
+  "box": "message",
+  "jp": "それをかわいそうに[n]おもったカササギたちが[n]ふたりをはこんで…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:225E",
+  "speaker": "Kamo",
+  "label": "tanabata_01",
+  "box": "message",
+  "jp": "いちねんにいっかい[n]であえるようにしたのが[n]たなばたのひかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:228A",
+  "speaker": "Kamo",
+  "label": "tanabata_02",
+  "box": "message",
+  "jp": "たなばたは、ねがいごとを[n]かいてささにつるすとかな[n]うといわれてるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:22BB",
+  "speaker": "Kamo",
+  "label": "tanabata_03",
+  "box": "message",
+  "jp": "ねがいごとを[n]かみにかくかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:22CB",
+  "speaker": "Kamo",
+  "label": "tanabata_03",
+  "box": "message",
+  "jp": "ねがいは…[n]…………",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:22D6",
+  "speaker": "Kamo",
+  "label": "tanabata_03",
+  "box": "message",
+  "jp": "はっ？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:22DA",
+  "speaker": "Kamo",
+  "label": "tanabata_03",
+  "box": "message",
+  "jp": "いまなにしてたか[n]わすれたかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2309",
+  "speaker": "Kamo",
+  "label": "natuyasumi_00",
+  "box": "message",
+  "jp": "きょう、[n]ほとんどのがっこうでは[n]なつやすみのおわりかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2327",
+  "speaker": "Kamo",
+  "label": "natuyasumi_00",
+  "box": "message",
+  "jp": "しゅくだいは[n]おわったかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2344",
+  "speaker": "Kamo",
+  "label": "natuyasumi_01",
+  "box": "message",
+  "jp": "しゅくだいがのこっていたら[n]すぐやるといいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2378",
+  "speaker": "Kamo",
+  "label": "sitigosan_00",
+  "box": "message",
+  "jp": "きょうは[n]しちごさんかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2386",
+  "speaker": "Kamo",
+  "label": "sitigosan_00",
+  "box": "message",
+  "jp": "しちごさんは、[n]３さんさいかごさいの[n]おとこのこと…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:23A1",
+  "speaker": "Kamo",
+  "label": "sitigosan_00",
+  "box": "message",
+  "jp": "さんさいか[n]ななさいの[n]おんなのこが…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:23B5",
+  "speaker": "Kamo",
+  "label": "sitigosan_00",
+  "box": "message",
+  "jp": "おまいりにいって[n]せいちょうをいわうひかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:23D9",
+  "speaker": "Kamo",
+  "label": "sitigosan_01",
+  "box": "message",
+  "jp": "ちとせあめをたべて[n]おいわいするかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:23FA",
+  "speaker": "Kamo",
+  "label": "sitigosan_02",
+  "box": "message",
+  "jp": "しちごさんのみんなのために[n]おどっておいわいするかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:242B",
+  "speaker": "Kamo",
+  "label": "kinrou_00",
+  "box": "message",
+  "jp": "きょうは[n]きんろうかんしゃのひかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2448",
+  "speaker": "Kamo",
+  "label": "kinrou_01",
+  "box": "message",
+  "jp": "はたらくみんなに[n]おつかれさまかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:246B",
+  "speaker": "Kamo",
+  "label": "kinrou_kamodasu",
+  "box": "message",
+  "jp": "いつもありがとかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2476",
+  "speaker": "Dasu",
+  "label": "kinrou_kamodasu",
+  "box": "message",
+  "jp": "てれるダス…。[n]こちらこそ、ありがとダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:249D",
+  "speaker": "Kamo",
+  "label": "xmas_00",
+  "box": "message",
+  "jp": "メリークリスマスかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:24B1",
+  "speaker": "Kamo",
+  "label": "xmas_01",
+  "box": "message",
+  "jp": "クリスマスは[n]クリスマスをおいわい[n]するひかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:24D2",
+  "speaker": "Kamo",
+  "label": "xmas_02",
+  "box": "message",
+  "jp": "わくわくするかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:24E4",
+  "speaker": "Kamo",
+  "label": "xmas_03",
+  "box": "message",
+  "jp": "サンタとトナカイは[n]なかよしかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2515",
+  "speaker": "Kamo",
+  "label": "xmas_kamodasu_b1",
+  "box": "message",
+  "jp": "ダスはまえに[n]サンタのふりを[n]していたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:252C",
+  "speaker": "Dasu",
+  "label": "xmas_kamodasu_b1",
+  "box": "message",
+  "jp": "ばらしたら[n]だめダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2549",
+  "speaker": "Kamo",
+  "label": "xmas_kamodasu_b2",
+  "box": "message",
+  "jp": "メリークリスマス！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2553",
+  "speaker": "Kamo",
+  "label": "xmas_kamodasu_b2",
+  "box": "message",
+  "jp": "クリスマスには[n]おもちをたべるかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2566",
+  "speaker": "Dasu",
+  "label": "xmas_kamodasu_b2",
+  "box": "message",
+  "jp": "それはすこし[n]きがはやいダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2587",
+  "speaker": "Kamo",
+  "label": "xmas_kamodasu_02",
+  "box": "message",
+  "jp": "$001に[n]クリスマスプレゼントかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:259B",
+  "speaker": "narrator",
+  "label": "xmas_kamodasu_02",
+  "box": "message",
+  "jp": "かものはしかも。が[n]わたしてくれた[n]プレゼントのはこには…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:25B9",
+  "speaker": "narrator",
+  "label": "xmas_kamodasu_02",
+  "box": "message",
+  "jp": "$105が[n]はいっていたよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:25C8",
+  "speaker": "narrator",
+  "label": "xmas_kamodasu_02",
+  "box": "message",
+  "jp": "すこしかたちが[n]でこぼこしているけど…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:25DD",
+  "speaker": "Dasu",
+  "label": "xmas_kamodasu_02",
+  "box": "message",
+  "jp": "$105が[n]かえなかったから[n]みんなでてづくりしたダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:25FA",
+  "speaker": "Kamo",
+  "label": "xmas_kamodasu_02",
+  "box": "message",
+  "jp": "$105を[n]つかってみてほしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:260D",
+  "speaker": "Kamo",
+  "label": "xmas_kamodasu_02",
+  "box": "message",
+  "jp": "メリークリスマスかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:262C",
+  "speaker": "Kamo",
+  "label": "xmas_kamohead_nano",
+  "box": "message",
+  "jp": "あたまがおもいかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2637",
+  "speaker": "No",
+  "label": "xmas_kamohead_nano",
+  "box": "message",
+  "jp": "クリスマスケーキ[n]ごっこなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2647",
+  "speaker": "Na",
+  "label": "xmas_kamohead_nano",
+  "box": "message",
+  "jp": "な～はいちごの[n]やくなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2655",
+  "speaker": "Kamo",
+  "label": "xmas_kamohead_nano",
+  "box": "message",
+  "jp": "それはいい[n]アイデアかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:267C",
+  "speaker": "Kamo",
+  "label": "oomisoka_00",
+  "box": "message",
+  "jp": "いちねんのおわりかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2694",
+  "speaker": "Kamo",
+  "label": "oomisoka_01",
+  "box": "message",
+  "jp": "ことしはどんな[n]としだったかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:26B1",
+  "speaker": "Kamo",
+  "label": "oomisoka_02",
+  "box": "message",
+  "jp": "おつかれさまかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:26C7",
+  "speaker": "Kamo",
+  "label": "oomisoka_03",
+  "box": "message",
+  "jp": "らいねんも[n]よろしくかも～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:26E2",
+  "speaker": "Kamo",
+  "label": "fuyu_a",
+  "box": "message",
+  "jp": "ふゆはこたつで[n]みかんかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:26F8",
+  "speaker": "Kamo",
+  "label": "fuyu_b",
+  "box": "message",
+  "jp": "さむいかも。さむいかも。[n]さむいっていうと[n]もっとさむいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:271F",
+  "speaker": "Kamo",
+  "label": "fuyu_c",
+  "box": "message",
+  "jp": "こたつにあたって[n]アイスをたべると[n]おいしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2755",
+  "speaker": "Kamo",
+  "label": "sakura_kafun_a",
+  "box": "message",
+  "jp": "おはなみのしゅやくは[n]おだんごかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2777",
+  "speaker": "Kamo",
+  "label": "sakura_kafun_b",
+  "box": "message",
+  "jp": "$001と[n]おはなみがしたいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2789",
+  "speaker": "choice",
+  "label": "sakura_kafun_b",
+  "box": "choice",
+  "jp": "さくらみせる",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2790",
+  "speaker": "choice",
+  "label": "sakura_kafun_b",
+  "box": "choice",
+  "jp": "またこんど",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:27A3",
+  "speaker": "Kamo",
+  "label": "sakuramiseru",
+  "box": "message",
+  "jp": "さくらかも。きれいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:27B0",
+  "speaker": "Kamo",
+  "label": "sakuramiseru",
+  "box": "message",
+  "jp": "$001と[n]おはなみかも～∧",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:27C8",
+  "speaker": "Kamo",
+  "label": "mtakondo",
+  "box": "message",
+  "jp": "こんどっていつかも…？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:27E0",
+  "speaker": "Kamo",
+  "label": "haru_a",
+  "box": "message",
+  "jp": "はるかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:27EE",
+  "speaker": "Kamo",
+  "label": "haru_b",
+  "box": "message",
+  "jp": "あたたかいと[n]かみのけのちょうしが[n]いいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2823",
+  "speaker": "Kamo",
+  "label": "haru_kamodasu1",
+  "box": "message",
+  "jp": "おはなみのときは[n]ネクタイをあたまに[n]まくかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:283C",
+  "speaker": "Dasu",
+  "label": "haru_kamodasu1",
+  "box": "message",
+  "jp": "そんなきまりは[n]ないダスよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:285A",
+  "speaker": "Kamo",
+  "label": "haru_kamodasu2",
+  "box": "message",
+  "jp": "ダスは[n]えんかいぶちょうかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:286A",
+  "speaker": "Dasu",
+  "label": "haru_kamodasu2",
+  "box": "message",
+  "jp": "なぜダスっ？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:287A",
+  "speaker": "Kamo",
+  "label": "natu_02d",
+  "box": "message",
+  "jp": "すずしくなるために…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2885",
+  "speaker": "Kamo",
+  "label": "natu_02d",
+  "box": "message",
+  "jp": "こわいはなしが[n]ききたいかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2895",
+  "speaker": "choice",
+  "label": "natu_02d",
+  "box": "choice",
+  "jp": "ききたい",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:289A",
+  "speaker": "choice",
+  "label": "natu_02d",
+  "box": "choice",
+  "jp": "ききたくない",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:28B8",
+  "speaker": "Kamo",
+  "label": "kaidan_01",
+  "box": "message",
+  "jp": "わかったかも。[n]こわいはなしをするかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:28CD",
+  "speaker": "Kamo",
+  "label": "kaidan_01",
+  "box": "message",
+  "jp": "ある…あついひのよなか、[n]ねていたＡこさんは、なぜか[n]とつぜんめがさめたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:28F5",
+  "speaker": "Kamo",
+  "label": "kaidan_01",
+  "box": "message",
+  "jp": "そしてふとんのなかに、[n]なにかのけはいを[n]かんじたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2912",
+  "speaker": "Kamo",
+  "label": "kaidan_01",
+  "box": "message",
+  "jp": "おそるおそる[n]みてみると、そこには…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2926",
+  "speaker": "Kamo",
+  "label": "kaidan_01",
+  "box": "message",
+  "jp": "おおきな$303がいて[n]Ａこさんをじっとにらんで[n]いたかも…！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2946",
+  "speaker": "Kamo",
+  "label": "kaidan_01",
+  "box": "message",
+  "jp": "……………。[n]どうかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2953",
+  "speaker": "Kamo",
+  "label": "kaidan_01",
+  "box": "message",
+  "jp": "こわかったかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:296D",
+  "speaker": "Kamo",
+  "label": "sele_kikitakunai",
+  "box": "message",
+  "jp": "わかったかも。[n]こわいはなしは[n]やめておくかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2990",
+  "speaker": "Kamo",
+  "label": "kaidan_02",
+  "box": "message",
+  "jp": "とあるまちに…[n]ふるくてぼろぼろの[n]がっこうがあったかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:29AE",
+  "speaker": "Kamo",
+  "label": "kaidan_02",
+  "box": "message",
+  "jp": "そこにはこわれている[n]トイレがあって、いつも[n]かぎがかかっていたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:29D2",
+  "speaker": "Kamo",
+  "label": "kaidan_02",
+  "box": "message",
+  "jp": "あるひ、こわれているはずの[n]トイレのこしつがあいていた[n]かも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:29F2",
+  "speaker": "Kamo",
+  "label": "kaidan_02",
+  "box": "message",
+  "jp": "そのがっこうのＢくんは、[n]なぜだろうとおもって[n]そこをあけてしまったかも…！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2A19",
+  "speaker": "Kamo",
+  "label": "kaidan_02",
+  "box": "message",
+  "jp": "でも、とくにかわったことは[n]なにもなかったかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2A32",
+  "speaker": "Kamo",
+  "label": "kaidan_02",
+  "box": "message",
+  "jp": "な～んだとおもって[n]Ｂくんがひといきついて[n]ふと、うえをみると…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2A53",
+  "speaker": "Kamo",
+  "label": "kaidan_02",
+  "box": "message",
+  "jp": "トイレのてんじょうに[n]たくさんの$303が[n]はりついていたかも…！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2A75",
+  "speaker": "Kamo",
+  "label": "kaidan_02",
+  "box": "message",
+  "jp": "……………[n]このはなしはここで[n]おわりかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2A96",
+  "speaker": "Kamo",
+  "label": "kaidan_03",
+  "box": "message",
+  "jp": "あるよる…[n]ひとりのおんなのひとが[n]タクシーにのったかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2AB4",
+  "speaker": "Kamo",
+  "label": "kaidan_03",
+  "box": "message",
+  "jp": "おんなのひとは[n]ひとけのないやまに[n]いきたいといって…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2AD0",
+  "speaker": "Kamo",
+  "label": "kaidan_03",
+  "box": "message",
+  "jp": "タクシーで[n]いどうしているあいだ[n]ずっとだまってたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2AED",
+  "speaker": "Kamo",
+  "label": "kaidan_03",
+  "box": "message",
+  "jp": "うんてんしゅさんが[n]なんどかはなしかけても[n]ず～っとだまってたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2B10",
+  "speaker": "Kamo",
+  "label": "kaidan_03",
+  "box": "message",
+  "jp": "そして、おんなのひとがいる[n]うしろのせきのほうから…",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2B2B",
+  "speaker": "Kamo",
+  "label": "kaidan_03",
+  "box": "message",
+  "jp": "なまあたたかいかぜが[n]ふいてたらしいかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2B42",
+  "speaker": "Kamo",
+  "label": "kaidan_03",
+  "box": "message",
+  "jp": "なんだろうとおもって[n]うんてんしゅさんが[n]ふりかえると…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2B60",
+  "speaker": "Kamo",
+  "label": "kaidan_03",
+  "box": "message",
+  "jp": "じっとりぬれたシートに[n]$303が[n]おいてあったかも…！！！！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2B80",
+  "speaker": "Kamo",
+  "label": "kaidan_03",
+  "box": "message",
+  "jp": "おんなのひとは[n]いつのまにか[n]いなくなってたらしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2B9D",
+  "speaker": "Kamo",
+  "label": "kaidan_03",
+  "box": "message",
+  "jp": "こわいかも。こわいかも。[n]ひとりでトイレに[n]いけないかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2BCA",
+  "speaker": "Kamo",
+  "label": "natu_02a",
+  "box": "message",
+  "jp": "あついから[n]おふろでおよぐかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2BE4",
+  "speaker": "Kamo",
+  "label": "natu_02b",
+  "box": "message",
+  "jp": "ビニールプールであそぶと[n]おぼれなくていいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2C06",
+  "speaker": "Kamo",
+  "label": "natu_02c",
+  "box": "message",
+  "jp": "はなびをしたいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2C1B",
+  "speaker": "Kamo",
+  "label": "aki_a",
+  "box": "message",
+  "jp": "げいじゅつのあきかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2C2D",
+  "speaker": "Kamo",
+  "label": "aki_b",
+  "box": "message",
+  "jp": "あきのきのこは[n]おいしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2C43",
+  "speaker": "Kamo",
+  "label": "aki_c",
+  "box": "message",
+  "jp": "きのこがりが[n]したいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2C57",
+  "speaker": "Kamo",
+  "label": "aki_d",
+  "box": "message",
+  "jp": "おちばはひとつの[n]げいじゅつかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2C6F",
+  "speaker": "Kamo",
+  "label": "aki_e",
+  "box": "message",
+  "jp": "なつがおわると[n]さみしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2C9C",
+  "speaker": "Kamo",
+  "label": "flower_seal_pre",
+  "box": "message",
+  "jp": "たんじょうび、[n]おめでとうかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2CAD",
+  "speaker": "Kamo",
+  "label": "flower_seal_pre",
+  "box": "message",
+  "jp": "プレゼントするかも。[n]なにがほしいかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2CC2",
+  "speaker": "choice",
+  "label": "flower_seal_pre",
+  "box": "choice",
+  "jp": "あい",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2CC5",
+  "speaker": "choice",
+  "label": "flower_seal_pre",
+  "box": "choice",
+  "jp": "アイス",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2CDA",
+  "speaker": "Kamo",
+  "label": "happy_birthday_1",
+  "box": "message",
+  "jp": "あいはいつも[n]あげてるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2CFA",
+  "speaker": "Kamo",
+  "label": "happy_birthday_2",
+  "box": "message",
+  "jp": "アイスはおいしいかも。[n]でも、きょうのプレゼントは[n]ちがうかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2D1B",
+  "speaker": "narrator",
+  "label": "happy_birthday_2",
+  "box": "message",
+  "jp": "かものはしかも。から[n]おはなかもシールを[n]もらったよ。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2D37",
+  "speaker": "Kamo",
+  "label": "happy_birthday_2",
+  "box": "message",
+  "jp": "たいせつにして[n]ほしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2D4F",
+  "speaker": "Kamo",
+  "label": "birthday",
+  "box": "message",
+  "jp": "たんじょうび[n]おめでとうかも！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2D5F",
+  "speaker": "Kamo",
+  "label": "birthday",
+  "box": "message",
+  "jp": "$001の[n]たんじょうをいわって、[n]おどるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2D78",
+  "speaker": "Kamo",
+  "label": "birthday",
+  "box": "message",
+  "jp": "いいあせ[n]かいたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2DEE",
+  "speaker": "Kamo",
+  "label": "kh0000",
+  "box": "message",
+  "jp": "おなかがへったかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2E00",
+  "speaker": "Kamo",
+  "label": "kh0001",
+  "box": "message",
+  "jp": "おなかがグーグー[n]なっているかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2E19",
+  "speaker": "Kamo",
+  "label": "kh0002",
+  "box": "message",
+  "jp": "ひもじいかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2E29",
+  "speaker": "Kamo",
+  "label": "kh0003",
+  "box": "message",
+  "jp": "おなかがすいて[n]たおれそうかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2E41",
+  "speaker": "Kamo",
+  "label": "kh0004",
+  "box": "message",
+  "jp": "おなかがペコペコかも。[n]…$001が[n]おむすびにみえてきたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2E69",
+  "speaker": "Kamo",
+  "label": "kh0005",
+  "box": "message",
+  "jp": "おやつがほしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2E7B",
+  "speaker": "Kamo",
+  "label": "kh0006",
+  "box": "message",
+  "jp": "おやつはまだかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2E8C",
+  "speaker": "Kamo",
+  "label": "kh0007",
+  "box": "message",
+  "jp": "そろそろ[n]おやつのじかんだと[n]おもうかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2EA9",
+  "speaker": "Kamo",
+  "label": "kh0008",
+  "box": "message",
+  "jp": "おいしいものが[n]たべたいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2EC0",
+  "speaker": "Kamo",
+  "label": "kh0009",
+  "box": "message",
+  "jp": "メロンパン[n]たべたいかも～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2EDC",
+  "speaker": "Kamo",
+  "label": "ks0000",
+  "box": "message",
+  "jp": "ガガガガーンかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2EED",
+  "speaker": "Kamo",
+  "label": "ks0001",
+  "box": "message",
+  "jp": "びっくりしたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2EFE",
+  "speaker": "Kamo",
+  "label": "ks0002",
+  "box": "message",
+  "jp": "よのなか[n]あまくないかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2F13",
+  "speaker": "Kamo",
+  "label": "ks0003",
+  "box": "message",
+  "jp": "くもりのないじんせいは[n]ないかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2F2C",
+  "speaker": "Kamo",
+  "label": "ks0004",
+  "box": "message",
+  "jp": "こんらんちゅう[n]かも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2F4D",
+  "speaker": "Kamo",
+  "label": "kg0000",
+  "box": "message",
+  "jp": "ごきげんかも。[09][09]",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2F5E",
+  "speaker": "Kamo",
+  "label": "kg0001",
+  "box": "message",
+  "jp": "いいきぶんかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2F6E",
+  "speaker": "Kamo",
+  "label": "kg0002",
+  "box": "message",
+  "jp": "たのしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2F7D",
+  "speaker": "Kamo",
+  "label": "kg0003",
+  "box": "message",
+  "jp": "しあわせかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2F8C",
+  "speaker": "Kamo",
+  "label": "kg0004",
+  "box": "message",
+  "jp": "しあわせなきぶんを[n]$001にわけて[n]あげるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2FA6",
+  "speaker": "narrator",
+  "label": "kg0004",
+  "box": "message",
+  "jp": "かものはしかも。は[n]$001のてを[n]きゅっとにぎった。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2FC9",
+  "speaker": "Kamo",
+  "label": "kg0005",
+  "box": "message",
+  "jp": "おどりたい[n]きぶんかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2FDD",
+  "speaker": "Kamo",
+  "label": "kg0006",
+  "box": "message",
+  "jp": "うふふかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:2FEB",
+  "speaker": "Kamo",
+  "label": "kg0007",
+  "box": "message",
+  "jp": "ふんふふ～ん♪[n]かも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:301B",
+  "speaker": "Kamo",
+  "label": "kl0000",
+  "box": "message",
+  "jp": "ねむいかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:302A",
+  "speaker": "Kamo",
+  "label": "kl0001",
+  "box": "message",
+  "jp": "すいみんがひつようかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:303E",
+  "speaker": "Kamo",
+  "label": "kl0002",
+  "box": "message",
+  "jp": "おきていられないかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3051",
+  "speaker": "Kamo",
+  "label": "kl0003",
+  "box": "message",
+  "jp": "ねむくてまぶたが[n]くっつくかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3069",
+  "speaker": "Kamo",
+  "label": "kl0004",
+  "box": "message",
+  "jp": "ねむいときに[n]めをあけようとすると[n]こんなかおになるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:308E",
+  "speaker": "Kamo",
+  "label": "kl0005",
+  "box": "message",
+  "jp": "めのまえに[n]メロンパンがあるかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:30A1",
+  "speaker": "Kamo",
+  "label": "kl0005",
+  "box": "message",
+  "jp": "…とおもったら[n]$001だったかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:30B4",
+  "speaker": "Kamo",
+  "label": "kl0005",
+  "box": "message",
+  "jp": "ねぼけたみたいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:30C6",
+  "speaker": "Kamo",
+  "label": "kl0006",
+  "box": "message",
+  "jp": "あとさんぷんで[n]ねむれそうかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:30DE",
+  "speaker": "Kamo",
+  "label": "kl0007",
+  "box": "message",
+  "jp": "ねむねむオバケが[n]おそってきたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3114",
+  "speaker": "Kamo",
+  "label": "tma0000",
+  "box": "message",
+  "jp": "おはよ～かも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3124",
+  "speaker": "Kamo",
+  "label": "tma0001",
+  "box": "message",
+  "jp": "むにゃむにゃ[n]おはよ…かも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:313B",
+  "speaker": "Kamo",
+  "label": "tma0002",
+  "box": "message",
+  "jp": "いいあさかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:314B",
+  "speaker": "Kamo",
+  "label": "tma0003",
+  "box": "message",
+  "jp": "よくねむれたかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:315D",
+  "speaker": "Kamo",
+  "label": "tma0004",
+  "box": "message",
+  "jp": "おはよ～かも。[n]あさのたいそうは[n]したかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:317E",
+  "speaker": "Kamo",
+  "label": "morning_b",
+  "box": "message",
+  "jp": "おはよ～かも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3190",
+  "speaker": "Kamo",
+  "label": "afternoon",
+  "box": "message",
+  "jp": "こんにちはかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:31A1",
+  "speaker": "Kamo",
+  "label": "night_a",
+  "box": "message",
+  "jp": "こんばんはかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:31C1",
+  "speaker": "Kamo",
+  "label": "tna_g0000",
+  "box": "message",
+  "jp": "おかえりかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:31D3",
+  "speaker": "Kamo",
+  "label": "tna_g0001",
+  "box": "message",
+  "jp": "おかえりかも。[n]きょうはいいこと[n]あったかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:31F5",
+  "speaker": "Kamo",
+  "label": "tna_g0002",
+  "box": "message",
+  "jp": "おかえりかも。[n]おつかれかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3205",
+  "speaker": "choice",
+  "label": "tna_g0002",
+  "box": "choice",
+  "jp": "つかれた～",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:320B",
+  "speaker": "choice",
+  "label": "tna_g0002",
+  "box": "choice",
+  "jp": "だいじょうぶ",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3220",
+  "speaker": "Kamo",
+  "label": "tna_g0002_yes",
+  "box": "message",
+  "jp": "じゃあ、おちゃでものんで[n]ゆっくりするかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3244",
+  "speaker": "Kamo",
+  "label": "tna_g0002_no",
+  "box": "message",
+  "jp": "よかったかも。[n]それならいっしょに[n]あそぶかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3265",
+  "speaker": "Kamo",
+  "label": "night_b",
+  "box": "message",
+  "jp": "よふかしかも～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3285",
+  "speaker": "Kamo",
+  "label": "tnb_g0000",
+  "box": "message",
+  "jp": "おかえりかも。[n]つかれたかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:329F",
+  "speaker": "Kamo",
+  "label": "tnb_g0001",
+  "box": "message",
+  "jp": "おかえりかも。[n]よるがおそくて[n]いそがしいのかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:32C3",
+  "speaker": "Kamo",
+  "label": "tnb_g0002",
+  "box": "message",
+  "jp": "おかえりかも。[n]まってたかも～∧",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:32DE",
+  "speaker": "Kamo",
+  "label": "tnb_g0003",
+  "box": "message",
+  "jp": "おかえりかも。[n]きょうは$001と[n]いっしょにねるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3304",
+  "speaker": "Kamo",
+  "label": "midnight",
+  "box": "message",
+  "jp": "しんやかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3324",
+  "speaker": "Kamo",
+  "label": "tmg_g1000",
+  "box": "message",
+  "jp": "むにゃむにゃかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:332E",
+  "speaker": "Kamo",
+  "label": "tmg_g1000",
+  "box": "message",
+  "jp": "$001と[n]はなしたいのに[n]ねむいかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:334E",
+  "speaker": "Kamo",
+  "label": "tmg_g1001",
+  "box": "message",
+  "jp": "よふかしは[n]おはだにわるいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3387",
+  "speaker": "Kamo",
+  "label": "at0000",
+  "box": "message",
+  "jp": "アンデスメロンは[n]あんしんですメロンが[n]ちぢまったなまえかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:33AE",
+  "speaker": "Kamo",
+  "label": "at0001",
+  "box": "message",
+  "jp": "きょうはメロンパンのひかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:33C4",
+  "speaker": "Kamo",
+  "label": "at0002",
+  "box": "message",
+  "jp": "メロンパンこわいかも。[n]メロンパンこわいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:33DC",
+  "speaker": "Kamo",
+  "label": "at0002",
+  "box": "message",
+  "jp": "あまりにおいしすぎて[n]こわいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:33F5",
+  "speaker": "Kamo",
+  "label": "at0003",
+  "box": "message",
+  "jp": "いちにち　いちぜんという[n]ことばがあるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:340C",
+  "speaker": "Kamo",
+  "label": "at0003",
+  "box": "message",
+  "jp": "いちにちいちぜん、ごはんを[n]たべようといういみかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:342E",
+  "speaker": "Kamo",
+  "label": "at0004",
+  "box": "message",
+  "jp": "きゅうりにはちみつをかけると[n]メロンのあじがするかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3451",
+  "speaker": "Kamo",
+  "label": "at0005",
+  "box": "message",
+  "jp": "きのう、メロンパンになる[n]ゆめをみたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:346E",
+  "speaker": "Kamo",
+  "label": "at0006",
+  "box": "message",
+  "jp": "くもりのひをうれしくする[n]ほうほうをおもいついたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:348A",
+  "speaker": "Kamo",
+  "label": "at0006",
+  "box": "message",
+  "jp": "「はれときどきくもり」を[n]「はれときどきわたがし」に[n]かえればいいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:34B6",
+  "speaker": "Kamo",
+  "label": "at0007",
+  "box": "message",
+  "jp": "このまえテレビで[n]モモンガをみたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:34CA",
+  "speaker": "Kamo",
+  "label": "at0007",
+  "box": "message",
+  "jp": "あんなふうにとんで[n]みたいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:34E2",
+  "speaker": "Kamo",
+  "label": "at0008",
+  "box": "message",
+  "jp": "ダスをたべものにたとえると[n]ノリかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:34F6",
+  "speaker": "Kamo",
+  "label": "at0008",
+  "box": "message",
+  "jp": "ノリは、ノリまきや[n]おむすびでごはんをつつむから[n]ほうようりょくがあるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:351D",
+  "speaker": "Kamo",
+  "label": "at0008",
+  "box": "message",
+  "jp": "………ほうようりょくって[n]なんだったかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:353A",
+  "speaker": "Kamo",
+  "label": "at0009",
+  "box": "message",
+  "jp": "…しんじられないことを[n]きいたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:354D",
+  "speaker": "Kamo",
+  "label": "at0009",
+  "box": "message",
+  "jp": "…メロンはきゅうりの[n]なかまらしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3562",
+  "speaker": "Kamo",
+  "label": "at0009",
+  "box": "message",
+  "jp": "でもおいしさが[n]ぜんぜんちがうかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:357D",
+  "speaker": "Kamo",
+  "label": "at0010",
+  "box": "message",
+  "jp": "かなをたべものにたとえると[n]こんぺいとうかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3595",
+  "speaker": "Kamo",
+  "label": "at0010",
+  "box": "message",
+  "jp": "…そのこころは…[n]なんとなくかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:35AF",
+  "speaker": "Kamo",
+  "label": "at0011",
+  "box": "message",
+  "jp": "な～との～を[n]たべものにたとえると[n]ポップコーンかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:35CB",
+  "speaker": "Kamo",
+  "label": "at0011",
+  "box": "message",
+  "jp": "よくはねて[n]いるからかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:35E0",
+  "speaker": "Kamo",
+  "label": "at0012",
+  "box": "message",
+  "jp": "あいまいって[n]どういういみかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:35F8",
+  "speaker": "Kamo",
+  "label": "at0013",
+  "box": "message",
+  "jp": "いま、$001に[n]はなしかけられる[n]よかんがしたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3614",
+  "speaker": "Kamo",
+  "label": "at0013",
+  "box": "message",
+  "jp": "あたったかも。[n]すごいかも。[n]うれしいかも～∧",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3633",
+  "speaker": "Kamo",
+  "label": "at0014",
+  "box": "message",
+  "jp": "がんばらなくても[n]いいのかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:364B",
+  "speaker": "Kamo",
+  "label": "at0015",
+  "box": "message",
+  "jp": "おはなしをしてあげるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3659",
+  "speaker": "Kamo",
+  "label": "at0015",
+  "box": "message",
+  "jp": "なんのはなしがいいか[n]おしえてほしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:366F",
+  "speaker": "choice",
+  "label": "at0015",
+  "box": "choice",
+  "jp": "きゅうり",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3674",
+  "speaker": "choice",
+  "label": "at0015",
+  "box": "choice",
+  "jp": "けいざい",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3679",
+  "speaker": "choice",
+  "label": "at0015",
+  "box": "choice",
+  "jp": "さかな",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3686",
+  "speaker": "Kamo",
+  "label": "at0015_1",
+  "box": "message",
+  "jp": "きゅうりは[n]かっぱのこうぶつという[n]うわさがあるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:36AB",
+  "speaker": "Kamo",
+  "label": "at0015_2",
+  "box": "message",
+  "jp": "そのはなしは[n]ダスと[n]するのがいいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:36C9",
+  "speaker": "Kamo",
+  "label": "at0015_3",
+  "box": "message",
+  "jp": "おさかなはおいしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:36DD",
+  "speaker": "Kamo",
+  "label": "at0016",
+  "box": "message",
+  "jp": "メロンパンダンスは[n]ダイエットにいいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:36FA",
+  "speaker": "Kamo",
+  "label": "at0017",
+  "box": "message",
+  "jp": "さいきんちょっと[n]ふとったかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3712",
+  "speaker": "Kamo",
+  "label": "at0018",
+  "box": "message",
+  "jp": "あいまいでも[n]いーのかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3728",
+  "speaker": "Kamo",
+  "label": "at0019",
+  "box": "message",
+  "jp": "ももっ！？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:372E",
+  "speaker": "Kamo",
+  "label": "at0019",
+  "box": "message",
+  "jp": "お、おならはして[n]いないかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3746",
+  "speaker": "Kamo",
+  "label": "at0020",
+  "box": "message",
+  "jp": "メロンパンダンスの[n]うたがすきかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3760",
+  "speaker": "Kamo",
+  "label": "at0021",
+  "box": "message",
+  "jp": "ダスのうたは[n]こぶしがきいているかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:377B",
+  "speaker": "Kamo",
+  "label": "at0022",
+  "box": "message",
+  "jp": "ダスがあくびを[n]しているのを[n]みたことないかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:379B",
+  "speaker": "Kamo",
+  "label": "at0023",
+  "box": "message",
+  "jp": "ごはんをたべると[n]ねむくなるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:37B4",
+  "speaker": "Kamo",
+  "label": "at0024",
+  "box": "message",
+  "jp": "いまなにしてたか…[n]おもいだせないかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:37D0",
+  "speaker": "Kamo",
+  "label": "at0025",
+  "box": "message",
+  "jp": "ときどき[n]くちばしのおていれに[n]リップをつけるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:37F2",
+  "speaker": "Kamo",
+  "label": "at0026",
+  "box": "message",
+  "jp": "なんでもひとくちで[n]たべるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:380A",
+  "speaker": "Kamo",
+  "label": "at0027",
+  "box": "message",
+  "jp": "メロンパンにメロンが[n]はいってないのは[n]なんでかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:382C",
+  "speaker": "Kamo",
+  "label": "at0028",
+  "box": "message",
+  "jp": "おきにいりの[n]げんかんマットをしくと[n]しごとうんがアップかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:384C",
+  "speaker": "Kamo",
+  "label": "at0028",
+  "box": "message",
+  "jp": "べんきょううんも[n]アップかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3863",
+  "speaker": "Kamo",
+  "label": "at0029",
+  "box": "message",
+  "jp": "メロンパンのふとんで[n]ねてみたいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3877",
+  "speaker": "Kamo",
+  "label": "at0029",
+  "box": "message",
+  "jp": "きっとやわらかくて[n]おいしくて[n]さいこうかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3896",
+  "speaker": "Kamo",
+  "label": "at0030",
+  "box": "message",
+  "jp": "あしたのスケジュールを[n]かんがえるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:38AB",
+  "speaker": "Kamo",
+  "label": "at0030",
+  "box": "message",
+  "jp": "あしたのことは[n]やっぱり[n]わからないかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:38C8",
+  "speaker": "Kamo",
+  "label": "at0031",
+  "box": "message",
+  "jp": "ひらめいたかも。[n]あしたは[n]メロンパンびよりかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:38E2",
+  "speaker": "Kamo",
+  "label": "at0031",
+  "box": "message",
+  "jp": "ダスにそういって[n]メロンパンをつくって[n]もらうかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3904",
+  "speaker": "Kamo",
+  "label": "at0032",
+  "box": "message",
+  "jp": "あめのひに、みずのかわりに[n]メロンパンがふったら…[n]しあわせかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:392D",
+  "speaker": "Kamo",
+  "label": "at0033",
+  "box": "message",
+  "jp": "わさびのツーンは[n]たまらないかも∧",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3946",
+  "speaker": "Kamo",
+  "label": "at0034",
+  "box": "message",
+  "jp": "こんど、ダスに[n]わさびいりのたまごずしを[n]つくってあげるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:396D",
+  "speaker": "Kamo",
+  "label": "at0035",
+  "box": "message",
+  "jp": "ダスはりょうりの[n]めいじんかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3985",
+  "speaker": "Kamo",
+  "label": "at0036",
+  "box": "message",
+  "jp": "およぐのは[n]にがてかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3999",
+  "speaker": "Kamo",
+  "label": "at0037",
+  "box": "message",
+  "jp": "メロンパンをいちどに[n]いくつたべれるか、ちょうせん[n]したことがあるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:39BE",
+  "speaker": "Kamo",
+  "label": "at0037",
+  "box": "message",
+  "jp": "３こをいちどにたべたのが[n]じこしんきろくかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:39DD",
+  "speaker": "Kamo",
+  "label": "at0038",
+  "box": "message",
+  "jp": "おとりよせは[n]わくわくするかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:39F5",
+  "speaker": "Kamo",
+  "label": "at0039",
+  "box": "message",
+  "jp": "きぶんてんかんは[n]たいせつかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3A0D",
+  "speaker": "Kamo",
+  "label": "at0040",
+  "box": "message",
+  "jp": "な～との～は[n]ダスがひろってきた[n]たまごからうまれたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3A32",
+  "speaker": "Kamo",
+  "label": "at0041",
+  "box": "message",
+  "jp": "よのなかには[n]しなないいきものが[n]いるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3A49",
+  "speaker": "Kamo",
+  "label": "at0041",
+  "box": "message",
+  "jp": "そのなはベニクラゲかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3A56",
+  "speaker": "Kamo",
+  "label": "at0041",
+  "box": "message",
+  "jp": "いっぱいとしをとると[n]あかちゃんにかわって[n]またせいちょうしなおすかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3A7B",
+  "speaker": "Kamo",
+  "label": "at0041",
+  "box": "message",
+  "jp": "すごいかも。[n]しんぴかも～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3A91",
+  "speaker": "Kamo",
+  "label": "at0042",
+  "box": "message",
+  "jp": "さいきんどうかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3AA2",
+  "speaker": "Kamo",
+  "label": "at0043",
+  "box": "message",
+  "jp": "つかれてないかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3AB3",
+  "speaker": "Kamo",
+  "label": "at0044",
+  "box": "message",
+  "jp": "いつもカラフルな[n]ゆめをみるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3ACC",
+  "speaker": "Kamo",
+  "label": "at0045",
+  "box": "message",
+  "jp": "おいしいものをたべると[n]あへ～となるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3AE9",
+  "speaker": "Kamo",
+  "label": "at0046",
+  "box": "message",
+  "jp": "まめはおはしのあいだを[n]つるつるすべって[n]たべにくいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3B0E",
+  "speaker": "Kamo",
+  "label": "at0047",
+  "box": "message",
+  "jp": "メロンパンを[n]ナイフとフォークでたべたら[n]じょうひんかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3B2C",
+  "speaker": "Kamo",
+  "label": "at0047",
+  "box": "message",
+  "jp": "…よくかんがえたら[n]そんなことないかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3B48",
+  "speaker": "Kamo",
+  "label": "at0048",
+  "box": "message",
+  "jp": "かきごおりをたべると[n]あたまがキーンと[n]するかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3B62",
+  "speaker": "Kamo",
+  "label": "at0048",
+  "box": "message",
+  "jp": "かきごおりには[n]ふしぎなちからが[n]あるのかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3B81",
+  "speaker": "Kamo",
+  "label": "at0049",
+  "box": "message",
+  "jp": "メロンはくだものじゃなくて[n]やさいらしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3B99",
+  "speaker": "Kamo",
+  "label": "at0049",
+  "box": "message",
+  "jp": "でもおいしいから[n]どっちでもいいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3BB4",
+  "speaker": "Kamo",
+  "label": "at0050",
+  "box": "message",
+  "jp": "あおじるがメロンで[n]できてたら、[n]だいこうぶつかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3BD6",
+  "speaker": "Kamo",
+  "label": "at0051",
+  "box": "message",
+  "jp": "じつはピアノが[n]ひけるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3BEC",
+  "speaker": "Kamo",
+  "label": "at0052",
+  "box": "message",
+  "jp": "けんこうには[n]きをつかっているかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3C06",
+  "speaker": "Kamo",
+  "label": "at0053",
+  "box": "message",
+  "jp": "リンボーダンスは[n]おどりながらぼうのしたを[n]くぐるあそびかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3C2D",
+  "speaker": "Kamo",
+  "label": "at0054",
+  "box": "message",
+  "jp": "うんどうをするために[n]リンボーダンスぼうが[n]ほしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3C55",
+  "speaker": "Kamo",
+  "label": "at0054_yes",
+  "box": "message",
+  "jp": "リンボーダンスを[n]うまくやるために[n]こしをきたえるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3C79",
+  "speaker": "Kamo",
+  "label": "at0055",
+  "box": "message",
+  "jp": "けんこうロデオは[n]へやのなかでロデオができる[n]けんこうきぐかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3CA1",
+  "speaker": "Kamo",
+  "label": "at0056",
+  "box": "message",
+  "jp": "ロデオは、[n]あばれるうしやうまにのる[n]がいこくのおまつりかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3CC1",
+  "speaker": "Kamo",
+  "label": "at0056",
+  "box": "message",
+  "jp": "とくべつにくんれんした[n]ひとだけができるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3CD9",
+  "speaker": "Kamo",
+  "label": "at0056",
+  "box": "message",
+  "jp": "そのロデオをイメージした[n]うんどうきぐが[n]けんこうロデオかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3D00",
+  "speaker": "Kamo",
+  "label": "at0057",
+  "box": "message",
+  "jp": "けんこうロデオは[n]バランスとりが[n]むずかしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3D34",
+  "speaker": "Kamo",
+  "label": "treasure_W",
+  "box": "message",
+  "jp": "アタリかも！　すごいかも～。[n]の～のたからは[n]ここにあるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3D54",
+  "speaker": "Kamo",
+  "label": "treasure_W",
+  "box": "message",
+  "jp": "このたからを[n]の～にわたしてほしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3D69",
+  "speaker": "narrator",
+  "label": "treasure_W",
+  "box": "message",
+  "jp": "かものはしかも。から[n]「たいやきにっき」を[n]あずかった！",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3D91",
+  "speaker": "Kamo",
+  "label": "treasure_L",
+  "box": "message",
+  "jp": "ハズレかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3D98",
+  "speaker": "Kamo",
+  "label": "treasure_L",
+  "box": "message",
+  "jp": "たからさがしごっこは[n]おわりかも。[n]またこんどあててほしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3DC8",
+  "speaker": "Kamo",
+  "label": "atf01_00",
+  "box": "message",
+  "jp": "かも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3DCC",
+  "speaker": "Kana",
+  "label": "atf01_00",
+  "box": "message",
+  "jp": "かな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3DD9",
+  "speaker": "Kamo",
+  "label": "atf01_01",
+  "box": "message",
+  "jp": "こんぺいとうの[n]けはいをかんじたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3DED",
+  "speaker": "Kana",
+  "label": "atf01_01",
+  "box": "message",
+  "jp": "こんぺいとうに[n]けはいはないかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3E08",
+  "speaker": "Kamo",
+  "label": "atf01_02",
+  "box": "message",
+  "jp": "きのう、こんぺいとうを[n]たべるゆめをみたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3E20",
+  "speaker": "Kana",
+  "label": "atf01_02",
+  "box": "message",
+  "jp": "ねているかもに[n]かじられたのは[n]そのせいかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3E41",
+  "speaker": "Kamo",
+  "label": "atf01_03",
+  "box": "message",
+  "jp": "ウニがあたまに[n]のってるかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3E52",
+  "speaker": "Kana",
+  "label": "atf01_03",
+  "box": "message",
+  "jp": "かもは[n]ねぼけてるかな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3E68",
+  "speaker": "Kamo",
+  "label": "atf01_04",
+  "box": "message",
+  "jp": "ちくちくするかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3E72",
+  "speaker": "Kana",
+  "label": "atf01_04",
+  "box": "message",
+  "jp": "さ…[n]ささったかな？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3E86",
+  "speaker": "Kamo",
+  "label": "atf01_05",
+  "box": "message",
+  "jp": "あたまがふしぎに[n]おもいかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3E96",
+  "speaker": "Kana",
+  "label": "atf01_05",
+  "box": "message",
+  "jp": "ふ…ふとっては[n]いないかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3EB4",
+  "speaker": "Kamo",
+  "label": "atf02_00",
+  "box": "message",
+  "jp": "あたまがすこしおもいかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3EC2",
+  "speaker": "No",
+  "label": "atf02_00",
+  "box": "message",
+  "jp": "アイスクリーム[n]ごっこなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3ED1",
+  "speaker": "Kamo",
+  "label": "atf02_00",
+  "box": "message",
+  "jp": "それならいいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3EE4",
+  "speaker": "Kamo",
+  "label": "atf02_01",
+  "box": "message",
+  "jp": "あたまのうえに[n]なにかのけはいを[n]かんじるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3EFD",
+  "speaker": "No",
+  "label": "atf02_01",
+  "box": "message",
+  "jp": "おばけはいないの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3F08",
+  "speaker": "Kamo",
+  "label": "atf02_01",
+  "box": "message",
+  "jp": "あんしんしたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3F1B",
+  "speaker": "Kamo",
+  "label": "atf02_02",
+  "box": "message",
+  "jp": "の～は[n]あたまにのるのが[n]すきかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3F2E",
+  "speaker": "No",
+  "label": "atf02_02",
+  "box": "message",
+  "jp": "かもといつも[n]いっしょなの。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3F3D",
+  "speaker": "Kamo",
+  "label": "atf02_02",
+  "box": "message",
+  "jp": "いっしょは[n]たのしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3F5A",
+  "speaker": "Kamo",
+  "label": "atf06_02",
+  "box": "message",
+  "jp": "ピサのしゃとうに[n]なったきぶんかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3F6D",
+  "speaker": "Na",
+  "label": "atf06_02",
+  "box": "message",
+  "jp": "ピザのしゃとう？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3F76",
+  "speaker": "No",
+  "label": "atf06_02",
+  "box": "message",
+  "jp": "それってなんなの～？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3F81",
+  "speaker": "Kamo",
+  "label": "atf06_02",
+  "box": "message",
+  "jp": "ピザじゃないかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3F8B",
+  "speaker": "Kamo",
+  "label": "atf06_02",
+  "box": "message",
+  "jp": "でもピザのしゃとうのほうが[n]おいしそうでいいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3FAE",
+  "speaker": "Kamo",
+  "label": "atf06_01",
+  "box": "message",
+  "jp": "きょうはあたまが[n]おもいかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3FBE",
+  "speaker": "No",
+  "label": "atf06_01",
+  "box": "message",
+  "jp": "きのせいなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3FE2",
+  "speaker": "Kamo",
+  "label": "atf09_00",
+  "box": "message",
+  "jp": "いっしょに$301を[n]たべるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:3FF4",
+  "speaker": "Kana",
+  "label": "atf09_00",
+  "box": "message",
+  "jp": "なんで[n]たべるかなー！？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:400A",
+  "speaker": "Kamo",
+  "label": "atf09_01",
+  "box": "message",
+  "jp": "かなのしんせきに[n]こんぺいとうがいるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:4020",
+  "speaker": "Kana",
+  "label": "atf09_01",
+  "box": "message",
+  "jp": "ひとりもいないかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:4034",
+  "speaker": "Kamo",
+  "label": "atf09_02",
+  "box": "message",
+  "jp": "かなのきょうだいに[n]ウニがいるかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:4047",
+  "speaker": "Kana",
+  "label": "atf09_02",
+  "box": "message",
+  "jp": "まったくいないかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:405B",
+  "speaker": "Kamo",
+  "label": "atf09_03",
+  "box": "message",
+  "jp": "かなはこのまえ[n]おなかをだして[n]ねていたかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:4073",
+  "speaker": "Kana",
+  "label": "atf09_03",
+  "box": "message",
+  "jp": "め…めったにしないかな。[n]バラしちゃだめかな。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:40A4",
+  "speaker": "Dasu",
+  "label": "atf10a",
+  "box": "message",
+  "jp": "い、いらないダス…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:40AF",
+  "speaker": "Kamo",
+  "label": "atf10a",
+  "box": "message",
+  "jp": "わさびはツーンとして[n]たまらないかも。[n]きっとおいしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:40CE",
+  "speaker": "Dasu",
+  "label": "atf10a",
+  "box": "message",
+  "jp": "りょうりにんとして[n]ためしてみるべきダスか…？[n]なやむところダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:40F7",
+  "speaker": "Kamo",
+  "label": "atf10b",
+  "box": "message",
+  "jp": "ダスのかみのけは[n]３ぼんにわかれているから[n]えだげかも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:4115",
+  "speaker": "Dasu",
+  "label": "atf10b",
+  "box": "message",
+  "jp": "よんだダスか？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:411D",
+  "speaker": "Kamo",
+  "label": "atf10b",
+  "box": "message",
+  "jp": "こんどいいトリートメントを[n]おしえてあげるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:4136",
+  "speaker": "Dasu",
+  "label": "atf10b",
+  "box": "message",
+  "jp": "なんのはなしダス？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:4147",
+  "speaker": "Kamo",
+  "label": "atf10c",
+  "box": "message",
+  "jp": "ダスのものまねを[n]するかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:4156",
+  "speaker": "Kamo",
+  "label": "atf10c",
+  "box": "message",
+  "jp": "うまくいったら[n]はくしゅしてほしいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:416B",
+  "speaker": "Kamo",
+  "label": "atf10c",
+  "box": "message",
+  "jp": "「りょうりはアートダスっ！」",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:417A",
+  "speaker": "Dasu",
+  "label": "atf10c",
+  "box": "message",
+  "jp": "それって[n]にているダスか…？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:4190",
+  "speaker": "Kamo",
+  "label": "atf10d",
+  "box": "message",
+  "jp": "たまにダスのりょうりを[n]てつだうかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:41A4",
+  "speaker": "Dasu",
+  "label": "atf10d",
+  "box": "message",
+  "jp": "りょうりがはじまると[n]かもはねむくなって[n]ねちゃうダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:41C1",
+  "speaker": "Kamo",
+  "label": "atf10d",
+  "box": "message",
+  "jp": "もももっ？[n]そんなことがあったかも…？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:41D5",
+  "speaker": "Dasu",
+  "label": "atf10d",
+  "box": "message",
+  "jp": "いつもダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:41E4",
+  "speaker": "Kamo",
+  "label": "atf10sp",
+  "box": "message",
+  "jp": "$503かも…。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:41ED",
+  "speaker": "Kamo",
+  "label": "atf10sp",
+  "box": "message",
+  "jp": "$503って[n]なにかも？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:41FA",
+  "speaker": "Dasu",
+  "label": "atf10sp",
+  "box": "message",
+  "jp": "……………。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:4201",
+  "speaker": "Dasu",
+  "label": "atf10sp",
+  "box": "message",
+  "jp": "わらえないダス。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:4217",
+  "speaker": "Kamo",
+  "label": "atf11a",
+  "box": "message",
+  "jp": "どこかへあそびに[n]いきたいかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:4228",
+  "speaker": "Na",
+  "label": "atf11a",
+  "box": "message",
+  "jp": "な～もいきたいの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:4233",
+  "speaker": "No",
+  "label": "atf11a",
+  "box": "message",
+  "jp": "の～もあそぶの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:4244",
+  "speaker": "Kamo",
+  "label": "atf11b",
+  "box": "message",
+  "jp": "な～との～がうまれたとき[n]さいしょにめがあったから[n]おかんとおもわれてるかも。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:426C",
+  "speaker": "Na",
+  "label": "atf11b",
+  "box": "message",
+  "jp": "おかんなの～。",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:4274",
+  "speaker": "No",
+  "label": "atf11b",
+  "box": "message",
+  "jp": "おかん、どこなの？",
+  "en": ""
+ },
+ {
+  "id": "GAVA_aitu_kamo:427E",
+  "speaker": "Kamo",
+  "label": "atf11b",
+  "box": "message",
+  "jp": "おかんじゃないけど[n]まあいいかも。",
+  "en": ""
+ }
+]
