@@ -16,7 +16,7 @@ new id's operations starts from that texture's original picture; # starts a comm
                         texture (joined, if it is a banner in pieces), with colours swapped: the same drawing without letters
   letters rect #rrggbb [DIST [EDGE]]   finds the outlined letters in the rect by their outline colour (within DIST, 40) and EDGE (1)
                         pixels around them, clears just those, and until the next text the operations above and below change only them, so the artwork around stays as it was
-  fill   -     #rrggbb          a polygon through the points in the text column (x,y x,y ..): artwork that stood behind letters
+  fill   -     #rrggbb[aa]      a polygon through the points in the text column (x,y x,y ..): artwork that stood behind letters
   pen    -     #rrggbb WIDTH    the same as an open line
   text   rect  STYLE [key=value ..]  the text, centred in the rect, narrowed and then shrunk until it fits. | = new line.
                         STYLES below; keys: size, min (smallest size), weight 300-700, fill, line, px (outline width), line2,
@@ -69,7 +69,7 @@ def rect(text):
 
 
 def rgba(colour):
-    return tuple(int(colour[i:i + 2], 16) for i in (1, 3, 5)) + (255,)
+    return (*bytes.fromhex(colour[1:].ljust(8, "f")),)
 
 
 def layout(lines, st, w, h):
@@ -208,7 +208,7 @@ def shape(im, args, points):
     else:
         ImageDraw.Draw(mask).polygon(pts, 255)
     layer = Image.new("RGBA", im.size, rgba(colour))
-    layer.putalpha(mask.resize(im.size, Image.BOX))
+    layer.putalpha(mask.resize(im.size, Image.BOX).point(lambda v: v * rgba(colour)[3] // 255))
     im.alpha_composite(layer)
 
 

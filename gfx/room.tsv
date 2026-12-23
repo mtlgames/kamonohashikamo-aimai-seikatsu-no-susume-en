@@ -32,8 +32,9 @@ chara/ami018__ami018	clear	1,32,29,11	none
 chara/ami018__ami018	text	0,28,33,15	label size=11 min=8 line=#5a3108	Travel
 chara/ami019__ami019	clear	3,31,37,12	none
 chara/ami019__ami019	text	0,28,44,15	label size=12 min=8 line=#5a3108	Items
-chara/ami024__ami024	clear	6,4,33,13	#ffffff
-chara/ami024__ami024	text	3,2,38,17	label size=13 fill=#ffd600	Close
+chara/ami024__ami024	clear	5,4,32,10	#ffffff
+chara/ami024__ami024	clear	7,14,29,1	#ffffff
+chara/ami024__ami024	text	5,2,32,14	label size=11 fill=#ffd600	Close
 chara/ami025__ami025_01	clear	0,2,21,13	#ffff9c
 chara/ami025__ami025_01	clear	45,2,19,13	#ffff9c
 chara/ami025__ami025_01	text	0,1,21,14	button size=13 fill=#423931	/

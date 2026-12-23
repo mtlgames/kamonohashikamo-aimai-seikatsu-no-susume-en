@@ -70,6 +70,11 @@ def fit(px, k):
         near = ((uniq[:, None] - c[None]) ** 2).sum(-1).argmin(1)
         c = np.array([np.average(uniq[near == i], axis=0, weights=count[near == i]) if (near == i).any() else c[i]
                       for i in range(len(c))])
+    near = ((uniq[:, None] - c[None]) ** 2).sum(-1).argmin(1)
+    for i in range(len(c)):  # a flat background stays exact: averaged with the letters' edges it showed as a faint block
+        mine = np.where(near == i, count, 0)
+        if mine.max() * 2 > mine.sum():
+            c[i] = uniq[mine.argmax()]
     return np.vstack([c, np.repeat(c[-1:], k - len(c), 0)])
 
 
@@ -92,6 +97,7 @@ def blocks4(s, d, old, new):
 
     clear = b[changed, :, 3] < 128
     px = b[changed, :, :3].astype(float)
+    same = (px[:, :, None] == px[:, None]).all(-1).sum(-1)  # the block's common colours weigh more: flat areas stay flat
     best = np.full(len(changed), np.inf)
     pick = np.zeros((len(changed), 2), int)
 
@@ -101,7 +107,7 @@ def blocks4(s, d, old, new):
             return
         c = ramps(pal, at, mode)[:, :3 if mode == 0 else 4]
         for k in which:
-            e = (((px[k][None, :, None] - c[:, None]) ** 2).sum(-1).min(-1) * ~clear[k]).sum(-1)
+            e = (((px[k][None, :, None] - c[:, None]) ** 2).sum(-1).min(-1) * same[k] * ~clear[k]).sum(-1)
             j = e.argmin()
             if e[j] < best[k]:
                 best[k], pick[k] = e[j], (at[j], mode)

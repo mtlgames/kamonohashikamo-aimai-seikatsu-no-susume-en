@@ -36,7 +36,8 @@ What the ids are:
 - `gfx/<n>`: crops around redrawn pictures, two or more per sheet, each with its texture name in small white letters
   above it (the sheet's label, not the game's). Judge the lettering and the art around it against the original's crop.
 - `text/<group>_<n>`: many text boxes of the game, one string each, id in small white letters above (the sheet's label).
-- `stress/<name>`: menus of a save with every item, the widest name and the biggest numbers.
+- `stress/<name>`: menus with the biggest numbers (or none) and a seven-letter name (or one letter). In `ram_*` every item carries
+  the same widest name and description on purpose, whatever its picture: judge whether they fit, not whether they match.
 
 Standing non-bugs, `ok`:
 - text still typing out, a box or balloon mid-slide or mid-fade, a cursor caught mid-blink;
@@ -45,7 +46,8 @@ Standing non-bugs, `ok`:
 - `WWWWWWW` stands for the longest player's name, `88` for any number: they are test values. A line that holds one may
   be nearly as wide as its box, but must stay inside it;
 - the game's logo (かものはしかも。 あいまい生活のすすめ) stays Japanese on purpose, on every screen;
-- signs painted on scenery in brush strokes too small to read (the shop wall in the dango game);
+- signs painted on scenery in brush strokes too small to read (the shop wall in the dango game, the scroll on the room's wall);
+- the purple swirls behind "Too BAD!": background art, half hidden by the wider Japanese letters in the original;
 - the game's handwriting font looks plain in short round letters ("Hello,"): it is one font;
 - the camera icon of "Zoom" with a black dash above its right side: that is the game's minus sign; spinning items at another angle;
 - decided short labels: "Furn." on the furniture list's last tab (26 pixels wide), "Store" for the convenience store, "Received" and
@@ -57,7 +59,7 @@ Standing non-bugs, `ok`:
 - in that borrowed window a string can also overprint what the window held, and `credits` headings are white on cream: in the
   staff roll they stand on the picture (scenes `ev_*`);
 - item cards on `text/item` sheets all show the same picture and price: only name and description change;
-- `text/message` boxes whose first row is blank: the game adds such a text below the line already on screen;
+- `text/message` boxes and balloon `ov006:02150F68` whose first row is blank: the Japanese text starts with the same line break;
 - a sentence that runs on into the next box ("..." at the end, lower case in the next): the original splits it there too;
 - the slightly lighter patch behind the labels of the shops' tan panel ("Points Needed", "To Sell"): the original has it.
 

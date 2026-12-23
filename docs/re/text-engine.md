@@ -69,7 +69,7 @@ is on the bottom screen means y - 192 there; memo and top-screen windows use the
 - **Three options in an event**: overlay 10 takes the tall choice frame only above three options (`cmp r0, #3` at 021493E4,
   then `movgt`), so a third one was drawn below the frame. Now from three, as the room (13) and field (23) do.
 - **Font**: Latin letters, ASCII and full-width, advance by their ink + 1; U+0020 added, 5 wide; `'` and `"` redrawn from the
-  comma; `0`, `1`, `,` redrawn and T U V W X pulled up to the other capitals' height (the dump's read as small letters).
+  comma; `0`, `1`, `,`, `K` redrawn (the dump's K read as "k") and T U V W X pulled up to the other capitals' height (the dump's read as small letters).
   `#` (U+0023) is a weight in this font and accented letters are blank: don't use them (`boxcheck.py` refuses blanks).
 - **Keyboard keys**: the loop at 0205E62C is rewritten in place (`patches.KEYS`). It drew each character at its key's left
   edge and left the centring to the width table's left bearing, which the Latin letters no longer have; now x also gets half
