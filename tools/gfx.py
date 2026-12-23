@@ -25,7 +25,7 @@ new id's operations starts from that texture's original picture; # starts a comm
   strip  W,H   sx,sy,w,h>dx,dy[,rot] ..   a banner stored in pieces: join the pieces of the texture on a W x H strip (rot 90 =
                         the piece is stored turned clockwise), work on the strip, and
   strip  -     auto     the same, W, H and the pieces read from the model (tools/uv.py lists them)
-  end                   cut the strip up again
+  end                   cut the strip up again; lines beside a piece that repeated its neighbour in the original do so again
 draw and check complain about text outside the part of a texture that the game's models show.
 Font: Fredoka (OFL, fonts/), the only one. Needs work/tex (tools/tex.py export).
 """
@@ -254,6 +254,30 @@ def hidden(ink, boxes):
     return int((a > 96).sum())
 
 
+def guards(whole, old_whole, im, old, cuts):
+    """The line of texture just outside a piece often repeats the neighbouring piece, and a squeezed or rounded model
+    draws it: wherever the original texture did that, the new texture (`whole`) repeats the new strip (`im`)."""
+    new, was = np.asarray(whole).copy(), np.asarray(old_whole)
+    on_strip, in_piece = Image.new("L", im.size), np.zeros(was.shape[:2], bool)
+    for x, y, dx, dy, w, h, rot in cuts:
+        on_strip.paste(1, (dx, dy, dx + w, dy + h))
+        w, h = (h, w) if rot % 180 else (w, h)
+        in_piece[y:y + h, x:x + w] = True
+    for x, y, dx, dy, w, h, rot in cuts:
+        around = (dx - 1, dy - 1, dx + w + 1, dy + h + 1)
+        a, b, there = (np.asarray(p.crop(around).rotate(-rot, expand=True)) for p in (old, im, on_strip))
+        h, w = there.shape
+        for rows, cols in ((range(1, h - 1), [0]), (range(1, h - 1), [w - 1]), ([0], range(1, w - 1)), ([h - 1], range(1, w - 1))):
+            at = [(r, c, y - 1 + r, x - 1 + c) for r in rows for c in cols if there[r, c]]
+            at = [p for p in at if 0 <= p[2] < was.shape[0] and 0 <= p[3] < was.shape[1] and not in_piece[p[2:]]]
+            # In this game such lines differ in at most 11% of their pixels, all others in 60% or more
+            if at and 4 * sum((a[r, c] != was[ty, tx]).any() for r, c, ty, tx in at) <= len(at):
+                for r, c, ty, tx in at:
+                    if (a[r, c] != b[r, c]).any():
+                        new[ty, tx] = b[r, c]
+    whole.paste(Image.fromarray(new))
+
+
 def shown(key):
     """Parts of the texture its models draw; None when no model names it."""
     rel, name = key.split("__", 1)
@@ -299,6 +323,7 @@ def render(key, ops):
                 for x, y, dx, dy, w, h, rot in cuts:
                     for part, to in ((im, whole), (ink, base)):
                         to.paste(part.crop((dx, dy, dx + w, dy + h)).rotate(-rot, expand=True), (x, y))
+                guards(whole, original(key), im, orig, cuts)
                 im, ink, whole = whole, base, None
                 orig = original(key)
             else:

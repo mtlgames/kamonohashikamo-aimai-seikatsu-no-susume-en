@@ -13,8 +13,13 @@ chara/ami013__ami013	text	0,20,32,12	label size=11 min=8 px=1.5 line=#5a3108	Men
 chara/ami014__ami014	clear	3,32,36,11	none
 chara/ami014__ami014	text	0,28,40,15	label size=12 min=8 line=#5a3108	System
 chara/ami015__ami015	clear	3,30,36,13	none
+chara/ami015__ami015	fill	-	#ffffff	4,30 5,31.5 8,33.5 34,33.5 36,31.5 36,30
+chara/ami015__ami015	pen	-	#312118 1	8.5,30.5 31.5,30.5
 chara/ami015__ami015	text	0,28,40,15	label size=12 min=8 line=#5a3108 px=1	Deco Memo
 chara/ami016__ami016	clear	3,30,37,13	none
+chara/ami016__ami016	fill	-	#ffffff	5,30 7,33 11,36 30,36 34,33 36,30
+chara/ami016__ami016	fill	-	#cecece	9.5,30 11,32 14,34 27,34 29.5,32 31,30
+chara/ami016__ami016	pen	-	#312118 1.2	9.5,29.5 11,32 14,34 27,34 29.5,32 31,29.5
 chara/ami016__ami016	text	0,28,42,15	label size=13 min=8 line=#5a3108	Cook
 chara/ami017__ami017	clear	6,33,31,10	none
 chara/ami017__ami017	text	0,28,44,15	label size=12 min=8 line=#5a3108	Games

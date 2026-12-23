@@ -21,7 +21,8 @@ deco/dmi003__dmi003_01	clear	0,4,64,12	none
 deco/dmi003__dmi003_01	text	8,1,45,15	label line=#7b4a18 size=12	Wireless
 deco/dmi004__dmi004	clear	0,50,64,14	none
 deco/dmi004__dmi004	text	0,48,59,16	label line=#7b4a18	My Memos
-deco/dmi005__dmi005	clear	0,50,64,14	none
+deco/dmi005__dmi005	letters	0,49,64,15	#7b4a21
+deco/dmi005__dmi005	fill	-	#ffffff	9,46 9.5,48.5 11,49.5 45,49.5 46.5,48.5 47,46
 deco/dmi005__dmi005	text	0,48,59,16	label line=#7b4a18 size=12 min=8	Received Memos
 deco/dmi016__dmi016	clear	0,36,56,28	none
 deco/dmi016__dmi016	text	0,35,56,28	label line=#7b4a18 size=12 gap=11	Choose|Paper
@@ -48,10 +49,13 @@ deco/dmi019__dmi019	clear	7,18,36,3	#ffffff
 deco/dmi019__dmi019	text	3,3,41,20	button fill=#423131 size=13	To Dasu
 deco/dmi019__dmi019	clear	0,26,64,30	none
 deco/dmi019__dmi019	text	0,28,52,26	label line=#7b4a18 gap=11	Add a|Title
-deco/dmi027__dmi027	clear	0,47,100,17	none
+deco/dmi027__dmi027	letters	0,46,99,18	#7b4a21
+deco/dmi027__dmi027	fill	-	#ffffff	16,44 17.5,46.5 19,47.3 23,47.3 25,46 25,44
+deco/dmi027__dmi027	fill	-	#ffffff	31,44 32,46.3 34,47.3 38,47.3 40,46 48,46 51,48.5 55,49.5 66,49.5 70,48 72,45 72,44
 deco/dmi027__dmi027	text	0,45,100,19	label line=#7b4a18 size=15	Send Memo
-deco/dmi028__dmi028	clear	0,47,88,17	none
-deco/dmi028__dmi028	clear	8,46,8,1	none
+deco/dmi028__dmi028	letters	0,46,86,18	#7b4a21
+deco/dmi028__dmi028	fill	-	#ffffff	17,44 18.5,46.3 20,47 24,47 26,46 27,44
+deco/dmi028__dmi028	fill	-	#ffffff	32,44 33,46 35,47 39,47 41,46 48,46 51,47.5 54,48.5 70,48.5 74,46.5 75,44
 deco/dmi028__dmi028	text	0,46,86,18	label line=#7b4a18 size=14	Get Memo
 deco/dsi013__dsi013	clear	0,33,56,11	none
 deco/dsi013__dsi013	text	0,29,55,14	label line=#7b5a39 size=12	Take Out
@@ -90,23 +94,23 @@ deco/dmi014__dmi014	text	6,3,76,20	label line=#7b4a18 size=15	Save Memo
 # Title tag and pink buttons
 deco/dmi015__dmi015_00	clear	7,6,46,17	#ffceff
 deco/dmi015__dmi015_00	text	6,4,48,20	button fill=#6b3929 size=15	Title
-deco/dmi030__dmi030	clear	30,4,23,18	#ffb5f7
+deco/dmi030__dmi030	clear	30,4,23,17	#ffb5f7
 deco/dmi030__dmi030	text	30,3,25,20	button fill=#5a5229 line=#ffffff px=1 size=14	Yes
-deco/dmi031__dmi031	clear	38,4,35,18	#ffb5f7
+deco/dmi031__dmi031	clear	38,4,35,17	#ffb5f7
 deco/dmi031__dmi031	text	38,3,32,20	button fill=#5a5229 line=#ffffff px=1 size=14	Yes
-deco/dmi032__dmi032	clear	17,4,38,18	#ffb5f7
+deco/dmi032__dmi032	clear	17,4,38,17	#ffb5f7
 deco/dmi032__dmi032	text	17,3,38,20	button fill=#5a5229 line=#ffffff px=1 size=14	No
-deco/dmi033__dmi033	clear	8,4,70,18	#ffb5f7
+deco/dmi033__dmi033	clear	8,4,70,17	#ffb5f7
 deco/dmi033__dmi033	text	6,3,74,20	button fill=#5a5229 line=#ffffff px=1 size=14	View Memo
-deco/dmi034__dmi034	clear	20,4,45,18	#ffb5f7
+deco/dmi034__dmi034	clear	20,4,45,17	#ffb5f7
 deco/dmi034__dmi034	text	6,3,74,20	button fill=#5a5229 line=#ffffff px=1 size=14	Back
-deco/dmi036__dmi036	clear	44,4,48,18	#ffb5f7
+deco/dmi036__dmi036	clear	44,4,48,17	#ffb5f7
 deco/dmi036__dmi036	text	38,3,62,20	button fill=#5a5229 line=#ffffff px=1 size=14	Back
-deco/dmi037__dmi037	clear	28,3,77,19	#ffb5f7
+deco/dmi037__dmi037	clear	28,3,77,18	#ffb5f7
 deco/dmi037__dmi037	text	28,2,77,20	button fill=#5a5229 line=#ffffff px=1 size=14	Edit Memo
-deco/dmi038__dmi038	clear	32,4,70,18	#ffb5f7
+deco/dmi038__dmi038	clear	32,4,70,17	#ffb5f7
 deco/dmi038__dmi038	text	30,3,76,20	button fill=#5a5229 line=#ffffff px=1 size=14	Delete Memo
-deco/dmi044__dmi044	clear	7,3,98,16	#ffb5f7
+deco/dmi044__dmi044	clear	7,3,98,15	#ffb5f7
 deco/dmi044__dmi044	text	6,1,100,20	button fill=#5a5229 line=#ffffff px=1 size=14	End Wireless
 
 # Sticker tabs: the left cap (x<9) is drawn mirrored on the right, so text stays right of it

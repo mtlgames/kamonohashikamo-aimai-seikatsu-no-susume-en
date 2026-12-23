@@ -5,6 +5,9 @@ chara/aml908__aml908	clear	15,32,30,71	#ffffff
 chara/aml908__aml908	clear	31,103,10,9	#ffffff
 chara/aml908__aml908	text	12,32,40,70	button size=13 min=8 fill=#180000 gap=14	Happy|New|Year,|maybe.
 chara/aml909__aml909	clear	2,1,87,27	row right
+chara/aml909__aml909	fill	-	#ffffff	15,30 22,27 32,25 44,24 56,25 64,28 64,30
+chara/aml909__aml909	pen	-	#524239 1	59.5,25.5 62,27.5 62.5,25
+chara/aml909__aml909	pen	-	#524239 1.8	62.5,29 62.5,26.5
 chara/aml909__aml909	text	2,2,86,26	title size=17 min=10 line=#ffe760 px=2.5 weight=700 fills=#f76bad,#ffa521	Chara Parfait
 chara/otm000__hatake	clear	4,8,24,9	#ffffe7
 chara/otm000__hatake	text	4,7,24,11	button size=10 min=7 fill=#8c6b5a	Field

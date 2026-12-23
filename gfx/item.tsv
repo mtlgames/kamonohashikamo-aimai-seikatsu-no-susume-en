@@ -1,8 +1,5 @@
 # Item screen: header, category icons, tabs, buttons, room-arranging icons and the confirm box
 # Header: the model squeezes the first piece and stores the end of the plate turned, so `strip auto` misses it
-# The two clears before the strip remove letter edges in the column and row just outside the pieces
-chara/iti001__iti001_00	clear	127,8,1,26	#ffff18
-chara/iti001__iti001_00	clear	10,63,26,1	#ffff18
 chara/iti001__iti001_00	strip	160,38	0,0,127,38>0,0 0,43,38,20>127,0,270 38,50,38,13>147,0,270
 chara/iti001__iti001_00	clear	62,6,77,27	#ffff18
 chara/iti001__iti001_00	text	52,5,86,28	title	Items
@@ -13,36 +10,36 @@ chara/iti002__iti002	clear	7,47,2,6	#e7dece
 chara/iti002__iti002	clear	9,47,45,6	#ffffff
 chara/iti002__iti002	clear	11,53,42,2	#ada59c
 chara/iti002__iti002	clear	12,55,40,2	#e7dece
-chara/iti002__iti002	text	1,45,62,17	label px=2	Snacks
+chara/iti002__iti002	text	1,43,62,17	label px=2	Snacks
 chara/iti003__iti003	clear	13,46,34,18	none
 chara/iti003__iti003	clear	13,46,34,8	#a59c94
 chara/iti003__iti003	clear	14,54,32,2	#e7dece
-chara/iti003__iti003	text	0,45,62,17	label px=2	Furniture
+chara/iti003__iti003	text	0,43,62,17	label px=2	Furniture
 chara/iti004__iti004	clear	2,47,62,17	none
 chara/iti004__iti004	clear	48,46,16,1	none
 chara/iti004__iti004	clear	10,47,40,6	#ffffff
 chara/iti004__iti004	clear	11,53,38,2	#ada594
 chara/iti004__iti004	clear	12,55,36,2	#e7dece
-chara/iti004__iti004	text	1,45,62,17	label px=2	Fashion
-chara/iti008__iti008	clear	4,9,54,14	#ffffde
+chara/iti004__iti004	text	1,43,62,17	label px=2	Fashion
+chara/iti008__iti008	clear	4,10,54,13	#ffffde
 chara/iti008__iti008	text	3,7,57,18	button	Head
-chara/iti009__iti009	clear	4,9,54,14	#f7ce8c
+chara/iti009__iti009	clear	4,10,54,13	#f7ce8c
 chara/iti009__iti009	text	3,7,57,18	button fill=#945a42	Head
-chara/iti010__iti010	clear	4,9,54,14	#ffffde
+chara/iti010__iti010	clear	4,10,54,13	#ffffde
 chara/iti010__iti010	text	3,7,57,18	button	Face
-chara/iti011__iti011	clear	4,9,54,14	#f7ce8c
+chara/iti011__iti011	clear	4,10,54,13	#f7ce8c
 chara/iti011__iti011	text	3,7,57,18	button fill=#945a42	Face
-chara/iti012__iti012	clear	4,9,54,14	#ffffde
+chara/iti012__iti012	clear	4,10,54,13	#ffffde
 chara/iti012__iti012	text	3,7,57,18	button	Body
-chara/iti013__iti013	clear	4,9,54,14	#f7ce8c
+chara/iti013__iti013	clear	4,10,54,13	#f7ce8c
 chara/iti013__iti013	text	3,7,57,18	button fill=#945a42	Body
 chara/iti014__iti014	clear	10,3,44,13	#ffffde
 chara/iti014__iti014	text	8,1,48,16	button	Feet
-chara/iti015__iti015	clear	10,3,44,13	#f7ce8c
+chara/iti015__iti015	clear	10,3,44,12	#f7ce8c
 chara/iti015__iti015	text	8,1,48,16	button fill=#945a42	Feet
-chara/iti020__iti020_00	clear	26,9,76,15	#ffde21
+chara/iti020__iti020_00	clear	26,7,76,16	#ffde21
 chara/iti020__iti020_00	text	23,6,82,20	button size=14 fill=#ffffff line=#9c5242 px=1.5	Remove All
-chara/iti021__iti021_00	clear	26,9,76,15	#ffde21
+chara/iti021__iti021_00	clear	26,7,76,16	#ffde21
 chara/iti021__iti021_00	text	23,6,82,20	button size=14 fill=#ffffff line=#9c5242 px=1.5	Confirm
 chara/iti100__iti100	clear	61,4,135,24	none
 chara/iti100__iti100	text	61,4,135,24	prompt	Choose a snack!
@@ -51,58 +48,72 @@ chara/iti200__iti200	text	202,24,40,18	label line=#945a42 size=12	Close
 # Tabs: the second clear removes the neighbouring tab's letters (not shown by the model)
 chara/iti201__iti201	clear	4,5,23,15	#ffe7ff
 chara/iti201__iti201	clear	30,5,2,15	#ffe7ff
-chara/iti201__iti201	text	2,3,27,18	button size=11	Wall
-chara/iti202__iti202	clear	4,5,23,15	#f7ce8c
-chara/iti202__iti202	clear	30,5,2,15	#f7ce8c
-chara/iti202__iti202	text	2,3,27,18	button size=11 fill=#945a42	Wall
+chara/iti201__iti201	text	2,2,27,17	button size=11	Wall
+chara/iti202__iti202	clear	4,5,23,13	#f7ce8c
+chara/iti202__iti202	clear	30,5,2,13	#f7ce8c
+chara/iti202__iti202	text	2,2,27,17	button size=11 fill=#945a42	Wall
 chara/iti203__iti203	clear	4,5,22,15	#ffe7ff
+chara/iti203__iti203	clear	7,3,6,2	#ffe7ff
 chara/iti203__iti203	clear	30,5,2,15	#ffe7ff
-chara/iti203__iti203	text	2,3,26,18	button size=11	Floor
-chara/iti204__iti204	clear	4,5,22,15	#f7ce8c
-chara/iti204__iti204	clear	30,5,2,15	#f7ce8c
-chara/iti204__iti204	text	2,3,26,18	button size=11 fill=#945a42	Floor
+chara/iti203__iti203	text	3,2,24,17	button size=11	Floor
+chara/iti204__iti204	clear	4,5,22,13	#f7ce8c
+chara/iti204__iti204	clear	30,5,2,13	#f7ce8c
+chara/iti204__iti204	text	3,2,24,17	button size=11 fill=#945a42	Floor
 chara/iti205__iti205	clear	4,5,42,15	#ffe7ff
 chara/iti205__iti205	clear	50,5,14,15	#ffe7ff
-chara/iti205__iti205	text	2,3,46,18	button size=11	Curtains
-chara/iti206__iti206	clear	4,5,42,15	#f7ce8c
-chara/iti206__iti206	clear	50,5,14,15	#f7ce8c
-chara/iti206__iti206	text	2,3,46,18	button size=11 fill=#945a42	Curtains
+chara/iti205__iti205	text	2,2,46,17	button size=11	Curtains
+chara/iti206__iti206	clear	4,5,42,13	#f7ce8c
+chara/iti206__iti206	clear	50,5,14,13	#f7ce8c
+chara/iti206__iti206	text	2,2,46,17	button size=11 fill=#945a42	Curtains
 chara/iti207__iti207	clear	4,5,20,15	#ffe7ff
 chara/iti207__iti207	clear	28,5,4,15	#ffe7ff
-chara/iti207__iti207	text	2,3,24,18	button size=12	Door
-chara/iti208__iti208	clear	4,5,20,15	#f7ce8c
-chara/iti208__iti208	clear	28,5,4,15	#f7ce8c
-chara/iti208__iti208	text	2,3,24,18	button size=12 fill=#945a42	Door
+chara/iti207__iti207	text	2,2,24,17	button size=12	Door
+chara/iti208__iti208	clear	4,5,20,13	#f7ce8c
+chara/iti208__iti208	clear	28,5,4,13	#f7ce8c
+chara/iti208__iti208	text	2,2,24,17	button size=12 fill=#945a42	Door
 chara/iti209__iti209	clear	4,5,42,15	#ffe7ff
+chara/iti209__iti209	clear	26,3,8,2	#ffe7ff
 chara/iti209__iti209	clear	50,5,14,15	#ffe7ff
-chara/iti209__iti209	text	2,3,46,18	button size=12	Posters
-chara/iti210__iti210	clear	4,5,42,15	#f7ce8c
-chara/iti210__iti210	clear	50,5,14,15	#f7ce8c
-chara/iti210__iti210	text	2,3,46,18	button size=12 fill=#945a42	Posters
+chara/iti209__iti209	text	2,2,46,17	button size=12	Posters
+chara/iti210__iti210	clear	4,5,42,13	#f7ce8c
+chara/iti210__iti210	clear	50,5,14,13	#f7ce8c
+chara/iti210__iti210	text	2,2,46,17	button size=12 fill=#945a42	Posters
 chara/iti211__iti211	clear	4,5,31,15	#ffe7ff
 chara/iti211__iti211	clear	38,5,26,15	#ffe7ff
-chara/iti211__iti211	text	2,3,35,18	button size=12	Decor
-chara/iti212__iti212	clear	4,5,31,15	#f7ce8c
-chara/iti212__iti212	clear	38,5,26,15	#f7ce8c
-chara/iti212__iti212	text	2,3,35,18	button size=12 fill=#945a42	Decor
+chara/iti211__iti211	text	2,2,35,17	button size=12	Decor
+chara/iti212__iti212	clear	4,5,31,13	#f7ce8c
+chara/iti212__iti212	clear	38,5,26,13	#f7ce8c
+chara/iti212__iti212	text	2,2,35,17	button size=12 fill=#945a42	Decor
 chara/iti213__iti213	clear	4,5,22,15	#ffe7ff
-chara/iti213__iti213	text	2,3,26,18	button size=9 min=8 gap=8	Furni-|ture
-chara/iti214__iti214	clear	4,5,22,15	#f7ce8c
-chara/iti214__iti214	text	2,3,26,18	button size=9 min=8 gap=8 fill=#945a42	Furni-|ture
+chara/iti213__iti213	text	3,3,23,15	button size=9 min=8 gap=7	Furni-|ture
+chara/iti214__iti214	clear	4,5,22,13	#f7ce8c
+chara/iti214__iti214	text	3,3,23,15	button size=9 min=8 gap=7 fill=#945a42	Furni-|ture
 # Room-arranging icons
+# The five room buttons: the art ends behind the label; it and its white border are drawn down to the English
 chara/iti219__iti219	clear	0,31,44,12	none
-chara/iti219__iti219	clear	10,31,23,4	#ffffff
+chara/iti219__iti219	fill	-	#ffffff	5,31 8,33 12,35 32,35 36,33 38,31
+chara/iti219__iti219	fill	-	#ffc608	14,31 14,32 19,32 19,31
+chara/iti219__iti219	pen	-	#211808 1	13.5,31 14,32.5 18.5,32.5 19.5,31
 chara/iti219__iti219	text	0,29,43,15	label size=12 line=#845a39	Confirm
-chara/iti220__iti220	clear	0,31,44,12	none
-chara/iti220__iti220	clear	11,31,23,4	#ffffff
+chara/iti220__iti220	letters	0,31,44,12	#845a39
+chara/iti220__iti220	fill	-	#ffffff	4,29 6,31 8,34 12,35 32,35 35,33 37,31 39,29
+chara/iti220__iti220	fill	-	#ffffd6	11,30 11,35 30,35 30,30
+chara/iti220__iti220	pen	-	#101008 1	10.5,30 10.5,34
+chara/iti220__iti220	pen	-	#101008 1	30.5,30 30.5,34
 chara/iti220__iti220	text	0,29,43,15	label size=12 line=#845a39	Cancel
-chara/iti221__iti221	clear	3,32,41,11	none
+chara/iti221__iti221	clear	3,31,41,12	none
+chara/iti221__iti221	fill	-	#ffffff	6,31 7,33 10,35 34,35 36,33 37,31
+chara/iti221__iti221	pen	-	#635a5a 1	11.5,31.5 23.5,31.5
 chara/iti221__iti221	text	2,29,42,15	label size=12 line=#845a39	Rotate
 chara/iti222__iti222	clear	3,31,46,12	none
-chara/iti222__iti222	clear	13,31,28,4	#ffffff
+chara/iti222__iti222	fill	-	#ffffff	10,31 10,34 12,36.5 41,36.5 43.5,34 45,31
+chara/iti222__iti222	fill	-	#f75a08	14,31 14,35 39,35 39,31
+chara/iti222__iti222	pen	-	#392929 1	13.5,31 13.5,35 38.5,35 39.5,31
 chara/iti222__iti222	text	3,29,45,14	label size=12 line=#845a39	Put Away
 chara/iti223__iti223	clear	0,31,49,12	none
-chara/iti223__iti223	clear	11,31,29,4	#ffffff
+chara/iti223__iti223	fill	-	#ffffff	6,31 6,34 8,36.5 36,36.5 39,34 40,31
+chara/iti223__iti223	fill	-	#f75208	10,31 10,35 34,35 34,31
+chara/iti223__iti223	pen	-	#423129 1	9.5,31 9.5,35 33.5,35 34.5,31
 chara/iti223__iti223	text	0,29,49,15	label size=12 line=#845a39	Take Out
 chara/iti224__iti224	clear	30,27,155,40	#f7ffce
 chara/iti224__iti224	text	32,29,158,40	page	Put the furniture back|how it was and finish?

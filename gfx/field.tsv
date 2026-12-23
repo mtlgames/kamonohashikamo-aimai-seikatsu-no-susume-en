@@ -332,7 +332,7 @@ saien/sai033__sai033	clear	0,31,44,13	none
 saien/sai033__sai033	fill	-	#ffffff	12,26 12,32 36,32 36,26
 saien/sai033__sai033	fill	-	#ffc608	15.5,26 15.5,31 26.5,31 26.5,26
 saien/sai033__sai033	text	0,27,44,15	label line=#845a39	Back
-saien/sai034__sai034	clear	12,23,24,14	none
+saien/sai034__sai034	letters	15,24,24,12	#845a39 40 2
 saien/sai034__sai034	text	10,21,30,15	label line=#845a39	Cut
 saien/sai035__sai035	letters	0,26,64,20	#845a39
 saien/sai035__sai035	clear	0,31,50,13	none
@@ -341,7 +341,10 @@ saien/sai035__sai035	fill	-	#f74a00	8,26 8,31 32,31 38,24 34,24
 saien/sai035__sai035	pen	-	#391008 1.5	31.5,31 34,29.4 38,24.6
 saien/sai035__sai035	fill	-	#dec69c	34.5,29.5 40,25.5 41,27.5 36,30.8
 saien/sai035__sai035	text	0,27,53,15	label line=#845a39	Tools
-saien/sai037__sai037	clear	0,29,44,15	none
+saien/sai037__sai037	letters	0,28,33,16	#6b5229
+saien/sai037__sai037	fill	-	#ffffff	6,27 9,32 33,32 34,27
+saien/sai037__sai037	fill	-	#5ac618	18,27 18,29.5 30,29.5 30,27
+saien/sai037__sai037	pen	-	#291000 1	18,30 33,29.5
 saien/sai037__sai037	text	0,27,44,15	label line=#6b5229	Plant
 # Close button on the green bar
 saien/sai036__sai036	clear	7,13,31,14	#ffffff

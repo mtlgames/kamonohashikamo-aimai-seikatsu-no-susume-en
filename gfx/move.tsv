@@ -5,13 +5,14 @@ menu/idi002__idi002	clear	8,29,29,13	mix
 menu/idi002__idi002	text	0,28,48,17	label	Field
 menu/idi003__idi003	letters	0,31,64,20	#7b4a21
 menu/idi003__idi003	fill	-	#ffffff	1.2,28 1.2,44 3.5,47.5 43.5,47.5 46,44 46,28
-menu/idi003__idi003	fill	-	#fff79c	5,28 42.5,28 42.5,44 5,44
+menu/idi003__idi003	fill	-	#fff79c	6.5,28 42.5,28 42.5,44 6.5,44
 menu/idi003__idi003	fill	-	#ffffce	10,28 20,28 20,41 10,41
-menu/idi003__idi003	fill	-	#ffffce	23,28 31,28 31,41 23,41
-menu/idi003__idi003	fill	-	#ffffce	33,28 41,28 41,41 33,41
-menu/idi003__idi003	pen	-	#391800 1.4	5,28 5,44 42.5,44 42.5,28
+menu/idi003__idi003	fill	-	#ffffce	24,28 31,28 31,41 24,41
+menu/idi003__idi003	fill	-	#ffffce	32,28 39,28 39,41 32,41
+menu/idi003__idi003	pen	-	#391800 1.2	6.5,28 6.5,44 42.5,44 42.5,28
 menu/idi003__idi003	pen	-	#391800 1.2	9.5,28 9.5,41.5 20.5,41.5 20.5,28
-menu/idi003__idi003	pen	-	#391800 1.2	22.5,28 22.5,41.5 31.5,41.5 31.5,28
+menu/idi003__idi003	pen	-	#391800 1.2	23.5,28 23.5,41.5 39.5,41.5 39.5,28
+menu/idi003__idi003	pen	-	#391800 1.2	31.5,28 31.5,41.5
 menu/idi003__idi003	text	0,31,49,18	label	Store
 menu/idi004__idi004	letters	0,34,64,20	#7b4a21
 menu/idi004__idi004	fill	-	#ffffff	18,32 18.5,44 21,47.5 26,47.5 29,45 31,41 34,44 34,50 37,53.3 41,53.3 45,50 46,42 50,45 53,46.5 57,45 59,42 57.5,32
@@ -24,9 +25,12 @@ menu/idi004__idi004	pen	-	#ffff00 2.6	23,32 23.4,42.6
 menu/idi004__idi004	pen	-	#ffff00 2.6	51.5,32 53.8,41
 menu/idi004__idi004	pen	-	#ffff00 3	39,32 39,48
 menu/idi004__idi004	text	0,28,64,26	label gap=11	Furniture|Shop
+menu/idi006__idi006	clear	21,19,4,1	#391808
+menu/idi006__idi006	clear	21,20,4,2	#ffffff
 menu/idi006__idi006	letters	0,18,64,34	#7b4a21
 menu/idi006__idi006	fill	-	#ffffff	2,14 5,19 10,22 40,22 45,19 47,14
-menu/idi006__idi006	fill	-	#ade7ff	8,14 14,19 25,19 25,14
+menu/idi006__idi006	fill	-	#ade7ff	8,14 10,17 14,19.5 26.5,19.5 26.5,14
+menu/idi006__idi006	pen	-	#391808 1	9,16.5 11,18.5 14,19.5 26.5,19.5 26.5,17
 menu/idi006__idi006	text	0,18,51,27	label gap=11	Recycle|Shop
 menu/idi007__idi007	letters	0,22,64,34	#7b4a21
 menu/idi007__idi007	fill	-	#ffffff	0.5,16 0.5,26 4,28 14,28 28,26.5 40,22 41,16

@@ -48,3 +48,17 @@ the changed chapters again. The checks of phases 7 and 9 want every line ticked.
 - [x] menu/idi003, idi004, idi008, idi100, idi104, idi139, idi140, idi152, tyi021, syi001, syi002, pai004, mini/hoi001, mgi003, mgi009, mgi013, mgi015, mgi021, mgi023, mhi014_02, mhi029, mhi031, mhi035, osi004, pzi001_00, saien/sai030, sai032, sai035, sai036 - single rough pixels in the redrawn art or 1 to 4 px of spacing - waived: the review agent saw them only enlarged
 - [x] mini/hoi005, api005, mei003, odi005, toi003, pzi015 - white dot between the star and the label - waived: it is the panel's own white frame
 - [x] `tests/test_english_build.py` skipped the script files - it compares every script's instructions, labels and strings now
+
+## Second review of phase 7 (done in phase 7)
+- [x] cook/coi011 - "To Make" cut off on the recipe card - both labels centred in the part the game shows
+- [x] deco/dmi001b, dmi026 - broken letter in the "Deco Memo" and "Wireless" banners - `tools/gfx.py` (`end`) repeats the neighbouring piece in the texture line beside a piece wherever the original did; this also closed seams in chara/iti001_00 and the shop and mini-game banners
+- [x] menu/idi119 - dash after the "You Have" number - cleared
+- [x] deco/dmi005, dmi027, dmi028 - brown dashes above the label, border cut straight - only the letters cleared, white border drawn down
+- [x] cook/coi021, coi022 - torn chef hat, head outline and small hats - only the letters cleared, outlines drawn again
+- [x] deco/dmi030 to dmi034, dmi036 to dmi038, dmi044 - darker line along the bottom of the button missing under the label - clear one row less
+- [x] chara/iti219 to iti223, ami015, ami016 - white border cut straight above the label - border and art drawn down
+- [x] chara/iti001_00 - yellow pixel in the frame of the "Items" banner - the two extra clears removed
+- [x] Every group looked at again, original beside English: cook/coi006 to coi008 (smears), chara/iti002 to iti004 (flat white band), iti008 to iti015 and iti201 to iti214 (tab frames cut), iti020, iti021 (faint line), menu/idi003, idi006, idi139, idi140, pai000 (halo of the Japanese left), chara/aml909, saien/sai034, sai037 - drawn again
+- [x] menu/idi104 (review agent, claude-opus-5-6) - tulip outline broken right of "Deco Shop", sheet edge in pieces left of it - drawn again
+- [x] menu/idi128, idi129, idi135 - faint marks right of "Sell" in the game: the model draws columns 9 to 28 a second time and the label's edge reached them - label moved right
+- [x] The review agent's other findings (small tight labels, flat edges behind a label: coi007, ami015, tyi014, tyi019, tyi021, idi004, idi106, idi108, iti207, iti211, sai005, sai018) - waived: not noticeable at 256 x 192, the words are whole

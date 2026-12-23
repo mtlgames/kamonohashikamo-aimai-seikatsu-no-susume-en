@@ -9,7 +9,7 @@ menu/idi138__idi138	pen	-	#ffff00 3	39.8,36 39.8,51
 menu/idi138__idi138	pen	-	#210800 5	52.5,38 55,45.5
 menu/idi138__idi138	pen	-	#ffff00 2.6	52.5,38 54.7,44.5
 menu/idi138__idi138	text	0,40,58,17	label px=2	Furniture
-menu/idi139__idi139	letters	0,40,64,24	#7b4a21
+menu/idi139__idi139	letters	14,43,36,16	#735218
 menu/idi139__idi139	fill	-	#ffffff	4,36 5,45 9,52 15,56.5 26,57 48,56 56,48 58,38
 menu/idi139__idi139	fill	-	#f7ff63	20,36 24,46 32,51 40,52 48,50 54,44 56,38 50,36
 menu/idi139__idi139	pen	-	#c6e731 1.6	28,42 53,42
@@ -21,9 +21,10 @@ menu/idi139__idi139	pen	-	#291008 1.5	7,36 9,45 14,51 20,53.7 25,51 31,43 34,35
 menu/idi139__idi139	pen	-	#291008 1.5	14.5,38 16,46 20,53
 menu/idi139__idi139	text	6,42,50,16	label px=2	Decor
 menu/idi140__idi140	letters	0,40,64,24	#7b4a21
-menu/idi140__idi140	fill	-	#ffffff	7.5,34 9.5,42 14,48.5 20,52 28,51.5 36,52 43,50.5 49,46 53,40 55,34
-menu/idi140__idi140	fill	-	#ef4231	11,34 13,41 17,46 22,48.7 28,47.5 34,48.7 40,47.5 46,43.5 50,38 51,34
-menu/idi140__idi140	pen	-	#734a29 2	11,35 13,41 17,46 22,48.7 28,47.7 34,48.7 40,47.5 46,43.5 50,38 51,35
+menu/idi140__idi140	fill	-	#ffffff	9,36 11.5,40 15,44 20,47 42,47 48,44 51.5,40 54,36
+menu/idi140__idi140	fill	-	#ef4231	13.5,36 17,41 21,45 42,45 46,41 49.5,36
+menu/idi140__idi140	pen	-	#734a29 2	13,36 16.5,41 21,45
+menu/idi140__idi140	pen	-	#734a29 2	50,36 46.5,41 42,45
 menu/idi140__idi140	text	0,40,59,15	label px=2	Ingredients
 menu/idi141__idi141	letters	0,42,64,22	#7b4a21
 menu/idi141__idi141	fill	-	#ffffff	0.5,38 1,47 5,52.5 12,55.5 38,55.5 45,51.5 48,45 48,38
