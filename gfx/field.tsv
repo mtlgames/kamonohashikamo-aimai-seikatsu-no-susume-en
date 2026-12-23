@@ -326,7 +326,7 @@ saien/ami018__ami018	clear	0,31,44,13	none
 saien/ami018__ami018	fill	-	#ffffff	1,26 1,32 27,32 27,26
 saien/ami018__ami018	fill	-	#f7417b	5,26 5,29 23.5,29 23.5,26
 saien/ami018__ami018	pen	-	#42101a 1.6	4.6,26 4.6,29.6 24,29.6 24,26
-saien/ami018__ami018	text	0,27,36,15	label line=#5a3108	Travel
+saien/ami018__ami018	text	0,27,33,15	label line=#5a3108 size=11	Travel
 saien/sai033__sai033	letters	0,26,64,20	#845a39
 saien/sai033__sai033	clear	0,31,44,13	none
 saien/sai033__sai033	fill	-	#ffffff	12,26 12,32 36,32 36,26

@@ -1,5 +1,7 @@
 # Item-list icons
 icon/aci000__aci000	clear	4,8,24,17	#ff9c18
-icon/aci000__aci000	text	3,8,26,16	label size=13 min=8 line=#5a2121 px=1.5	None
+icon/aci000__aci000	clear	28,8,1,17	#ffffff
+icon/aci000__aci000	clear	29,8,3,17	#ff9c18
+icon/aci000__aci000	text	4,8,24,16	label size=10 min=8 line=#5a2121 px=1.5	None
 icon/oti000__oti000	clear	7,10,19,8	#ffffde
-icon/oti000__oti000	text	5,8,23,11	button size=9 min=7 fill=#6b5252	Field
+icon/oti000__oti000	text	5,8,22,11	button size=9 min=7 fill=#6b5252	Field

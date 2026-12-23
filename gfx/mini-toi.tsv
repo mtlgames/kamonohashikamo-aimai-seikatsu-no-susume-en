@@ -609,7 +609,7 @@ mini/toi003__toi003	clear	75,17,1,1	#b5efc6
 mini/toi003__toi003	clear	76,17,1,1	#ffffff
 mini/toi003__toi003	clear	77,17,1,1	#f7ffff
 mini/toi003__toi003	clear	78,17,1,1	#39948c
-mini/toi003__toi003	text	18,2,62,17	label size=11 min=8 fill=#ffffff px=2.5 line=#21a594 align=left	Time Left
+mini/toi003__toi003	text	18,2,62,17	label size=12 weight=500 min=8 fill=#ffffff px=2.5 line=#21a594 align=left	Time Left
 mini/toi003__toi003	clear	48,22,28,16	#a5efb5
 mini/toi003__toi003	fill	-	#ffffff	40.9,17.5 43,17.9 44.9,18.3 46.6,18.8 48.1,19.3 49.5,20.0 50.7,20.7 51.7,21.4 52.5,22.3 53.2,23.2 53.6,24.3 53.9,25.4 54,27.0 53.9,28.6 53.6,29.7 53.2,30.8 52.5,31.7 51.7,32.6 50.7,33.3 49.5,34.0 48.1,34.7 46.6,35.2 44.9,35.7 43,36.1 40.9,36.5
 mini/toi003__toi003	text	46,22,31,16	label size=12 min=8 fill=#633910 line=#ffffff px=1.5	sec
@@ -837,7 +837,7 @@ mini/toi004__toi004	clear	75,17,1,1	#b5efc6
 mini/toi004__toi004	clear	76,17,1,1	#ffffff
 mini/toi004__toi004	clear	77,17,1,1	#f7ffff
 mini/toi004__toi004	clear	78,17,1,1	#39948c
-mini/toi004__toi004	text	18,2,62,17	label size=11 min=8 fill=#ffffff px=2.5 line=#21a594 align=left	Target
+mini/toi004__toi004	text	18,2,62,17	label size=12 weight=500 min=8 fill=#ffffff px=2.5 line=#21a594 align=left	Target
 mini/toi005__toi005	clear	19,2,47,1	none
 mini/toi005__toi005	clear	66,2,1,1	none
 mini/toi005__toi005	clear	67,2,1,1	none
@@ -1062,4 +1062,4 @@ mini/toi005__toi005	clear	75,17,1,1	#b5efc6
 mini/toi005__toi005	clear	76,17,1,1	#ffffff
 mini/toi005__toi005	clear	77,17,1,1	#f7ffff
 mini/toi005__toi005	clear	78,17,1,1	#39948c
-mini/toi005__toi005	text	18,2,62,17	label size=11 min=8 fill=#ffffff px=2.5 line=#21a594 align=left	Points
+mini/toi005__toi005	text	18,2,62,17	label size=12 weight=500 min=8 fill=#ffffff px=2.5 line=#21a594 align=left	Points

@@ -530,13 +530,13 @@ menu/idi121__idi121	text	19,0,72,16	button fill=#6b4242 line=#ffffef px=1.5	To S
 menu/idi121__idi121	text	118,0,96,16	button fill=#6b4242 line=#ffffef px=1.5	Points Earned
 menu/idi128__idi128	clear	28,5,26,16	#ffb5f7
 # From x 30 on: the model draws columns 9 to 28 of these three buttons a second time right of the label
-menu/idi128__idi128	text	32,4,21,18	button fill=#5a5229 line=#ffffff px=1.5	Buy
+menu/idi128__idi128	text	33,4,21,18	button fill=#5a5229 line=#ffffff px=1.5	Buy
 menu/idi129__idi129	clear	28,5,26,16	#ffb5f7
-menu/idi129__idi129	text	32,4,21,18	button fill=#5a5229 line=#ffffff px=1.5	Sell
+menu/idi129__idi129	text	33,4,21,18	button fill=#5a5229 line=#ffffff px=1.5	Sell
 menu/idi130__idi130	clear	18,5,36,16	#ffb5f7
 menu/idi130__idi130	text	18,4,36,18	button fill=#5a5229 line=#ffffff px=1.5	Cancel
 menu/idi135__idi135	clear	28,5,26,16	#a58c94
-menu/idi135__idi135	text	31,4,24,18	button fill=#ffffff line=#736339 px=1.5	Buy
+menu/idi135__idi135	text	33,4,21,18	button fill=#ffffff line=#736339 px=1.5	Buy
 menu/idi136__idi136	clear	24,9,208,15	#ffe7ff
 menu/idi136__idi136	text	22,8,212,17	button size=13 fill=#6b4242	You can't carry any more.
 menu/idi137__idi137	clear	24,9,208,15	#ffe7ff

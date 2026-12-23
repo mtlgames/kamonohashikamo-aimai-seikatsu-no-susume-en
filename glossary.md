@@ -37,7 +37,7 @@ Sticker names for the twins use "Nano" (ななめなのシール -> Slanted Nano
 ## Places
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| コンビニ | convenience store | | the shop for food and seeds; "Store" under its icon in the Travel menu (59 px wide), Convenience Store on its sign | |
+| コンビニ | convenience store | | the shop for food and seeds; "Store" in pictures: under its icon in the Travel menu (59 px wide) and on its sign (D11) | |
 | はたけ | field | | the player's own garden plot, planted with seeds | farm |
 
 ## Items / skills / terms
@@ -309,8 +309,8 @@ Sticker names for the twins use "Nano" (ななめなのシール -> Slanted Nano
 | 「つうしん」 | "Wireless" | | | |
 | 「メモをかく」 | "Write a Memo" | | | |
 | 「つくったメモ」 | "My Memos" | | | |
-| 「もらったメモ」 | "Received Memos" | | | |
+| 「もらったメモ」 | "Received Memos" | | "Received" under its icon in the memo menu (59 px wide) | |
 
-Buttons drawn as pictures (not checked by the tool): ゲーム = Games; おやつさがし = Snack Search; かう = Buy; うる = Sell; つくる = Make; やめる = Cancel / Quit; けってい = OK / Confirm / Done; もどる = Back; タイトルにもどる = Back to Title; あそぶ = Play; コピーする = Copy File; けす = Delete; とじる = Close; かざり = Decor; しょくざい = Ingredients; そのた = Other; かべ = Wall; ゆか = Floor; どうぐ = Tools; くさのたね = Plant Seeds; きのたね = Tree Seeds; かる = Cut; はじめる = Start; もういちど = Play Again; ゲームにもどる = Back to Game; やりなおし = Start Over; かんたん / ふつう / むずかしい = Easy / Normal / Hard; メモをみる = View Memo; メモをなおす = Edit Memo; メモをけす = Delete Memo; メモをほぞん = Save Memo.
+Buttons drawn as pictures (not checked by the tool): ゲーム = Games; おやつさがし = Snack Search; かう = Buy; うる = Sell; つくる = Make; やめる = Cancel / Quit; けってい = OK / Confirm / Done; もどる = Back; タイトルにもどる = Back to Title; あそぶ = Play; コピーする = Copy File; けす = Delete; とじる = Close; かざり = Decor; しょくざい = Ingredients; そのた = Other; かべ = Wall; ゆか = Floor; どうぐ = Tools; くさのたね = Plant Seeds; きのたね = Tree Seeds; かる = Cut; はじめる = Start; もういちど = Play Again; ゲームにもどる = Continue (the hand cursor covers the first letter of anything longer); やりなおし = Start Over; かんたん / ふつう / むずかしい = Easy / Normal / Hard; メモをみる = View Memo; メモをなおす = Edit Memo; メモをけす = Delete Memo; メモをほぞん = Save Memo.
 
 ## Decisions from earlier batches

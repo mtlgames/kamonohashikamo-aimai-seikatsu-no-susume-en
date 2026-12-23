@@ -5,7 +5,8 @@
 Reads  work/qa/tour_raw, work/qa/tour_jp_raw   <scene>.png of the English build and of the original (tour.py)
        work/qa/gfxcover.tsv                    where each redrawn texture shows (gfxcover.py map)
        work/qa/strview                         one shot per string (strview.py)
-       work/qa/stress/<case>/*.png             stress saves (tools/debug/stress.py)
+       work/qa/stress, stress_jp/<case>/*.png  stress saves (stress.py), on the build and (sav cases) on the original;
+                                               its painted sav_full shots go to work/qa/paint_sav for gfxcover.py map
 Writes work/qa/tour/{scene,gfx,text,stress}/*.png and the original's twins in work/qa/tour_jp. Sheets of older rounds go.
 """
 import re
@@ -62,7 +63,8 @@ def pictures(per=6):
         x0, y0, x1, y1 = map(int, box.split(","))
         x0, y0, x1, y1 = max(0, x0 - 10), max(0, y0 - 10), min(256, x1 + 10), min(384, y1 + 10)
         n = 3 if max(x1 - x0, y1 - y0) <= 130 else 2
-        for dst, src in ((EN, "tour_raw"), (JP, "tour_jp_raw")):
+        saves = scene.startswith("paint_sav/")  # the painted build's stress shots
+        for dst, src in ((EN, "stress/sav_full" if saves else "tour_raw"), (JP, "stress_jp/sav_full" if saves else "tour_jp_raw")):
             shot = Image.open(QA / src / (scene.split("/")[1] + ".png")).convert("RGB")
             tiles[dst].append((f"{tid} [{scene.split('/')[1]}]", zoom(shot.crop((x0, y0, x1, y1)), n)))
     for dst, ts in tiles.items():
@@ -90,10 +92,11 @@ def strings():
 
 
 def stress():
-    for p in sorted((QA / "stress").glob("*/*.png")):
-        if not re.fullmatch(r"f\d+|final", p.stem):
-            (EN / "stress").mkdir(parents=True, exist_ok=True)
-            shutil.copy(p, EN / f"stress/{p.parent.name}_{p.stem}.png")
+    for src, dst in (("stress", EN), ("stress_jp", JP)):
+        for p in sorted((QA / src).glob("*/*.png")):
+            if not re.fullmatch(r"f\d+|final", p.stem):
+                (dst / "stress").mkdir(parents=True, exist_ok=True)
+                shutil.copy(p, dst / f"stress/{p.parent.name}_{p.stem}.png")
 
 
 def main():

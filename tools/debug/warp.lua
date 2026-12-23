@@ -207,7 +207,8 @@ for name, item in pairs({ lemon = 491, apple = 492, cacao = 493, chili = 494, az
   -- by the field's own menu: the planting scene goes back to the scene it was opened from
   -- (planted left of the sprinkler that stands in the middle, then tapped)
   add("field_" .. name, 13, own({ [item] = 9 }), "60 -;6 t236,16;200 -;6 t232,24;600 -;60 -;6 t236,20;200 -;" .. tab
-    .. "6 t30,50;60 -;" .. drag(30, 50, 60, 130) .. ";150 -;6 t30,20;700 -;6 t46,150;60 -")
+    .. "6 t30,50;60 -;" .. drag(30, 50, 60, 130) .. ";150 -;" .. (item > 498 and "6 t228,52;100 -;" or "")  -- tools: close the list
+    .. "6 t30,20;700 -;6 t" .. (item > 498 and "128,140" or "46,150") .. ";60 -")
 end
 local WRITE = "6 t30,110;250 -"
 add("memo_draw_take", 15, all_items, WRITE .. ";6 t96,112;200 -;6 t215,20;200 -")
@@ -218,6 +219,7 @@ for i, x in ipairs({ 97, 140, 190 }) do
   add("memo_draw_keys" .. i, 15, all_items, WRITE .. ";6 t160,112;200 -;6 t" .. x .. ",42;100 -")
   add("memo_title_keys" .. i, 15, all_items, WRITE .. ";6 t220,112;200 -;6 t" .. x .. ",42;100 -")
 end
+add("memo_draw_vertical", 15, all_items, WRITE .. ";6 t160,112;200 -", { poke = { 0x02068608, 0xBF6C, 0xBF5C, 0x0206860C, 0xBE5C, 0xBE6C } })  -- heading "Vertical" (file, then texture)
 local KEPT = WRITE .. ";6 t156,176;500 -"
 add("memo_mine_delete", 15, all_items, KEPT .. ";6 t160,110;250 -;6 t100,60;250 -;6 t128,130;200 -")
 add("memo_send_list", 15, all_items, KEPT .. ";6 t90,110;250 -;6 t60,110;250 -")

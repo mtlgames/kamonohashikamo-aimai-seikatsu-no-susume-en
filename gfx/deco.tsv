@@ -23,7 +23,7 @@ deco/dmi004__dmi004	clear	0,50,64,14	none
 deco/dmi004__dmi004	text	0,48,59,16	label line=#7b4a18	My Memos
 deco/dmi005__dmi005	letters	0,49,64,15	#7b4a21
 deco/dmi005__dmi005	fill	-	#ffffff	9,46 9.5,48.5 11,49.5 45,49.5 46.5,48.5 47,46
-deco/dmi005__dmi005	text	0,48,59,16	label line=#7b4a18 size=12 min=8	Received Memos
+deco/dmi005__dmi005	text	0,48,59,16	label line=#7b4a18 size=13 min=8	Received
 deco/dmi016__dmi016	clear	0,36,56,28	none
 deco/dmi016__dmi016	text	0,35,56,28	label line=#7b4a18 size=12 gap=11	Choose|Paper
 deco/dmi017__dmi017_00	clear	0,54,64,10	none
@@ -115,17 +115,17 @@ deco/dmi044__dmi044	text	6,1,100,20	button fill=#5a5229 line=#ffffff px=1 size=1
 
 # Sticker tabs: the left cap (x<9) is drawn mirrored on the right, so text stays right of it
 deco/dsi001__dsi001	clear	6,3,26,13	#ffdeff
-deco/dsi001__dsi001	text	9,2,23,14	button fill=#632921 size=11 min=8	Kamo
+deco/dsi001__dsi001	text	10,2,21,14	button fill=#632921 size=10 min=8	Kamo
 deco/dsi002__dsi002	clear	6,3,26,13	#f7ce8c
-deco/dsi002__dsi002	text	9,2,23,14	button fill=#945a42 size=11 min=8	Kamo
+deco/dsi002__dsi002	text	10,2,21,14	button fill=#945a42 size=10 min=8	Kamo
 deco/dsi003__dsi003	clear	6,3,26,13	#ffdeff
-deco/dsi003__dsi003	text	9,2,23,14	button fill=#632921 size=11 min=8	Dasu
+deco/dsi003__dsi003	text	10,2,21,14	button fill=#632921 size=10 min=8	Dasu
 deco/dsi004__dsi004	clear	6,3,26,13	#f7ce8c
-deco/dsi004__dsi004	text	9,2,23,14	button fill=#945a42 size=11 min=8	Dasu
+deco/dsi004__dsi004	text	10,2,21,14	button fill=#945a42 size=10 min=8	Dasu
 deco/dsi005__dsi005	clear	6,3,26,13	#ffdeff
-deco/dsi005__dsi005	text	9,2,23,14	button fill=#632921 size=11 min=8	Kana
+deco/dsi005__dsi005	text	10,2,21,14	button fill=#632921 size=10 min=8	Kana
 deco/dsi006__dsi006	clear	6,3,26,13	#f7ce8c
-deco/dsi006__dsi006	text	9,2,23,14	button fill=#945a42 size=11 min=8	Kana
+deco/dsi006__dsi006	text	10,2,21,14	button fill=#945a42 size=10 min=8	Kana
 deco/dsi007__dsi007	clear	6,3,26,13	#ffdeff
 deco/dsi007__dsi007	text	9,2,23,14	button fill=#632921 size=11 min=8	Na~
 deco/dsi008__dsi008	clear	6,3,26,13	#f7ce8c

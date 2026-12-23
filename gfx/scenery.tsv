@@ -1,5 +1,5 @@
 # New Year cards and scroll, magazine cover, field sign
-icon/kip008__kip008	clear	8,5,16,23	#ffffff
+icon/kip008__kip008	clear	4,5,24,24	#ffffff
 icon/kip008__kip008	text	4,5,24,23	button size=8 min=6 fill=#180000 gap=7	Happy|New|Year
 chara/aml908__aml908	clear	15,32,30,71	#ffffff
 chara/aml908__aml908	clear	31,103,10,9	#ffffff

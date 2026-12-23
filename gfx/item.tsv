@@ -22,17 +22,17 @@ chara/iti004__iti004	clear	11,53,38,2	#ada594
 chara/iti004__iti004	clear	12,55,36,2	#e7dece
 chara/iti004__iti004	text	1,43,62,17	label px=2	Fashion
 chara/iti008__iti008	clear	4,10,54,13	#ffffde
-chara/iti008__iti008	text	3,7,57,18	button	Head
+chara/iti008__iti008	text	6,7,57,18	button	Head
 chara/iti009__iti009	clear	4,10,54,13	#f7ce8c
-chara/iti009__iti009	text	3,7,57,18	button fill=#945a42	Head
+chara/iti009__iti009	text	6,7,57,18	button fill=#945a42	Head
 chara/iti010__iti010	clear	4,10,54,13	#ffffde
-chara/iti010__iti010	text	3,7,57,18	button	Face
+chara/iti010__iti010	text	6,7,57,18	button	Face
 chara/iti011__iti011	clear	4,10,54,13	#f7ce8c
-chara/iti011__iti011	text	3,7,57,18	button fill=#945a42	Face
+chara/iti011__iti011	text	6,7,57,18	button fill=#945a42	Face
 chara/iti012__iti012	clear	4,10,54,13	#ffffde
-chara/iti012__iti012	text	3,7,57,18	button	Body
+chara/iti012__iti012	text	6,7,57,18	button	Body
 chara/iti013__iti013	clear	4,10,54,13	#f7ce8c
-chara/iti013__iti013	text	3,7,57,18	button fill=#945a42	Body
+chara/iti013__iti013	text	6,7,57,18	button fill=#945a42	Body
 chara/iti014__iti014	clear	10,3,44,13	#ffffde
 chara/iti014__iti014	text	8,1,48,16	button	Feet
 chara/iti015__iti015	clear	10,3,44,12	#f7ce8c
@@ -67,10 +67,10 @@ chara/iti206__iti206	clear	50,5,14,13	#f7ce8c
 chara/iti206__iti206	text	2,2,46,17	button size=11 fill=#945a42	Curtains
 chara/iti207__iti207	clear	4,5,20,15	#ffe7ff
 chara/iti207__iti207	clear	28,5,4,15	#ffe7ff
-chara/iti207__iti207	text	2,2,24,17	button size=12	Door
+chara/iti207__iti207	text	2,2,24,17	button size=11	Door
 chara/iti208__iti208	clear	4,5,20,13	#f7ce8c
 chara/iti208__iti208	clear	28,5,4,13	#f7ce8c
-chara/iti208__iti208	text	2,2,24,17	button size=12 fill=#945a42	Door
+chara/iti208__iti208	text	2,2,24,17	button size=11 fill=#945a42	Door
 chara/iti209__iti209	clear	4,5,42,15	#ffe7ff
 chara/iti209__iti209	clear	26,3,8,2	#ffe7ff
 chara/iti209__iti209	clear	50,5,14,15	#ffe7ff
@@ -80,14 +80,14 @@ chara/iti210__iti210	clear	50,5,14,13	#f7ce8c
 chara/iti210__iti210	text	2,2,46,17	button size=12 fill=#945a42	Posters
 chara/iti211__iti211	clear	4,5,31,15	#ffe7ff
 chara/iti211__iti211	clear	38,5,26,15	#ffe7ff
-chara/iti211__iti211	text	2,2,35,17	button size=12	Decor
+chara/iti211__iti211	text	2,2,35,17	button size=11	Decor
 chara/iti212__iti212	clear	4,5,31,13	#f7ce8c
 chara/iti212__iti212	clear	38,5,26,13	#f7ce8c
-chara/iti212__iti212	text	2,2,35,17	button size=12 fill=#945a42	Decor
+chara/iti212__iti212	text	2,2,35,17	button size=11 fill=#945a42	Decor
 chara/iti213__iti213	clear	4,5,22,15	#ffe7ff
-chara/iti213__iti213	text	2,2,25,17	button size=11	Furn.
+chara/iti213__iti213	text	2,2,25,17	button size=10	Furn.
 chara/iti214__iti214	clear	4,5,22,13	#f7ce8c
-chara/iti214__iti214	text	2,2,25,17	button size=11 fill=#945a42	Furn.
+chara/iti214__iti214	text	2,2,25,17	button size=10 fill=#945a42	Furn.
 # Room-arranging icons
 # The five room buttons: the art ends behind the label; it and its white border are drawn down to the English
 chara/iti219__iti219	clear	0,31,44,12	none

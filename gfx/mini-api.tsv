@@ -570,7 +570,7 @@ mini/api005__api005	clear	75,17,1,1	#ffd6f7
 mini/api005__api005	clear	76,17,1,1	#ffffff
 mini/api005__api005	clear	77,17,1,1	#fff7ff
 mini/api005__api005	clear	78,17,1,1	#ce6b94
-mini/api005__api005	text	18,2,62,17	label size=11 min=8 fill=#ffffff px=2.5 line=#e76373 align=left	Time Left
+mini/api005__api005	text	18,2,62,17	label size=12 weight=500 min=8 fill=#ffffff px=2.5 line=#e76373 align=left	Time Left
 mini/api005__api005	clear	48,22,28,16	#ffceef
 mini/api005__api005	fill	-	#ffffff	41.9,17.5 44,17.9 45.9,18.3 47.6,18.8 49.1,19.3 50.5,20.0 51.7,20.7 52.7,21.4 53.5,22.3 54.2,23.2 54.6,24.3 54.9,25.4 55,27.0 54.9,28.6 54.6,29.7 54.2,30.8 53.5,31.7 52.7,32.6 51.7,33.3 50.5,34.0 49.1,34.7 47.6,35.2 45.9,35.7 44,36.1 41.9,36.5
 mini/api005__api005	text	46,22,31,16	label size=12 min=8 fill=#633910 line=#ffffff px=1.5	sec
@@ -798,7 +798,7 @@ mini/api006__api006	clear	75,17,1,1	#ffd6f7
 mini/api006__api006	clear	76,17,1,1	#ffffff
 mini/api006__api006	clear	77,17,1,1	#fff7ff
 mini/api006__api006	clear	78,17,1,1	#ce6b94
-mini/api006__api006	text	18,2,62,17	label size=11 min=8 fill=#ffffff px=2.5 line=#e76373 align=left	Target
+mini/api006__api006	text	18,2,62,17	label size=12 weight=500 min=8 fill=#ffffff px=2.5 line=#e76373 align=left	Target
 mini/api007__api007	clear	19,2,47,1	none
 mini/api007__api007	clear	66,2,1,1	none
 mini/api007__api007	clear	67,2,1,1	none
@@ -1023,4 +1023,4 @@ mini/api007__api007	clear	75,17,1,1	#ffd6f7
 mini/api007__api007	clear	76,17,1,1	#ffffff
 mini/api007__api007	clear	77,17,1,1	#fff7ff
 mini/api007__api007	clear	78,17,1,1	#ce6b94
-mini/api007__api007	text	18,2,62,17	label size=11 min=8 fill=#ffffff px=2.5 line=#e76373 align=left	Points
+mini/api007__api007	text	18,2,62,17	label size=12 weight=500 min=8 fill=#ffffff px=2.5 line=#e76373 align=left	Points

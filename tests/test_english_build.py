@@ -88,6 +88,7 @@ def test_code_changed_only_in_strings_their_pointers_and_patches(dump, english):
         allow("arm9", arm9.ramAddress + arm9.codeSettingsOffs + field, 4)
     for sec, addr, *_ in patches.CODE:
         allow(sec, addr, 4)
+    allow("arm9", patches.KEYS_AT, 4 * len(patches.KEYS))
     moved = 0
     for sec, addr, enc, raw, refs in extract.code_strings([(n, *old[n]) for n in sorted(old)]):
         base, d = old[sec]

@@ -7,13 +7,13 @@ chara/ami000__ami000_02	clear	110,0,18,36	none
 chara/ami000__ami000_02	fill	-	#a5e7ff	104,36 117,36 120,38 120,42 104,42
 chara/ami000__ami000_02	pen	-	#ffffff 2.6	104,34.8 117,34.8 120.6,36.2 122.2,40
 chara/ami012_000__ami012_000	clear	4,25,24,7	none
-chara/ami012_000__ami012_000	text	0,20,32,12	label size=11 min=8 px=1.5 line=#5a3108	Zoom
+chara/ami012_000__ami012_000	text	0,20,32,12	label size=11 min=8 px=1.5 line=#845a39	Zoom
 chara/ami012_001__ami012_001	clear	4,25,24,7	none
-chara/ami012_001__ami012_001	text	0,20,32,12	label size=11 min=8 px=1.5 line=#5a3108	Zoom
+chara/ami012_001__ami012_001	text	0,20,32,12	label size=11 min=8 px=1.5 line=#845a39	Zoom
 chara/ami012_002__ami012_002	clear	4,25,24,7	none
-chara/ami012_002__ami012_002	text	0,20,32,12	label size=11 min=8 px=1.5 line=#5a3108	Zoom
+chara/ami012_002__ami012_002	text	0,20,32,12	label size=11 min=8 px=1.5 line=#845a39	Zoom
 chara/ami013__ami013	clear	1,24,30,8	none
-chara/ami013__ami013	text	0,20,32,12	label size=11 min=8 px=1.5 line=#5a3108	Menu
+chara/ami013__ami013	text	0,20,32,12	label size=11 min=8 px=1.5 line=#7b5a39	Menu
 chara/ami014__ami014	clear	3,32,36,11	none
 chara/ami014__ami014	text	0,28,40,15	label size=12 min=8 line=#5a3108	System
 chara/ami015__ami015	clear	3,30,36,13	none
@@ -28,7 +28,7 @@ chara/ami016__ami016	text	0,28,42,15	label size=13 min=8 line=#5a3108	Cook
 chara/ami017__ami017	clear	6,33,31,10	none
 chara/ami017__ami017	text	0,28,44,15	label size=12 min=8 line=#5a3108	Games
 chara/ami018__ami018	clear	1,32,29,11	none
-chara/ami018__ami018	text	0,28,36,15	label size=12 min=8 line=#5a3108	Travel
+chara/ami018__ami018	text	0,28,33,15	label size=11 min=8 line=#5a3108	Travel
 chara/ami019__ami019	clear	3,31,37,12	none
 chara/ami019__ami019	text	0,28,44,15	label size=12 min=8 line=#5a3108	Items
 chara/ami024__ami024	clear	6,4,33,13	#ffffff

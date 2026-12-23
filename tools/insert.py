@@ -89,6 +89,12 @@ def latin(data):
             for x, p in enumerate(row):
                 cell.putpixel((x, y), " .+#".index(p) * 85)
         cells[ord(char)] = cells[ord(char) + 0xFEE0] = cell
+    for char in "TUVWX":  # as low as small letters in the dump ("use" for "Use"): pulled up to the other capitals' height
+        glyph = f.glyph(f.map[ord(char)])
+        left, top, right, bottom = glyph.getbbox()
+        cell = Image.new("L", comma.size)
+        cell.paste(glyph.crop((left, top, right, bottom)).resize((right - left, 11), Image.NEAREST), (left, 2))
+        cells[ord(char)] = cells[ord(char) + 0xFEE0] = cell
     for code in range(0x21, 0x7F):
         cell = cells.get(code) or f.glyph(f.map[code])
         slim = Image.new("L", cell.size)

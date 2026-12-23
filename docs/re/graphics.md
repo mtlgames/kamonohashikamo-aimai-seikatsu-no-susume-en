@@ -35,4 +35,8 @@ match their textures. Not covered: drawing the game might do outside texture fil
 | scenery | text on objects: `賀正` scroll, the はたけ sign, the magazine poster キャラぱふぇ, a wall menu |
 | placeholder | leftover development pictures (`tyi003`, `api003`, `omi003`); translate only if a tour shows them |
 
+Never named by ARM9 or an overlay (the names are plain strings, only `%s` paths are built from them), so never shown, drawn in
+English all the same: `tyi003`, `idi132`, `moi009`, `moi010`, `mhi016`, `mhi017`, `iti014`, `iti015`, `api003`. Every other row was seen
+in the running game: `tools/debug/gfxcover.py` paints each texture in its own colour and names the scene it shows in.
+
 Already in English: `ABC` tabs, `KAMO`/`DASU` name plates, `AM`/`PM`, `OK`, `TANE` seed packets, company logos.

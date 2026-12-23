@@ -2,6 +2,7 @@
 frame's model. Every write checks the word it replaces.
 """
 import struct
+import zlib
 
 TEXT_X, TEXT_Y, TEXT_W = 23, 211, 210  # the talk window: 30, 215, 196 in the dump; four lines fit now
 GROW = 24                              # the choice frame gets this much wider, in pixels: from 102 to 126
@@ -37,6 +38,59 @@ CODE = [  # section, address, word in the dump, new word
     ("ov009", 0x0214BE78, MOV_R0 | 0x20, MOV_R0)]
 
 
+# The keyboard draws each key's character at the key's left edge and leaves the centring to the left bearing in the font's
+# width table; insert.latin() takes that away. This is the same loop (canvas and arguments as before), with the width asked
+# from the font (its method at +0x10) and half of what the advance lacks to 14 added to x: nothing for kana. The original has
+# 51 words here, so it fits in place.
+KEYS_AT = 0x0205E62C
+KEYS = [
+    0xE59D0008,  # ldr r0, [sp, #8]      the keyboard
+    0xE0866005,  # add r6, r6, r5        canvas
+    0xE1D010B4,  # ldrh r1, [r0, #4]
+    0xE59020E0,  # ldr r2, [r0, #0xe0]   page
+    0xE59F70C0,  # ldr r7, =020688DE     5 rows of 12 characters per page
+    0xE3110020,  # tst r1, #0x20         upright signs
+    0x12877E1E,  # addne r7, r7, #0x1e0
+    0xE3A01078,  # mov r1, #0x78
+    0xE0277192,  # mla r7, r2, r1, r7
+    0xE59F40B0,  # ldr r4, =02093908
+    0xE5944000,  # ldr r4, [r4]          font
+    0xE3A09035,  # mov sb, #0x35         y
+    0xE3A0800B,  # row: mov r8, #0xb     x
+    0xE0D7A0B2,  # key: ldrh sl, [r7], #2
+    0xE35A0000,  # cmp sl, #0
+    0x0A000013,  # beq next
+    0xE1A00004,  # mov r0, r4
+    0xE28D100C,  # add r1, sp, #0xc
+    0xE1A0200A,  # mov r2, sl
+    0xE594C000,  # ldr ip, [r4]
+    0xE59CC010,  # ldr ip, [ip, #0x10]
+    0xE12FFF3C,  # blx ip                [sp, #0xc] = the glyph's widths: left, ink, advance
+    0xE59D000C,  # ldr r0, [sp, #0xc]
+    0xE1D000D2,  # ldrsb r0, [r0, #2]
+    0xE260000E,  # rsb r0, r0, #0xe
+    0xE08800C0,  # add r0, r8, r0, asr #1
+    0xE1CD01B8,  # strh r0, [sp, #0x18]
+    0xE1CD91BA,  # strh sb, [sp, #0x1a]
+    0xE3A00000,  # mov r0, #0
+    0xE28D1018,  # add r1, sp, #0x18
+    0xE88D0003,  # stm sp, {r0, r1}
+    0xE1A00006,  # mov r0, r6
+    0xE1A0100A,  # mov r1, sl
+    0xE1A02004,  # mov r2, r4
+    0xE3A03001,  # mov r3, #1
+    0xEBFF5D6E,  # bl 02035C78           draw
+    0xE2888014,  # next: add r8, r8, #0x14
+    0xE35800FB,  # cmp r8, #0xfb
+    0xBAFFFFE5,  # blt key
+    0xE2899012,  # add sb, sb, #0x12
+    0xE359008F,  # cmp sb, #0x8f
+    0xBAFFFFE1,  # blt row
+    0xEA000007,  # b 0205E6F8
+]
+KEYS_OLD = 0xC7AC1AFD  # crc32 of the words replaced
+
+
 def code(arm9, overlays):
     for sec, addr, old, new in CODE:
         part = arm9.sections[0] if sec == "arm9" else overlays[int(sec[2:])]
@@ -44,6 +98,11 @@ def code(arm9, overlays):
         if struct.unpack_from("<I", part.data, o)[0] != old:
             raise ValueError(f"{sec}:{addr:08X} does not hold {old:08X}: another dump, or patched twice")
         struct.pack_into("<I", part.data, o, new)
+    main = arm9.sections[0]
+    o, new = KEYS_AT - main.ramAddress, struct.pack(f"<{len(KEYS)}I", *KEYS)
+    if zlib.crc32(main.data[o:o + len(new)]) != KEYS_OLD:
+        raise ValueError(f"arm9:{KEYS_AT:08X} does not hold the key loop: another dump, or patched twice")
+    main.data[o:o + len(new)] = new
 
 
 def choice_frame(data):
