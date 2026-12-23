@@ -2,14 +2,14 @@
 
     python -X utf8 tools/debug/strview.py ROM --out work/qa/strview [--ids REGEX] [--jobs 3] [--per 900] [--list]
 
-ids   GAVA_opening:021B        script string: file, u16 offset of the text in that file
+ids   GAVA_opening:021B        script string: file, u16 offset of the text in that file in the ORIGINAL ROM
       item:0178                item name + description (record number in the item table), in the sell dialog
-      ov006:02150DA0           overlay or ARM9 string: section and address in the ORIGINAL ROM (work/codestr.tsv);
+      ov006:02150DA0           overlay or ARM9 string: section and address in the ORIGINAL ROM, the id in script/;
                                the built text is found through its pointer
 Texts and script offsets come from ROM, so it works on the original and on every build. Each run directory gets a shot
 per string (<id>.png, ':' as '_') and a log.txt with "TEXT <address> <id>" lines; OUT/strings.tsv is the id/address
 table textcover.py wants (script strings have made-up addresses: (0x100 + file number) << 16 | offset).
-Exit 1 when any string asked for was not shown. Needs work/codestr.tsv (tools/unpack.py, then tools/codestr.py).
+Exit 1 when any string asked for was not shown.
 """
 import argparse
 import re
@@ -22,6 +22,8 @@ import ndspy.rom
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.append(str(ROOT / "tools"))
+import codestr  # noqa: E402
+import extract  # noqa: E402
 from gava import Gava  # noqa: E402
 from skill import SCRIPTS  # noqa: E402
 sys.path.append(str(SCRIPTS))
@@ -29,8 +31,6 @@ from scene_states import emu_run  # noqa: E402
 
 ITEM_TABLE, ITEM_SIZE, ITEMS = 0x02087660, 24, 511
 SHOP_ITEM = 178  # the first item of the sell shop's first list: the record the viewer rewrites
-NOT_TEXT = {("ov005", "utf16")}  # the passwords
-KEYBOARD = range(0x02068000, 0x0206A000)
 # section -> (scene of warp.lua, text window number). The notices of ov000, ov023 and ov024 use the same balloon routine
 # (0x0205F2DC) as the snack search, whose balloon is up as the game starts.
 BOXES = {
@@ -42,6 +42,9 @@ BOXES = {
     "ov004": ("system_save", 16),
     "ov005": ("password", 17),
     "ov006": ("cook", 17),
+    "ov008": ("shop_sell_list", 18),  # prices and counts: right-aligned plates
+    "ov009": ("shop_sell_list", 18),
+    "ov013": ("cook_recipes", 18),
     "ov014": ("dressup_list", 17),
     "ov021": ("game_oyatsu_play", 17),
     "ov023": ("game_oyatsu_play", 17),
@@ -61,11 +64,17 @@ def units(text):
     return list(memoryview(text.encode("utf-16le")).cast("H"))
 
 
+def dump():
+    return ndspy.rom.NintendoDSRom(next((ROOT / "rom").glob("*.nds")).read_bytes())
+
+
 def script_jobs(rom):
     """One entry per file: its name and its message/choice ops with every jump set to 0."""
-    folder = rom.filenames["script"]
+    folder, orig = rom.filenames["script"], dump()
     for n, name in enumerate(sorted(folder.files, key=str.lower)):
         g = Gava(rom.files[folder.firstID + folder.files.index(name)])
+        # a build lays the text out again in the same order: ids keep the dump's offsets, as in script/
+        was = dict(zip(g.strings, Gava(orig.getFileByName(f"script/{name}")).strings, strict=True))
         stem, ops, seen = name.rsplit(".", 1)[0], [], set()
         for _, op, args in g.ops():
             loop = len(args) + 1  # word offset of a jump to itself placed after the op
@@ -80,7 +89,7 @@ def script_jobs(rom):
             if not new:
                 continue
             seen.update(new)
-            ops.append({"ids": [f"{stem}:{o:04X}" for o in new], "addrs": [(0x100 + n) << 16 | o for o in new],
+            ops.append({"ids": [f"{stem}:{was[o]:04X}" for o in new], "addrs": [(0x100 + n) << 16 | o for o in new],
                         "texts": [units(g.strings[o]) + [0] for o in new], "words": words, "loop": loop, "choice": op >= 0x57})
         if ops:
             yield stem, ops
@@ -127,17 +136,13 @@ def sample(text):
 
 
 def code_jobs(code):
-    for line in (ROOT / "work" / "codestr.tsv").read_text(encoding="utf-8").splitlines()[1:]:
-        sec, ram, enc, _, refs, _ = line.split("\t")
-        first, addr = refs.split(",")[0], int(ram, 16)
-        if (sec, enc) in NOT_TEXT or addr in KEYBOARD:
-            continue
-        rsec, site = first.split(":")
+    for sec, addr, enc, _, refs in extract.code_strings(list(codestr.sections(dump()))):
+        rsec, site = refs[0].split(":")
         site = int(site, 16)
         if rsec == "arm9" and ITEM_TABLE <= site < ITEM_TABLE + ITEM_SIZE * ITEMS:
             continue  # shown as item:
         now = code.word(rsec, site)
-        yield sec, {"ids": [f"{sec}:{ram}"], "addrs": [now], "units": units(sample(code.text(sec, now, enc)))}
+        yield sec, {"ids": [f"{sec}:{addr:08X}"], "addrs": [now], "units": units(sample(code.text(sec, now, enc)))}
 
 
 def chunks(jobs, per):

@@ -37,8 +37,8 @@ Operands that are string offsets (all others are numbers or code offsets):
 | 58 | number 0-4, {string, jump} x2-5 | multiple choice |
 | 02 | string | run another script file (**not text**) |
 
-The number that opens a choice is **not** the option count (its meaning is unknown): count the pairs from the
-instruction length. `Gava.save()` lays the text out again after an edit and moves every operand above and every label name.
+The number that opens a choice is the speaker who asks (same numbers as op 49 below: `aitu_das` always 1, `aitu_no` 4), **not**
+the option count: count the pairs from the instruction length. `Gava.save()` lays the text out again after an edit and moves every operand above and every label name.
 
 Ops 31, 4B, 52, 5D, 72, 7C have operands that are always 0, which looks like a string offset but is a number.
 

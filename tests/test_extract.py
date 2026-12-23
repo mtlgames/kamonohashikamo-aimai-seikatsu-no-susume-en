@@ -67,7 +67,7 @@ def test_gava_files_come_back_from_the_text(rom, script):
 def test_code_strings_come_back_from_the_text(rom, script):
     secs = list(codestr.sections(rom))
     ids, seen = extract.item_ids(secs[0][2]), set()
-    for sec, addr, enc, raw in extract.code_strings(secs):
+    for sec, addr, enc, raw, _ in extract.code_strings(secs):
         key = ids.get(addr) if sec == "arm9" else None
         key = key or f"{sec}:{addr:08X}"
         assert extract.encode(script[key], enc) == raw, key

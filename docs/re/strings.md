@@ -47,8 +47,8 @@ Script text (47,000 characters) is in `script.md`; text drawn as graphics in `gr
 - 25 overlays, all compressed, all loaded at 0x02148840, so one at a time. Largest: overlay 1, ending 0x0215FE60 with
   its BSS.
 - **ROM**: 0x02170920 to 0x04000000 is 0xFF padding (30 MB): files, ARM9 and overlays can grow.
-- **RAM for longer ARM9 strings** (guess, to prove in phase 5): the main arena starts at the literal at 0x02009984
-  (0x0215FE60) and runs to 0x023E0000. Add an autoload block at 0x0215FE60 and raise the literal. Overlay strings can
+- **RAM for longer strings** (verified: the marker build keeps 0xA060 bytes there through all 108 scenes): the main arena starts at the literal at 0x02009984
+  (0x0215FE60) and runs to 0x023E0000. `tools/insert.py` adds an autoload block at 0x0215FE60 and raises the literal. Overlay strings could
   grow in place at the end of their overlay while its end stays below 0x0215FE60.
 
 ## Overlay roles (from the graphics each one names)

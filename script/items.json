@@ -5119,7 +5119,7 @@
  },
  {
   "id": "item:0427.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "メロンパン",
   "en": ""
  },
@@ -5131,7 +5131,7 @@
  },
  {
   "id": "item:0428.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "げきからメロンパン",
   "en": ""
  },
@@ -5143,7 +5143,7 @@
  },
  {
   "id": "item:0429.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "チョコメロンパン",
   "en": ""
  },
@@ -5155,7 +5155,7 @@
  },
  {
   "id": "item:0430.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "りんごメロンパン",
   "en": ""
  },
@@ -5167,7 +5167,7 @@
  },
  {
   "id": "item:0431.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "でんせつメロンパン",
   "en": ""
  },
@@ -5179,7 +5179,7 @@
  },
  {
   "id": "item:0432.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "おむすび",
   "en": ""
  },
@@ -5191,7 +5191,7 @@
  },
  {
   "id": "item:0433.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "いちごドーナツ",
   "en": ""
  },
@@ -5203,7 +5203,7 @@
  },
  {
   "id": "item:0434.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "チョコドーナツ",
   "en": ""
  },
@@ -5215,7 +5215,7 @@
  },
  {
   "id": "item:0435.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "メロンドーナツ",
   "en": ""
  },
@@ -5227,7 +5227,7 @@
  },
  {
   "id": "item:0436.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "いちごロール",
   "en": ""
  },
@@ -5239,7 +5239,7 @@
  },
  {
   "id": "item:0437.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "チョコロール",
   "en": ""
  },
@@ -5251,7 +5251,7 @@
  },
  {
   "id": "item:0438.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "まっちゃロール",
   "en": ""
  },
@@ -5263,7 +5263,7 @@
  },
  {
   "id": "item:0439.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "アップルパイ",
   "en": ""
  },
@@ -5275,7 +5275,7 @@
  },
  {
   "id": "item:0440.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "チョコパイ",
   "en": ""
  },
@@ -5287,7 +5287,7 @@
  },
  {
   "id": "item:0441.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "とうがらしのパイ",
   "en": ""
  },
@@ -5299,7 +5299,7 @@
  },
  {
   "id": "item:0442.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "ピザ",
   "en": ""
  },
@@ -5311,7 +5311,7 @@
  },
  {
   "id": "item:0443.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "たいやき",
   "en": ""
  },
@@ -5323,7 +5323,7 @@
  },
  {
   "id": "item:0444.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "チョコたいやき",
   "en": ""
  },
@@ -5335,7 +5335,7 @@
  },
  {
   "id": "item:0445.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "おだんご",
   "en": ""
  },
@@ -5347,7 +5347,7 @@
  },
  {
   "id": "item:0446.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "たまごずし",
   "en": ""
  },
@@ -5359,7 +5359,7 @@
  },
  {
   "id": "item:0447.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "まぐろのおすし",
   "en": ""
  },
@@ -5371,7 +5371,7 @@
  },
  {
   "id": "item:0448.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "サーモンのおすし",
   "en": ""
  },
@@ -5383,7 +5383,7 @@
  },
  {
   "id": "item:0449.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "いくらのおすし",
   "en": ""
  },
@@ -5395,7 +5395,7 @@
  },
  {
   "id": "item:0450.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "ホットケーキ",
   "en": ""
  },
@@ -5407,7 +5407,7 @@
  },
  {
   "id": "item:0451.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "どらやき",
   "en": ""
  },
@@ -5419,7 +5419,7 @@
  },
  {
   "id": "item:0452.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "トースト",
   "en": ""
  },
@@ -5431,7 +5431,7 @@
  },
  {
   "id": "item:0453.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "チョコ",
   "en": ""
  },
@@ -5443,7 +5443,7 @@
  },
  {
   "id": "item:0454.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "ホワイトチョコ",
   "en": ""
  },
@@ -5455,7 +5455,7 @@
  },
  {
   "id": "item:0455.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "チーズケーキ",
   "en": ""
  },
@@ -5467,7 +5467,7 @@
  },
  {
   "id": "item:0456.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "レアチーズケーキ",
   "en": ""
  },
@@ -5479,7 +5479,7 @@
  },
  {
   "id": "item:0457.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "クッキー",
   "en": ""
  },
@@ -5491,7 +5491,7 @@
  },
  {
   "id": "item:0458.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "いちごクッキー",
   "en": ""
  },
@@ -5503,7 +5503,7 @@
  },
  {
   "id": "item:0459.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "チョコクッキー",
   "en": ""
  },
@@ -5515,7 +5515,7 @@
  },
  {
   "id": "item:0460.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "いちごタルト",
   "en": ""
  },
@@ -5527,7 +5527,7 @@
  },
  {
   "id": "item:0461.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "メロンタルト",
   "en": ""
  },
@@ -5539,7 +5539,7 @@
  },
  {
   "id": "item:0462.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "にせメロンパン",
   "en": ""
  },
@@ -5551,7 +5551,7 @@
  },
  {
   "id": "item:0463.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "にせりんごパン",
   "en": ""
  },
@@ -5563,7 +5563,7 @@
  },
  {
   "id": "item:0464.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "にせでんせつパン",
   "en": ""
  },
@@ -5575,7 +5575,7 @@
  },
  {
   "id": "item:0465.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "にせおむすび",
   "en": ""
  },
@@ -5587,7 +5587,7 @@
  },
  {
   "id": "item:0466.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "にせいちごドーナツ",
   "en": ""
  },
@@ -5599,7 +5599,7 @@
  },
  {
   "id": "item:0467.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "にせメロンドーナツ",
   "en": ""
  },
@@ -5611,7 +5611,7 @@
  },
  {
   "id": "item:0468.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "にせいちごロール",
   "en": ""
  },
@@ -5623,7 +5623,7 @@
  },
  {
   "id": "item:0469.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "にせピザ",
   "en": ""
  },
@@ -5635,7 +5635,7 @@
  },
  {
   "id": "item:0470.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "にせだんご",
   "en": ""
  },
@@ -5647,7 +5647,7 @@
  },
  {
   "id": "item:0471.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "にせたまごずし",
   "en": ""
  },
@@ -5659,7 +5659,7 @@
  },
  {
   "id": "item:0472.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "にせまぐろずし",
   "en": ""
  },
@@ -5671,7 +5671,7 @@
  },
  {
   "id": "item:0473.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "にせいくらずし",
   "en": ""
  },
@@ -5683,7 +5683,7 @@
  },
  {
   "id": "item:0474.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "にせどらやき",
   "en": ""
  },
@@ -5695,7 +5695,7 @@
  },
  {
   "id": "item:0475.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "にせホワイトチョコ",
   "en": ""
  },
@@ -5707,7 +5707,7 @@
  },
  {
   "id": "item:0476.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "にせいちごクッキー",
   "en": ""
  },
@@ -5719,7 +5719,7 @@
  },
  {
   "id": "item:0477.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "にせいちごタルト",
   "en": ""
  },
@@ -5731,7 +5731,7 @@
  },
  {
   "id": "item:0478.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "にせメロンタルト",
   "en": ""
  },
@@ -5743,7 +5743,7 @@
  },
  {
   "id": "item:0479.name",
-  "box": "item_name",
+  "box": "snack_name",
   "jp": "びみょうなもの",
   "en": ""
  },

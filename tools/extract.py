@@ -41,6 +41,19 @@ NOT_TEXT = {
              (0x0206C580, 0x0206C640)],  # a table of rising numbers
     "ov005": [(0x02149D2C, 0x02149E6C)],  # the passwords
 }
+# text group (the box a string is drawn in, docs/boxes.tsv) of the strings of a section, and the exceptions by address
+GROUPS = {"arm9": "unused", "ov000": "balloon", "ov001": "memo_dialog", "ov002": "dialog", "ov003": "dialog", "ov004": "dialog",
+          "ov005": "count", "ov006": "balloon", "ov008": "price", "ov009": "price", "ov013": "count", "ov014": "dressup",
+          "ov021": "balloon", "ov023": "crop_name", "ov024": "balloon"}
+GROUP_OF = {
+    ("arm9", 0x0208ABAC): "dialog", ("arm9", 0x0207CF6C): "comm_lost",
+    ("ov001", 0x0215BEB0): "memo_title", ("ov001", 0x0215C5D4): "memo_title", ("ov001", 0x0215C2F0): "memo_label",
+    ("ov002", 0x02150404): "save_slot", ("ov002", 0x02150410): "save_slot", ("ov002", 0x02150420): "save_slot",
+    ("ov005", 0x0214A084): "password_error", ("ov006", 0x02150F08): "count", ("ov006", 0x02150F5C): "count",
+    ("ov009", 0x0214DDCC): "count", ("ov023", 0x0214E198): "balloon", ("ov023", 0x0214E1B8): "balloon",
+    ("ov024", 0x0214E85C): "count", ("ov024", 0x0214E864): "cut_question",
+    **{("ov000", a): "count" for a in range(0x02150C80, 0x02150D29, 0x1C)}}
+SNACKS = range(427, 480)  # items of the room's snack list (table at 0x0207D8E0), a narrower row than any other list
 SKIPPED = re.compile(r"param\.bin|kamo_text\.txt|kamo_viewer\.txt"  # unused: docs/re/strings.md, text-engine.md
                      r"|.*\.NFTR|sound_data\.sdat")  # character maps; audio
 G3D = {b"BMD0", b"BTX0", b"BCA0", b"BTA0", b"BTP0", b"BMA0"}  # models, textures, animations: docs/re/graphics.md
@@ -94,13 +107,13 @@ def script_entries(stem, data):
 
 
 def code_strings(secs):
-    """(section, address, encoding, text) of every string to translate in ARM9 and the overlays."""
+    """(section, address, encoding, text, pointer sites) of every string to translate in ARM9 and the overlays."""
     for sec, addr, enc, _, refs, _, kana in codestr.scan(secs):
         if any(a <= addr < b for a, b in NOT_TEXT.get(sec, ())) or not (refs and kana or (sec, addr) in NO_KANA):
             continue
         d, o = next((d, addr - ram) for name, ram, d in secs if name == sec)
         end = d.index(b"\0", o) if enc == "sjis" else next(e for e in range(o, len(d), 2) if d[e:e + 2] == b"\0\0")
-        yield sec, addr, enc, d[o:end]
+        yield sec, addr, enc, d[o:end], refs
 
 
 def item_ids(arm9):
@@ -134,12 +147,14 @@ def extract(rom):
     secs = list(codestr.sections(rom))
     ids = item_ids(secs[0][2])
     items, system = {}, []
-    for sec, addr, enc, raw in code_strings(secs):
+    for sec, addr, enc, raw, _ in code_strings(secs):
         spans.setdefault(sec, []).append((addr, addr + len(raw)))
         if sec == "arm9" and addr in ids:
-            items[ids[addr]] = entry(ids[addr], "item_" + ids[addr].split(".")[1], decode(raw, enc))
+            key = ids[addr]
+            kind = "snack_name" if key.endswith("name") and int(key[5:9]) in SNACKS else "item_" + key[10:]
+            items[key] = entry(key, kind, decode(raw, enc))
         else:
-            system.append(entry(f"{sec}:{addr:08X}", sec, decode(raw, enc)))
+            system.append(entry(f"{sec}:{addr:08X}", GROUP_OF.get((sec, addr), GROUPS[sec]), decode(raw, enc)))
     if items.keys() != set(ids.values()):
         raise ValueError(f"item texts not found: {sorted(set(ids.values()) - items.keys())}")
     out["items.json"] = [items[k] for k in ids.values()]
@@ -205,7 +220,7 @@ def main(argv):
         if lost:
             sys.exit(f"FAILED: script/{name} would lose the English of {lost}")
         path.parent.mkdir(parents=True, exist_ok=True)
-        merged = [e | {k: v for k, v in kept.get((e["id"], e["jp"]), {}).items() if v} for e in entries]
+        merged = [e | {k: v for k, v in kept.get((e["id"], e["jp"]), {}).items() if v and not e.get(k)} for e in entries]
         path.write_text(json.dumps(merged, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     print("\n".join(bad))
     entries = [e for es in files.values() for e in es]

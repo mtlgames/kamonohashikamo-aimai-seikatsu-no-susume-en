@@ -14,7 +14,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 |---|---|---|
 | `script.md` | GAVA script files: layout, opcodes, control codes, `$NNN` words, event variable | verified; opcode meanings partly guesses |
 | `text-engine.md` | fonts, text windows, draw routines, buffer limits, keyboard | verified in code; VWF and space glyph on screen |
-| `strings.md` | ARM9 and overlay strings, pointers, memory map, free space, overlay roles | verified; free RAM is a guess |
+| `strings.md` | ARM9 and overlay strings, pointers, memory map, free space, overlay roles | verified |
 | `graphics.md`, `graphics.tsv` | archive and texture formats, the graphics-text survey | verified |
 | `debug.md` | what the debug tool uses: RAM addresses, flags, scene ids, how the warp works, save layout | verified |
 

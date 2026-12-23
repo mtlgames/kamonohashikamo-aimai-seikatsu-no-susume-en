@@ -36,11 +36,24 @@ local function shops()  -- a shop opens only while it has unlocked stock: every 
   for id = 0x102F, 0x1035 do flag(id, true) end
   w16(VARS + 2 * 0x29, 1); w16(VARS + 2 * 0x2C, 1)
 end
+local function menus()  -- cooking, move and items in the room's menu
+  all_items()
+  for id = 0x1020, 0x102F do flag(id, true) end
+end
+local function drag(x0, y0, x1, y1)  -- route steps
+  local r = string.format("8 t%d,%d;", x0, y0)
+  for k = 1, 10 do r = r .. string.format("3 t%d,%d;", x0 + (x1 - x0) * k / 10, y0 + (y1 - y0) * k / 10) end
+  return r .. string.format("10 t%d,%d", x1, y1)
+end
+local ITEMS_MENU = "60 -;6 t236,16;100 -;6 t230,18;150 -"
+local SEED = "60 -;6 t236,20;200 -;6 t30,50;60 -"
+local PLANTED = SEED .. ";" .. drag(30, 50, 128, 130) .. ";150 -"
+local CHAIRS = "60 -;6 t236,20;200 -;6 t230,20;100 -"  -- the last tab of the furniture list
 local function recipes() all_items(); for id = 0x125D, 0x1290 do flag(id, true) end end
 
 -- id = scene the warp lands on; ev = event number (id = EVENT); setup = RAM writes before the scene loads;
 -- route = presses after it ("frames buttons;.."); to = scene id at the end when the route leaves id;
--- poke = {address, u16 it holds once loaded, u16 to put there}: a mini-game's goal set to 0, so that any score wins.
+-- poke = {address, u16 it holds once loaded, u16 to put there, ..}: a mini-game's goal set to 0, so that any score wins.
 -- OK below = {{address, byte}, ..}, checked at the end besides the scene id: tells screens of one overlay apart;
 -- an address below 0x02000000 is an offset into the scene's object
 SCENES = {
@@ -66,6 +79,9 @@ SCENES = {
   room = { id = 2 },
   room_menu = { id = 2, setup = all_items, route = "60 -;6 t236,16;200 -" },
   room_zoom = { id = 2, route = "60 -;6 t200,16;200 -" },
+  room_menu_all = { id = 2, setup = menus, route = "60 -;6 t236,16;200 -" },
+  room_items = { id = 2, setup = menus, route = ITEMS_MENU },
+  room_snacks = { id = 2, setup = menus, route = ITEMS_MENU .. ";6 t56,102;150 -" },
   dressup = { id = 3, setup = all_items },
   dressup_list = { id = 3, setup = all_items, route = "60 -;6 t30,130;200 -" },
   dressup_item = { id = 3, setup = all_items, route = "60 -;6 t30,130;200 -;6 t100,80;100 -" },
@@ -77,6 +93,9 @@ SCENES = {
   field_menu = { id = 13, setup = all_items, route = "60 -;6 t236,16;200 -" },
   plant = { id = 14, setup = all_items },
   plant_list = { id = 14, setup = all_items, route = "60 -;6 t236,20;200 -" },
+  plant_item = { id = 14, setup = all_items, route = SEED .. ";60 -" },
+  plant_planted = { id = 14, setup = all_items, route = PLANTED },
+  plant_cut = { id = 14, setup = all_items, route = PLANTED .. ";6 t171,24;100 -" },
   memo = { id = 15, setup = all_items },
   memo_draw = { id = 15, setup = all_items, route = "6 t30,110;250 -" },
   memo_draw_paper = { id = 15, setup = all_items, route = "6 t30,110;250 -;6 t40,112;200 -" },
@@ -93,6 +112,8 @@ SCENES = {
   memo_received = { id = 15, setup = all_items, route = "6 t226,110;250 -" },
   furniture = { id = 16, setup = all_items },
   furniture_list = { id = 16, setup = all_items, route = "60 -;6 t236,20;200 -" },
+  furniture_item = { id = 16, setup = all_items, route = CHAIRS .. ";6 t30,50;100 -" },
+  furniture_placed = { id = 16, setup = all_items, route = CHAIRS .. ";" .. drag(30, 50, 128, 130) .. ";150 -" },
 
   move_menu = { id = 18, setup = shops },
   shop_store = { id = 18, to = 19, setup = shops, route = "60 -;6 t124,78;300 -" },
@@ -120,6 +141,8 @@ SCENES = {
   cook_recipes = { id = 21, setup = recipes, route = "100 -;6 t190,110;200 -" },
   cook_recipe_item = { id = 21, setup = recipes, route = "100 -;6 t190,110;200 -;6 t100,60;200 -" },
   password = { id = 22 },
+  password_ok = { id = 22, poke = { 0x02149D2C, 0x3080, 0x3042, 0x02149D2E, 0x30AD, 0 },  -- the first password becomes one letter
+    route = "6 t16,58;40 -;6 t180,172;200 -" },
   password_wrong = { id = 22, route = "6 t16,58;40 -;6 t180,172;200 -" },
   system = { id = 23 },
   system_save = { id = 23, route = "6 t64,90;150 -" },
@@ -177,11 +200,11 @@ local OK = {
   move_menu = { { 0x208CAC4, 31 } }, shop_nothing_new = { { 0x208CAC4, 33 }, { 0x2148165, 0 } },
   shop_soldout = { { 0x2148165, 1 } },
   shop_store = { { 0x214803D, 8 }, { 0x208CAC4, 35 } }, shop_store_item = { { 0x214F84D, 96 } },
-  shop_furniture = { { 0x208EE54, 0 } }, shop_furniture_list = { { 0x214803D, 16 }, { 0x208CAC4, 36 } },
+  shop_furniture = { { 0x214803D, 16 }, { 0x208CAC4, 35 } }, shop_furniture_list = { { 0x214803D, 16 }, { 0x208CAC4, 36 } },
   shop_furniture_item = { { 0x208CAC4, 37 }, { 0x214803D, 16 } },
   shop_clothes = { { 0x214803D, 64 }, { 0x208CAC4, 35 } },
   shop_clothes_item = { { 0x214803D, 64 }, { 0x208CAC4, 36 } },
-  shop_deco = { { 0x213D3AA, 29 }, { 0x208EE54, 64 } }, shop_deco_list = { { 0x214803D, 128 }, { 0x208CAC4, 36 } },
+  shop_deco = { { 0x214803D, 128 }, { 0x208CAC4, 35 } }, shop_deco_list = { { 0x214803D, 128 }, { 0x208CAC4, 36 } },
   shop_deco_item = { { 0x208CAC4, 37 }, { 0x214803D, 128 } },
   shop_sell = { { 0x208CAC4, 35 } }, shop_sell_list = { { 0x208CAC4, 36 } }, shop_sell_item = { { 0x208CAC4, 37 } },
   cook = { { 0x208CDA4, 29 } }, cook_pick = { { 0x208CAC4, 92 } }, cook_item = { { 0x208CAC4, 94 } },
@@ -304,8 +327,10 @@ L.on_frame(function(n)
     return
   end
   since = since + 1
-  local p = sc.poke
-  if p and current() == sc.id and r16(p[1]) == p[2] then w16(p[1], p[3]) end
+  local p = sc.poke or {}
+  for k = 1, #p, 3 do
+    if current() == sc.id and r16(p[k]) == p[k + 1] then w16(p[k], p[k + 2]) end
+  end
   step[phase]()
   if SCENE_FLAG then
     if SCENE_FLAG ~= MGR + 0x24 or SCENE_VAL ~= (sc.to or sc.id) then

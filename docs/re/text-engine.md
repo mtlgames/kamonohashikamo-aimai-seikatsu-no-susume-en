@@ -42,7 +42,34 @@ Addresses from the decompressed ARM9 (`work/unpacked/arm9.bin`, base 0x02000000)
 No automatic line wrap: the translation supplies `\n`.
 
 Text is drawn into BG tiles on the lower part of the picture; window frames, buttons and icons are textures
-(`graphics.md`). Box sizes per text group are measured in phase 5.
+(`graphics.md`). Box sizes per text group: `docs/boxes.tsv`. y runs over both screens: a y above 192 on a scene whose text
+is on the bottom screen means y - 192 there; memo and top-screen windows use the plain y.
+
+**Where windows are set up** (constants stored to +4..+0xA in the code, read by a scan of all sections; positions as x,y wxh):
+
+| Window | Box |
+|---|---|
+| talk: script opcode 49 at 02029CEC | 30,215 196x56, or 30,311 when the bubble is at the bottom; the loads in overlays 10, 13, 23 set 196x88 |
+| choices: 0205FED8 opens (frame, cursor, arrows), 0205F830 reads stylus and keys | three windows 157,82+18n 98x14; x 15 when the menu is on the left |
+| balloon 0205F2DC (cooking, snack search, notices) | 24,216 208x88 |
+| system dialogs: 02048EB0, overlays 2, 3, 4 | 16,256 224x106 centred |
+| memo dialogs, overlay 1 | 24,56 208x96 centred; title field 78,12 154x20 |
+| shops, overlays 8 and 9 | list rows 166 wide with name, price and (selling) the count on the name's line; card: name 32,16 196x16 centred, description 30,136 196x32, prices 63,236/280/324 166x32 right |
+| furniture (0), planting (24), password (5) cards | name 30,12 (password 30,208) 196x16 with the count right-aligned on the same line, description 30,136 196x32 centred |
+| snack list in the room, overlay 13 | four rows 72,50+30n 168x14, count right-aligned on the same line |
+| cutting question, overlay 24 | 24,204 232x28 |
+| recipe card, overlay 6 | 48,34 197x49: name, then the description |
+| link error, 0203A2B8 | 16,224 224x96 centred, on a full-width red band; only when 0x027FFC40 is 2 (download-play boot) |
+
+## Patches (`tools/patches.py`, every English build)
+
+- **Talk window 23,211 210 wide** instead of 30,215 196: four lines fit the bubble, the game's own text has three at most.
+- **Choice frame 24 pixels wider** (`chara/hai011.bin`: a nine-slice model, vertices moved in its display lists; a vertex x
+  can't pass 8.0 = 64 pixels), its middle moved from 71 to 59 pixels off the screen's centre, text and stylus area to match.
+- **Three options in an event**: overlay 10 takes the tall choice frame only above three options (`cmp r0, #3` at 021493E4,
+  then `movgt`), so a third one was drawn below the frame. Now from three, as the room (13) and field (23) do.
+- **Font**: Latin letters, ASCII and full-width, advance by their ink + 1; U+0020 added, 5 wide; `'` and `"` redrawn from the
+  comma. `#` (U+0023) is a weight in this font and accented letters are blank: don't use them (`boxcheck.py` refuses blanks).
 
 ## Keyboard
 
