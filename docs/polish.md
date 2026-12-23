@@ -31,3 +31,20 @@ the changed chapters again. The checks of phases 7 and 9 want every line ticked.
 - [x] item:0052.desc - "Great for the MC at a party or wedding"
 - [x] GAVA_aitu_no:05BE - "Scared of $303? No way... ............"
 - [x] GAVA_aitu_no:1A8E - "Melon Bread Dance"
+
+## Review of phase 7 and second review of phase 6 (done in phase 7)
+- [x] mini/mgi003 to mgi010 (`gfx/mini-menu.tsv`) - pieces of the Japanese under the icons - labels cleared by outline colour (`letters`), the art under them drawn again
+- [x] mini/mgi013 to mgi018, api001, hoi001, mei001, pzi001 - torn art behind the game titles - copied from the same drawing in the sister banner (`clear ... from X,Y ID`), the rest drawn again
+- [x] mini/mgi019 to mgi023, menu/pai004, syi001, syi002, tyi014 to tyi023, idi108, idi138 to idi153, cook/coi001, coi002, saien/ami018, sai033, sai035 - holes, flat cuts and smears - only the letters cleared, the art drawn again
+- [x] mini/odi005, mei003, toi003, api005, hoi006, osi004, mhi029, mhi031, mhi035 - counter shapes cut flat on the right - drawn whole
+- [x] menu/idi003, idi004, idi006 to idi008 (`gfx/move.tsv`) - grey smears of the `mix` clear - letters cleared, border and art drawn again
+- [x] mini/hoi013 - "times" after a count that may be 1 - "done", right for every number
+- [x] mini/hoi016 and 12 others with a wide outline - see-through dot in "o" and "e" - `tools/gfx.py` fills the whole outline
+- [x] GAVA_aitu_kamo:0650, 065B - "Momomo!?" where the Japanese has only a question mark - "Mo......... Momomo?", "...Momo?"
+- [x] ov002:02150420 - empty English - waived: a date format of numbers only ("%02d/%02d/%02d"), the game keeps its own
+- [x] menu/idi154 to idi159 - sticker tabs cut in a straight line above the label - body, feet and white border drawn down to the label
+- [x] mini/api001__api001_00 - flat patch on the pie - lattice drawn on
+- [x] mini/hoi006 - "times" lies over the right end of the number oval - waived: the target is a two-digit number; look at it in play in phase 8
+- [x] menu/idi003, idi004, idi008, idi100, idi104, idi139, idi140, idi152, tyi021, syi001, syi002, pai004, mini/hoi001, mgi003, mgi009, mgi013, mgi015, mgi021, mgi023, mhi014_02, mhi029, mhi031, mhi035, osi004, pzi001_00, saien/sai030, sai032, sai035, sai036 - single rough pixels in the redrawn art or 1 to 4 px of spacing - waived: the review agent saw them only enlarged
+- [x] mini/hoi005, api005, mei003, odi005, toi003, pzi015 - white dot between the star and the label - waived: it is the panel's own white frame
+- [x] `tests/test_english_build.py` skipped the script files - it compares every script's instructions, labels and strings now

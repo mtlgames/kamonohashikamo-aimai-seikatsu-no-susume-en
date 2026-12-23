@@ -12,7 +12,10 @@ A group file has one operation per line, tab-separated: id, operation, rectangle
 new id's operations starts from that texture's original picture; # starts a comment line. Operations, in order of the file:
   clear  rect  MODE     none = transparent; #rrggbb; row = each pixel row takes the colour just left of the rect (right with
                         `row right`); col = each column takes the colour just above (`col below`); mix = blend from all sides;
-                        from X,Y = copy the original's pixels at X,Y (same size)
+                        from X,Y = copy the original's pixels at X,Y (same size); from X,Y ID [#old>#new ..] = from another
+                        texture (joined, if it is a banner in pieces), with colours swapped: the same drawing without letters
+  letters rect #rrggbb [DIST [EDGE]]   finds the outlined letters in the rect by their outline colour (within DIST, 40) and EDGE (1)
+                        pixels around them, clears just those, and until the next text the operations above and below change only them, so the artwork around stays as it was
   fill   -     #rrggbb          a polygon through the points in the text column (x,y x,y ..): artwork that stood behind letters
   pen    -     #rrggbb WIDTH    the same as an open line
   text   rect  STYLE [key=value ..]  the text, centred in the rect, narrowed and then shrunk until it fits. | = new line.
@@ -113,7 +116,9 @@ def draw_text(im, box, st, text):
             base = (top + cap + i * gap) * SS
             if colour or len(fills) == 1:
                 c = rgba(colour) if colour else fills[0]
-                d.text((left * SS, base), t, font=f, fill=c, anchor="ls", stroke_width=round(px * SS), stroke_fill=c)
+                wide = round(px * SS)
+                for w in range(wide, 0, -SS) if px >= 3 else (wide,):  # a wide outline alone leaves a hole in the middle of "o"
+                    d.text((left * SS, base), t, font=f, fill=c, anchor="ls", stroke_width=w, stroke_fill=c)
             else:
                 for n, ch in enumerate(t):
                     d.text((left * SS + f.getlength(t[:n]), base), ch, font=f, fill=fills[k % len(fills)], anchor="ls")
@@ -143,8 +148,17 @@ def clear(im, box, mode, orig):
     elif word == "col":
         part[:] = a[y + h if arg == "below" else y - 1, x:x + w][None]
     elif word == "from":
-        sx, sy = rect(arg)
-        part[:] = np.asarray(orig)[sy:sy + h, sx:sx + w]
+        at, *more = arg.split()
+        sx, sy = rect(at)
+        if more:
+            orig = original(more[0])
+            if uv.strip(*more[0].split("__", 1))[1][1:]:  # a banner in pieces
+                orig = assembled(orig, more[0])
+        new = np.asarray(orig)[sy:sy + h, sx:sx + w].copy()
+        for swap in more[1:]:
+            old, colour = (rgba(c) for c in swap.split(">"))
+            new[(np.abs(new.astype(int) - old) < 8).all(-1)] = colour
+        part[:] = new
     elif word == "mix":
         big = a[max(y - 1, 0):y + h + 1, max(x - 1, 0):x + w + 1].astype(float)
         oy, ox = y - max(y - 1, 0), x - max(x - 1, 0)
@@ -158,6 +172,30 @@ def clear(im, box, mode, orig):
     else:
         raise ValueError(f"unknown clear mode {mode!r}")
     im.paste(Image.fromarray(a))
+
+
+def grow(m, corners=True):
+    p = np.pad(m, 1)
+    out = p[1:-1, 1:-1] | p[:-2, 1:-1] | p[2:, 1:-1] | p[1:-1, :-2] | p[1:-1, 2:]
+    if corners:
+        out |= p[:-2, :-2] | p[2:, 2:] | p[:-2, 2:] | p[2:, :-2]
+    return out
+
+
+def letters(im, box, args):
+    """The pixels of outlined letters in the box: the outline colour, everything it encloses and the soft edge around it."""
+    colour, dist, edge = (args.split() + ["40", "1"][len(args.split()) - 1:])[:3]
+    x, y, w, h = box
+    a = np.asarray(im)[y:y + h, x:x + w].astype(float)
+    line = (((a[..., :3] - rgba(colour)[:3]) ** 2).sum(-1) < float(dist) ** 2) & (a[..., 3] > 100)
+    free, out = np.pad(~line, 1, constant_values=True), np.pad(np.zeros_like(line), 1, constant_values=True)
+    while (new := grow(out, False) & free).sum() > out.sum():
+        out = new
+    mask = np.zeros((im.height, im.width), bool)
+    mask[y:y + h, x:x + w] = line | ~out[1:-1, 1:-1]
+    for _ in range(int(edge)):
+        mask = grow(mask)
+    return mask
 
 
 def shape(im, args, points):
@@ -227,8 +265,16 @@ def render(key, ops):
     """(image, complaints)"""
     im, bad, whole = original(key), [], None
     orig, ink = im.copy(), Image.new("RGBA", im.size)
+    hole = None  # the pixels of the last `letters`: until the next text only these are drawn on
     for n, op, box, args, text in ops:
+        before = np.asarray(im).copy()
         try:
+            if op == "letters":
+                hole = letters(im, rect(box), args)
+                im.paste((0, 0, 0, 0), None, Image.fromarray(hole))
+                continue
+            if op == "text":
+                hole = None
             if op == "clear":
                 clear(im, rect(box), args, orig)
             elif op in ("fill", "pen"):
@@ -257,6 +303,8 @@ def render(key, ops):
                 orig = original(key)
             else:
                 raise ValueError(f"unknown operation {op!r}")
+            if hole is not None and op in ("clear", "fill", "pen"):
+                im.paste(Image.fromarray(np.where(hole[..., None], np.asarray(im), before)))
         except (ValueError, KeyError, IndexError, StopIteration) as e:
             bad.append(f"line {n}: {e!r}")
     if whole is not None:

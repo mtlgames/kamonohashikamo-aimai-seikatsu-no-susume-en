@@ -321,13 +321,25 @@ saien/sai031__sai031	text	4,2,68,16	button fill=#632921 size=13	Other
 saien/sai032__sai032	clear	5,4,66,13	#f7ce8c
 saien/sai032__sai032	text	4,2,68,16	button fill=#945a42 size=13	Other
 # Icon labels
-saien/ami018__ami018	clear	0,29,44,15	none
+saien/ami018__ami018	letters	0,26,64,20	#5a3108
+saien/ami018__ami018	clear	0,31,44,13	none
+saien/ami018__ami018	fill	-	#ffffff	1,26 1,32 27,32 27,26
+saien/ami018__ami018	fill	-	#f7417b	5,26 5,29 23.5,29 23.5,26
+saien/ami018__ami018	pen	-	#42101a 1.6	4.6,26 4.6,29.6 24,29.6 24,26
 saien/ami018__ami018	text	0,27,36,15	label line=#5a3108	Travel
-saien/sai033__sai033	clear	0,29,44,14	none
+saien/sai033__sai033	letters	0,26,64,20	#845a39
+saien/sai033__sai033	clear	0,31,44,13	none
+saien/sai033__sai033	fill	-	#ffffff	12,26 12,32 36,32 36,26
+saien/sai033__sai033	fill	-	#ffc608	15.5,26 15.5,31 26.5,31 26.5,26
 saien/sai033__sai033	text	0,27,44,15	label line=#845a39	Back
 saien/sai034__sai034	clear	12,23,24,14	none
 saien/sai034__sai034	text	10,21,30,15	label line=#845a39	Cut
-saien/sai035__sai035	clear	0,29,50,14	none
+saien/sai035__sai035	letters	0,26,64,20	#845a39
+saien/sai035__sai035	clear	0,31,50,13	none
+saien/sai035__sai035	fill	-	#ffffff	4,24 5,32 43,32 43,24
+saien/sai035__sai035	fill	-	#f74a00	8,26 8,31 32,31 38,24 34,24
+saien/sai035__sai035	pen	-	#391008 1.5	31.5,31 34,29.4 38,24.6
+saien/sai035__sai035	fill	-	#dec69c	34.5,29.5 40,25.5 41,27.5 36,30.8
 saien/sai035__sai035	text	0,27,53,15	label line=#845a39	Tools
 saien/sai037__sai037	clear	0,29,44,15	none
 saien/sai037__sai037	text	0,27,44,15	label line=#6b5229	Plant

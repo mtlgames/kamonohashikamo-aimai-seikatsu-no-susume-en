@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT)]
 import build  # noqa: E402
 import extract  # noqa: E402
+import gava  # noqa: E402
 import insert  # noqa: E402
 import patches  # noqa: E402
 import tex  # noqa: E402
@@ -41,6 +42,26 @@ def test_only_text_font_and_redrawn_textures_changed(dump, english):
             if a != b:  # models, palettes' sizes and formats stay; only slots of this archive with a PNG may differ
                 keys = {f"{path[:-4]}__{s.name}" for (s, x), (_, y) in zip(tex.slots(a), tex.slots(b), strict=True) if (x != y).any()}
                 assert keys <= texin.redrawn().keys(), path
+
+
+def test_scripts_changed_only_in_their_text(dump, english):
+    """Every script: the same instructions and labels, and each string operand shows the text of script/ (or the dump's)."""
+    texts = insert.english(build.latin_metrics())
+    seen = 0
+    for path in [f"script/{f}" for f in dump.filenames["script"].files if f.endswith(".GAVA")]:
+        old, new = (gava.Gava(rom.getFileByName(path)) for rom in (dump, english))
+        stem = Path(path).stem
+        text = set(old.string_args())
+        assert text == set(new.string_args()) and len(old.words) == len(new.words), path
+        assert not [hex(i) for i, (a, b) in enumerate(zip(old.words, new.words)) if a != b and i not in text], path
+        assert [(old.strings[s], c) for s, c in old.labels] == [(new.strings[s], c) for s, c in new.labels], path
+        assert old.tail == new.tail, path
+        for i in text:
+            key = f"{stem}:{old.words[i]:04X}"
+            want = extract.encode(texts[key], "utf16").decode("utf-16le") if key in texts else old.strings[old.words[i]]
+            assert new.strings[new.words[i]] == want, key
+            seen += key in texts
+    assert seen > 2000
 
 
 def test_code_changed_only_in_strings_their_pointers_and_patches(dump, english):
