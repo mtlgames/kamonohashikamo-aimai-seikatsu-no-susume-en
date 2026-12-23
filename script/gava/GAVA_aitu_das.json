@@ -29,7 +29,7 @@
   "label": "tut_das1",
   "box": "message",
   "jp": "の～をタッチして、そのまま[n]タッチペンをしたがめんから[n]はなさずにスライドするダス。",
-  "en": "Touch No~, then slide the[n]stylus without lifting it[n]off the lower screen, dasu."
+  "en": "...touch No~, then slide the[n]stylus without lifting it[n]off the lower screen, dasu."
  },
  {
   "id": "GAVA_aitu_das:006C",
@@ -45,7 +45,7 @@
   "label": "tut_das1",
   "box": "message",
   "jp": "うまくできなかったら、[n]しっかりタッチすることが[n]コツダス。",
-  "en": "If it doesn't go[n]well, the trick is to[n]touch firmly, dasu."
+  "en": "...if it doesn't go[n]well, the trick is to[n]touch firmly, dasu."
  },
  {
   "id": "GAVA_aitu_das:00AB",
@@ -77,7 +77,7 @@
   "label": "tut_das1",
   "box": "message",
   "jp": "みんなをさがしやすいダス。",
-  "en": "It's easy to find[n]everyone, dasu."
+  "en": "...it's easy to find[n]everyone, dasu."
  },
  {
   "id": "GAVA_aitu_das:0122",
@@ -149,7 +149,7 @@
   "label": "tut_das4",
   "box": "message",
   "jp": "「メニュー」→「いどう」の[n]じゅんばんにタッチすると[n]おみせにいけるダス。",
-  "en": "Touch \"Menu\", then[n]\"Travel\", and you can[n]go to the shops, dasu."
+  "en": "...touch \"Menu\", then[n]\"Travel\", and you can[n]go to the shops, dasu."
  },
  {
   "id": "GAVA_aitu_das:020E",
@@ -205,7 +205,7 @@
   "label": "tut_das5",
   "box": "message",
   "jp": "「りょうり」で[n]おむすびをつくれるダスよ。",
-  "en": "You can make a rice[n]ball with \"Cook\", dasu."
+  "en": "...you can make a rice[n]ball with \"Cook\", dasu."
  },
  {
   "id": "GAVA_aitu_das:02EC",
@@ -229,7 +229,7 @@
   "label": "tut_das6",
   "box": "message",
   "jp": "おむすびをもらったことを[n]わすれちゃうとおもうダスが…",
-  "en": "I think Kamo will forget[n]about getting the rice[n]ball, dasu, but..."
+  "en": "...I think Kamo will forget[n]about getting the rice[n]ball, dasu, but..."
  },
  {
   "id": "GAVA_aitu_das:0341",
@@ -237,7 +237,7 @@
   "label": "tut_das6",
   "box": "message",
   "jp": "そうしたら、[n]またおむすびをあげて[n]はなしかければいいダス。",
-  "en": "Then you can just give[n]Kamo another rice ball[n]and have a talk, dasu."
+  "en": "...then you can just give[n]Kamo another rice ball[n]and have a talk, dasu."
  },
  {
   "id": "GAVA_aitu_das:0369",
@@ -3269,7 +3269,7 @@
   "label": "atf14_00",
   "box": "message",
   "jp": "アップルの「ア」は、[n]アとエのちゅうかんのような[n]おとをだすダス。",
-  "en": "For the \"a\" in \"apple,\"[n]mix \"ah\" with \"eh.\"[n]Just a dash, dasu."
+  "en": "...for the \"a\" in \"apple,\"[n]mix \"ah\" with \"eh.\"[n]Just a dash, dasu."
  },
  {
   "id": "GAVA_aitu_das:2C41",

@@ -45,7 +45,7 @@
   "label": "tut_no1",
   "box": "message",
   "jp": "みんなをさがしやすいの。",
-  "en": "It's easy to find[n]everyone, nano."
+  "en": "...it's easy to find[n]everyone, nano."
  },
  {
   "id": "GAVA_aitu_no:00B0",
@@ -125,7 +125,7 @@
   "label": "tut_no4",
   "box": "message",
   "jp": "ふたがついたおさらの[n]アイコンがでてくるの。",
-  "en": "An icon of a plate with a[n]lid on it appears, nano."
+  "en": "...an icon of a plate with a[n]lid on it appears, nano."
  },
  {
   "id": "GAVA_aitu_no:0196",
@@ -141,7 +141,7 @@
   "label": "tut_no4",
   "box": "message",
   "jp": "このおさらアイコンを[n]タッチすると[n]おやつをしまえるの。",
-  "en": "Tap this plate icon[n]and you can put the[n]snack away, nano."
+  "en": "...tap this plate icon[n]and you can put the[n]snack away, nano."
  },
  {
   "id": "GAVA_aitu_no:01D6",
@@ -877,7 +877,7 @@
   "label": "word_06",
   "box": "message",
   "jp": "にっきに１０ページぶん[n]$104って[n]かいておいたの～。",
-  "en": "No~ wrote \"$104\"[n]in No~'s diary, ten whole[n]pages of it, nano~!"
+  "en": "...No~ wrote \"$104\"[n]in No~'s diary, ten whole[n]pages of it, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0B1E",
@@ -1277,7 +1277,7 @@
   "label": "tanabata_00",
   "box": "message",
   "jp": "ずっとなかよしで[n]いますようにって[n]ねがいごとしたの～。",
-  "en": "would always stay[n]good friends, nano~!"
+  "en": "...would always stay[n]good friends, nano~!"
  },
  {
   "id": "GAVA_aitu_no:10DC",

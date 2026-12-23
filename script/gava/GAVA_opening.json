@@ -77,7 +77,7 @@
   "label": "name_q",
   "box": "message",
   "jp": "かものはし…かも？",
-  "en": "A platypus... maybe?"
+  "en": "...a platypus... maybe?"
  },
  {
   "id": "GAVA_opening:00C9",
@@ -277,7 +277,7 @@
   "label": "me_yes",
   "box": "message",
   "jp": "このよのものとはおもえない[n]おいしさといううわさかも！",
-  "en": "Rumor has it that[n]it tastes out of[n]this world, maybe!"
+  "en": "...is out of this[n]world, or so rumor[n]has it, maybe!"
  },
  {
   "id": "GAVA_opening:029D",
@@ -333,7 +333,7 @@
   "label": "me_next",
   "box": "message",
   "jp": "ゆっくりしていって[n]ほしいダス。",
-  "en": "Please make yourself[n]at home, dasu."
+  "en": "...please make yourself[n]at home, dasu."
  },
  {
   "id": "GAVA_opening:032E",

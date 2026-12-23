@@ -125,7 +125,7 @@
   "label": "an0013_1",
   "box": "message",
   "jp": "おもわぬこううんが[n]やってくるかも。",
-  "en": "Unexpected good luck[n]is on its way, maybe."
+  "en": "...unexpected good luck[n]is on its way, maybe."
  },
  {
   "id": "GAVA_aina_kamo:014F",
@@ -141,7 +141,7 @@
   "label": "an0013_2",
   "box": "message",
   "jp": "ともだちと[n]もっとなかよくなれるかも。",
-  "en": "could grow even closer[n]to a friend, maybe."
+  "en": "...could grow even closer[n]to a friend, maybe."
  },
  {
   "id": "GAVA_aina_kamo:0180",
@@ -157,7 +157,7 @@
   "label": "an0013_3",
   "box": "message",
   "jp": "あたらしいことに[n]チャレンジすると[n]いいかも。",
-  "en": "would do well to try[n]something new, maybe."
+  "en": "...would do well to try[n]something new, maybe."
  },
  {
   "id": "GAVA_aina_kamo:01B7",
@@ -173,7 +173,7 @@
   "label": "an0013_4",
   "box": "message",
   "jp": "いっぱいポイントを[n]あげるかも！",
-  "en": "I might just give lots[n]of points, maybe!"
+  "en": "...I might just give lots[n]of points, maybe!"
  },
  {
   "id": "GAVA_aina_kamo:01E6",

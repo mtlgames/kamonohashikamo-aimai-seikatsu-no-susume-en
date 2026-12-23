@@ -58,6 +58,8 @@ Standing non-bugs, `ok`:
 - on `text/` sheets of code strings (ids `arm9:`, `ov...:`) the string is typed in a borrowed window: judge the words, not the place;
 - in that borrowed window a string can also overprint what the window held, and `credits` headings are white on cream: in the
   staff roll they stand on the picture (scenes `ev_*`);
+- that window shows 3 or 4 rows, so a text of 5 rows (`credits` with four names, the password error `ov005:0214A084`) runs over
+  its edge there: the original has 5 rows too, and their own windows hold 5;
 - item cards on `text/item` sheets all show the same picture and price: only name and description change;
 - `text/message` boxes and balloon `ov006:02150F68` whose first row is blank: the Japanese text starts with the same line break;
 - a sentence that runs on into the next box ("..." at the end, lower case in the next): the original splits it there too;

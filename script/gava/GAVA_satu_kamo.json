@@ -117,7 +117,7 @@
   "label": "st0003",
   "box": "message",
   "jp": "じゅうじボタンで[n]カーソルをうごかし、[n]Ａボタンでけっていすれば…",
-  "en": "Move the cursor with the[n]+Control Pad and confirm[n]with the A Button..."
+  "en": "...move the cursor with the[n]+Control Pad and confirm[n]with the A Button..."
  },
  {
   "id": "GAVA_satu_kamo:01B6",
@@ -125,7 +125,7 @@
   "label": "st0003",
   "box": "message",
   "jp": "しょくぶつやスプリンクラーを[n]えらびやすいだろう…。",
-  "en": "And plants and sprinklers[n]shall be easier to select..."
+  "en": "...and plants and sprinklers[n]shall be easier to select..."
  },
  {
   "id": "GAVA_satu_kamo:01D1",

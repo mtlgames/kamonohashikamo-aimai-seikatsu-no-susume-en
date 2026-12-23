@@ -117,7 +117,7 @@ def draw_text(im, box, st, text):
             if colour or len(fills) == 1:
                 c = rgba(colour) if colour else fills[0]
                 wide = round(px * SS)
-                for w in range(wide, 0, -SS) if px >= 3 else (wide,):  # a wide outline alone leaves a hole in the middle of "o"
+                for w in range(wide, 0, -SS // 4) or (0,):  # a wide outline alone leaves a hole in the middle of "o"
                     d.text((left * SS, base), t, font=f, fill=c, anchor="ls", stroke_width=w, stroke_fill=c)
             else:
                 for n, ch in enumerate(t):

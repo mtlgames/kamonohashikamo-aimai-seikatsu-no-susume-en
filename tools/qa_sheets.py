@@ -97,6 +97,10 @@ def stress():
             if not re.fullmatch(r"f\d+|final", p.stem):
                 (dst / "stress").mkdir(parents=True, exist_ok=True)
                 shutil.copy(p, dst / f"stress/{p.parent.name}_{p.stem}.png")
+                twin = JP / f"stress/{p.parent.name}_{p.stem}.png"
+                if dst is EN and (JP / f"scene/{p.name}").is_file():  # no original stress shot: its plain scene
+                    twin.parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copy(JP / f"scene/{p.name}", twin)
 
 
 def main():

@@ -321,7 +321,7 @@
   "id": "ov002:021505BC",
   "box": "dialog",
   "jp": "はじめから[n]にコピーしていい？",
-  "en": "Copy to the \"New[n]Game\" slot?"
+  "en": "Copy to the[n]\"New Game\" slot?"
  },
  {
   "id": "ov002:021505EC",
@@ -519,7 +519,7 @@
   "id": "ov006:02150F90",
   "box": "balloon",
   "jp": "そのくみあわせでつくれるのは[n]%sダスが[n]これいじょうもてないダスよ",
-  "en": "That mix makes[n]%s, but you[n]can't carry more, dasu."
+  "en": "You can't carry more of[n]what that mix makes:[n]%s, dasu."
  },
  {
   "id": "ov008:021509D4",

@@ -112,7 +112,8 @@ def latin(data):
         at = f.map[code] * f.cell
         f.bits = f.bits[:at] + (value << -2 * f.cw * f.ch % 8).to_bytes(f.cell, "big") + f.bits[at + f.cell:]
     f.widths[f.map[NARROW[0x20]]] = (0, 0, SPACE - 2)
-    for code in [*range(0x21, 0x7F), *range(0xFF01, 0xFF5F), *(NARROW[c] for c in range(0x21, 0x7F))]:
+    # × too: a full-width one before "99" touched the longest snack names
+    for code in [0xD7, *range(0x21, 0x7F), *range(0xFF01, 0xFF5F), *(NARROW[c] for c in range(0x21, 0x7F))]:
         g = f.map.get(code)
         if g is None:
             continue

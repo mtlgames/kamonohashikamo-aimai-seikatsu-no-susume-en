@@ -53,7 +53,7 @@
   "label": "tut_na1",
   "box": "message",
   "jp": "みんなをさがしやすいの。",
-  "en": "It's easy to find[n]everyone, nano."
+  "en": "...it's easy to find[n]everyone, nano."
  },
  {
   "id": "GAVA_aitu_na:00C9",
@@ -173,7 +173,7 @@
   "label": "to_na_hint1",
   "box": "message",
   "jp": "きっとにてもやいても[n]おいしいの。",
-  "en": "It must be yummy whether[n]you boil it or bake it, nano."
+  "en": "...it must be yummy whether[n]you boil it or bake it, nano."
  },
  {
   "id": "GAVA_aitu_na:0248",
@@ -957,7 +957,7 @@
   "label": "white_01",
   "box": "message",
   "jp": "すきなひとに[n]おかしをあげるひなの。",
-  "en": "You give sweets to[n]someone you like, nano."
+  "en": "...you give sweets to[n]someone you like, nano."
  },
  {
   "id": "GAVA_aitu_na:0C19",
@@ -1077,7 +1077,7 @@
   "label": "day_suzeme1",
   "box": "message",
   "jp": "さわっちゃだめかもって[n]かもがいってたの。",
-  "en": "Kamo said, \"Maybe[n]don't touch it,\" nano."
+  "en": "...Kamo said, \"Maybe[n]don't touch it,\" nano."
  },
  {
   "id": "GAVA_aitu_na:0D97",
@@ -1589,7 +1589,7 @@
   "label": "hagaki_3b",
   "box": "message",
   "jp": "あさがおのえをかいたの。[n]じゃあ、またねなの。",
-  "en": "Na~ drew morning[n]glories, nano. Well,[n]see you later, nano."
+  "en": "...Na~ drew morning[n]glories, nano. Well,[n]see you later, nano."
  },
  {
   "id": "GAVA_aitu_na:14FD",

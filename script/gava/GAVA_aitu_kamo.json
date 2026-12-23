@@ -213,7 +213,7 @@
   "label": "tut_kamo6_yes",
   "box": "message",
   "jp": "おやつをタッチして、[n]わたすあいてに[n]スライドしてからはなすかも。",
-  "en": "touch the snack, slide it[n]over to the one who gets[n]it, and let go, maybe."
+  "en": "...touch the snack, slide it[n]over to the one who gets[n]it, and let go, maybe."
  },
  {
   "id": "GAVA_aitu_kamo:02EE",
@@ -261,7 +261,7 @@
   "label": "tut_kamo7",
   "box": "message",
   "jp": "おやつをつくったり、[n]それでオープンした[n]ミニゲームをプレイしたり…。",
-  "en": "make snacks, play[n]the mini-games that[n]those snacks open..."
+  "en": "...make snacks, play[n]the mini-games that[n]those snacks open..."
  },
  {
   "id": "GAVA_aitu_kamo:0384",
@@ -309,7 +309,7 @@
   "label": "tut_kamo7",
   "box": "message",
   "jp": "かぐをかえたり、[n]おしゃれをコーディネート[n]するのもたのしいよ。",
-  "en": "to change the furniture[n]or put together an[n]outfit. That's fun, too!"
+  "en": "...to change the furniture[n]or put together an[n]outfit. That's fun, too!"
  },
  {
   "id": "GAVA_aitu_kamo:0440",
@@ -325,7 +325,7 @@
   "label": "tut_kamo7",
   "box": "message",
   "jp": "かものはしかも。たちとの[n]あいまいせいかつを[n]たのしんでね！",
-  "en": "enjoy your Vague Life[n]with Kamonohashikamo[n]and the others!"
+  "en": "...enjoy your Vague Life[n]with Kamonohashikamo[n]and the others!"
  },
  {
   "id": "GAVA_aitu_kamo:048A",
@@ -397,7 +397,7 @@
   "label": "fureai_03",
   "box": "message",
   "jp": "でんせつのメロンで[n]メロンパンをつくりたいかも！",
-  "en": "want to make melon[n]bread with the[n]Legendary Melon, maybe!"
+  "en": "...want to make melon[n]bread with the[n]Legendary Melon, maybe!"
  },
  {
   "id": "GAVA_aitu_kamo:057D",
@@ -437,7 +437,7 @@
   "label": "q_birthday",
   "box": "message",
   "jp": "たんじょうびをおしえて[n]ほしいかも。",
-  "en": "I'd like you to tell me[n]your birthday, maybe."
+  "en": "...I'd like you to tell me[n]your birthday, maybe."
  },
  {
   "id": "GAVA_aitu_kamo:05F6",
@@ -541,7 +541,7 @@
   "label": "seal_01",
   "box": "message",
   "jp": "こんなふうに[n]デコメモのシールを[n]くれることがあるよ。",
-  "en": "they sometimes give[n]you Deco Memo[n]stickers, just like this."
+  "en": "...they sometimes give[n]you Deco Memo[n]stickers, just like this."
  },
  {
   "id": "GAVA_aitu_kamo:0703",
@@ -573,7 +573,7 @@
   "label": "item_ds001_no",
   "box": "message",
   "jp": "かものはしかも。たちと[n]なかよくなると、",
-  "en": "when you become[n]good friends with[n]Kamonohashikamo[n]and the others,"
+  "en": "...when you become[n]good friends with[n]Kamonohashikamo[n]and the others,"
  },
  {
   "id": "GAVA_aitu_kamo:079B",
@@ -861,7 +861,7 @@
   "label": "yasai_a",
   "box": "message",
   "jp": "かぼちゃタイプかも。",
-  "en": "the pumpkin type, maybe."
+  "en": "...the pumpkin type, maybe."
  },
  {
   "id": "GAVA_aitu_kamo:0B33",
@@ -877,7 +877,7 @@
   "label": "yasai_a",
   "box": "message",
   "jp": "こいみどりいろで、[n]ずっしりおもいものを[n]えらぶといいかも。",
-  "en": "should choose one[n]that's dark green and[n]nice and heavy, maybe."
+  "en": "...should choose one[n]that's dark green and[n]nice and heavy, maybe."
  },
  {
   "id": "GAVA_aitu_kamo:0B62",
@@ -925,7 +925,7 @@
   "label": "yasai_b",
   "box": "message",
   "jp": "とてもじょうひんかも。",
-  "en": "is very refined, maybe."
+  "en": "...is very refined, maybe."
  },
  {
   "id": "GAVA_aitu_kamo:0BC5",
@@ -965,7 +965,7 @@
   "label": "yasai_c",
   "box": "message",
   "jp": "きいろいおさいふを[n]つかうといいかも。",
-  "en": "should use a yellow[n]wallet, maybe."
+  "en": "...should use a yellow[n]wallet, maybe."
  },
  {
   "id": "GAVA_aitu_kamo:0C28",
@@ -1005,7 +1005,7 @@
   "label": "yasai_c",
   "box": "message",
   "jp": "あちこちのうらないを[n]つないでつくったから[n]インチキくさいかも…。",
-  "en": "is patched together from[n]all sorts of fortunes, so[n]it smells fishy, maybe..."
+  "en": "...is patched together from[n]all sorts of fortunes, so[n]it smells fishy, maybe..."
  },
  {
   "id": "GAVA_aitu_kamo:0C8E",
@@ -1093,7 +1093,7 @@
   "label": "word_20",
   "box": "message",
   "jp": "どっちをさきに[n]たべるべきかも？",
-  "en": "which one should I[n]eat first, maybe?"
+  "en": "...which one should I[n]eat first, maybe?"
  },
  {
   "id": "GAVA_aitu_kamo:0D54",
@@ -1157,7 +1157,7 @@
   "label": "word_20_a",
   "box": "message",
   "jp": "このよにあさごはんが[n]あるかぎり、[n]えいえんにつづくかも。",
-  "en": "will go on forever, as long[n]as there is breakfast in[n]this world, maybe."
+  "en": "...will go on forever, as long[n]as there is breakfast in[n]this world, maybe."
  },
  {
   "id": "GAVA_aitu_kamo:0DCB",
@@ -1261,7 +1261,7 @@
   "label": "select_yes",
   "box": "message",
   "jp": "おとなのかいだんを[n]ひとつのぼったことを[n]ここにしょうする。　…かも？",
-  "en": "and climbed one step up the[n]stairs to adulthood, which[n]is hereby honored. ...Maybe?"
+  "en": "...and climbed[n]one step up the[n]stairs to adulthood, which[n]is hereby honored. ...Maybe?"
  },
  {
   "id": "GAVA_aitu_kamo:0EC3",
@@ -1461,7 +1461,7 @@
   "label": "word_q03",
   "box": "message",
   "jp": "だからじしんをもって[n]いきるべきだと…[n]そういうことばかも。",
-  "en": "so you should live with[n]confidence... That's how[n]the saying goes, maybe."
+  "en": "...so you should live with[n]confidence... That's how[n]the saying goes, maybe."
  },
  {
   "id": "GAVA_aitu_kamo:117B",
@@ -1749,7 +1749,7 @@
   "label": "word_02",
   "box": "message",
   "jp": "そのいろのふくを[n]さがしてかったかも。",
-  "en": "so I looked for clothes[n]in that color and[n]bought some, maybe."
+  "en": "...so I looked for clothes[n]in that color and[n]bought some, maybe."
  },
  {
   "id": "GAVA_aitu_kamo:14D2",
@@ -2069,7 +2069,7 @@
   "label": "secret_dasukamo_01",
   "box": "message",
   "jp": "ねながらメロンパンを[n]たべたことを、[n]ダスにいっていないかも？",
-  "en": "told Dasu that I ate[n]melon bread while lying[n]in bed either, maybe?"
+  "en": "...told Dasu that I ate[n]melon bread while lying[n]in bed either, maybe?"
  },
  {
   "id": "GAVA_aitu_kamo:197B",
@@ -2485,7 +2485,7 @@
   "label": "white_01",
   "box": "message",
   "jp": "すきなひとに[n]おかしをあげるひかも。",
-  "en": "you give sweets to[n]someone you like, maybe."
+  "en": "...you give sweets to[n]someone you like, maybe."
  },
  {
   "id": "GAVA_aitu_kamo:1F94",
@@ -2661,7 +2661,7 @@
   "label": "tanabata_01",
   "box": "message",
   "jp": "あそんでばかりだったから[n]かみさまがおこって、ふたりを[n]とおくにはなしたかも。",
-  "en": "did nothing but play, so a[n]god got angry and moved[n]them far apart, maybe."
+  "en": "...did nothing but play, so a[n]god got angry and moved[n]them far apart, maybe."
  },
  {
   "id": "GAVA_aitu_kamo:223E",
@@ -2677,7 +2677,7 @@
   "label": "tanabata_01",
   "box": "message",
   "jp": "いちねんにいっかい[n]であえるようにしたのが[n]たなばたのひかも。",
-  "en": "and let them meet[n]once a year. That day[n]is Tanabata, maybe."
+  "en": "...and let them meet[n]once a year. That day[n]is Tanabata, maybe."
  },
  {
   "id": "GAVA_aitu_kamo:228A",
@@ -2765,7 +2765,7 @@
   "label": "sitigosan_00",
   "box": "message",
   "jp": "さんさいか[n]ななさいの[n]おんなのこが…",
-  "en": "and girls who are three[n]or seven years old..."
+  "en": "...and girls who are three[n]or seven years old..."
  },
  {
   "id": "GAVA_aitu_kamo:23B5",
@@ -2773,7 +2773,7 @@
   "label": "sitigosan_00",
   "box": "message",
   "jp": "おまいりにいって[n]せいちょうをいわうひかも。",
-  "en": "visit a shrine to celebrate[n]growing up, maybe."
+  "en": "...visit a shrine to celebrate[n]growing up, maybe."
  },
  {
   "id": "GAVA_aitu_kamo:23D9",
@@ -2917,7 +2917,7 @@
   "label": "xmas_kamodasu_02",
   "box": "message",
   "jp": "$105が[n]はいっていたよ。",
-  "en": "was $105."
+  "en": "...was $105."
  },
  {
   "id": "GAVA_aitu_kamo:25C8",
@@ -3157,7 +3157,7 @@
   "label": "natu_02d",
   "box": "message",
   "jp": "こわいはなしが[n]ききたいかも？",
-  "en": "do you want to hear a[n]scary story, maybe?"
+  "en": "...do you want to hear a[n]scary story, maybe?"
  },
  {
   "id": "GAVA_aitu_kamo:2895",
@@ -3213,7 +3213,7 @@
   "label": "kaidan_01",
   "box": "message",
   "jp": "おおきな$303がいて[n]Ａこさんをじっとにらんで[n]いたかも…！",
-  "en": "was $303, a[n]huge one, glaring right[n]at A-ko-san, maybe...!"
+  "en": "...was $303, a[n]huge one, glaring right[n]at A-ko-san, maybe...!"
  },
  {
   "id": "GAVA_aitu_kamo:2946",
@@ -3293,7 +3293,7 @@
   "label": "kaidan_02",
   "box": "message",
   "jp": "トイレのてんじょうに[n]たくさんの$303が[n]はりついていたかも…！",
-  "en": "and there was $303,[n]lots of it, stuck all over the[n]toilet ceiling, maybe...!"
+  "en": "...and there was[n]$303,[n]lots of it, stuck all over the[n]toilet ceiling, maybe...!"
  },
  {
   "id": "GAVA_aitu_kamo:2A75",
@@ -3325,7 +3325,7 @@
   "label": "kaidan_03",
   "box": "message",
   "jp": "タクシーで[n]いどうしているあいだ[n]ずっとだまってたかも。",
-  "en": "And the whole time they[n]were driving in the taxi, she[n]didn't say a word, maybe."
+  "en": "...and the whole time they[n]were driving in the taxi, she[n]didn't say a word, maybe."
  },
  {
   "id": "GAVA_aitu_kamo:2AED",
