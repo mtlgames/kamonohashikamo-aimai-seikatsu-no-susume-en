@@ -21,3 +21,6 @@ One line each: the reference file it belongs in, then the fact.
 - pipeline.md: character speech endings (かも, ダス, かな) prove a guessed speaker opcode: count endings per speaker tag.
 - pipeline.md: one pytest process per test file, side by side, roughly halves the pre-commit check.
 - emulator-qa.md: a menu that ignores taps can be an empty shop. Look for the game's own "nothing in stock" check and set the unlock flags it names, not only money and items.
+- graphics.md: view a banner that is stored in pieces joined as the model shows it, not as raw texture: half-erased faces passed a review because the raw pieces look like scraps anyway.
+- graphics.md: Japanese letters over a character hide art that is nowhere in the ROM. Set the English on the same lines and the same side, so its outline covers the same pixels, and redraw only the gaps (polygon and line operations).
+- translation.md: "same Japanese = same English" also hits short choices (あげる: give / use on a plant). List every choice whose Japanese appears in several scenes and check the question before each one.

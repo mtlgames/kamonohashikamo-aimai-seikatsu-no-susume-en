@@ -1,57 +1,97 @@
-# Shop notices: cards stored in three texture pieces
+# Shop notices: cards stored in three texture pieces. The English stands on the Japanese lines, left-aligned, so the faces stay
+# clear; fill and pen put back the parts of the characters that stood behind the Japanese letters.
 menu/idi009__idi009	strip	-	auto
-menu/idi009__idi009	clear	7,8,78,57	#e7f7ff
-menu/idi009__idi009	clear	85,8,9,4	#e7f7ff
-menu/idi009__idi009	clear	94,8,6,4	#7384bd
-menu/idi009__idi009	clear	85,12,5,4	#e7f7ff
-menu/idi009__idi009	clear	90,12,10,4	#7384bd
-menu/idi009__idi009	clear	85,16,2,8	#e7f7ff
-menu/idi009__idi009	clear	87,16,11,8	#7384bd
-menu/idi009__idi009	clear	85,24,1,16	#e7f7ff
-menu/idi009__idi009	clear	86,24,12,16	#7384bd
-menu/idi009__idi009	clear	85,40,3,4	#e7f7ff
-menu/idi009__idi009	clear	88,40,10,4	#7384bd
-menu/idi009__idi009	clear	85,44,15,21	#e7f7ff
-menu/idi009__idi009	clear	100,43,37,22	#7384bd
-menu/idi009__idi009	text	8,10,124,52	title size=17 line=#6384ce px=2.5	This shop's items|are on the way
+menu/idi009__idi009	clear	7,8,83,19	#e7f7ff
+menu/idi009__idi009	clear	7,27,73,14	#e7f7ff
+menu/idi009__idi009	clear	7,41,123,20	#e7f7ff
+menu/idi009__idi009	fill	-	#7384bd	90,11 87,14 84,18 82,22 80,27 91,27 91,11
+menu/idi009__idi009	fill	-	#7384bd	83,41 86,44.5 90,47 93,49 95,52 97,57 98.5,61 130,61 130,41
+menu/idi009__idi009	text	6,4,124,59	title size=17 line=#6384ce px=2.5 align=left gap=16.5	This shop's|items are|on the way
 menu/idi009__idi009	end
 menu/idi010__idi010	strip	-	auto
-menu/idi010__idi010	clear	7,8,82,37	#ffefff
-menu/idi010__idi010	clear	7,42,123,23	#ffefff
-menu/idi010__idi010	text	8,10,124,52	title size=17 line=#f773ef px=2.5	You bought all|this shop's items!
+menu/idi010__idi010	clear	7,8,81,19	#ffefff
+menu/idi010__idi010	clear	88,11,2,16	#ffefff
+menu/idi010__idi010	clear	7,27,72,14	#ffefff
+menu/idi010__idi010	clear	7,41,124,19	#ffefff
+menu/idi010__idi010	clear	7,60,77,1	#ffefff
+menu/idi010__idi010	clear	100,60,12,1	#ffefff
+menu/idi010__idi010	pen	-	#f773ef 1.3	88.5,40.5 90,43 92,46
+menu/idi010__idi010	pen	-	#f773ef 1.3	106,40.3 109,42 113,44 118,45 124,45 129,43.5 131.5,41.5
+menu/idi010__idi010	pen	-	#f773ef 1.3	132,58.3 126,58.6
+menu/idi010__idi010	pen	-	#ff9cf7 1.3	81.5,28 81.5,22
+menu/idi010__idi010	pen	-	#ff9cf7 1.3	84.8,28 85.3,22
+menu/idi010__idi010	pen	-	#f773ef 1.2	80.5,34.6 78.5,33.6 77.7,31 77.8,27 78.5,22
+menu/idi010__idi010	pen	-	#f773ef 1.5	87,61.3 84,60 82,58
+menu/idi010__idi010	pen	-	#f773ef 1.5	116,62 116,57
+menu/idi010__idi010	pen	-	#f773ef 1.5	128.5,62 128.5,57
+menu/idi010__idi010	text	8,4,124,59	title size=17 line=#f773ef px=2.5 align=left gap=16.5	You bought|all of|this shop's items!
 menu/idi010__idi010	end
 menu/idi131__idi131	strip	-	auto
-menu/idi131__idi131	clear	7,23,84,42	#e7f7ff
-menu/idi131__idi131	text	8,26,88,38	title size=17 line=#6384ce px=2.5	Not enough|points
+menu/idi131__idi131	clear	10,22,14,3	#e7f7ff
+menu/idi131__idi131	clear	24,22,4,3	#e7f7ff
+menu/idi131__idi131	clear	56,22,12,3	#e7f7ff
+menu/idi131__idi131	clear	7,25,79,17	#e7f7ff
+menu/idi131__idi131	clear	7,42,81,20	#e7f7ff
+menu/idi131__idi131	text	8,17,79,48	title size=17 line=#6384ce px=2.5 align=left gap=19	Not enough|points
 menu/idi131__idi131	end
 menu/idi132__idi132	strip	-	auto
-menu/idi132__idi132	clear	6,46,144,19	#f7e7c6
-menu/idi132__idi132	text	7,44,142,22	title size=17 line=#94734a px=2.5	You can't buy any more
+menu/idi132__idi132	clear	6,46,142,16	#f7e7c6
+menu/idi132__idi132	clear	148,52,1,8	#f7e7c6
+menu/idi132__idi132	clear	6,62,8,2	#f7e7c6
+menu/idi132__idi132	clear	32,62,90,2	#f7e7c6
+menu/idi132__idi132	clear	131,62,17,2	#f7e7c6
+menu/idi132__idi132	pen	-	#94734a 2.6	27.5,43 28.5,46 32,47.5 40,47.8 47,46.5 53,44.5
+menu/idi132__idi132	pen	-	#94734a 2.6	103,43.5 110,46.5 118,47.8 126,47.5 129.5,46 130.5,43
+menu/idi132__idi132	pen	-	#94734a 2.2	59,44.5 65,47 75,49 86,49 95,47 101,44.5
+menu/idi132__idi132	pen	-	#94734a 2.6	3,50.5 6,55 11,60 18,63.5
+menu/idi132__idi132	pen	-	#94734a 2.6	149.5,46 146,50 141,54
+menu/idi132__idi132	clear	24,62,8,1	#f7e7c6
+menu/idi132__idi132	pen	-	#94734a 2.6	127,63.2 134,59
+menu/idi132__idi132	text	7,42,142,24	title size=15 line=#94734a px=2 min=12	You can't buy any more
 menu/idi132__idi132	end
 menu/idi142__idi142	strip	-	auto
-menu/idi142__idi142	clear	10,45,138,20	#e7f7ff
-menu/idi142__idi142	text	8,44,142,22	title size=18 line=#6384ce px=2.5	Nothing to sell
+menu/idi142__idi142	clear	40,46,104,1	#e7f7ff
+menu/idi142__idi142	clear	16,47,128,15	#e7f7ff
+menu/idi142__idi142	clear	144,60,1,2	#e7f7ff
+menu/idi142__idi142	clear	13,50,3,12	#e7f7ff
+menu/idi142__idi142	clear	13,62,122,1	#e7f7ff
+menu/idi142__idi142	clear	13,63,89,1	#e7f7ff
+menu/idi142__idi142	pen	-	#7384bd 1.8	20,45.5 32,46.3 45,48 56,49 66,47.3 71,44.5
+menu/idi142__idi142	pen	-	#7384bd 1.8	86.5,42 89,46 93,51 97,58 101,62 105,63.3
+menu/idi142__idi142	pen	-	#7384bd 1.8	134,63.3 140,61.5 143.5,58 145,54
+menu/idi142__idi142	text	13,40,130,26	title size=16 line=#6384ce px=2 align=left	Nothing to sell
 menu/idi142__idi142	end
 menu/idi143__idi143	strip	-	auto
-menu/idi143__idi143	clear	72,7,78,42	#ffe7ff
-menu/idi143__idi143	text	72,9,79,40	title size=17 line=#ff63f7 px=2.5	You bought|the item
+menu/idi143__idi143	clear	71,9,77,39	#ffe7ff
+menu/idi143__idi143	pen	-	#ff63f7 1.6	71,17.5 76,22.5 78.5,28 80,34 79,40 76.5,45 73.5,47.8
+menu/idi143__idi143	pen	-	#ff63f7 1.3	105,43 103.8,48
+menu/idi143__idi143	pen	-	#ff63f7 1.3	122.5,43 124.5,48
+menu/idi143__idi143	text	72,4,77,48	title size=17 line=#ff63f7 px=2.5 align=left gap=20	You bought|the item
 menu/idi143__idi143	end
 menu/idi144__idi144	strip	-	auto
-menu/idi144__idi144	clear	70,7,82,42	#e7f7ff
-menu/idi144__idi144	text	72,9,79,40	title size=17 line=#6384ce px=2.5	You sold|the item
+menu/idi144__idi144	clear	70,9,78,36	#e7f7ff
+menu/idi144__idi144	clear	74,45,15,3	#e7f7ff
+menu/idi144__idi144	clear	98,45,15,3	#e7f7ff
+menu/idi144__idi144	clear	120,45,28,3	#e7f7ff
+menu/idi144__idi144	text	72,4,77,48	title size=17 line=#6384ce px=2.5 align=left gap=20	You sold|the item
 menu/idi144__idi144	end
 menu/idi145__idi145	strip	-	auto
-menu/idi145__idi145	clear	7,13,95,42	#e7f7ff
-menu/idi145__idi145	clear	102,24,9,31	#e7f7ff
-menu/idi145__idi145	clear	111,30,3,25	#e7f7ff
-menu/idi145__idi145	clear	111,30,6,8	#7384bd
-menu/idi145__idi145	clear	114,38,14,13	#7384bd
-menu/idi145__idi145	clear	114,51,10,4	#e7f7ff
-menu/idi145__idi145	clear	116,32,10,4	#7384bd
-menu/idi145__idi145	clear	116,36,6,2	#7384bd
-menu/idi145__idi145	text	8,15,120,36	title size=17 line=#6384ce px=2.5	That item is|on the way
+menu/idi145__idi145	clear	7,15,95,18	#e7f7ff
+menu/idi145__idi145	clear	7,33,117,20	#e7f7ff
+menu/idi145__idi145	fill	-	#7384bd	111,33 111,37 112,40 114,43 117,45.5 121,47 129,47 129,41 128,40 128,33
+menu/idi145__idi145	fill	-	#ffffff	129,35 127,36 124.4,36 124,37.5 125,39 127,40 129,40
+menu/idi145__idi145	text	8,9,100,50	title size=17 line=#6384ce px=2.5 align=left gap=17	That item is|on the way
 menu/idi145__idi145	end
 menu/idi146__idi146	strip	-	auto
-menu/idi146__idi146	clear	4,17,124,40	#ffefff
-menu/idi146__idi146	text	7,17,122,36	title size=17 line=#f773ef px=2.5	You bought all|the items here!
+menu/idi146__idi146	clear	4,17,86,19	#ffefff
+menu/idi146__idi146	clear	90,20,18,16	#ffefff
+menu/idi146__idi146	clear	107,35,2,1	#ffefff
+menu/idi146__idi146	clear	112,35,5,1	#ffefff
+menu/idi146__idi146	clear	4,36,118,4	#ffefff
+menu/idi146__idi146	clear	122,38,2,2	#ffefff
+menu/idi146__idi146	clear	4,40,122,16	#ffefff
+menu/idi146__idi146	pen	-	#f773ef 2	91.5,18.5 92.5,24
+menu/idi146__idi146	pen	-	#f773ef 2	107,33 105.5,38 103,43
+menu/idi146__idi146	pen	-	#f773ef 2.6	96,51 99.5,55 103,58
+menu/idi146__idi146	text	4,10,107,52	title size=17 line=#f773ef px=2.5 align=left gap=18	You bought all|the items here!
 menu/idi146__idi146	end

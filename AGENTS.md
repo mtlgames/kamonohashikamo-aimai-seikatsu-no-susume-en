@@ -7,6 +7,8 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Build:    `python -X utf8 build.py`        -> build/kamonohashikamo_en.nds (checks the dump against `rom.sha1` first)
 - Marker:   `python -X utf8 build.py --marker` -> build/marker.nds (every text as its id); `--qa FILE` (id, tab, text) -> build/qa.nds
 - Widths:   `python -X utf8 tools/boxcheck.py` (gate: `docs/boxes.tsv`, English against its box); `boxcheck.py fit GROUP "text"` for one text
+- Text:     `python -X utf8 tools/batches.py fix FILE [--dry]` (id, tab, English; writes twins and line breaks too), `fit "text" --id ID`, `check`
+- Pictures: `python -X utf8 tools/gfx.py draw GROUP` after editing `gfx/GROUP.tsv`; `sheet GROUP --out FILE.png` (original beside English), `check`
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kamonohashikamo_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kamonohashikamo_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='shop_deco_item'" --frames 2000 --sheet` (scene names: `tools/debug/scenes.tsv`; many in one run: header of `warp.lua`); never ask the user to play to a scene

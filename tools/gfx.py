@@ -2,7 +2,8 @@
 
     python -X utf8 tools/gfx.py draw GROUP ..      write the PNGs of these groups
     python -X utf8 tools/gfx.py sheet GROUP .. --out FILE.png [--zoom 3] [--ids REGEX]   original beside English as the ROM will
-                                                   show it (after the palette limits), one pair per texture
+                                                   show it (after the palette limits), one pair per texture; pieces joined for
+                                                   groups that use `strip - auto`
     python -X utf8 tools/gfx.py colours ID [x,y,w,h]   the colours of a texture or a part of it, commonest first
     python -X utf8 tools/gfx.py check              every survey row (docs/re/graphics.tsv) is drawn or has a reason in gfx/keep.tsv,
                                                    and gfx/out is what the tsv files give; exit 1 otherwise
@@ -12,6 +13,8 @@ new id's operations starts from that texture's original picture; # starts a comm
   clear  rect  MODE     none = transparent; #rrggbb; row = each pixel row takes the colour just left of the rect (right with
                         `row right`); col = each column takes the colour just above (`col below`); mix = blend from all sides;
                         from X,Y = copy the original's pixels at X,Y (same size)
+  fill   -     #rrggbb          a polygon through the points in the text column (x,y x,y ..): artwork that stood behind letters
+  pen    -     #rrggbb WIDTH    the same as an open line
   text   rect  STYLE [key=value ..]  the text, centred in the rect, narrowed and then shrunk until it fits. | = new line.
                         STYLES below; keys: size, min (smallest size), weight 300-700, fill, line, px (outline width), line2,
                         px2 (a second outline), align left/centre/right, valign top/middle/bottom, gap (line height), rot (degrees),
@@ -157,6 +160,20 @@ def clear(im, box, mode, orig):
     im.paste(Image.fromarray(a))
 
 
+def shape(im, args, points):
+    """A polygon (args: colour) or an open line (args: colour width) through the points, smoothed at the edges."""
+    colour, *width = args.split()
+    pts = [tuple(float(v) * SS for v in p.split(",")) for p in points.split()]
+    mask = Image.new("L", (im.width * SS, im.height * SS))
+    if width:
+        ImageDraw.Draw(mask).line(pts, 255, round(float(width[0]) * SS), "curve")
+    else:
+        ImageDraw.Draw(mask).polygon(pts, 255)
+    layer = Image.new("RGBA", im.size, rgba(colour))
+    layer.putalpha(mask.resize(im.size, Image.BOX))
+    im.alpha_composite(layer)
+
+
 def style(args):
     name, *pairs = args.split()
     st = BASE | STYLES[name]
@@ -214,6 +231,10 @@ def render(key, ops):
         try:
             if op == "clear":
                 clear(im, rect(box), args, orig)
+            elif op in ("fill", "pen"):
+                if (len(args.split()) == 2) != (op == "pen"):
+                    raise ValueError(f"{op} takes {'a colour and a width' if op == 'pen' else 'one colour'}")
+                shape(im, args, text)
             elif op == "text":
                 if said := draw_text(im, rect(box), style(args), text):
                     bad.append(f"line {n}: {said}")
@@ -265,16 +286,28 @@ def as_stored(keys, pngs):
             for _, data in files if data[:4] in (b"BMD0", b"BTX0") for s, im in tex.slots(data)}
 
 
+def assembled(im, key):
+    """A banner stored in pieces, joined as the model shows it"""
+    size, parts = uv.strip(*key.split("__", 1))
+    whole = Image.new("RGBA", size)
+    for (x, y, w, h), to, rot in parts:
+        whole.paste(im.crop((x, y, x + w, y + h)).rotate(rot, expand=True), to)
+    return whole
+
+
 def sheet(groups, out, zoom, ids):
     pngs = texin.redrawn()
-    keys = [k for g in groups for k in group_rows(g) if re.search(ids, k)]
+    rows = {k: ops for g in groups for k, ops in group_rows(g).items() if re.search(ids, k)}
+    keys = list(rows)
     stored = as_stored(keys, {k: pngs[k] for k in keys})
     cells = []
     for k in keys:
-        a = original(k)
-        w, h = a.size
+        pair = [original(k), stored[k].convert("RGBA")]
+        if any(op == "strip" and args == "auto" for _, op, _, args, _ in rows[k]):
+            pair = [assembled(im, k) for im in pair]
+        w, h = pair[0].size
         cell = Image.new("RGB", ((2 * w + 6) * zoom, h * zoom + 13), (70, 90, 110))
-        for i, im in enumerate((a, stored[k])):
+        for i, im in enumerate(pair):
             im = im.resize((w * zoom, h * zoom), 0)
             cell.paste(im, (i * (w + 6) * zoom, 13), im)
         ImageDraw.Draw(cell).text((0, 0), k, fill=(255, 255, 0))

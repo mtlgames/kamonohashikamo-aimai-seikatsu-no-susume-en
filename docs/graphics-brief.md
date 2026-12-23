@@ -34,6 +34,8 @@ Do all the drawing yourself; do not dispatch subagents.
 ## Style
 - Same colours, outline and position as the original's label class; override `STYLES` with keys, not with new styles.
 - Clear exactly the letters. Artwork behind them: `mix`, `row`, `col` or `from` (copy a clean part); flat plates: their `#rrggbb`.
+- Letters over a character: put the English on the same lines as the Japanese, aligned to the same side, so it covers the same
+  pixels; where it is shorter, redraw the outline with `fill` or `pen` (`gfx/shop-notice.tsv`). A face is never covered or cut.
 - Where the letters stood on a transparent area, clear with `none`, also under parts the English no longer covers.
 - Buttons and labels: Title Case, 1-2 words (Yes, No, Back, Save, Next). Rules pages: short warm sentences, all of the content.
 - Same Japanese = same English everywhere. Full words; no abbreviations. If a word can't fit even at the style's `min`, take a

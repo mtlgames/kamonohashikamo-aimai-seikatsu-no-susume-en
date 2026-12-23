@@ -14,7 +14,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ and … -> ..., ！？ -> !?, ～ after a drawn-out word -> ~ ("Yaaay~"), → -> then / >
 - American spelling. No `#`, no accented letters (no glyphs). ★ ♪ exist, and ∧ is drawn as a heart: keep those symbols as they are.
 - Narrator: warm, short, friendly, like a picture book. "You got a Happy Kamo Sticker from Kamonohashikamo!"
-- Menu labels in tutorials are quoted with capitals: "Menu", "Item".
+- Menu labels in tutorials are quoted with capitals: "Menu", "Items".
 - Item names: Title Case, adjective first ("Pink Plaid Cap", not "Plaid Cap Pink"); descriptions: a full sentence or a clean phrase, sentence case, no full stop at the end of the last line unless it holds two sentences.
 
 ## Characters

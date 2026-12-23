@@ -165,7 +165,7 @@
   "label": "tut_kamo6",
   "box": "choice",
   "jp": "あげる",
-  "en": "Use it"
+  "en": "Give it"
  },
  {
   "id": "GAVA_aitu_kamo:024C",
@@ -173,7 +173,7 @@
   "label": "tut_kamo6",
   "box": "choice",
   "jp": "あげない",
-  "en": "Don't use any"
+  "en": "Don't give it"
  },
  {
   "id": "GAVA_aitu_kamo:025F",
