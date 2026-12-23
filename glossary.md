@@ -15,6 +15,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - American spelling. No `#`, no accented letters (no glyphs). ★ ♪ exist, and ∧ is drawn as a heart: keep those symbols as they are.
 - Narrator: warm, short, friendly, like a picture book. "You got a Happy Kamo Sticker from Kamonohashikamo!"
 - Menu labels in tutorials are quoted with capitals: "Menu", "Items".
+- Commas and full stops: outside the quotes of menu labels, item names and `$NNN` values (`the "Menu", maybe`), inside those of
+  speech and words (`"Mama" means "mother," I wonder.`).
 - Item names: Title Case, adjective first ("Pink Plaid Cap", not "Plaid Cap Pink"); descriptions: a full sentence or a clean phrase, sentence case, no full stop at the end of the last line unless it holds two sentences.
 
 ## Characters
@@ -48,7 +50,7 @@ Sticker names for the twins use "Nano" (ななめなのシール -> Slanted Nano
 | でんせつのメロンパン | Legendary Melon Bread | | | |
 | でんせつのメロン | Legendary Melon | | | |
 | でんせつのたね | Legendary Seed | | | |
-| デコメモ | Deco Memo | | decorated notes sent over wireless | |
+| デコメモ | Deco Memo | | decorated notes sent over wireless; "Memo" under its icon in the room menu (40 px wide, D11) | |
 | シール | sticker | | | seal |
 | かもじるし | Kamo Brand | | X-brand stickers: Dasu Brand, Kana Brand, Na~ Brand, No~ Brand | |
 | おむすび | rice ball | | | |

@@ -522,6 +522,7 @@ mini/osi004__osi004	clear	19,8,50,2	#639cc6
 mini/osi004__osi004	clear	19,10,50,2	#ffffff
 mini/osi004__osi004	clear	19,12,50,1	#c6f7ff
 mini/osi004__osi004	clear	19,13,50,5	#bdf7ff
+mini/osi004__osi004	clear	19,9,3,8	#3184ef
 mini/osi004__osi004	clear	26,18,49,18	#bdf7ff
 mini/osi004__osi004	fill	-	#ffffff	18,18.6 20,17.6 24,17.4 28,18.2 32,20 34.8,22.4 36.4,25 36.6,28 35.4,31 32.6,33.4 28.6,35.2 24.4,36 24.4,19.4 18,19.4
 mini/osi004__osi004	text	18,2,62,17	label size=12 weight=500 min=8 fill=#ffffff px=2.5 line=#3184ef align=left	Target

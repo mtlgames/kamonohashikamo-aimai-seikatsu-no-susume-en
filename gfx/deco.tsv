@@ -25,12 +25,12 @@ deco/dmi005__dmi005	letters	0,49,64,15	#7b4a21
 deco/dmi005__dmi005	fill	-	#ffffff	9,46 9.5,48.5 11,49.5 45,49.5 46.5,48.5 47,46
 deco/dmi005__dmi005	text	0,48,59,16	label line=#7b4a18 size=13 min=8	Received
 deco/dmi016__dmi016	clear	0,36,56,28	none
-deco/dmi016__dmi016	text	0,35,56,28	label line=#7b4a18 size=12 gap=11	Choose|Paper
+deco/dmi016__dmi016	text	0,33,56,28	label line=#7b4a18 size=12 gap=11	Choose|Paper
 deco/dmi017__dmi017_00	clear	0,54,64,10	none
 deco/dmi017__dmi017_00	clear	12,53,6,1	none
-deco/dmi017__dmi017_00	text	13,51,44,25	label line=#7b4a18 size=12 gap=10.5	Add a|Sticker
+deco/dmi017__dmi017_00	text	11,51,44,25	label line=#7b4a18 size=12 gap=10.5	Add a|Sticker
 deco/dmi017__dmi017_01	clear	0,0,64,16	none
-deco/dmi017__dmi017_01	text	3,-10,44,25	label line=#7b4a18 size=12 gap=10.5	Add a|Sticker
+deco/dmi017__dmi017_01	text	1,-10,44,25	label line=#7b4a18 size=12 gap=10.5	Add a|Sticker
 deco/dmi018__dmi018	clear	0,42,44,22	none
 deco/dmi018__dmi018	text	0,38,44,26	label line=#7b4a18 gap=11	Write|Text
 deco/dmi019__dmi019	clear	19,4,1,1	#ffffff
@@ -135,6 +135,6 @@ deco/dsi009__dsi009	text	9,2,23,14	button fill=#632921 size=11 min=8	No~
 deco/dsi010__dsi010	clear	6,3,26,13	#f7ce8c
 deco/dsi010__dsi010	text	9,2,23,14	button fill=#945a42 size=11 min=8	No~
 deco/dsi011__dsi011	clear	4,3,35,13	#ffdeff
-deco/dsi011__dsi011	text	9,2,29,14	button fill=#632921 size=11 min=8	Other
+deco/dsi011__dsi011	text	7,2,28,14	button fill=#632921 size=11 min=8	Other
 deco/dsi012__dsi012	clear	4,3,35,13	#f7ce8c
-deco/dsi012__dsi012	text	9,2,29,14	button fill=#945a42 size=11 min=8	Other
+deco/dsi012__dsi012	text	7,2,28,14	button fill=#945a42 size=11 min=8	Other

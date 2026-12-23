@@ -1269,7 +1269,7 @@
   "label": "tanabata_00",
   "box": "message",
   "jp": "な～は、[n]たいやきをくださいって[n]おねがいするの。",
-  "en": "Na~ is going to[n]wish, \"Please give[n]me taiyaki\", nano."
+  "en": "Na~ is going to[n]wish, \"Please give[n]me taiyaki,\" nano."
  },
  {
   "id": "GAVA_aitu_na:1044",
@@ -1293,7 +1293,7 @@
   "label": "tanabata_nano",
   "box": "message",
   "jp": "じゃあ、たいやきをいっぱい[n]くださいっておねがいするの。",
-  "en": "Then Na~ will wish,[n]\"Please give me lots[n]of taiyaki\", nano."
+  "en": "Then Na~ will wish,[n]\"Please give me lots[n]of taiyaki,\" nano."
  },
  {
   "id": "GAVA_aitu_na:10A0",
@@ -1845,7 +1845,7 @@
   "label": "night_b",
   "box": "message",
   "jp": "とってもよるなの～。",
-  "en": "It's very, very[n]night, nano~!"
+  "en": "It's very, very[n]late, nano~!"
  },
  {
   "id": "GAVA_aitu_na:181A",

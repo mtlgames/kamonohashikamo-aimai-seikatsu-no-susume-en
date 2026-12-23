@@ -2,10 +2,11 @@
 chara/ami000__ami000_02	clear	40,9,27,17	#a5e7ff
 chara/ami000__ami000_02	clear	92,9,28,17	#a5e7ff
 chara/ami000__ami000_02	text	40,8,27,18	label size=18 line=#ffffff px=1.5 fill=#632921	/
-chara/ami000__ami000_02	clear	100,0,10,35	from 118,0
-chara/ami000__ami000_02	clear	110,0,18,36	none
-chara/ami000__ami000_02	fill	-	#a5e7ff	104,36 117,36 120,38 120,42 104,42
-chara/ami000__ami000_02	pen	-	#ffffff 2.6	104,34.8 117,34.8 120.6,36.2 122.2,40
+chara/ami000__ami000_02	clear	95,0,10,35	from 118,0
+chara/ami000__ami000_02	clear	105,0,23,36	none
+chara/ami000__ami000_02	fill	-	#a5e7ff	95,36 117,36 120,38 120,42 104,42 104,37 95,37
+chara/ami000__ami000_02	pen	-	#ffffff 2.6	94,34.8 117,34.8 120.6,36.2 122.2,40
+chara/ami000__ami000_02	clear	94,33,22,3	from 40,33
 chara/ami012_000__ami012_000	clear	4,25,24,7	none
 chara/ami012_000__ami012_000	text	0,20,32,12	label size=11 min=8 px=1.5 line=#845a39	Zoom
 chara/ami012_001__ami012_001	clear	4,25,24,7	none

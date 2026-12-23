@@ -46,8 +46,10 @@ Standing non-bugs, `ok`:
   be nearly as wide as its box, but must stay inside it;
 - the game's logo (かものはしかも。 あいまい生活のすすめ) stays Japanese on purpose, on every screen;
 - signs painted on scenery in brush strokes too small to read (the shop wall in the dango game);
-- decided short labels: "Furn." on the furniture list's last tab (26 pixels wide), "Store" for the convenience store, "Received" in the
-  memo menu; a word that fills its narrow tab without crossing the border;
+- the game's handwriting font looks plain in short round letters ("Hello,"): it is one font;
+- the camera icon of "Zoom" with a black dash above its right side: that is the game's minus sign; spinning items at another angle;
+- decided short labels: "Furn." on the furniture list's last tab (26 pixels wide), "Store" for the convenience store, "Received" and
+  "Memo" (for デコメモ) under menu icons, "Berry" and "Azuki" on the field's wooden signs (32 pixels wide); a word that fills its narrow tab without crossing the border;
 - a pop-up notice over part of a label that lies behind it in the Travel menu;
 - keyboard keys that type kana: the character pages of the keyboard are the game's, only the labels are translated;
 - "dasu" and "nano" are speech tics, "maybe" and "I wonder" belong to Kamo and Kana: all on purpose;

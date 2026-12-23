@@ -2148,9 +2148,9 @@ mini/mhi014__mhi014_00	clear	72,37,1,1	#de9cff
 mini/mhi014__mhi014_00	clear	73,37,1,1	#de9cff
 mini/mhi014__mhi014_00	clear	74,37,1,1	#de9cff
 mini/mhi013__mhi013_01	clear	0,0,128,32	none
-mini/mhi013__mhi013_01	text	3,0,122,32	title size=26 weight=700 fill=#ffff29 line=#ff5a00 px=2.5	Played!
+mini/mhi013__mhi013_01	text	2,0,124,32	title size=26 weight=700 fill=#ffff29 line=#ff5a00 px=2.5	P l a y e d !
 mini/mhi014__mhi013_01	clear	0,0,128,32	none
-mini/mhi014__mhi013_01	text	3,0,122,32	title size=26 weight=700 fill=#ffff29 line=#ff5a00 px=2.5	Played!
+mini/mhi014__mhi013_01	text	2,0,124,32	title size=26 weight=700 fill=#ffff29 line=#ff5a00 px=2.5	P l a y e d !
 mini/mhi014__mhi014_02	clear	0,0,128,32	none
 mini/mhi014__mhi014_02	text	1,1,103,31	title size=26 weight=700 fill=#f76b18 line=#ffff29 px=3	Very
 mini/mhi029__mhi029	letters	30,38,64,30	#5a63ad 40

@@ -125,7 +125,7 @@
   "label": "tut_kana2_no",
   "box": "message",
   "jp": "まきもののだいめいは[n]「べんりなボタンそうさ」[n]だったかな。",
-  "en": "The title of the scroll[n]was \"Handy Button[n]Controls\", I wonder."
+  "en": "The title of the scroll[n]was \"Handy Button[n]Controls,\" I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0199",
@@ -725,7 +725,7 @@
   "label": "birthday_02",
   "box": "message",
   "jp": "$502も[n]きっとおめでとうって[n]おもってるかな。",
-  "en": "I'm sure $502 is[n]thinking \"Happy[n]birthday\", too, I wonder."
+  "en": "I'm sure $502 is[n]thinking \"Happy[n]birthday,\" too, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0A85",
@@ -741,7 +741,7 @@
   "label": "mother_01",
   "box": "message",
   "jp": "おかんっていうのは[n]おかあさんって[n]いみかな。",
-  "en": "\"Mama\" means[n]\"mother\", I wonder."
+  "en": "\"Mama\" means[n]\"mother,\" I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0ADA",
@@ -1589,7 +1589,7 @@
   "label": "at2017",
   "box": "message",
   "jp": "イタリアではトマトを[n]きんのりんごと[n]よんでいるかな。",
-  "en": "In Italy, they call[n]tomatoes \"golden[n]apples\", I wonder."
+  "en": "In Italy, they call[n]tomatoes \"golden[n]apples,\" I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1795",
@@ -1597,7 +1597,7 @@
   "label": "at2018",
   "box": "message",
   "jp": "フランスではトマトを[n]あいのりんごと[n]よんでいるかな。",
-  "en": "In France, they call[n]tomatoes \"love[n]apples\", I wonder."
+  "en": "In France, they call[n]tomatoes \"love[n]apples,\" I wonder."
  },
  {
   "id": "GAVA_aitu_kana:17B8",
@@ -1621,7 +1621,7 @@
   "label": "at2021",
   "box": "message",
   "jp": "りんごはむかし[n]りむごとよばれてたかな。",
-  "en": "Long ago, the Japanese[n]word for apple, \"ringo\",[n]was \"rimugo\", I wonder."
+  "en": "Long ago, the Japanese[n]word for apple, \"ringo,\"[n]was \"rimugo,\" I wonder."
  },
  {
   "id": "GAVA_aitu_kana:181F",
@@ -1653,7 +1653,7 @@
   "label": "at2023",
   "box": "message",
   "jp": "たべられちゃうとおもって[n]こわがっていたかな。",
-  "en": "They were scared because[n]they thought they'd get[n]eaten, I wonder."
+  "en": "...they were scared because[n]they thought they'd get[n]eaten, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:188D",
@@ -1733,7 +1733,7 @@
   "label": "at2032",
   "box": "message",
   "jp": "アップルパイをたべると[n]なへ～、となるかな。",
-  "en": "When I eat apple pie, I go[n]all \"mmmelty~\", I wonder."
+  "en": "When I eat apple pie, I go[n]all \"mmmelty~,\" I wonder."
  },
  {
   "id": "GAVA_aitu_kana:19A9",

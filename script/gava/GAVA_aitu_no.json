@@ -1165,7 +1165,7 @@
   "label": "white_01",
   "box": "message",
   "jp": "すきなひとに[n]おかしをあげるひなの～。",
-  "en": "You give sweets to[n]someone you like, nano~!"
+  "en": "...you give sweets to[n]someone you like, nano~!"
  },
  {
   "id": "GAVA_aitu_no:0F73",
@@ -1853,7 +1853,7 @@
   "label": "at4006",
   "box": "message",
   "jp": "でんせつのほうちょうと[n]でんせつのまないたが[n]ひつようなの。",
-  "en": "You need the Legendary[n]Knife and the Legendary[n]Cutting Board, nano."
+  "en": "...you need the Legendary[n]Knife and the Legendary[n]Cutting Board, nano."
  },
  {
   "id": "GAVA_aitu_no:1866",
