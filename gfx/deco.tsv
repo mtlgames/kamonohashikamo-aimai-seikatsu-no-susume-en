@@ -113,19 +113,19 @@ deco/dmi038__dmi038	text	30,3,76,20	button fill=#5a5229 line=#ffffff px=1 size=1
 deco/dmi044__dmi044	clear	7,3,98,15	#ffb5f7
 deco/dmi044__dmi044	text	6,1,100,20	button fill=#5a5229 line=#ffffff px=1 size=14	End Wireless
 
-# Sticker tabs: the left cap (x<9) is drawn mirrored on the right, so text stays right of it
+# Sticker tabs: the left cap (x<10) is drawn mirrored on the right, so text stays right of it
 deco/dsi001__dsi001	clear	6,3,26,13	#ffdeff
-deco/dsi001__dsi001	text	9,4,23,12	button fill=#632921 size=10 min=8	Kamo
+deco/dsi001__dsi001	text	10,4,22,12	button fill=#632921 size=10 min=8	Kamo
 deco/dsi002__dsi002	clear	6,3,26,13	#f7ce8c
-deco/dsi002__dsi002	text	9,4,23,12	button fill=#945a42 size=10 min=8	Kamo
+deco/dsi002__dsi002	text	10,4,22,12	button fill=#945a42 size=10 min=8	Kamo
 deco/dsi003__dsi003	clear	6,3,26,13	#ffdeff
-deco/dsi003__dsi003	text	9,4,23,12	button fill=#632921 size=10 min=8	Dasu
+deco/dsi003__dsi003	text	10,4,22,12	button fill=#632921 size=10 min=8	Dasu
 deco/dsi004__dsi004	clear	6,3,26,13	#f7ce8c
-deco/dsi004__dsi004	text	9,4,23,12	button fill=#945a42 size=10 min=8	Dasu
+deco/dsi004__dsi004	text	10,4,22,12	button fill=#945a42 size=10 min=8	Dasu
 deco/dsi005__dsi005	clear	6,3,26,13	#ffdeff
-deco/dsi005__dsi005	text	9,4,23,12	button fill=#632921 size=10 min=8	Kana
+deco/dsi005__dsi005	text	10,4,22,12	button fill=#632921 size=10 min=8	Kana
 deco/dsi006__dsi006	clear	6,3,26,13	#f7ce8c
-deco/dsi006__dsi006	text	9,4,23,12	button fill=#945a42 size=10 min=8	Kana
+deco/dsi006__dsi006	text	10,4,22,12	button fill=#945a42 size=10 min=8	Kana
 deco/dsi007__dsi007	clear	6,3,26,13	#ffdeff
 deco/dsi007__dsi007	text	9,4,23,12	button fill=#632921 size=10 min=8	Na~
 deco/dsi008__dsi008	clear	6,3,26,13	#f7ce8c

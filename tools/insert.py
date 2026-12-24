@@ -30,7 +30,7 @@ PRINTF = r"%[0-9]*l?[ds]"
 # uses them): U+0020-U+007E -> 亜...
 NARROW = {0x20 + i: ord(c) for i, c in enumerate(bytes(b for i in range(94) for b in (0x88, 0x9F + i)).decode("cp932") + "院")}
 NARROW_BOXES = {"item_name", "snack_name"}
-NARROW_SCALE = 0.7
+NARROW_SCALE = 0.67
 
 
 def entries():

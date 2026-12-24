@@ -46,7 +46,9 @@ Standing non-bugs, `ok`:
 - `WWWWWWW` stands for the longest player's name, `88` for any number: they are test values. A line that holds one may
   be nearly as wide as its box, but must stay inside it;
 - the game's logo (かものはしかも。 あいまい生活のすすめ) stays Japanese on purpose, on every screen;
-- signs painted on scenery in brush strokes too small to read (the shop wall in the dango game, the scroll on the room's wall);
+- signs painted on scenery in brush strokes too small to read (the shop wall in the dango game, the scroll on the room's wall),
+  and the title of the poster on that wall, some 25 pixels wide: the original's can't be read there either;
+- the tiny Latin brand on ingredient packs ("kamo ..." on the flour bag): the original's own texture, unchanged;
 - the purple swirls behind "Too BAD!": background art, half hidden by the wider Japanese letters in the original;
 - the game's handwriting font looks plain in short round letters ("Hello,"): it is one font;
 - the camera icon of "Zoom" with a black dash above its right side: that is the game's minus sign; spinning items at another angle;

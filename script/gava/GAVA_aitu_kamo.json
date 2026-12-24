@@ -573,7 +573,7 @@
   "label": "item_ds001_no",
   "box": "message",
   "jp": "かものはしかも。たちと[n]なかよくなると、",
-  "en": "...when you become[n]good friends with[n]Kamonohashikamo[n]and the others,"
+  "en": "...when you become[n]good friends with[n]Kamonohashikamo[n]and the others..."
  },
  {
   "id": "GAVA_aitu_kamo:079B",
@@ -909,7 +909,7 @@
   "label": "yasai_b",
   "box": "message",
   "jp": "なすびタイプかも。",
-  "en": "the eggplant type, maybe."
+  "en": "...the eggplant type, maybe."
  },
  {
   "id": "GAVA_aitu_kamo:0BAA",
@@ -949,7 +949,7 @@
   "label": "yasai_c",
   "box": "message",
   "jp": "$501[n]タイプかも。",
-  "en": "the $501[n]type, maybe."
+  "en": "...the $501[n]type, maybe."
  },
  {
   "id": "GAVA_aitu_kamo:0C04",
