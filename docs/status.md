@@ -18,4 +18,5 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Open bugs:** none.
 - **Not reached by the debug tool:** wireless memo exchange past its first question (needs a second DS); talking to a character in the room (its lines are in the scripts, so the string viewer shows them); the win screen of six mini-games (same screen as the two that are covered). The title menu and the save dialog need a save: routes in `docs/re/debug.md`.
 - **Not verified:** the items marked guess in `docs/re/`, and three boxes never seen as a player would: the link error (`comm_lost`, only after a download-play boot) and the password save error were forced with a throwaway patch, the banner title needs the console's own menu. Keyboard input in the DeSmuME GUI (`tools/desmume/desmume-qa/DeSmuME.exe`): injected test keys never reached any window on this desktop, scripted input works. The dump's SHA-1 was not compared with No-Intro.
+- **Page screenshots:** four in `docs/screenshots/`, shot from the v1.0 ROM with `warp.lua` and `tour.py` (2026-12-25).
 - **Waiting on the user:** nothing.
