@@ -5895,7 +5895,7 @@
   "id": "item:0491.desc",
   "box": "item_desc",
   "jp": "レモンをなんこも[n]しゅうかくできるたね",
-  "en": "A seed for harvesting[n]lots of lemons"
+  "en": "A seed for growing[n]lots of lemons"
  },
  {
   "id": "item:0492.name",
@@ -5907,7 +5907,7 @@
   "id": "item:0492.desc",
   "box": "item_desc",
   "jp": "りんごをなんこも[n]しゅうかくできるたね",
-  "en": "A seed for harvesting[n]lots of apples"
+  "en": "A seed for growing[n]lots of apples"
  },
  {
   "id": "item:0493.name",
@@ -5919,7 +5919,7 @@
   "id": "item:0493.desc",
   "box": "item_desc",
   "jp": "カカオをなんこも[n]しゅうかくできるたね",
-  "en": "A seed for harvesting[n]lots of cacao"
+  "en": "A seed for growing[n]lots of cacao"
  },
  {
   "id": "item:0494.name",
@@ -5931,7 +5931,7 @@
   "id": "item:0494.desc",
   "box": "item_desc",
   "jp": "とうがらしを[n]しゅうかくできるたね",
-  "en": "A seed for harvesting[n]a chili pepper"
+  "en": "A seed for growing[n]chili peppers"
  },
  {
   "id": "item:0495.name",
@@ -5943,7 +5943,7 @@
   "id": "item:0495.desc",
   "box": "item_desc",
   "jp": "あずきを[n]しゅうかくできるたね",
-  "en": "A seed for harvesting[n]azuki beans"
+  "en": "A seed for growing[n]azuki beans"
  },
  {
   "id": "item:0496.name",
@@ -5955,7 +5955,7 @@
   "id": "item:0496.desc",
   "box": "item_desc",
   "jp": "メロンを[n]しゅうかくできるたね",
-  "en": "A seed for[n]harvesting a melon"
+  "en": "A seed for growing melons"
  },
  {
   "id": "item:0497.name",
@@ -5967,7 +5967,7 @@
   "id": "item:0497.desc",
   "box": "item_desc",
   "jp": "いちごを[n]しゅうかくできるたね",
-  "en": "A seed for harvesting[n]a strawberry"
+  "en": "A seed for growing[n]strawberries"
  },
  {
   "id": "item:0498.name",
@@ -5979,7 +5979,7 @@
   "id": "item:0498.desc",
   "box": "item_desc",
   "jp": "でんせつのメロンを[n]しゅうかくできるたね",
-  "en": "A seed for harvesting[n]a Legendary Melon"
+  "en": "A seed for growing[n]a Legendary Melon"
  },
  {
   "id": "item:0499.name",

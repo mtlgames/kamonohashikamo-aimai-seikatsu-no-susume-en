@@ -76,9 +76,14 @@ is on the bottom screen means y - 192 there; memo and top-screen windows use the
   of what the glyph's advance lacks to 14. The font's method at +0x10 (r0 font, r1 out, r2 character) returns a pointer to
   the glyph's widths (left, ink, advance) in the first word of `out`.
 
+- **Deco Memo text runs left to right**: the keyboard object draws both ways (bit 5 of its first halfword: vertical, used by
+  memos only); 02148960 in overlay 1 sets the memo's place and size for the editor and for every view of a memo. The text
+  layer shows x 16-248. The heading's texture hangs on the same bit (0205CA14).
+
 ## Keyboard
 
-Name, memo and password entry (guess, from the layout data and the `kbd/` textures; not opened in the emulator yet): ARM9
-code around 0x0205E600, layout strings at 0x020688DE (UTF-16). Tabs かな, カナ, ABC, 1/きごう: letters can be typed already. Conversion lists (dakuten, small kana) at 0x020692E4-0x02069466. None of these
+Name, word, memo and password entry (verified in the emulator): the object is on the heap, +E0 the page shown (0 かな, 1 カナ,
+2 ABC, 3 symbols); constructor ends at 0x0205CBE4, 0x0205CC34 runs it, 0x0205DEB0 (r0 object, r1 page) switches pages. The
+English build switches to page 2 at the first drawing (0x0205CD74). Keys are drawn at 0x0205E604; layout strings at 0x020688DE (UTF-16). Tabs かな, カナ, ABC, 1/きごう: letters can be typed already. Conversion lists (dakuten, small kana) at 0x020692E4-0x02069466. None of these
 are translatable text. Passwords (overlay 5, 19 strings of 7 mixed kana, letters and digits at 0x02149D2C) are data to
 **leave as they are**: the keyboard must keep every tab they need.

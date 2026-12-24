@@ -142,7 +142,7 @@ SCENES = {
   cook_recipe_item = { id = 21, setup = recipes, route = "100 -;6 t190,110;200 -;6 t100,60;200 -" },
   password = { id = 22 },
   password_ok = { id = 22, poke = { 0x02149D2C, 0x3080, 0x3042, 0x02149D2E, 0x30AD, 0 },  -- the first password becomes one letter
-    route = "6 t16,58;40 -;6 t180,172;200 -" },
+    route = "6 t50,41;40 -;6 t16,58;40 -;6 t180,172;200 -" },  -- the hiragana page, then its first key
   password_wrong = { id = 22, route = "6 t16,58;40 -;6 t180,172;200 -" },
   system = { id = 23 },
   system_save = { id = 23, route = "6 t64,90;150 -" },
@@ -258,8 +258,8 @@ add("cook_full_ask", 21, function() recipes(); w8(ITEMS + 427, 99) end, MAKE .. 
 -- the name keyboard of the opening, and the password cards for a used password and a full shelf
 add("ev_opening_name", EVENT, nil, ("6 a;34 -;"):rep(45) .. "200 -", { ev = 0 })
 add("password_full", 22, function() for i = 1, 510 do w8(ITEMS + i, r8(0x02087660 + 24 * i + 20)) end end,
-  "6 t16,58;40 -;6 t180,172;200 -", { poke = SCENES.password_ok.poke })
-add("password_used", 22, nil, "6 t16,58;40 -;6 t180,172;300 -;6 t128,90;200 -;6 t16,58;40 -;6 t180,172;200 -",
+  SCENES.password_ok.route, { poke = SCENES.password_ok.poke })
+add("password_used", 22, nil, "6 t50,41;40 -;6 t16,58;40 -;6 t180,172;300 -;6 t128,90;200 -;6 t50,41;40 -;6 t16,58;40 -;6 t180,172;200 -",
   { poke = SCENES.password_ok.poke })
 -- the games' banners, and the levels before they are open
 for i, g in ipairs({ "omusubi", "hotcake", "oyatsu", "dango", "pizza", "applepie", "toast", "melonpan" }) do

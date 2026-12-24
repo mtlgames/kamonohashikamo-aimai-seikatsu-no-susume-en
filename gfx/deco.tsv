@@ -66,7 +66,7 @@ deco/dsi000__dsi000_02	text	0,17,32,14	label line=#945a42 size=11	Close
 deco/dmi007__dmi007	clear	54,8,150,19	none
 deco/dmi007__dmi007	text	54,8,150,18	prompt	Choose some paper!
 deco/dmi015__dmi015_01	clear	0,0,256,16	none
-deco/dmi015__dmi015_01	text	44,0,168,16	prompt	Your memos show up above!
+deco/dmi015__dmi015_01	text	44,0,168,16	prompt	Your memo shows up above!
 deco/dmi020__dmi020	clear	42,0,176,16	none
 deco/dmi020__dmi020	text	42,0,175,16	prompt	Pick one of your memos!
 deco/dmi021__dmi021	clear	42,0,176,16	none

@@ -417,7 +417,7 @@
   "id": "ov004:02149E00",
   "box": "dialog",
   "jp": "はじめからに[n]きろくをうわがきしていい？",
-  "en": "Save your progress over[n]the \"New Game\" slot?"
+  "en": "Save your progress in[n]the \"New Game\" slot?"
  },
  {
   "id": "ov004:02149E38",
@@ -501,7 +501,7 @@
   "id": "ov006:02150F3C",
   "box": "balloon",
   "jp": "%sが[n]できたダス　",
-  "en": "%s[n]is ready, dasu."
+  "en": "It's ready, dasu![n]%s!"
  },
  {
   "id": "ov006:02150F5C",
@@ -519,7 +519,7 @@
   "id": "ov006:02150F90",
   "box": "balloon",
   "jp": "そのくみあわせでつくれるのは[n]%sダスが[n]これいじょうもてないダスよ",
-  "en": "You can't carry more of[n]what that mix makes:[n]%s, dasu."
+  "en": "That mix makes[n]%s, dasu.[n]You can't carry any more."
  },
  {
   "id": "ov008:021509D4",
@@ -651,7 +651,7 @@
   "id": "ov023:0214E1B8",
   "box": "balloon",
   "jp": "%sを、[n]しゅうかくしたかも",
-  "en": "%s[n]harvested, maybe."
+  "en": "All harvested, maybe![n]%s!"
  },
  {
   "id": "ov024:0214E85C",

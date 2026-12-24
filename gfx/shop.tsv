@@ -540,7 +540,7 @@ menu/idi135__idi135	text	33,4,21,18	button fill=#ffffff line=#736339 px=1.5	Buy
 menu/idi136__idi136	clear	24,9,208,15	#ffe7ff
 menu/idi136__idi136	text	22,8,212,17	button size=13 fill=#6b4242	You can't carry any more.
 menu/idi137__idi137	clear	24,9,208,15	#ffe7ff
-menu/idi137__idi137	text	22,8,212,17	button size=13 fill=#6b4242	No points left to buy more.
+menu/idi137__idi137	text	22,8,212,17	button size=13 fill=#6b4242	Not enough points for more.
 menu/idi160__idi160	clear	0,0,55,16	none
 menu/idi160__idi160	text	0,0,55,16	button fill=#6b4242 line=#fff7d6 px=1.5	Points
 menu/idi162__idi162	clear	24,9,208,15	#ffe7ff

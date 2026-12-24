@@ -261,7 +261,7 @@
   "label": "tut_kamo7",
   "box": "message",
   "jp": "おやつをつくったり、[n]それでオープンした[n]ミニゲームをプレイしたり…。",
-  "en": "...make snacks, play[n]the mini-games that[n]those snacks open..."
+  "en": "...make snacks, play[n]the mini-games that[n]those snacks unlock..."
  },
  {
   "id": "GAVA_aitu_kamo:0384",
@@ -277,7 +277,7 @@
   "label": "tut_kamo7",
   "box": "message",
   "jp": "おやつは、つくったときに[n]ゲームがオープンするものと[n]しないものがあるよ。",
-  "en": "Some snacks open a[n]game when you make[n]them, and some don't."
+  "en": "Some snacks unlock a[n]game when you make[n]them, and some don't."
  },
  {
   "id": "GAVA_aitu_kamo:03BA",
@@ -429,7 +429,7 @@
   "label": "q_birthday",
   "box": "message",
   "jp": "$001との[n]あいしょうをうらなうから…",
-  "en": "I'll look up how well[n]$001 and[n]I get along, so..."
+  "en": "I'll look up how well we[n]match, $001, so..."
  },
  {
   "id": "GAVA_aitu_kamo:05D6",
@@ -605,7 +605,7 @@
   "label": "pz_kamo_hint1",
   "box": "choice",
   "jp": "…かもは？",
-  "en": "...And Kamo?"
+  "en": "Do you, Kamo?"
  },
  {
   "id": "GAVA_aitu_kamo:07D1",
@@ -1517,7 +1517,7 @@
   "label": "word_q01",
   "box": "message",
   "jp": "$001は[n]すきなことばって[n]あるかも？",
-  "en": "$001, do you have a[n]favorite saying, maybe?"
+  "en": "$001, do you[n]have any favorite[n]words, maybe?"
  },
  {
   "id": "GAVA_aitu_kamo:1248",
@@ -1557,7 +1557,7 @@
   "label": "word_q01_2nd",
   "box": "message",
   "jp": "$001の[n]すきなことばを[n]おしえてほしいかも。",
-  "en": "$001, I'd like you[n]to tell me your favorite[n]saying, maybe."
+  "en": "$001, I'd like[n]you to tell me your[n]favorite words, maybe."
  },
  {
   "id": "GAVA_aitu_kamo:12C7",

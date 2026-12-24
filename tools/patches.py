@@ -35,7 +35,24 @@ CODE = [  # section, address, word in the dump, new word
     ("ov010", 0x021493E4, 0xE3500003, 0xE3500002),
     # selling list: the count is drawn left-aligned (0x20 = right) and its English starts with a new line like the price's
     # (every part of a row starts at the row's top), so it stands left of the price and the name has the whole first line
-    ("ov009", 0x0214BE78, MOV_R0 | 0x20, MOV_R0)]
+    ("ov009", 0x0214BE78, MOV_R0 | 0x20, MOV_R0),
+    # the keyboard opens on its ABC page (2), not on hiragana (0): its first drawing calls the page switch (0205DEB0: r0 the
+    # keyboard, r1 the page), which waits for the blank and draws by itself; r1 takes the place of the wait before it
+    ("arm9", 0x0205CD74, 0xEBFEAFD0, MOV_R1 | 2),
+    ("arm9", 0x0205CD7C, 0xEB000620, 0xEB00044B),
+    # Deco Memo text runs left to right (the keyboard object's own mode for names) instead of top to bottom: 02148960 sets it up
+    # for the editor and for every view of a memo. The text layer shows x 16-248: 16 characters of at most 14 pixels a line,
+    # 12 lines of 14; 165 characters in all as before
+    ("ov001", 0x02148980, 0xE3811020, 0xE3C11020),  # orr r1, #0x20 (vertical) -> bic
+    ("ov001", 0x02148988, 0xE1D0C0F2, 0xE3A0C012),  # x: ldrsh ip, [r0, #2] (234, the right edge) -> mov ip, #18
+    ("ov001", 0x0214897C, MOV_R3 | 10, MOV_R3 | 16),
+    ("ov001", 0x0214898C, MOV_R2 | 15, MOV_R2 | 12),
+    ("arm9", 0x0205CA14, 0x03A00014, 0x03A00015),   # heading: "Letters appear above" for this mode too, not "Vertical"
+    # its arrow keys (40 left, 41 right, 42 up, 43 down) moved in columns; only text of several lines, so only memos, comes here
+    ("arm9", 0x0205EA78, 0xE3510040, 0xE3510043),   # next line: left -> down
+    ("arm9", 0x0205EB1C, 0xE3510041, 0xE3510042),   # previous line: right -> up
+    ("arm9", 0x0205EBC0, 0xE3510042, 0xE3510040),   # previous character: up -> left
+    ("arm9", 0x0205EC24, 0xE3510043, 0xE3510041)]   # next character: down -> right
 
 
 # The keyboard draws each key's character at the key's left edge and leaves the centring to the left bearing in the font's

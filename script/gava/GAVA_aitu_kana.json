@@ -245,7 +245,7 @@
   "label": "word_17",
   "box": "message",
   "jp": "$001は[n]$105が[n]すきなのかな。",
-  "en": "Does $001 like[n]$105, I wonder?"
+  "en": "$001, do you like[n]$105, I wonder?"
  },
  {
   "id": "GAVA_aitu_kana:034B",
@@ -269,7 +269,7 @@
   "label": "word_q03",
   "box": "message",
   "jp": "$001は[n]こわいものってあるかな？",
-  "en": "Is there anything[n]$001 is[n]scared of, I wonder?"
+  "en": "Is there anything[n]you're scared of,[n]$001, I wonder?"
  },
  {
   "id": "GAVA_aitu_kana:03B3",
@@ -317,7 +317,7 @@
   "label": "word_q01",
   "box": "message",
   "jp": "$001のすきないろを[n]おしえてほしいかな。",
-  "en": "Please tell me $001's[n]favorite color, I wonder."
+  "en": "Please tell me your[n]favorite color,[n]$001, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0458",
@@ -325,7 +325,7 @@
   "label": "word_q01",
   "box": "message",
   "jp": "$302…。[n]$001らしい[n]いろかな。",
-  "en": "$302... That[n]color is just like[n]$001, I wonder."
+  "en": "$302... That[n]color is just like you,[n]$001, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0479",
@@ -333,7 +333,7 @@
   "label": "word_q01_no",
   "box": "message",
   "jp": "$001のことを[n]しりたいかな。[n]だからおしえてほしいかな。",
-  "en": "I want to know more about[n]$001, I wonder. So[n]please tell me, I wonder."
+  "en": "I want to know more about[n]you, $001, I wonder.[n]So please tell me, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:04A1",
@@ -341,7 +341,7 @@
   "label": "word_q02",
   "box": "message",
   "jp": "$001の[n]しゅみはなにかな？",
-  "en": "What is $001's[n]hobby, I wonder?"
+  "en": "What is your hobby,[n]$001, I wonder?"
  },
  {
   "id": "GAVA_aitu_kana:04B1",
@@ -381,7 +381,7 @@
   "label": "word_q02_no",
   "box": "message",
   "jp": "$001のことを[n]しりたいから[n]おしえてほしいかな。",
-  "en": "I want to know more[n]about $001, so[n]please tell me, I wonder."
+  "en": "I want to know more[n]about you, $001,[n]so please tell me, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:04FD",
@@ -421,7 +421,7 @@
   "label": "word_09",
   "box": "message",
   "jp": "$001の[n]$301のはなしを[n]きかせてほしいかな。",
-  "en": "I'd like to hear about[n]$001's hobby,[n]$301, I wonder."
+  "en": "$001, I'd like to[n]hear about your hobby,[n]$301, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0589",
@@ -437,7 +437,7 @@
   "label": "syumi_atume",
   "box": "message",
   "jp": "$001の[n]$301コレクションを[n]みせてほしいかな。",
-  "en": "I'd like to see[n]$001's $301[n]collection, I wonder."
+  "en": "I'd like to see your[n]$301 collection,[n]$001, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:05D0",
@@ -461,7 +461,7 @@
   "label": "word_12",
   "box": "message",
   "jp": "かもから、$001の[n]とくいわざの[n]ことをきいたかな。",
-  "en": "Kamo told me about[n]$001's special[n]move, I wonder."
+  "en": "Kamo told me about[n]your special move,[n]$001, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:0622",
@@ -1541,7 +1541,7 @@
   "label": "at2012",
   "box": "message",
   "jp": "どっしりおもいりんごは[n]みつがいっぱいかな。",
-  "en": "Big, heavy apples are full[n]of sweet nectar, I wonder."
+  "en": "Big, heavy apples have[n]a sweet, honeyed[n]core, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:16FE",
@@ -1629,7 +1629,7 @@
   "label": "at2022",
   "box": "message",
   "jp": "かもはよく、ゆめをみながら[n]じぶんのゆびを[n]もぐもぐするかな。",
-  "en": "While dreaming, Kamo[n]often munches on Kamo's[n]own fingers, I wonder."
+  "en": "Kamo often munches on[n]a finger or two while[n]dreaming, I wonder."
  },
  {
   "id": "GAVA_aitu_kana:1846",

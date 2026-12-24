@@ -3,8 +3,20 @@
 Unofficial English fan translation of **Kamonohashikamo. Aimai Seikatsu no Susume** (かものはしかも。 あいまい生活のすすめ;
 Nintendo DS, ASCII Media Works, 2009): the source text and tools that build the patch.
 
-**In progress: no patch has been released yet.** This repository holds no game data you can play; you need your own dump
-of the Japanese game.
+The whole game is translated: talks, menus, items, mini-games, graphics with text and credits. Finished patches are on the
+[releases page](../../releases): a patch only, no pre-patched ROM, so you need your own dump of the Japanese game.
+
+## Apply the patch
+
+Your dump, "Kamonohashikamo. - Aimai Seikatsu no Susume (Japan).nds", must match:
+
+| Size | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|
+| 67,108,864 bytes | A1439900 | d2211ebfcaacd85c463fd3859a467a0a | c52679f9ae1e2d40c5fc11679625db49907691c1 |
+
+Open the `.xdelta` file in an xdelta patcher (Delta Patcher, xdeltaUI) with your dump as the original, then play the result
+in a DS emulator or on a flash cart. Start from a cold boot, not from a savestate made with the Japanese game. The README in
+the zip has the checksums of the patched file.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
@@ -13,17 +25,21 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue / story | Not started |
-| Menus, items, system messages | Not started |
-| Title screen, logos, graphics with text | Not started |
+| Talks, tutorials, story events, ending | English |
+| Menus, items, snacks, furniture, recipes, system messages | English |
+| Mini-games, signs, banners and other graphics with text | English |
+| Credits | English |
+| Game logo | Japanese (no official English logo exists) |
+| Secret passwords | The original Japanese codes, typed on the keyboard's Japanese pages |
 
-Current progress: `docs/status.md`.
+Tested in DeSmuME, not on hardware. Not tested because it needs a second DS: exchanging Deco Memos over wireless. Progress
+and open bugs: `docs/status.md`, `docs/bugs.md`.
 
 ## What's here
 
 | Path | What it is |
 |---|---|
-| `script/` | Every text block: original Japanese and English (added with the text extraction). |
+| `script/`, `gfx/` | Every text block, original Japanese and English; the lists and drawings of the redrawn pictures. |
 | `glossary.md` | Binding names, terms and style rules. |
 | `tools/` | Python build chain. |
 | `tests/` | pytest suite (ROM-dependent tests skip when the ROM is absent). |

@@ -109,7 +109,7 @@
   "label": "tu_da2_yes",
   "box": "message",
   "jp": "あいてにタッチして、そのまま[n]タッチペンをしたがめんから[n]はなさずにスライドするダス。",
-  "en": "Touch someone, then slide[n]the stylus without lifting it[n]off the lower screen, dasu."
+  "en": "...touch them, then slide the[n]stylus without lifting it[n]off the lower screen, dasu."
  },
  {
   "id": "GAVA_aitu_das:0172",
@@ -2909,7 +2909,7 @@
   "label": "at1039",
   "box": "message",
   "jp": "さかなのすりみは[n]えいごでフィッシュケーキと[n]いうダス。",
-  "en": "In English, minced fish paste[n]is called \"fish cake,\" dasu."
+  "en": "What they call a \"fish[n]cake\" is really minced[n]fish paste, dasu."
  },
  {
   "id": "GAVA_aitu_das:27CF",

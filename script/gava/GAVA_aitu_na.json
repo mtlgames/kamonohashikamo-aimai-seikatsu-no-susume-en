@@ -13,7 +13,7 @@
   "label": "tut_na1",
   "box": "message",
   "jp": "デコメモは、「メニュー」→[n]「デコメモ」のじゅんに[n]タッチするとあそべるの。",
-  "en": "To play with Deco[n]Memos, tap \"Menu\",[n]then \"Deco Memo\", nano."
+  "en": "To play with Deco[n]Memos, tap \"Menu\",[n]then \"Memo\", nano."
  },
  {
   "id": "GAVA_aitu_na:0042",
@@ -1373,7 +1373,7 @@
   "label": "xmas_02",
   "box": "message",
   "jp": "きょうはたのしい[n]おまつりなの。",
-  "en": "Today is a fun[n]festival, nano."
+  "en": "Today is a fun[n]holiday, nano."
  },
  {
   "id": "GAVA_aitu_na:11DD",

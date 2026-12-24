@@ -22,7 +22,7 @@ one box may each have it when both do in Japanese and it stays readable.
 - When a character breaks out of the tic in Japanese (a scroll read aloud, a TV voice), drop it too.
 - `$001` = the player's name. The other `$NNN` are words the player typed earlier, any noun or phrase: no a/an or
   plural -s on them, don't inflect them; quote them when that helps ("What does "$503" mean, dasu?").
-  $100 a worry, $101 a secret, $102 a thing they are bad with, $103 favourite saying, $104 special move,
+  $100 a worry, $101 a secret, $102 a thing they are bad with, $103 favourite word, $104 special move,
   $105 a thing they want, $201 treasure, $203 favourite dish, $301 hobby, $302 favourite colour, $303 a thing they fear,
   $401 favourite thing, $402 a friend's name, $403 the baby sparrow's name, $501 lucky item, $502 the person they like,
   $503 a comedy catchphrase. The comedy is that the characters misunderstand these words (they take a hobby for food).
