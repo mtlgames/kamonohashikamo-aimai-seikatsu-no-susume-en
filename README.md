@@ -58,6 +58,7 @@ git clone https://github.com/mtlgames/kamonohashikamo-aimai-seikatsu-no-susume-e
 cd kamonohashikamo-aimai-seikatsu-no-susume-en
 # copy your dump to: rom/Kamonohashikamo. - Aimai Seikatsu no Susume (Japan).nds
 #   (67,108,864 bytes, SHA-1 c52679f9ae1e2d40c5fc11679625db49907691c1; the build refuses any other dump, see rom.sha1)
+pip install ndspy numpy pillow pytest
 python -X utf8 build.py                                # -> build/kamonohashikamo_en.nds
 python -X utf8 tools/check.py                          # tests + text lint
 ```

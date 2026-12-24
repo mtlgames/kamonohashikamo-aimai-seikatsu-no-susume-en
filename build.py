@@ -66,6 +66,9 @@ def repack_code(rom, recompress, texts):
 def build(recompress=False, texts=None, pictures=False):
     """texts: id -> text (tools/insert.py), with the Latin font and the engine patches; None: no edits at all.
     pictures: with the redrawn textures of gfx/out."""
+    if not (tex.FS.parent / "files.tsv").is_file():  # unpack.py writes it last
+        import unpack  # here, not at the top: it needs the dump, and tests import this file without one
+        unpack.main()
     orig = ROM.read_bytes()
     rom = ndspy.rom.NintendoDSRom(orig)
     drawn = {f"{rel}.bin": files for rel, (files, _) in texin.encode_all(texin.redrawn()).items()} if pictures else {}
