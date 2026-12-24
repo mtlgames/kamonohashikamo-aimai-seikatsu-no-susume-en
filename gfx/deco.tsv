@@ -113,28 +113,28 @@ deco/dmi038__dmi038	text	30,3,76,20	button fill=#5a5229 line=#ffffff px=1 size=1
 deco/dmi044__dmi044	clear	7,3,98,15	#ffb5f7
 deco/dmi044__dmi044	text	6,1,100,20	button fill=#5a5229 line=#ffffff px=1 size=14	End Wireless
 
-# Sticker tabs: the left cap (x<10) is drawn mirrored on the right, so text stays right of it
+# Sticker tabs: columns 2-9 are drawn mirrored on the right, so text stays in 10-31; "Kamo" fits there at size 9, all tabs alike
 deco/dsi001__dsi001	clear	6,3,26,13	#ffdeff
-deco/dsi001__dsi001	text	8,4,24,12	button fill=#632921 size=9.5 min=9	Kamo
+deco/dsi001__dsi001	text	10,4,22,12	button fill=#632921 size=9 min=9	Kamo
 deco/dsi002__dsi002	clear	6,3,26,13	#f7ce8c
-deco/dsi002__dsi002	text	8,4,24,12	button fill=#945a42 size=9.5 min=9	Kamo
+deco/dsi002__dsi002	text	10,4,22,12	button fill=#945a42 size=9 min=9	Kamo
 deco/dsi003__dsi003	clear	6,3,26,13	#ffdeff
-deco/dsi003__dsi003	text	10,4,22,12	button fill=#632921 size=9.5 min=9	Dasu
+deco/dsi003__dsi003	text	10,4,22,12	button fill=#632921 size=9 min=9	Dasu
 deco/dsi004__dsi004	clear	6,3,26,13	#f7ce8c
-deco/dsi004__dsi004	text	10,4,22,12	button fill=#945a42 size=9.5 min=9	Dasu
+deco/dsi004__dsi004	text	10,4,22,12	button fill=#945a42 size=9 min=9	Dasu
 deco/dsi005__dsi005	clear	6,3,26,13	#ffdeff
-deco/dsi005__dsi005	text	10,4,22,12	button fill=#632921 size=9.5 min=9	Kana
+deco/dsi005__dsi005	text	10,4,22,12	button fill=#632921 size=9 min=9	Kana
 deco/dsi006__dsi006	clear	6,3,26,13	#f7ce8c
-deco/dsi006__dsi006	text	10,4,22,12	button fill=#945a42 size=9.5 min=9	Kana
+deco/dsi006__dsi006	text	10,4,22,12	button fill=#945a42 size=9 min=9	Kana
 deco/dsi007__dsi007	clear	6,3,26,13	#ffdeff
-deco/dsi007__dsi007	text	9,4,23,12	button fill=#632921 size=9.5 min=9	Na~
+deco/dsi007__dsi007	text	9,4,23,12	button fill=#632921 size=9 min=9	Na~
 deco/dsi008__dsi008	clear	6,3,26,13	#f7ce8c
-deco/dsi008__dsi008	text	9,4,23,12	button fill=#945a42 size=9.5 min=9	Na~
+deco/dsi008__dsi008	text	9,4,23,12	button fill=#945a42 size=9 min=9	Na~
 deco/dsi009__dsi009	clear	6,3,26,13	#ffdeff
-deco/dsi009__dsi009	text	9,4,23,12	button fill=#632921 size=9.5 min=9	No~
+deco/dsi009__dsi009	text	9,4,23,12	button fill=#632921 size=9 min=9	No~
 deco/dsi010__dsi010	clear	6,3,26,13	#f7ce8c
-deco/dsi010__dsi010	text	9,4,23,12	button fill=#945a42 size=9.5 min=9	No~
+deco/dsi010__dsi010	text	9,4,23,12	button fill=#945a42 size=9 min=9	No~
 deco/dsi011__dsi011	clear	4,3,35,13	#ffdeff
-deco/dsi011__dsi011	text	7,4,28,12	button fill=#632921 size=9.5 min=9	Other
+deco/dsi011__dsi011	text	7,4,28,12	button fill=#632921 size=9 min=9	Other
 deco/dsi012__dsi012	clear	4,3,35,13	#f7ce8c
-deco/dsi012__dsi012	text	7,4,28,12	button fill=#945a42 size=9.5 min=9	Other
+deco/dsi012__dsi012	text	7,4,28,12	button fill=#945a42 size=9 min=9	Other
