@@ -285,7 +285,7 @@
   "label": "good_friend",
   "box": "message",
   "jp": "そのひとがすきなことばを[n]しょうかいするかも。",
-  "en": "Let me share that[n]friend's favorite words[n]with you, maybe."
+  "en": "Let me share that[n]friend's favorite word[n]with you, maybe."
  },
  {
   "id": "GAVA_mg_me:02C3",
@@ -301,6 +301,6 @@
   "label": "good_friend",
   "box": "message",
   "jp": "とてもあたたかい[n]ことばかも。",
-  "en": "Such heartwarming[n]words, maybe."
+  "en": "Such a heartwarming[n]word, maybe."
  }
 ]

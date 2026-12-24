@@ -49,6 +49,8 @@ Standing non-bugs, `ok`:
 - signs painted on scenery in brush strokes too small to read (the shop wall in the dango game, the scroll on the room's wall),
   and the title of the poster on that wall, some 25 pixels wide: the original's can't be read there either;
 - the tiny Latin brand on ingredient packs ("kamo ..." on the flour bag): the original's own texture, unchanged;
+- the keyboard opens on its ABC page (the original on hiragana), and a Deco Memo's text and cursor start at the top left and run
+  left to right (the original: top right, downwards); `memo_draw_vertical` forces a heading "Vertical" that never shows in play;
 - the purple swirls behind "Too BAD!": background art, half hidden by the wider Japanese letters in the original;
 - the game's handwriting font looks plain in short round letters ("Hello,"): it is one font;
 - the camera icon of "Zoom" with a black dash above its right side: that is the game's minus sign; spinning items at another angle;
@@ -66,7 +68,10 @@ Standing non-bugs, `ok`:
 - that window shows 3 or 4 rows, so a text of 5 rows (`credits` with four names, the password error `ov005:0214A084`) runs over
   its edge there: the original has 5 rows too, and their own windows hold 5;
 - item cards on `text/item` sheets all show the same picture and price: only name and description change;
-- `text/message` boxes and balloon `ov006:02150F68` whose first row is blank: the Japanese text starts with the same line break;
+- its keyboard has no letters on the keys there; in play they are drawn (scenes `password*`);
+- on `text/` sheets `WWWWWWW` also stands for every other word the player typed (hobby, favorite color, treasure): look the
+  id up in `script/`, where `$001` is the player's name and the other `$NNN` are listed in `docs/style-reference.md`;
+- `text/message` boxes, dialog `ov004:02149E38` and balloon `ov006:02150F68` whose first row is blank: the Japanese text starts with the same line break;
 - a sentence that runs on into the next box ("..." at the end, lower case in the next): the original splits it there too;
 - the slightly lighter patch behind the labels of the shops' tan panel ("Points Needed", "To Sell"): the original has it.
 

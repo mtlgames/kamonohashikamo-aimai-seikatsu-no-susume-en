@@ -19,7 +19,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Coverage: `python -X utf8 tools/debug/gfxcover.py paint`, tour `build/painted.nds`, then `gfxcover.py map DIR..` (which redrawn texture shows in which scene)
 - QA gate:  `python -X utf8 tools/qa_sheets.py` (sheets from the shots), then `qa_gate.py` and `vqa.py` as in `docs/status.md`
 - Saves:    `python -X utf8 tools/debug/save.py IN.dsv [OUT.dsv --name .. --points .. --items ..]`; start from a save the game wrote
-- Release:  `python -X utf8 tools/release.py --version X.Y` (added in phase 9; patch + verify; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version X.Y [--force]` (every gate, patch, verify, zip in `release/`; `--force` replaces that version; never publish without the user)
 
 ## Paths
 - Original ROM: `rom/Kamonohashikamo. - Aimai Seikatsu no Susume (Japan).nds` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: this repo's own DeSmuME QA fork in `tools/desmume/` (qa-5, gitignored; version and URL in its `SOURCE.txt`; refetch: `fetch_emu.py desmume --version qa-5`). Savestates: `work/states/`.

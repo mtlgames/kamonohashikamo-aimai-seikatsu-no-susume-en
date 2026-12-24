@@ -1517,7 +1517,7 @@
   "label": "word_q01",
   "box": "message",
   "jp": "$001は[n]すきなことばって[n]あるかも？",
-  "en": "$001, do you[n]have any favorite[n]words, maybe?"
+  "en": "$001, do you have[n]a favorite word, maybe?"
  },
  {
   "id": "GAVA_aitu_kamo:1248",
@@ -1525,7 +1525,7 @@
   "label": "word_q01_a",
   "box": "message",
   "jp": "いいことばかも…。",
-  "en": "Those are good[n]words, maybe..."
+  "en": "That's a good[n]word, maybe..."
  },
  {
   "id": "GAVA_aitu_kamo:125D",
@@ -1533,7 +1533,7 @@
   "label": "word_q01_b",
   "box": "message",
   "jp": "きれいなことばかも…。",
-  "en": "Those are beautiful[n]words, maybe..."
+  "en": "That's a beautiful[n]word, maybe..."
  },
  {
   "id": "GAVA_aitu_kamo:1274",
@@ -1541,7 +1541,7 @@
   "label": "word_q01_c",
   "box": "message",
   "jp": "たいせつなことばかも…。",
-  "en": "Those are precious[n]words, maybe..."
+  "en": "That's a precious[n]word, maybe..."
  },
  {
   "id": "GAVA_aitu_kamo:128D",
@@ -1557,7 +1557,7 @@
   "label": "word_q01_2nd",
   "box": "message",
   "jp": "$001の[n]すきなことばを[n]おしえてほしいかも。",
-  "en": "$001, I'd like[n]you to tell me your[n]favorite words, maybe."
+  "en": "$001, I'd like[n]you to tell me your[n]favorite word, maybe."
  },
  {
   "id": "GAVA_aitu_kamo:12C7",

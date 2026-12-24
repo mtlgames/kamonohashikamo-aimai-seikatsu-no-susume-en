@@ -27,15 +27,15 @@ were Christmas ones. Lines nobody met in play were seen in the string viewer and
 | Snacks "open" games | "unlock" |
 | Ending: Kana gasps "Na~!?", a duckling's name | "Whaaat!?" |
 | Ending: "And 2 or 3 days later..." | "And a few days later..." |
-| Cooking: "You can't carry more of what that mix makes: Rice Ball, dasu." | "You can't carry any more of what that makes, dasu:" and the name |
-| Cooking and harvest: "Rice Ball is ready, dasu.", "Strawberry harvested, maybe." | "It's ready, dasu!" / "Harvested, maybe:" and the name |
+| Cooking: "You can't carry more of what that mix makes: Rice Ball, dasu." | "That mix makes Rice Ball, dasu. You can't carry any more." |
+| Cooking and harvest: "Rice Ball is ready, dasu.", "Strawberry harvested, maybe." | "It's ready, dasu!" / "All harvested, maybe!" and the name |
 | Seeds: "A seed for harvesting a strawberry" gives three | "A seed for growing strawberries"; the other seeds alike |
 | Store: "No points left to buy more." with points left | "Not enough points for more." |
 | Deco Memo: "Your memos show up above!" for the one being made | "Your memo shows up above!" |
 | Kana asks the player "What is Alex's hobby?", "Is there anything / Alex is / scared of" | Kana says "you" and adds the name (ten lines). |
 | Kamo: "I'll look up how well / Alex and / I get along" | "I'll look up how well we match, Alex, so..." |
 | Kamo's dream question, answer "...And Kamo?" | "Do you, Kamo?" |
-| Kamo asks for a favorite "saying", the box holds seven letters | "word" |
+| Kamo asks for a favorite "saying", the box holds seven letters | "word", and the replies too ("That's a good word, maybe...") |
 | Dasu: "In English, minced fish paste is called "fish cake"" | "What they call a "fish cake" is really minced fish paste, dasu." |
 | No~: "The path of the contest is a hard one"; necktie "around the head" | "The road to victory is a hard one"; "as a headband" |
 | Kana: apples "full of sweet nectar"; "Kamo often munches on Kamo's own fingers" | "have a sweet, honeyed core"; "on a finger or two while dreaming" |
