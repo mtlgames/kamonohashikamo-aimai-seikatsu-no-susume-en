@@ -26,3 +26,9 @@ One line each: the reference file it belongs in, then the fact.
 - translation.md: "same Japanese = same English" also hits short choices (あげる: give / use on a plant). List every choice whose Japanese appears in several scenes and check the question before each one.
 - graphics.md: art hidden behind letters: clear only the letter pixels grown by their halo (not a rectangle), then redraw the lines; a second texture with the same drawing at another scale shows the hidden part.
 - pipeline.md: NDS write check: diff the decompressed ARM9 and overlays against ranges recomputed from the dump (strings with padding, pointers, patch words); an added ARM9 section also changes the autoload list start/end and compressed end in the start-up code.
+- emulator-qa.md: the DS clock runs on the host's time, so every tour draws another clock, sky and character pose: the sheets' pixels all change and qa_gate.py drops every verdict. After a small fix re-run only the scenes it touches and keep the other shots.
+- emulator-qa.md: 0xC0000142 (desktop full) made whole tour blocks fail at once with no shot. Rerun just those blocks, with fewer jobs in parallel, before building sheets.
+- graphics.md: a model may draw the first columns of a texture again, mirrored, as its right edge (`tools/uv.py FILE`): one antialiased pixel of a label in them shows as a stray stroke on the other side.
+- emulator-qa.md: Git Bash turns an argument that starts with `/`, such as `--only '/(game_)'`, into a Windows path: the filter matches nothing and "0 of 0 shots" exits 0. Start the regex with `^`, and read the count.
+- graphics.md: a label box that runs past the texture's edge cuts the last letter without an error ("Kamo" read "Kamc"): keep x + width inside the texture.
+- emulator-qa.md: a scene with walking characters can hide what it should show (a tap on a crop hits the character in front): look at such shots before sending the sheets to review.

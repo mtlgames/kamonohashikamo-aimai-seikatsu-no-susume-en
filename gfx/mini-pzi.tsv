@@ -681,6 +681,7 @@ mini/pzi015__pzi015	clear	75,17,1,1	#ffc67b
 mini/pzi015__pzi015	clear	76,17,1,1	#ffffff
 mini/pzi015__pzi015	clear	77,17,1,1	#fff7f7
 mini/pzi015__pzi015	clear	78,17,1,1	#9c6310
+mini/pzi015__pzi015	clear	18,10,4,2	#9c6b21
 mini/pzi015__pzi015	text	18,2,62,17	label size=12 weight=500 min=8 fill=#ffffff px=2.5 line=#9c6b21 align=left	Tries Left
 mini/pzi015__pzi015	clear	48,20,7,17	#f7bd63	
 mini/pzi015__pzi015	clear	54,21,24,3	from 54,18	
@@ -914,6 +915,7 @@ mini/pzi016__pzi016	clear	75,17,1,1	#ffc67b
 mini/pzi016__pzi016	clear	76,17,1,1	#ffffff
 mini/pzi016__pzi016	clear	77,17,1,1	#fff7f7
 mini/pzi016__pzi016	clear	78,17,1,1	#9c6310
+mini/pzi016__pzi016	clear	18,10,4,2	#9c6b21
 mini/pzi016__pzi016	text	18,2,62,17	label size=12 weight=500 min=8 fill=#ffffff px=2.5 line=#9c6b21 align=left	Target
 mini/pzi017__pzi017	clear	19,2,47,1	none
 mini/pzi017__pzi017	clear	66,2,1,1	none

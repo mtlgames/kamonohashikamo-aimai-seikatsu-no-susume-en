@@ -57,6 +57,9 @@ Standing non-bugs, `ok`:
 - a pop-up notice over part of a label that lies behind it in the Travel menu;
 - keyboard keys that type kana: the character pages of the keyboard are the game's, only the labels are translated;
 - "dasu" and "nano" are speech tics, "maybe" and "I wonder" belong to Kamo and Kana: all on purpose;
+- "Momo?", "Momomo!?" is Kamo's puzzled noise (ももっ？), not a name;
+- item names follow the item's number, not the glossary's order: "Stylish Nano Sticker" and "Sharing Nano Sticker" are two items;
+- `gfx/` crops may cut into what stands beside the picture, such as the test name `WWWWWWW` on the save file card;
 - on `text/` sheets of code strings (ids `arm9:`, `ov...:`) the string is typed in a borrowed window: judge the words, not the place;
 - in that borrowed window a string can also overprint what the window held, and `credits` headings are white on cream: in the
   staff roll they stand on the picture (scenes `ev_*`);

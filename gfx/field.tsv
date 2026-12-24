@@ -349,4 +349,4 @@ saien/sai037__sai037	text	0,27,37,15	label line=#6b5229 size=11	Plant
 # Close button on the green bar
 saien/sai036__sai036	clear	6,13,31,10	#ffffff
 saien/sai036__sai036	clear	8,23,28,1	#ffffff
-saien/sai036__sai036	text	7,13,31,14	label fill=#ffd600 line=#633121 size=11	Close
+saien/sai036__sai036	text	7,13,31,14	label fill=#ffd600 line=#5a2918 size=11.5 weight=500 px=1.2	Close

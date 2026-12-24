@@ -6,7 +6,7 @@ message	px	210	docs/boxes/message.png	4	-	patched window (tools/patches.py)
 credits	px	196	docs/boxes/credits.png	7	-	centred; the header line in @c10..@c1 counts as one
 choice	px	112	docs/boxes/choice.png	1	-	patched frame; three rows, more scroll
 item_name	px	166	docs/boxes/item_name.png	1	-	shop lists; a wider name is drawn in condensed letters (tools/insert.py)
-snack_name	px	134	docs/boxes/snack_name.png	1	-	163 from the icon to the end of the count, less ×99 (25) and a gap of 4; a wider name is drawn in condensed letters
+snack_name	px	129	docs/boxes/snack_name.png	1	-	163 from the icon to the end of the count, less ×99 (25) and a gap of 9; a wider name is drawn in condensed letters
 item_desc	px	196	docs/boxes/item_desc.png	2	-	shops, furniture, planting, password, recipe card
 balloon	px	208	docs/boxes/balloon.png	3	126	a longer text is dropped by the game
 crop_name	px	150	docs/boxes/balloon.png	1	-	%s in the planting balloons: 208 less the words around it
